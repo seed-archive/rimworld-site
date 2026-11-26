@@ -74,7 +74,7 @@ function StepSlider({
   );
 }
 
-// The world page's settings.
+// The world page's seed and globe coverage.
 export function WorldFields({
   control,
   dev,
@@ -108,6 +108,7 @@ export function WorldFields({
             id="settings-coverage"
             select
             size="small"
+            sx={{ minWidth: 170, flexShrink: 0 }}
             label={intl.formatMessage({ id: "settings.coverage" })}
             onChange={(event) => field.onChange(Number(event.target.value))}
           >
@@ -119,6 +120,14 @@ export function WorldFields({
           </TextField>
         )}
       />
+    </>
+  );
+}
+
+// The world page's sliders: climate, population, landmarks, pollution.
+export function WorldSliders({ control }: { control: Control<Settings> }) {
+  return (
+    <>
       {SLIDERS.map((name) => (
         <StepSlider key={name} name={name} control={control} />
       ))}
@@ -183,7 +192,7 @@ export function MapFields({
               <MenuItem key={s} value={s}>
                 <FormattedMessage
                   id="settings.sizeOption"
-                  values={{ side: s, cells: intl.formatNumber(s * s) }}
+                  values={{ side: s, cells: s * s }}
                 />
               </MenuItem>
             ))}

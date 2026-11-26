@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import Container from "@mui/material/Container";
 import Typography from "@mui/material/Typography";
 import { FormattedMessage } from "react-intl";

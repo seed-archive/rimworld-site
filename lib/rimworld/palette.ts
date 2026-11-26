@@ -1,19 +1,21 @@
-// The colours of the RimWorld generator's test classes, by palette index
-// (0 is nothing). The classes are a stand-in pattern, so the colours are our
-// own choice, picked to read as the biomes and terrain they stand for.
+// The colours of the planet's biomes and of the test colony map's terrain, by
+// palette index (0 is nothing).
+import BIOME_COLOURS from "./biome-colours.json";
+
 type Rgb = [number, number, number];
 
-// The planet's biomes.
+// The planet's biomes, in the generator's order (index 0 is nothing): each
+// the mean colour of the game's own world map texture for that biome, written
+// by the RimWorld generator, lifted by BRIGHTNESS: a texture's mean is darker
+// than the planet looks in the game, and the globe's shading darkens it more.
+// Our own choice, by eye.
+const BRIGHTNESS = 1.35;
+
 export const PALETTE: Rgb[] = [
   [0, 0, 0],
-  [38, 74, 120],
-  [70, 120, 160],
-  [232, 238, 242],
-  [150, 160, 140],
-  [62, 96, 70],
-  [92, 132, 74],
-  [190, 168, 112],
-  [40, 110, 60],
+  ...(BIOME_COLOURS as Rgb[]).map(
+    (rgb) => rgb.map((c) => Math.min(255, Math.round(c * BRIGHTNESS))) as Rgb,
+  ),
 ];
 
 // A colony map's terrain: deep and shallow water, marsh, sand, soil, rich

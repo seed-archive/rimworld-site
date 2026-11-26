@@ -1,5 +1,8 @@
 /**
- * What a click reads: `[biome, corners, hilliness, map seed]`; empty for an id past the last tile.
+ * What a click reads, empty for an id past the last tile: `[biome, corners, hilliness, map seed, elevation (m),
+ * average temperature (°C), rainfall (mm), swampiness, latitude, longitude, lowest and highest temperature of the
+ * year, three stone types (an index into the page's list, −1 for none), then the twelve twelfths' average
+ * temperatures]`; latitude and longitude as the game's `LongLatOf` gives them.
  * @param {string} seed
  * @param {number} coverage
  * @param {number} id
@@ -29,7 +32,8 @@ export function globeCellCorners(coverage) {
 }
 
 /**
- * A palette byte a tile. Layer 0, the ground: the stand-in biome. No other layer yet: all zeros.
+ * A palette byte a tile. Layer 0, the ground: the biome (`planet::BIOMES`, place plus one). Layer 1: the
+ * hilliness, 1 flat .. 5 impassable, 0 under water. No other layer yet: all zeros.
  * @param {string} seed
  * @param {number} coverage
  * @param {number} layer
@@ -56,6 +60,66 @@ export function globeCorners(coverage) {
     var v1 = getArrayF32FromWasm0(ret[0], ret[1]).slice();
     wasm.__wbindgen_free(ret[0], ret[1] * 4, 4);
     return v1;
+}
+
+/**
+ * The world's lines through tile centres (`planet::rivers::Rivers::lines`): `count`, then `count` pairs `tile,
+ * kind`, the kind that of the segment leaving the tile, the last tile's the segment it ends. Kinds 0–3 the rivers,
+ * HugeRiver, LargeRiver, River, Creek; 4–8 kept for the roads (DirtPath, DirtRoad, StoneRoad, AncientAsphaltRoad,
+ * AncientAsphaltHighway), not generated yet; 255 a segment not drawn, which gives a branch its direction into
+ * the stem. With `mouths` not 0, a river's segment from the sea takes the kind 9 + its kind (9–12), so the page
+ * may draw the mouth wider; left out, it is 0.
+ * @param {string} seed
+ * @param {number} coverage
+ * @param {number} mouths
+ * @returns {Uint32Array}
+ */
+export function globeLines(seed, coverage, mouths) {
+    const val2 = +coverage;
+    const val3 = +mouths;
+    const ptr0 = passStringToWasm0(seed, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+    const len0 = WASM_VECTOR_LEN;
+    const ret = wasm.globeLines(ptr0, len0, val2, val3);
+    var v4 = getArrayU32FromWasm0(ret[0], ret[1]).slice();
+    wasm.__wbindgen_free(ret[0], ret[1] * 4, 4);
+    return v4;
+}
+
+/**
+ * The rivers as the game draws them (`planet::river_mesh`): triangles, three vertices each, four numbers a vertex,
+ * xyz on the unit sphere (lifted about 1e-4) and the opacity 0–1. Pass 0 the border, 1 the water.
+ * @param {string} seed
+ * @param {number} coverage
+ * @param {number} pass
+ * @returns {Float32Array}
+ */
+export function globeRiverMesh(seed, coverage, pass) {
+    const val2 = +coverage;
+    const val3 = +pass;
+    const ptr0 = passStringToWasm0(seed, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+    const len0 = WASM_VECTOR_LEN;
+    const ret = wasm.globeRiverMesh(ptr0, len0, val2, val3);
+    var v4 = getArrayF32FromWasm0(ret[0], ret[1]).slice();
+    wasm.__wbindgen_free(ret[0], ret[1] * 4, 4);
+    return v4;
+}
+
+/**
+ * The world map's hill sprites (`planet::hills::sprites`): 14 numbers a sprite, the quad's four corners on the
+ * unit sphere (texture u, v = 0 0, 0 1, 1 1, 1 0, v up), then the column and row of its 64-pixel cell in the
+ * site's hill sheet.
+ * @param {string} seed
+ * @param {number} coverage
+ * @returns {Float32Array}
+ */
+export function globeSprites(seed, coverage) {
+    const val2 = +coverage;
+    const ptr0 = passStringToWasm0(seed, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+    const len0 = WASM_VECTOR_LEN;
+    const ret = wasm.globeSprites(ptr0, len0, val2);
+    var v3 = getArrayF32FromWasm0(ret[0], ret[1]).slice();
+    wasm.__wbindgen_free(ret[0], ret[1] * 4, 4);
+    return v3;
 }
 
 /**
@@ -118,6 +182,67 @@ export function point(seed, _world, x, y) {
     var v5 = getArrayF64FromWasm0(ret[0], ret[1]).slice();
     wasm.__wbindgen_free(ret[0], ret[1] * 8, 8);
     return v5;
+}
+
+/**
+ * The chart: `steps + 1` pairs `total wealth, points`, the colony's parts grown in the same shares from 0 to
+ * `max_total`.
+ * @param {number} items
+ * @param {number} buildings
+ * @param {number} creatures
+ * @param {number} colonists
+ * @param {number} day
+ * @param {number} difficulty
+ * @param {number} adapt_days
+ * @param {number} max_total
+ * @param {number} steps
+ * @returns {Float64Array}
+ */
+export function threatCurve(items, buildings, creatures, colonists, day, difficulty, adapt_days, max_total, steps) {
+    const ret = wasm.threatCurve(items, buildings, creatures, colonists, day, difficulty, adapt_days, max_total, steps);
+    var v1 = getArrayF64FromWasm0(ret[0], ret[1]).slice();
+    wasm.__wbindgen_free(ret[0], ret[1] * 8, 8);
+    return v1;
+}
+
+/**
+ * A colony's threat points: `[points, minimum's low, minimum's high, adapt days, storyteller wealth, maximum]`;
+ * `points` is the raw value clamped to the minimum's high end and the maximum. `difficulty` 0 Peaceful .. 5 Losing
+ * is fun.
+ * @param {number} items
+ * @param {number} buildings
+ * @param {number} creatures
+ * @param {number} colonists
+ * @param {number} day
+ * @param {number} difficulty
+ * @param {number} adapt_days
+ * @returns {Float64Array}
+ */
+export function threatPoints(items, buildings, creatures, colonists, day, difficulty, adapt_days) {
+    const ret = wasm.threatPoints(items, buildings, creatures, colonists, day, difficulty, adapt_days);
+    var v1 = getArrayF64FromWasm0(ret[0], ret[1]).slice();
+    wasm.__wbindgen_free(ret[0], ret[1] * 8, 8);
+    return v1;
+}
+
+/**
+ * Every threshold, four numbers each: `points, earliest day, colonists needed, the total wealth where the points
+ * reach it (−1: not below a million)`; `factor` scales the points (Randy's 0.5 or 1.5, else 1).
+ * @param {number} items
+ * @param {number} buildings
+ * @param {number} creatures
+ * @param {number} colonists
+ * @param {number} day
+ * @param {number} difficulty
+ * @param {number} adapt_days
+ * @param {number} factor
+ * @returns {Float64Array}
+ */
+export function threatThresholds(items, buildings, creatures, colonists, day, difficulty, adapt_days, factor) {
+    const ret = wasm.threatThresholds(items, buildings, creatures, colonists, day, difficulty, adapt_days, factor);
+    var v1 = getArrayF64FromWasm0(ret[0], ret[1]).slice();
+    wasm.__wbindgen_free(ret[0], ret[1] * 8, 8);
+    return v1;
 }
 
 /**

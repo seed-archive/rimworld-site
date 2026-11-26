@@ -3,15 +3,22 @@
     "title": "Seed Archive",
     "game": "RimWorld",
     "home": "Home",
+    "database": "Database",
     "tools": "Tools",
     "globe": "Planet",
     "map": "Colony map",
+    "threats": "Raid size calculator",
+    "guides": "Guides",
+    "storytellers": "Storytellers",
+    "colonyWealth": "Colony wealth and raids",
+    "threatsGuide": "Threats",
     "account": "Account",
     "signOut": "Sign out",
     "privacy": "Privacy",
     "terms": "Terms",
     "releaseNotes": "Release notes",
-    "all": "All {section}"
+    "support": "Support the archive",
+    "language": "Language"
   },
   "settings": {
     "seed": "Seed",
@@ -31,7 +38,7 @@
     "landmarks": { "label": "Landmarks", "low": "Sparse", "high": "Crowded" },
     "pollution": "Pollution",
     "size": "Map size",
-    "sizeOption": "{side}×{side} ({cells} cells)",
+    "sizeOption": "{side}×{side} ({cells, plural, one {# cell} other {# cells}})",
     "sizeWarning": "The game warns that maps this large break its balance.",
     "season": "Starting season",
     "seasons": {
@@ -44,6 +51,7 @@
     "dev": "Development mode choices"
   },
   "pages": {
+    "database": { "title": "Database" },
     "notFound": {
       "title": "This page does not exist",
       "home": "Back to RimWorld"
@@ -55,40 +63,157 @@
     },
     "tools": {
       "title": "Tools",
-      "globe": "<b>Test planet.</b> A <link>planet of the game's own tiles</link>: set the world as in a new game and pick a tile; its land is a stand-in, not RimWorld's.",
-      "map": "<b>Test colony map.</b> The <link>map of the tile you picked</link>, in every map size the game offers; its terrain is a stand-in."
+      "globe": "<b>Test planet.</b> A <link>planet as RimWorld generates it</link>: set the world as in a new game and read any tile as the game shows it.",
+      "map": "<b>Test colony map.</b> The <link>map of the tile you picked</link>, in every map size the game offers; its terrain is a stand-in.",
+      "threats": "<b>Raid size calculator.</b> Your colony's <link>raid points, and the wealth at which drop pods, sieges, infestations and mechanoids begin</link>."
+    },
+    "guides": {
+      "title": "Guides",
+      "storytellers": "<b>Storytellers.</b> <link>Cassandra, Phoebe and Randy compared</link>: when each sends threats, how strong, and which to pick.",
+      "colonyWealth": "<b>Colony wealth and raids.</b> <link>What counts as wealth and at which wealth</link> drop pods, infestations, sieges and sappers begin.",
+      "threats": "<b>Threats.</b> <link>Every danger a storyteller can send</link>: raids and their mixes, disasters, and what your tile lets in."
+    },
+    "threats": {
+      "title": "Raid size calculator",
+      "lead": "Enter your colony as the History tab shows it. The storyteller's threat points come from wealth and colonists; each kind of threat starts at its own number of points.",
+      "fields": {
+        "items": "Wealth (items)",
+        "buildings": "Wealth (buildings)",
+        "creatures": "Wealth (creatures)",
+        "colonists": "Free colonists",
+        "day": "Day of the colony",
+        "difficulty": "Difficulty",
+        "storyteller": "Storyteller"
+      },
+      "difficulties": {
+        "0": "Peaceful",
+        "1": "Community builder",
+        "2": "Adventure story",
+        "3": "Strive to survive",
+        "4": "Blood and dust",
+        "5": "Losing is fun"
+      },
+      "storytellers": {
+        "cassandra": "Cassandra Classic",
+        "phoebe": "Phoebe Chillax",
+        "randy": "Randy Random"
+      },
+      "points": "A raid now: {points} points",
+      "pointsRandy": "A raid now: {low} to {high} points ({mid} on average)",
+      "explain": "Wealth {total}, of which the storyteller counts {counted} (buildings at half). Adaptation: {adapt, plural, one {# day} other {# days}} with no colonist lost. Never fewer than {min} points.",
+      "axisWealth": "Total wealth",
+      "axisPoints": "Threat points",
+      "series": "Raid points",
+      "thousands": "{k}k",
+      "you": "You",
+      "head": {
+        "threat": "Threat",
+        "points": "From points",
+        "day": "From day",
+        "wealth": "From total wealth",
+        "now": "Now"
+      },
+      "thresholds": {
+        "dropPods": "Raiders in drop pods, also into the base",
+        "mechanoids": "Mechanoid raids",
+        "infestation": "Infestation",
+        "shipParts": "Defoliator and psychic ship parts",
+        "mechCluster": "Mech cluster",
+        "siege": "Siege",
+        "sappers": "Sappers",
+        "breachers": "Breachers",
+        "problemCauser": "Problem causer quest",
+        "hateChanters": "Hate chanters",
+        "shamblers": "Shambler assault",
+        "revenant": "Revenant",
+        "pitGate": "Pit gate"
+      },
+      "open": "possible",
+      "closed": "not yet",
+      "never": "beyond 1,000,000",
+      "notes": "The wealth is your colony grown in the same shares. With Randy each threat's points are multiplied by 0.5 to 1.5, so its wealth is a range: from his luckiest roll to his kindest. A colonist lost or downed lowers the points for a while. Mechanoid raids also need day 45; the problem causer four colonists, the revenant five.",
+      "loading": "Loading…"
     },
     "globe": {
       "title": "Test planet",
-      "lead": "The tiles are the game's; the biomes and hills are a stand-in, not RimWorld's world generation.",
+      "lead": "Tiles, biomes, hills, rivers, temperature and rainfall as RimWorld generates them. Roads and settlements are not shown yet.",
       "show": "Show",
       "borders": "Tile borders",
+      "showHills": "Mountains: mountainous shaded, impassable dark",
+      "hillSprites": "Hill pictures",
+      "rivers": "Rivers",
+      "riverStyles": {
+        "narrow": "Narrow",
+        "wide": "Wide",
+        "game": "The game's",
+        "none": "None"
+      },
+      "artCredit": "Hill pictures from RimWorld, art © Ludeon Studios.",
       "hover": "Point at a tile",
       "cell": "Tile {id}",
       "pick": "Click a tile to settle",
       "picked": "Tile {id}",
       "latLon": "{lat}°, {lon}°",
-      "mapSeed": "Map seed {seed}",
+      "mapSeedLabel": "Map seed",
       "openMap": "Open the colony map",
       "water": "Water tiles cannot be settled.",
       "link": "A colony map is made from the world seed and the tile's number; the map size does not change it. A smaller map shows the corner of a larger one, while geysers, ore and ruins are placed again for each size.",
       "loading": "Loading…",
       "classes": {
-        "1": "Ocean",
-        "2": "Shallow water",
-        "3": "Ice",
-        "4": "Tundra",
-        "5": "Boreal forest",
+        "1": "Boreal forest",
+        "2": "Tundra",
+        "3": "Cold bog",
+        "4": "Ice sheet",
+        "5": "Sea ice",
         "6": "Temperate forest",
-        "7": "Arid shrubland",
-        "8": "Tropical rainforest"
+        "7": "Temperate swamp",
+        "8": "Tropical rainforest",
+        "9": "Tropical swamp",
+        "10": "Arid shrubland",
+        "11": "Desert",
+        "12": "Extreme desert",
+        "13": "Ocean",
+        "14": "Lake",
+        "15": "Glacial plain",
+        "16": "Glowforest",
+        "17": "Grassland",
+        "18": "Lava field",
+        "19": "Scarlands"
       },
       "hills": {
         "1": "Flat",
         "2": "Small hills",
         "3": "Large hills",
         "4": "Mountainous",
-        "5": "Impassable mountains"
+        "5": "Impassable"
+      },
+      "terrain": "Terrain",
+      "elevation": "Elevation",
+      "elevationValue": "{m} m",
+      "avgTemp": "Average temperature",
+      "avgTempValue": "{avg}°C ({min}°C to {max}°C)",
+      "growing": "Outdoor growing period",
+      "growingDays": "{days}/60 days",
+      "growingAll": "Year-round",
+      "growingNone": "Never",
+      "rainfall": "Rainfall",
+      "rainfallValue": "{mm} mm",
+      "stones": "Stone types here",
+      "timeZone": "Time zone",
+      "quadrums": "Average by quadrum",
+      "quadrum": {
+        "0": "Aprimay",
+        "1": "Jugust",
+        "2": "Septober",
+        "3": "Decembary"
+      },
+      "rocks": {
+        "0": "Sandstone",
+        "1": "Granite",
+        "2": "Limestone",
+        "3": "Slate",
+        "4": "Marble",
+        "5": "Solid ice"
       }
     },
     "map": {
@@ -99,7 +224,7 @@
       "toGlobe": "Back to the planet",
       "pin": "Pin",
       "removePin": "Remove pin",
-      "length": "{n} cells",
+      "length": "{n, plural, one {# cell} other {# cells}}",
       "places": { "geyser": "Steam geyser" },
       "terrain": {
         "1": "Deep water",
