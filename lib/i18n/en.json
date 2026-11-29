@@ -54,7 +54,9 @@
       "anyStation": "Any bench",
       "clear": "Clear",
       "count": "{count, plural, one {# recipe} other {# recipes}}",
-      "showMore": "Show {count} more"
+      "showMore": "Show {count} more",
+      "showMade": "Show these recipes",
+      "showUsed": "Show recipes with it"
     },
     "tools": "Tools",
     "globe": "Planet",

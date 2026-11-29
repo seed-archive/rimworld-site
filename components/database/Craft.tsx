@@ -8,7 +8,7 @@ import {
   useMemo,
   useState,
 } from "react";
-import { useParams, useSearchParams } from "next/navigation";
+import { useParams, useRouter, useSearchParams } from "next/navigation";
 import Table from "@mui/material/Table";
 import TableBody from "@mui/material/TableBody";
 import TableCell from "@mui/material/TableCell";
@@ -85,6 +85,14 @@ function Window(props: {
   onOpen: (item: string) => void;
   onClose: () => void;
 }) {
+  const router = useRouter();
+  const { lang } = useParams<{ lang: string }>();
+  // The window's two buttons open the recipe book on the thing, as what you
+  // want or as what you have.
+  const search = (field: "product" | "ingredient") => (item: string) =>
+    router.push(
+      `/${lang}/database/recipes?${field}=${encodeURIComponent(item)}`,
+    );
   return (
     <ItemCard
       book={props.book}
@@ -96,6 +104,8 @@ function Window(props: {
       depth={FULL_DEPTH}
       onOpen={props.onOpen}
       onClose={props.onClose}
+      onShowMade={search("product")}
+      onShowUsed={search("ingredient")}
     >
       <ItemFacts data={props.data} id={props.item} />
     </ItemCard>
