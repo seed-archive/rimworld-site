@@ -1,10 +1,10 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
 
-import { type RecipeData, RecipeBook } from "@/components/database/RecipeBook";
+import { RecipeBook } from "@/components/database/RecipeBook";
 import { alternates } from "@/lib/alternates";
 import { serverFormat } from "@/lib/i18n/server";
-import recipes from "@/lib/rimworld/recipes.json";
+import { bookOf, RECIPES } from "@/lib/rimworld/craft";
 
 export async function generateMetadata(
   props: PageProps<"/[lang]/database/recipes">,
@@ -21,7 +21,7 @@ export async function generateMetadata(
 export default function RecipesDatabasePage() {
   return (
     <Suspense>
-      <RecipeBook data={recipes as unknown as RecipeData} />
+      <RecipeBook data={bookOf(RECIPES.rows, "recipes")} />
     </Suspense>
   );
 }

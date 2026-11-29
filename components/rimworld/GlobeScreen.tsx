@@ -18,8 +18,13 @@ import Globe, {
   type GlobePoint,
   type GlobeProps,
 } from "@seed-archive/globe/globe";
+import { useGlobe } from "@seed-archive/globe/surface";
+import { Toolbar } from "@seed-archive/globe/toolbar";
+import { DayNight } from "@seed-archive/globe/day-night";
 import { Cells, type CellsProps } from "@seed-archive/globe-cells/cells";
 import { CellsClient } from "@seed-archive/globe-cells/client";
+import { Clouds } from "@seed-archive/globe-atmosphere/clouds";
+import { Glow } from "@seed-archive/globe-atmosphere/glow";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import {
@@ -153,12 +158,32 @@ const TOWNS_ID = "towns";
 const LANDMARKS_ID = "landmarks";
 // Odyssey's orbit stations (the generator's `globeOrbitTowns`: faction,
 // latitude, longitude): the game's orbit layer at radius 130 against the
-// surface's 100 (`PlanetLayerSettingsDef` Orbit), and, seen from the surface,
-// its objects at 30 % (`TransitionPct` 0.3).
+// surface's 100 (`PlanetLayerSettingsDef` Orbit). The game shows one layer's
+// objects at a time: a station only while the orbit is selected, a town only
+// while the surface is (`WorldObject.VisibleInBackground`,
+// `HiddenBehindTerrainNow`).
 const ORBIT_ID = "orbit";
 const ORBIT_NUMBERS = 3;
 const ORBIT_ALTITUDE = 1.3;
-const ORBIT_OPACITY = 0.3;
+// The game selects the orbit by zoom (`WorldCameraDriver`, with the default
+// `Prefs.ZoomSwitchWorldLayer`): zooming out past the surface's farthest
+// camera, 1100 from the centre against the radius 100, selects the orbit;
+// zooming in past the orbit's nearest, 125 + its `extraCameraAltitude` 300 =
+// 425, selects the surface again. The globe's camera goes out to 8 radii, not
+// 11, so the surface's threshold is scaled by 8 / 11, to 3.1. The orbit's is
+// our own choice (the owner, 2026-11-29: the game's farthest, scaled to the
+// globe's 7.9, asked for too much zooming out): 5 radii.
+const ORBIT_FROM = 5;
+const SURFACE_BELOW = (425 / 1100) * 8;
+// A station's icon, the SpaceSettlement's `expandingIconTexture`, tinted by
+// its faction's colour as the game tints it.
+const ORBIT_ICON = "SettlementPlatform";
+// The sun on the game's site selection screen (`GenCelestial`
+// `CurSunPositionInWorldSpace` before a game starts): noon over the chosen
+// tile on day 0, so over its longitude, at the latitude atan(−0.2) of day 0
+// (the game's 60-day year swings the sun between ±11.31°). With no tile
+// chosen, noon over longitude 0.
+const SUN_LATITUDE = (Math.atan(-0.2) * 180) / Math.PI;
 const LANDMARK_SHEET = { columns: 16, rows: 10 };
 const LANDMARK_URLS = {
   game: `${BASE_PATH}/globe/landmarks.png`,
@@ -263,6 +288,31 @@ const CARD_WIDTH = 300;
 const CARD_ICON = 28;
 
 // One labelled row of the card.
+// Selects the orbit or the surface by the camera's distance, as the game's
+// zoom does (`ORBIT_FROM`, `SURFACE_BELOW`); between the two it keeps the
+// layer it has.
+function LayerByZoom({ onOrbit }: { onOrbit: (orbit: boolean) => void }) {
+  const { view } = useGlobe();
+  useEffect(() => {
+    if (!view) {
+      return;
+    }
+    const check = () => {
+      const distance = view.camera.position.length();
+      if (distance >= ORBIT_FROM) {
+        onOrbit(true);
+      } else if (distance < SURFACE_BELOW) {
+        onOrbit(false);
+      }
+    };
+    view.afterRender.add(check);
+    return () => {
+      view.afterRender.delete(check);
+    };
+  }, [view, onOrbit]);
+  return null;
+}
+
 function CardRow({ label, children }: { label: string; children: ReactNode }) {
   return (
     <Box
@@ -454,6 +504,11 @@ export function GlobeScreen() {
   // The one switch (the owner, 2026-11-27: "the art, ours or Ludeon's, and no
   // other switches"): the game's pictures, or ours.
   const [ownArt, setOwnArt] = useState(false);
+  // The game's "View orbit" (Odyssey): the orbit selected, the surface's
+  // roads, rivers, landmarks and world objects hidden (their draw layers'
+  // `VisibleWhenLayerNotSelected` false), the stations at full opacity.
+  const [orbitView, setOrbitView] = useState(false);
+  const [dayNight, setDayNight] = useState(false);
   const [quads, setQuads] = useState<Float32Array | null>(null);
   const [narrowRivers, setNarrowRivers] = useState<Uint32Array | null>(null);
   // The settlements and roads with the world they were computed for.
@@ -705,23 +760,25 @@ export function GlobeScreen() {
       borders: false,
     };
   }, [client, coverage, ground, depth, pollution, narrowRivers, roads, tile]);
+  const orbitTowns = current?.orbit ?? null;
+  const inOrbit = orbitView && (orbitTowns?.length ?? 0) > 0;
   const visible = useMemo(
     () => ({
       pick: true,
       depth: true,
       pollution: true,
-      riversNarrow: true,
+      riversNarrow: !inOrbit,
       [SPRITES_ID]: true,
-      [ROADS_ID]: true,
-      [TOWNS_ID]: true,
-      [LANDMARKS_ID]: true,
+      [ROADS_ID]: !inOrbit,
+      [TOWNS_ID]: !inOrbit,
+      [LANDMARKS_ID]: !inOrbit,
+      [ORBIT_ID]: inOrbit,
       [MASKS_ID]: true,
     }),
-    [],
+    [inOrbit],
   );
   // The settlements only: a landmark shows as its picture on the ground and
   // its name in the tile card, not as a pin (the owner, 2026-11-27).
-  const orbitTowns = current?.orbit ?? null;
   const markers = useMemo(() => {
     const pin = (t: Town, layer: string) => ({
       layer,
@@ -737,8 +794,8 @@ export function GlobeScreen() {
       ...(towns ?? []).map((t) => pin(t, TOWNS_ID)),
       ...(orbitTowns ?? []).map((t) => ({
         ...pin(t, ORBIT_ID),
+        icon: townIcon(ORBIT_ICON, t.color),
         altitude: ORBIT_ALTITUDE,
-        opacity: ORBIT_OPACITY,
       })),
     ];
   }, [towns, orbitTowns, intl]);
@@ -801,6 +858,7 @@ export function GlobeScreen() {
     }
   };
   const shown = tile !== null && picked?.id === tile ? picked : null;
+  const sun = dayNight ? { lat: SUN_LATITUDE, lon: shown?.lon ?? 0 } : null;
 
   return (
     <>
@@ -837,10 +895,35 @@ export function GlobeScreen() {
             markers={markers}
             visible={visible}
             focus={focus}
+            sun={sun}
             onHover={onHover}
             onClick={onClick}
           >
             {surface ? <Cells {...surface} sprites={sprites} /> : null}
+            <Glow />
+            {(orbitTowns?.length ?? 0) > 0 ? (
+              <LayerByZoom onOrbit={setOrbitView} />
+            ) : null}
+            {/* The game's clouds are its orbit view's haze: opacity 0 while
+                the surface is selected, eased over 0.15 s
+                (`WorldDrawLayer_Clouds`). */}
+            <Clouds
+              noise={`${BASE_PATH}/globe/perlin.png`}
+              map={`${BASE_PATH}/globe/clouds.png`}
+              ramp={`${BASE_PATH}/globe/sunset.png`}
+              opacity={inOrbit ? 1 : 0}
+            />
+            {/* The globe's own buttons (the owner, 2026-11-29: the package's, for every game). */}
+            <Toolbar>
+              <DayNight
+                value={dayNight}
+                onChange={setDayNight}
+                labels={{
+                  day: intl.formatMessage({ id: "pages.globe.alwaysDay" }),
+                  dayNight: intl.formatMessage({ id: "pages.globe.dayNight" }),
+                }}
+              />
+            </Toolbar>
           </Globe>
           {hover ? (
             <TileCard tile={hover} rows={hoverFeatures} towns={towns ?? []} />

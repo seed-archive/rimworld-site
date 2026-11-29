@@ -1,0 +1,20 @@
+{
+  "columns": 16,
+  "tiles": {
+    "Hay": 0,
+    "Kibble": 1,
+    "Pemmican": 2,
+    "MealSimple": 3,
+    "MealFine": 4,
+    "MealFine_Veg": 5,
+    "MealFine_Meat": 6,
+    "MealLavish": 7,
+    "MealLavish_Meat": 8,
+    "MealLavish_Veg": 9,
+    "MealSurvivalPack": 10,
+    "BabyFood": 11,
+    "MealNutrientPaste": 12,
+    "Chocolate": 13,
+    "HemogenPack": 14
+  }
+}

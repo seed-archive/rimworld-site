@@ -3,60 +3,82 @@
 // each item its index page and the pages in its dropdown, with the sentence
 // its index gives each page. An item with no pages yet is a plain link, its
 // index noindex and out of the sitemap until the first page.
-export type MenuPage = { href: string; id: string; line: string };
+// A page may belong to a group (`archive.group.<group>`), drawn as a heading
+// over its pages in the dropdown and on the index.
+export type MenuPage = {
+  href: string;
+  id: string;
+  line: string;
+  group?: string;
+};
+
+// A database page of the generic kind (`/database/<group>`).
+const dbPage = (slug: string, group: string): MenuPage => ({
+  href: `/database/${slug}`,
+  id: `archive.db.${slug}`,
+  line: `pages.database.${slug}Line`,
+  group,
+});
 export type MenuItem = { id: string; href: string; pages: MenuPage[] };
 
 export const MENU: MenuItem[] = [
   {
     id: "archive.database",
     href: "/database",
+    // In four groups (the owner, 2026-11-30): what a colonist carries and
+    // wears, what goes into his body, what the colony makes, and who lives
+    // in it.
     pages: [
-      {
-        href: "/database/armour",
-        id: "archive.armour",
-        line: "pages.database.armourLine",
-      },
       {
         href: "/database/weapons",
         id: "archive.weapons",
         line: "pages.database.weaponsLine",
+        group: "gear",
+      },
+      dbPage("ammo", "gear"),
+      {
+        href: "/database/armour",
+        id: "archive.armour",
+        line: "pages.database.armourLine",
+        group: "gear",
+      },
+      dbPage("apparel", "gear"),
+      dbPage("utility", "gear"),
+      dbPage("implants", "body"),
+      dbPage("drugs", "body"),
+      dbPage("food", "colony"),
+      dbPage("materials", "colony"),
+      dbPage("art", "colony"),
+      {
+        href: "/database/recipes",
+        id: "archive.recipes",
+        line: "pages.database.recipesLine",
+        group: "colony",
       },
       {
         href: "/database/genes",
         id: "archive.genes",
         line: "pages.database.genesLine",
+        group: "people",
       },
       {
         href: "/database/traits",
         id: "archive.traits",
         line: "pages.database.traitsLine",
+        group: "people",
       },
-      ...[
-        "ammo",
-        "apparel",
-        "utility",
-        "implants",
-        "drugs",
-        "food",
-        "materials",
-        "mechanoids",
-        "art",
-      ].map((group) => ({
-        href: `/database/${group}`,
-        id: `archive.db.${group}`,
-        line: `pages.database.${group}Line`,
-      })),
-      {
-        href: "/database/recipes",
-        id: "archive.recipes",
-        line: "pages.database.recipesLine",
-      },
+      dbPage("mechanoids", "people"),
     ],
   },
   {
     id: "archive.guides",
     href: "/guides",
     pages: [
+      {
+        href: "/guides/landing-site",
+        id: "archive.landingSite",
+        line: "pages.guides.landingSite",
+      },
       {
         href: "/guides/storytellers",
         id: "archive.storytellers",
@@ -88,6 +110,11 @@ export const MENU: MenuItem[] = [
         line: "pages.guides.relations",
       },
       {
+        href: "/guides/factions",
+        id: "archive.factions",
+        line: "pages.guides.factions",
+      },
+      {
         href: "/guides/genes",
         id: "archive.genes",
         line: "pages.guides.genes",
@@ -96,6 +123,21 @@ export const MENU: MenuItem[] = [
         href: "/guides/xenotypes",
         id: "archive.xenotypes",
         line: "pages.guides.xenotypes",
+      },
+      {
+        href: "/guides/bionics",
+        id: "archive.bionics",
+        line: "pages.guides.bionics",
+      },
+      {
+        href: "/guides/mood",
+        id: "archive.mood",
+        line: "pages.guides.mood",
+      },
+      {
+        href: "/guides/crafting",
+        id: "archive.crafting",
+        line: "pages.guides.crafting",
       },
       {
         href: "/guides/mechanoids-insects",
@@ -120,6 +162,7 @@ export const MENU: MenuItem[] = [
         id: "archive.threats",
         line: "pages.tools.threats",
       },
+      { href: "/tools/colonist", id: "archive.doll", line: "pages.tools.doll" },
     ],
   },
   {

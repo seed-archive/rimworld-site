@@ -22,7 +22,7 @@ None of these factions has towns, a comms channel or goodwill: they are enemies 
 
 ## Insects
 
-Insects never raid. They come as an **infestation**: hives appear under thick overhead mountain within 30 cells of your buildings, in the dark, at −17 °C or warmer. A deep drill can also wake them, and with Biotech so can dissolving wastepacks. To avoid them, keep your buildings away from deep mountain; light in the caves near your base makes a spot less likely to be chosen.
+Insects never raid. They come as an **infestation**: hives appear under thick overhead mountain within 30 cells of your buildings, at −17 °C or warmer, most likely deep under the rock and in the dark (light cuts the chance to under a fifth). A deep drill can also wake them, and with Biotech so can dissolving wastepacks. To avoid them, keep your buildings away from deep mountain; light in the caves near your base makes a spot less likely to be chosen.
 
 **What you get.** A hive makes **20 insect jelly** about every half day, up to 40 beside it, and 30 more when it dies. Kept alive in a closed cave, a hive is a jelly farm, at the price of its insects and its heat (it warms its cave to 38 °C) and of its spreading every two or three days. With Ideology, a ritual can dig jelly tunnels instead. Odyssey adds an insect lair to clear for a gravcore, and the hive queen.
 

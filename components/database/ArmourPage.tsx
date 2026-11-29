@@ -13,6 +13,7 @@ import {
   PackSections,
   QualityTable,
   RecipeCells,
+  Thing,
 } from "@/components/database/Craft";
 import { DatabasePage } from "@/components/database/DatabasePage";
 import type { Quality } from "@/components/database/WeaponsPage";
@@ -74,7 +75,11 @@ function ArmourTable({ rows, book }: { rows: Armour[]; book: RecipeData }) {
         <TableBody>
           {rows.map((a) => (
             <TableRow key={a.def}>
-              <TableCell>{a.label}</TableCell>
+              <TableCell>
+                <Thing id={`thing:${a.def}`} book={book}>
+                  {a.label}
+                </Thing>
+              </TableCell>
               <TableCell>
                 {intl.formatList(a.covers, { type: "conjunction" })}
               </TableCell>

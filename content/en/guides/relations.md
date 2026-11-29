@@ -33,10 +33,25 @@ With Ideology, ideoligions pull factions together or apart: sharing a primary id
 | Settling near its town | every 15 days: 30 within 2 tiles, 20 at 3, 10 at 4, none from 5 |
 | Calling on an ally by comms | a trade caravan 15, military aid 25, Odyssey's orbital trader 30 |
 | Royalty psycasts on its people | 15 for most, 25 word of joy, 35 flashstorm, 75 berserk and manhunter pulses |
-| Biotech: wastepacks dissolving near its town | by the number of wastepacks and how close |
+| Biotech: wastepacks dissolving near its town | by the number of wastepacks and how close ([toxic waste](#toxic-waste)) |
 | Failing a quest it gave | 5, or 50 if its shuttle is destroyed |
 
 Killing raiders of a faction that is already hostile costs nothing, and neither does killing someone's relative: the faction keeps no grudge for family, though your colonists do ([below](#your-relatives-among-the-raiders)). Enslaving a prisoner costs nothing either, outside the guest quests.
+
+## Toxic waste
+
+With Biotech, a wastepack left anywhere but your home map dissolves in about 8 days outdoors (16 indoors, 4 in the rain) and pollutes, and the nearest town of another faction blames you. The same goes for wastepacks lost from a caravan or a pod, and for a map you leave dirtier than you found it: every 6 polluted cells count as one wastepack. On your own home map they cost no goodwill.
+
+| Where the wastepacks dissolve | Goodwill lost per wastepack |
+|---|---|
+| On the town's tile | 1 |
+| 1 tile away | 0.5 |
+| 2 to 4 tiles | 0.2 |
+| 5 to 7 tiles | 0.1 |
+| 8 to 16 tiles | 0.066 |
+| Farther | 0.05 |
+
+The loss is summed over the wastepacks of one tile and rounded, at least 1: ten wastepacks four tiles from a town cost 2, a hundred on its tile cost 100. In orbit (Odyssey) the nearest Traders Guild station takes the loss. A faction that is hostile afterwards may strike back, with a chance of one percent per goodwill lost: within one to three days it drops 40 to 500 wastepacks on your colony by pods, more the richer you are, or raids you at one and a half times your usual raid strength. So dump far from every town, or keep the waste at home.
 
 ## The factions among themselves
 

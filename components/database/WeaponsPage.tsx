@@ -13,6 +13,7 @@ import {
   PackSections,
   QualityTable,
   RecipeCells,
+  Thing,
 } from "@/components/database/Craft";
 import { DatabasePage } from "@/components/database/DatabasePage";
 import type { RecipeData } from "@/lib/rimworld/craft";
@@ -84,7 +85,11 @@ export function WeaponsPage(props: {
     v == null ? "—" : intl.formatNumber(v, { maximumFractionDigits: digits });
   const pct = (v: number | null | undefined) =>
     v == null ? "—" : intl.formatNumber(v, { style: "percent" });
-  const name = (w: Weapon) => w.label;
+  const name = (w: Weapon) => (
+    <Thing id={`thing:${w.def}`} book={props.book}>
+      {w.label}
+    </Thing>
+  );
   return (
     <DatabasePage page="weapons" crumb="archive.weapons">
       <QualityTable quality={props.quality} stats={WEAPON_QUALITY} />

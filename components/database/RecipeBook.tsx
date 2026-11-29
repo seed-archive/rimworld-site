@@ -25,26 +25,10 @@ import { PageTrail } from "@seed-archive/ui/page-trail";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { ArchiveFooter } from "@/components/archive/ArchiveFooter";
+import { Thing } from "@/components/database/Craft";
+import type { RecipeData, RecipeRow } from "@/lib/rimworld/craft";
 
-// The recipe book as the RimWorld generator writes it (`lib/rimworld/recipes.json`):
-// `[product, count, ingredients, work, benches, research, skill, nutrition]`;
-// an ingredient is one id or several joined by `|` (any of them), its count in
-// units, or in nutrition when the row's last field is true.
-export type RecipeRow = [
-  string,
-  number,
-  (string | number)[][],
-  number,
-  string[],
-  string | null,
-  (string | number)[] | null,
-  boolean,
-];
-export type RecipeData = {
-  rows: RecipeRow[];
-  items: Record<string, { label: string; pack: string }>;
-  research: Record<string, string>;
-};
+// The recipe book as the RimWorld generator writes it (`lib/rimworld/craft.ts`).
 
 // How many recipes the table shows before the reader narrows the search.
 const TABLE_ROWS = 60;
@@ -89,6 +73,12 @@ function Rows(props: {
       {label(id)}
     </Link>
   );
+  // A row's thing after its icon, as on every database page.
+  const slot = (id: string, children: React.ReactNode) => (
+    <Thing id={id} book={props.data}>
+      {children}
+    </Thing>
+  );
   return (
     <TableContainer>
       <Table size="small">
@@ -109,12 +99,21 @@ function Rows(props: {
           {props.rows.map((row, i) => (
             <TableRow key={`${row[0]}-${i}`}>
               <TableCell>
-                {row[1] === 1 ? null : `${row[1]} × `}
-                {item(row[0])}
+                {slot(
+                  row[0],
+                  <>
+                    {row[1] === 1 ? null : `${row[1]} × `}
+                    {item(row[0])}
+                  </>,
+                )}
               </TableCell>
               <TableCell>
                 {row[2].map(([id, count], k) => (
-                  <div key={k}>
+                  <Thing
+                    key={k}
+                    id={String(id).split("|")[0]}
+                    book={props.data}
+                  >
                     {row[7]
                       ? intl.formatMessage(
                           { id: "pages.database.recipes.nutrition" },
@@ -133,7 +132,7 @@ function Rows(props: {
                           {item(one)}
                         </span>
                       ))}
-                  </div>
+                  </Thing>
                 ))}
               </TableCell>
               <TableCell>

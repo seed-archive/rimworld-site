@@ -54,6 +54,15 @@ export function ToolsIndex() {
             }}
           />
         </Typography>
+        <Typography gutterBottom>
+          <FormattedMessage
+            id="pages.tools.doll"
+            values={{
+              b: (text) => <b>{text}</b>,
+              link: (text) => <Link href="/tools/colonist">{text}</Link>,
+            }}
+          />
+        </Typography>
       </Container>
       <ArchiveFooter />
     </>

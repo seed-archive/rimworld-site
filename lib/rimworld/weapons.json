@@ -52,8 +52,8 @@
       "power": 7.5,
       "cooldown": 1,
       "kind": "Demolish",
-      "dps": 6.75,
-      "dpsMax": 10.23
+      "dps": 4.75,
+      "dpsMax": 7.19
     }
   },
   {
@@ -69,8 +69,8 @@
       "power": 15.7,
       "cooldown": 2,
       "kind": "Blunt",
-      "dps": 7.06,
-      "dpsMax": 10.7
+      "dps": 6.32,
+      "dpsMax": 9.57
     }
   },
   {
@@ -86,8 +86,8 @@
       "power": 16,
       "cooldown": 2,
       "kind": "Cut",
-      "dps": 3.2,
-      "dpsMax": 11.2
+      "dps": 3.58,
+      "dpsMax": 10.7
     }
   },
   {
@@ -103,8 +103,8 @@
       "power": 23,
       "cooldown": 2.6,
       "kind": "Cut",
-      "dps": 3.54,
-      "dpsMax": 12.38
+      "dps": 3.66,
+      "dpsMax": 12.15
     }
   },
   {
@@ -120,8 +120,8 @@
       "power": 14,
       "cooldown": 2,
       "kind": "Blunt",
-      "dps": 5.38,
-      "dpsMax": 9.55
+      "dps": 4.82,
+      "dpsMax": 8.55
     }
   },
   {
@@ -137,8 +137,8 @@
       "power": 12,
       "cooldown": 1.5,
       "kind": "Cut",
-      "dps": 6,
-      "dpsMax": 11.2
+      "dps": 5.04,
+      "dpsMax": 9.22
     }
   },
   {
@@ -154,8 +154,8 @@
       "power": 15,
       "cooldown": 2,
       "kind": "Cut",
-      "dps": 3,
-      "dpsMax": 10.5
+      "dps": 3.5,
+      "dpsMax": 10
     }
   },
   {
@@ -171,8 +171,8 @@
       "power": 23,
       "cooldown": 2.6,
       "kind": "Stab",
-      "dps": 3.54,
-      "dpsMax": 12.38
+      "dps": 4.13,
+      "dpsMax": 11.35
     }
   },
   {
@@ -708,8 +708,8 @@
       "power": 27,
       "cooldown": 1.6,
       "kind": "Cut",
-      "dps": 16.88,
-      "dpsMax": 16.88
+      "dps": 16.03,
+      "dpsMax": 16.03
     }
   },
   {
@@ -725,8 +725,8 @@
       "power": 31,
       "cooldown": 2.2,
       "kind": "Blunt",
-      "dps": 14.09,
-      "dpsMax": 14.09
+      "dps": 13.4,
+      "dpsMax": 13.4
     }
   },
   {
@@ -742,8 +742,8 @@
       "power": 23,
       "cooldown": 2,
       "kind": "Cut",
-      "dps": 11.5,
-      "dpsMax": 11.5
+      "dps": 11.11,
+      "dpsMax": 11.11
     }
   },
   {
@@ -759,8 +759,8 @@
       "power": 15,
       "cooldown": 2,
       "kind": "Cut",
-      "dps": 3,
-      "dpsMax": 10.5
+      "dps": 3.68,
+      "dpsMax": 9.57
     }
   },
   {
@@ -776,8 +776,8 @@
       "power": 20,
       "cooldown": 2.6,
       "kind": "Blunt",
-      "dps": 6.92,
-      "dpsMax": 10.49
+      "dps": 6.2,
+      "dpsMax": 9.39
     }
   },
   {
@@ -793,8 +793,8 @@
       "power": 25,
       "cooldown": 2,
       "kind": "Cut",
-      "dps": 12.5,
-      "dpsMax": 12.5
+      "dps": 12.08,
+      "dpsMax": 12.08
     }
   },
   {
@@ -810,8 +810,8 @@
       "power": 31,
       "cooldown": 3,
       "kind": "Blunt",
-      "dps": 10.33,
-      "dpsMax": 10.33
+      "dps": 9.95,
+      "dpsMax": 9.95
     }
   },
   {
@@ -827,8 +827,8 @@
       "power": 21,
       "cooldown": 2.6,
       "kind": "Cut",
-      "dps": 8.08,
-      "dpsMax": 8.08
+      "dps": 7.85,
+      "dpsMax": 7.85
     }
   },
   {

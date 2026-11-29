@@ -4,7 +4,12 @@ import { notFound } from "next/navigation";
 import { GroupPage } from "@/components/database/DatabasePage";
 import { alternates } from "@/lib/alternates";
 import { serverFormat } from "@/lib/i18n/server";
-import { bookOf, GENERIC_GROUPS, groupRows } from "@/lib/rimworld/craft";
+import {
+  bookOf,
+  GENERIC_GROUPS,
+  groupLoose,
+  groupRows,
+} from "@/lib/rimworld/craft";
 
 // The crafting groups without a page of their own (weapons and armour have
 // theirs): apparel, utility, implants and the rest.
@@ -32,5 +37,10 @@ export default async function GroupDatabasePage(
   if (!GENERIC_GROUPS.includes(group)) {
     notFound();
   }
-  return <GroupPage group={group} book={bookOf(groupRows(group))} />;
+  return (
+    <GroupPage
+      group={group}
+      book={bookOf(groupRows(group), group, groupLoose(group))}
+    />
+  );
 }

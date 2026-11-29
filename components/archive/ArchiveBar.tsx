@@ -7,6 +7,7 @@ import Avatar from "@mui/material/Avatar";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
 import IconButton from "@mui/material/IconButton";
+import ListSubheader from "@mui/material/ListSubheader";
 import Menu from "@mui/material/Menu";
 import MenuItem from "@mui/material/MenuItem";
 import Toolbar from "@mui/material/Toolbar";
@@ -123,7 +124,21 @@ export function ArchiveBar() {
                 onClose={() => setSection(null)}
                 slotProps={{ list: { "aria-labelledby": `${key}-button` } }}
               >
-                {item.pages.map((page) => (
+                {item.pages.flatMap((page, i) => [
+                  // A group's heading over its first page, never smaller
+                  // than its pages and heavier (600 over 400).
+                  page.group && page.group !== item.pages[i - 1]?.group ? (
+                    <ListSubheader
+                      key={`group-${page.group}`}
+                      sx={{
+                        fontWeight: 600,
+                        fontSize: "1rem",
+                        lineHeight: 2.5,
+                      }}
+                    >
+                      <FormattedMessage id={`archive.group.${page.group}`} />
+                    </ListSubheader>
+                  ) : null,
                   <MenuItem
                     key={page.href}
                     component={Link}
@@ -131,8 +146,8 @@ export function ArchiveBar() {
                     onClick={() => setSection(null)}
                   >
                     <FormattedMessage id={page.id} />
-                  </MenuItem>
-                ))}
+                  </MenuItem>,
+                ])}
               </Menu>
             </Box>
           );

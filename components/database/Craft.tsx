@@ -7,10 +7,13 @@ import TableCell from "@mui/material/TableCell";
 import TableContainer from "@mui/material/TableContainer";
 import TableHead from "@mui/material/TableHead";
 import TableRow from "@mui/material/TableRow";
+import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import { FormattedMessage, useIntl } from "react-intl";
+import { SlotTile } from "@seed-archive/ui/slot-tile";
 
 import type { RecipeData, RecipeRow } from "@/lib/rimworld/craft";
+import { BASE_PATH } from "@/lib/site";
 
 // The parts of a crafting page shared by every group: the recipe's cells, the
 // sections by DLC, and the table of what quality does.
@@ -27,6 +30,32 @@ const PACK_ORDER = [
   "Odyssey",
 ];
 
+// A thing's name after its icon, framed as an inventory slot, when the book
+// has icons; the name alone when it has none.
+export function Thing({
+  id,
+  book,
+  children,
+}: {
+  id: string;
+  book: RecipeData;
+  children: ReactNode;
+}) {
+  if (!book.icons || !book.sprite) {
+    return <>{children}</>;
+  }
+  return (
+    <Stack direction="row" spacing={1.5} sx={{ alignItems: "center", my: 0.5 }}>
+      <SlotTile
+        tile={book.icons[id]}
+        sprite={book.sprite}
+        basePath={BASE_PATH}
+      />
+      <span>{children}</span>
+    </Stack>
+  );
+}
+
 // A thing's recipe as four cells: what it takes, where, what research and skill, how much work.
 export function RecipeCells({
   row,
@@ -37,14 +66,18 @@ export function RecipeCells({
 }) {
   const intl = useIntl();
   if (!row) {
-    return <TableCell colSpan={4}>—</TableCell>;
+    return (
+      <TableCell colSpan={4}>
+        <FormattedMessage id="pages.database.craft.notMade" />
+      </TableCell>
+    );
   }
   const label = (id: string) => book.items[id]?.label ?? id;
   return (
     <>
       <TableCell>
         {row[2].map(([id, count], k) => (
-          <div key={k}>
+          <Thing key={k} id={String(id).split("|")[0]} book={book}>
             {row[7]
               ? intl.formatMessage(
                   { id: "pages.database.craft.nutrition" },
@@ -54,7 +87,7 @@ export function RecipeCells({
             {intl.formatList(String(id).split("|").map(label), {
               type: "disjunction",
             })}
-          </div>
+          </Thing>
         ))}
       </TableCell>
       <TableCell>
@@ -191,25 +224,32 @@ export function QualityTable(props: {
   );
 }
 
-// A generic crafting group: what each recipe makes, then its recipe, by DLC.
+// A generic crafting group by DLC: what each recipe makes, then its recipe;
+// after them, the things no recipe makes.
 export function GroupTable({ book }: { book: RecipeData }) {
   const label = (id: string) => book.items[id]?.label ?? id;
+  const entries: { id: string; row: RecipeRow | null }[] = [
+    ...book.rows.map((row) => ({ id: row[0], row })),
+    ...(book.loose ?? []).map((id) => ({ id, row: null })),
+  ];
   return (
     <PackSections
-      items={book.rows}
-      packOf={(r) => r[8]}
-      render={(rows) => (
+      items={entries}
+      packOf={(e) => e.row?.[8] ?? book.items[e.id]?.pack ?? "Core"}
+      render={(mine) => (
         <TableContainer>
           <Table size="small">
             <Head ids={["product"]} prefix="pages.database.craft.head" />
             <TableBody>
-              {rows.map((r, i) => (
-                <TableRow key={`${r[0]}-${i}`}>
+              {mine.map(({ id, row }, i) => (
+                <TableRow key={`${id}-${i}`}>
                   <TableCell>
-                    {r[1] === 1 ? null : `${r[1]} × `}
-                    {label(r[0])}
+                    <Thing id={id} book={book}>
+                      {row && row[1] !== 1 ? `${row[1]} × ` : null}
+                      {label(id)}
+                    </Thing>
                   </TableCell>
-                  <RecipeCells row={r} book={book} />
+                  <RecipeCells row={row} book={book} />
                 </TableRow>
               ))}
             </TableBody>

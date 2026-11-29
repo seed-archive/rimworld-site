@@ -1,0 +1,147 @@
+# RimWorld mood: mental breaks, the tortured artist, and what moves each trait's mood
+
+**Why do my colonists break, and how do I stop it, or cause it on purpose?** A colonist breaks when his mood stays under his break threshold, 35 % for most people, not from one bad event. The longer and deeper he stays under it, the worse the break; after it he feels relief, +40 mood for 3 days. A tortured artist turns that into a tool: every break his low mood causes has a 50 % chance of ending in inspired creativity, the road to legendary items.
+
+## When a colonist breaks
+
+Every colonist has three thresholds, all set by one number, his break threshold:
+
+| Break | Mood below (most colonists) | Iron-willed | Steadfast | Nervous | Volatile |
+|---|---|---|---|---|---|
+| Minor | 35 % | 17 % | 26 % | 43 % | 50 % |
+| Major | 20 % | 9.7 % | 14.9 % | 24.6 % | 28.6 % |
+| Extreme | 5 % | 2.4 % | 3.7 % | 6.1 % | 7.1 % |
+
+Neurotic breaks like nervous (43 / 24.6 / 6.1 %) and very neurotic at 49 / 28 / 7 %, but they pay for it with +20 % and +40 % work speed; too smart breaks at 47 / 26.9 / 6.7 % and learns 75 % faster. The minor threshold never goes above 50 %. No gene, precept, apparel or building changes the thresholds; scaria and Anomaly's neurosis pulse, duplicate sickness and cube interest raise them.
+
+How fast it comes:
+
+- The colonist must spend at least **0.8 hours** under a threshold. After that a break comes on average in **12 hours** under the extreme one, **19 hours** under the major one, **4 days** under the minor one.
+- The moment his mood climbs back over the threshold, the clock starts again from zero, so a short dip under the minor threshold, where the wait averages 4 days, seldom ends in a break.
+- For **6 waking hours** after any break, no new one can start.
+- A colonist breaks at the deepest level he has stayed under long enough. If no break of that level is possible for him, he takes one a level lighter.
+
+After the break comes **catharsis**: +40 mood for 3 days, which usually lifts him well clear of his thresholds. Breaks forced by a psycast, an item, a drug's withdrawal, a gene or a trait give none.
+
+## The kinds of break
+
+| Minor | Major | Extreme |
+|---|---|---|
+| Food binge | Drug binge | Berserk |
+| Sad wandering | Psychotic wandering (28–36 hours) | Hard drug binge |
+| Hiding in his room | Tantrum, targeted tantrum, bedroom tantrum (smashes things) | Catatonic (1.7–5 days in bed) |
+| Insulting spree, targeted insulting spree | Sadistic rage (beats prisoners) | Jailbreaker (frees a prisoner) |
+| | Corpse obsession (digs up and displays a corpse) | Slaughterer (kills your animals) |
+| | Wild decree (Royalty, a titled colonist) | Murderous rage (hunts one colonist to kill) |
+| | | Run wild (leaves the faction until tamed back) |
+| | | Give up and leave (leaves for good unless arrested) |
+| | | Fire-starting spree (pyromaniacs only) |
+| | | Ideoligion change (Ideology) |
+| | | Slave rebellion (Ideology, slaves only) |
+
+Most breaks last half a day to a day, and many end the moment the colonist falls asleep. What the colony looks like changes the odds:
+
+- **Murderous rage and run wild** are rare in a small colony: a tenth as likely with 2 colonists, full from 7.
+- **Give up and leave** never happens with 7 colonists or fewer and is at full weight from 12.
+- **Drug binges** need a drug on the map; addictions make them more likely, ×1.4 for one, ×2.8 for two, ×4.2 for three; chemical interest ×2.5, chemical fascination ×5. A teetotaler never binges.
+- **Pyromaniacs** take only the fire-starting spree at the extreme level, **gourmands** only the food binge at the minor level. Both also break that way at any mood, once in 50 days on average.
+- **Biotech aggression genes**: dead calm never takes a violent break, aggressive twice as often, hyper-aggressive almost always (×999).
+- **Anomaly**: as the monolith wakes, up to 60 % of breaks turn into the void's own (dark visions, insane ramblings, killing or freeing captive entities, terrifying hallucinations).
+- Visitors and other outsiders break only at the extreme level.
+
+## Breaking a tortured artist on purpose
+
+A tortured artist carries −8 mood for good. In return, **each break that his low mood causes ends with a 50 % chance of inspired creativity**: +2 quality levels on his next item ([how that becomes a legendary](/guides/crafting)). The roll comes when the break ends, together with the catharsis. It does not come from a catatonic breakdown or from running wild, and never from a break forced by a psycast, the insanity lance or a drug. A colonist holds one inspiration at a time: while an unused one waits, a break gives him none.
+
+The safe way is to keep his mood just under his minor threshold (35 %) and above the major one (20 %), so that he only takes the mild breaks: binging on food, wandering, hiding in his room, insulting people. On average one comes about 4 days after he sinks; the catharsis lifts him back up, and when it wears off 3 days later he sinks again. That is one break every week or so, and an inspiration every other break. A random inspiration at 90 % mood comes once in 50 days, so the artist is far faster, at the price of a colonist who spends his days near breaking.
+
+How to hold him there without hurting the others:
+
+- Take away what lifts him and only him: his own good bedroom (a dull or awful room counts against him), fine meals, a table to eat at, the rec room.
+- Do not let him dip under 20 %: below it come tantrums, sadistic rage and drug binges.
+- Keep valuable bills ready for him: the inspiration is spent on the next item with a quality he makes, even a bed he builds, and an unused one blocks the next.
+- Insulting sprees cost the others −5 mood each for 2 days; give him work away from the crowd.
+
+A nervous or volatile tortured artist holds the same band higher: between 24.6 and 43 %, or 28.6 and 50 %.
+
+## What moves mood, and for whom
+
+### Traits that set mood for good
+
+| Trait | Mood |
+|---|---|
+| Sanguine | +12 |
+| Optimist | +6 |
+| Pessimist | −6 |
+| Tortured artist | −8 |
+| Depressive | −12 |
+
+### Expectations: the poorer the colony, the happier
+
+Colonists expect more as the map grows rich, and the bonus they start with shrinks:
+
+| Map wealth below | 15 000 | 31 000 | 81 000 | 182 000 | 308 000 | above |
+|---|---|---|---|---|---|---|
+| Mood | +30 | +24 | +18 | +12 | +6 | 0 |
+
+With Royalty a titled colonist expects more only if his title made him conceited, which for your colonists happens only with abrasive, greedy or jealous: then a baron expects −6 and a count or higher −12, issues decrees and demands food and recreation. With Ideology the leader and the moralist expect two steps more than the rest. How wealth also raises raids is in the [colony wealth guide](/guides/colony-wealth).
+
+### The big events
+
+| Event | Mood | For | Who does not care |
+|---|---|---|---|
+| A relative died or was lost (spouse or child −20, parent −8, [all of them](/guides/relations#your-relatives-among-the-raiders)) | −4 to −20 | 30 days | no trait, not even psychopath |
+| Friend died (by how close) | −1.5 to −10 | 20 days | psychopath |
+| Rival died | +1.5 to +10 | 10 days | — |
+| Bonded animal died | −8 | 20 days | psychopath (never bonds) |
+| Saw an ally die | −5 | 2 days | psychopath, bloodlust |
+| Colonist died, unseen | −3 | 6 days | psychopath, bloodlust |
+| Colonist left unburied | −10 | while it lasts | psychopath |
+| Prisoner executed | −5 | 6 days | psychopath, bloodlust, cannibal |
+| Organ harvested | −5 | 8 days | psychopath, bloodlust |
+| Ate without a table | −3 | 1 day | ascetic |
+| Ate raw food / kibble | −7 / −12 | 1 day | ascetic |
+| Ate human meat, raw / cooked | −20 / −15 | 1 day | cannibal (gets +20 / +15) |
+| Fine / lavish meal | +5 / +12 | 1 day | ascetic (gets neither) |
+| Darkness | −5 | while it lasts | night owl, undergrounder |
+| Saw a corpse / a rotting corpse | −4 / −6 | half a day | psychopath, bloodlust, cannibal / bloodlust only |
+| Wearing a dead man's clothes | −5 to −14 | while worn | bloodlust only |
+| Slept outside, on the ground, in cold or heat | −4 each | 1 day | — |
+| Insulted | −5 | 2 days | — |
+| Broken up with / cheated on / divorced | −15 / −20 / −20 | 25–30 days | — |
+
+The relatives' grief is the one no trait escapes. Each repeat of the same thought counts for less: a second colonist's death does not hit as hard as the first.
+
+### Trait by trait
+
+- **Psychopath**: shrugs off almost every death, execution, organ harvest, corpse and banishment, never bonds an animal, and his opinion of others never grows from talk. He still grieves his own family in full.
+- **Bloodlust**: +12 for each kill and +8 for each death he sees (4 days, up to five times); the only trait that does not mind rotting corpses or dead men's clothes. Starts social fights four times as often.
+- **Cannibal**: +20 for raw and +15 for cooked human meat, where others get −20 and −15; does not mind corpses, butchering or human leather.
+- **Ascetic**: no thoughts about how food tastes, good or bad (raw food, kibble, paste, fine and lavish meals), and no table needed; happiest in a poor bedroom (+3 to +5), −5 in one that is somewhat impressive or better; ignores titles and their demands.
+- **Greedy**: −8 to −4 until his bedroom is slightly impressive (impressiveness 50). **Jealous**: −8 while anyone's room beats his by a tenth.
+- **Night owl**: +16 awake at night (23:00–6:00), −10 awake in the afternoon (11:00–18:00); does not mind darkness. **Undergrounder**: +4 under a rock roof, +3 under a built one, −3 outdoors; does not mind darkness.
+- **Nudist**: +20 with nothing on his torso or legs, −3 clothed.
+- **Masochist**: pain lifts his mood (+5 to +20) instead of lowering it. **Wimp**: always feels pain (−5 to −20), even where his ideoligion idealises it.
+- **Pyromaniac**: +8 for using a flame weapon, +2 for carrying one, up to +8 near fires. **Brawler**: −10 while carrying a ranged weapon.
+- **Body modder**: +4 for one added part, implant or xenogene, up to +13 for six, −4 with none. **Body purist**: −10 for one, down to −35 for six.
+- **Chemical interest / fascination**: −2 to −6 / −4 to −12 while craving drugs, +1 to +3 / +3 to +6 when satisfied.
+- **Recluse** (Biotech): +12 alone on the map, +6 with 2–4 people, −4 with 11–15, −8 with 16 or more.
+- **Kind**: never insults anyone, sometimes says kind words (+5 mood to the listener for 2 days), and ignores looks and annoying voices. **Abrasive**: insults 2.3 times as often.
+
+Ideology rewrites many of these through precepts: a cannibal ideoligion turns human meat into +2 to +6 and makes its absence hurt, vegetarian precepts punish any meat by −4 to −24, a required execution gives +10, a "rough living" precept removes the table, rain and sleeping-outside thoughts.
+
+## Myths
+
+| Belief | Verdict |
+|---|---|
+| "A break comes from one bad event" | False: it comes from mood held under the threshold for hours; one event matters only by pushing the mood there |
+| "Iron-willed or steadfast never break to extreme" | False: they lower the thresholds (iron-willed: extreme at 2.4 %), they do not remove them |
+| "An extreme break needs one moodlet of −20 or worse" | False: only the total mood counts |
+| "Every break gives a tortured artist 50 %" | Partly: every break his mood causes, except catatonic and run wild; none forced by a psycast, item or drug |
+| "Confusion from anaesthetic or dementia inspires a tortured artist" | False: it is not a mood break |
+| "Catharsis lasts 2.5 days" | False: +40 for 3 days |
+| "A gourmand's food binge triggers the tortured artist" | Only when low mood caused the binge; a gourmand's random binge, at any mood, does not count |
+
+## The conclusion
+
+Breaks come from mood held low for hours, so the cure is a margin: keep each colonist above his minor threshold (35 % for most, 43–50 % for the nervous, volatile, neurotic and too smart) with good bedrooms, fine meals, a dining table and recreation, and low mood will not break him; only a gourmand's or pyromaniac's random break and a drug's withdrawal still can. Iron-willed and sanguine colonists give you the widest margin, volatile and depressive the narrowest. The cheapest boosts are the ones only some colonists need: an ascetic wants none of them, a greedy one wants his room. When a break does come, the catharsis protects the colonist for 3 days. A tortured artist is the exception that pays to keep just under 35 %: about one inspiration every two weeks, which the [crafting guide](/guides/crafting) turns into legendary gear.

@@ -27,7 +27,10 @@ export default function WeaponsDatabasePage() {
   return (
     <WeaponsPage
       weapons={list}
-      book={bookOfThings(list.map((w) => w.def))}
+      book={bookOfThings(
+        list.map((w) => w.def),
+        "weapons",
+      )}
       quality={quality as Quality}
     />
   );

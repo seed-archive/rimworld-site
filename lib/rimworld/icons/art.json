@@ -1,0 +1,28 @@
+{
+  "columns": 16,
+  "tiles": {
+    "SculptureSmall": 0,
+    "SculptureLarge": 1,
+    "SculptureGrand": 2,
+    "Harp": 3,
+    "Harpsichord": 4,
+    "Piano": 5,
+    "SculptureTerror": 6,
+    "VoidSculpture": 7,
+    "Statue": 8,
+    "HorseshoesPin": 9,
+    "HoopstoneRing": 10,
+    "TubeTelevision": 11,
+    "FlatscreenTelevision": 12,
+    "MegascreenTelevision": 13,
+    "Telescope": 14,
+    "Drum": 15,
+    "DirtCubeSculpture": 16,
+    "StoneCubeSculpture": 17,
+    "SandCubeSculpture": 18,
+    "ScrapCubeSculpture": 19,
+    "WoodLog": 20,
+    "Steel": 21,
+    "Bioferrite": 22
+  }
+}

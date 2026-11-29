@@ -24,7 +24,10 @@ export default function ArmourDatabasePage() {
   return (
     <ArmourPage
       armour={list}
-      book={bookOfThings(list.map((a) => a.def))}
+      book={bookOfThings(
+        list.map((a) => a.def),
+        "armour",
+      )}
       quality={quality as Quality}
     />
   );

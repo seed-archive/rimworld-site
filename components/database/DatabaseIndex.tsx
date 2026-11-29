@@ -31,7 +31,18 @@ export function DatabaseIndex() {
         <Typography variant="h3" component="h1" gutterBottom>
           <FormattedMessage id="pages.database.title" />
         </Typography>
-        {ENTRIES.map((page) => (
+        {ENTRIES.flatMap((page, i) => [
+          page.group && page.group !== ENTRIES[i - 1]?.group ? (
+            <Typography
+              key={`group-${page.group}`}
+              variant="h5"
+              component="h2"
+              sx={{ mt: 4 }}
+              gutterBottom
+            >
+              <FormattedMessage id={`archive.group.${page.group}`} />
+            </Typography>
+          ) : null,
           <Typography key={page.href} gutterBottom>
             <FormattedMessage
               id={page.line}
@@ -40,8 +51,8 @@ export function DatabaseIndex() {
                 link: (text) => <Link href={page.href}>{text}</Link>,
               }}
             />
-          </Typography>
-        ))}
+          </Typography>,
+        ])}
       </Container>
       <ArchiveFooter />
     </>

@@ -878,7 +878,7 @@
         ["thing:Steel", 15],
         ["thing:Chemfuel", 15]
       ],
-      0,
+      800,
       ["TableMachining"],
       "Mortars",
       ["Crafting", 4],
@@ -892,7 +892,7 @@
         ["thing:Steel", 10],
         ["thing:Chemfuel", 20]
       ],
-      0,
+      800,
       ["TableMachining"],
       "Mortars",
       ["Crafting", 4],
@@ -906,7 +906,7 @@
         ["thing:Steel", 15],
         ["thing:ComponentIndustrial", 2]
       ],
-      0,
+      800,
       ["TableMachining"],
       "MicroelectronicsBasics",
       ["Crafting", 4],
@@ -917,7 +917,7 @@
       "thing:Shell_Smoke",
       1,
       [["thing:Steel", 25]],
-      0,
+      800,
       ["TableMachining"],
       "Mortars",
       ["Crafting", 4],
@@ -928,7 +928,7 @@
       "thing:Shell_Firefoam",
       1,
       [["thing:Steel", 25]],
-      0,
+      800,
       ["TableMachining"],
       "Firefoam",
       ["Crafting", 4],
@@ -2927,7 +2927,7 @@
         ["thing:Steel", 10],
         ["thing:Chemfuel", 10]
       ],
-      0,
+      800,
       ["TableMachining"],
       "ToxGas",
       ["Crafting", 4],
@@ -3328,7 +3328,7 @@
       "thing:Shell_Deadlife",
       1,
       [["thing:Bioferrite", 25]],
-      0,
+      800,
       ["BioferriteShaper"],
       "DeadlifeDust",
       ["Crafting", 4],
@@ -3342,7 +3342,7 @@
         ["thing:Neutroamine", 2],
         ["thing:Bioferrite", 10]
       ],
-      0,
+      720,
       ["SerumCentrifuge"],
       "SerumSynthesis",
       null,
@@ -3356,7 +3356,7 @@
         ["thing:Meat_Twisted", 10],
         ["thing:Bioferrite", 20]
       ],
-      0,
+      1080,
       ["SerumCentrifuge"],
       "MetalbloodSerum",
       ["Crafting", 4],
@@ -3370,7 +3370,7 @@
         ["thing:Meat_Twisted", 20],
         ["thing:Bioferrite", 10]
       ],
-      0,
+      1080,
       ["SerumCentrifuge"],
       "JuggernautSerum",
       ["Crafting", 4],
@@ -3384,7 +3384,7 @@
         ["thing:Neutroamine", 2],
         ["thing:Bioferrite", 30]
       ],
-      0,
+      1320,
       ["SerumCentrifuge"],
       "MindNumbSerum",
       ["Crafting", 3],
@@ -3398,7 +3398,7 @@
         ["thing:Meat_Twisted", 20],
         ["thing:Bioferrite", 20]
       ],
-      0,
+      840,
       ["SerumCentrifuge"],
       "GhoulResurrection",
       null,
@@ -5310,6 +5310,3031 @@
     },
     "thing:Gun_BeamRepeater": {
       "label": "beam repeater",
+      "pack": "Odyssey",
+      "category": "WeaponsRanged"
+    },
+    "thing:TextBook": {
+      "label": "textbook",
+      "pack": "Core",
+      "category": "Books"
+    },
+    "thing:Schematic": {
+      "label": "schematic",
+      "pack": "Core",
+      "category": "Books"
+    },
+    "thing:Novel": { "label": "novel", "pack": "Core", "category": "Books" },
+    "thing:Beer": { "label": "beer", "pack": "Core", "category": "Drugs" },
+    "thing:Ambrosia": {
+      "label": "ambrosia",
+      "pack": "Core",
+      "category": "Drugs"
+    },
+    "thing:Luciferium": {
+      "label": "luciferium",
+      "pack": "Core",
+      "category": "Drugs"
+    },
+    "thing:PsychicAmplifier": {
+      "label": "psylink neuroformer",
+      "pack": "Core",
+      "category": "BodyPartsArchotech"
+    },
+    "thing:Urn": {
+      "label": "urn",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Bed": {
+      "label": "bed",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:DoubleBed": {
+      "label": "double bed",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:RoyalBed": {
+      "label": "royal bed",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:HospitalBed": {
+      "label": "hospital bed",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Bedroll": {
+      "label": "bedroll",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:BedrollDouble": {
+      "label": "double bedroll",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:AnimalSleepingBox": {
+      "label": "animal sleeping box",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:AnimalBed": {
+      "label": "animal bed",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Stool": {
+      "label": "stool",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:DiningChair": {
+      "label": "dining chair",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Armchair": {
+      "label": "armchair",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Couch": {
+      "label": "couch",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:EndTable": {
+      "label": "end table",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Table1x2c": {
+      "label": "table (1x2)",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Table2x2c": {
+      "label": "table (2x2)",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Table2x4c": {
+      "label": "table (2x4)",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Table3x3c": {
+      "label": "table (3x3)",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:PlantPot": {
+      "label": "plant pot",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:StandingLamp": {
+      "label": "standing lamp",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:SunLamp": {
+      "label": "sun lamp",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:WallLamp": {
+      "label": "wall lamp",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:FloodLight": {
+      "label": "flood light",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Shelf": {
+      "label": "shelf",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:ShelfSmall": {
+      "label": "small shelf",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Bookcase": {
+      "label": "bookcase",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:BookcaseSmall": {
+      "label": "small bookcase",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Dresser": {
+      "label": "dresser",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:HorseshoesPin": {
+      "label": "horseshoes pin",
+      "pack": "Core",
+      "category": "BuildingsJoy"
+    },
+    "thing:HoopstoneRing": {
+      "label": "hoopstone ring",
+      "pack": "Core",
+      "category": "BuildingsJoy"
+    },
+    "thing:GameOfUrBoard": {
+      "label": "Game-of-Ur board",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:ChessTable": {
+      "label": "chess table",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:PokerTable": {
+      "label": "poker table",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:BilliardsTable": {
+      "label": "billiards table",
+      "pack": "Core",
+      "category": "BuildingsFurniture"
+    },
+    "thing:TubeTelevision": {
+      "label": "tube television",
+      "pack": "Core",
+      "category": "BuildingsJoy"
+    },
+    "thing:FlatscreenTelevision": {
+      "label": "flatscreen television",
+      "pack": "Core",
+      "category": "BuildingsJoy"
+    },
+    "thing:MegascreenTelevision": {
+      "label": "megascreen television",
+      "pack": "Core",
+      "category": "BuildingsJoy"
+    },
+    "thing:Telescope": {
+      "label": "telescope",
+      "pack": "Core",
+      "category": "BuildingsJoy"
+    },
+    "thing:Gloomlight": {
+      "label": "mech node",
+      "pack": "Core",
+      "category": "BuildingsSpecial"
+    },
+    "thing:Gun_ChargeBlasterHeavyTurret": {
+      "label": "light charge blaster",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_InfernoCannonTurret": {
+      "label": "inferno cannon",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:EggBox": {
+      "label": "egg box",
+      "pack": "Core",
+      "category": "BuildingsMisc"
+    },
+    "thing:OrbitalTradeBeacon": {
+      "label": "orbital trade beacon",
+      "pack": "Core",
+      "category": "BuildingsMisc"
+    },
+    "thing:FirefoamPopper": {
+      "label": "firefoam popper",
+      "pack": "Core",
+      "category": "BuildingsMisc"
+    },
+    "thing:MultiAnalyzer": {
+      "label": "multi-analyzer",
+      "pack": "Core",
+      "category": "BuildingsMisc"
+    },
+    "thing:VitalsMonitor": {
+      "label": "vitals monitor",
+      "pack": "Core",
+      "category": "BuildingsMisc"
+    },
+    "thing:ToolCabinet": {
+      "label": "tool cabinet",
+      "pack": "Core",
+      "category": "BuildingsMisc"
+    },
+    "thing:PenMarker": {
+      "label": "pen marker",
+      "pack": "Core",
+      "category": "BuildingsMisc"
+    },
+    "thing:UnfinishedMusicalInstrument": {
+      "label": "unfinished musical instrument",
+      "pack": "Core",
+      "category": "Unfinished"
+    },
+    "thing:GlowPod": {
+      "label": "glow pod",
+      "pack": "Core",
+      "category": "BuildingsSpecial"
+    },
+    "thing:Battery": {
+      "label": "battery",
+      "pack": "Core",
+      "category": "BuildingsPower"
+    },
+    "thing:SimpleResearchBench": {
+      "label": "simple research bench",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "thing:FermentingBarrel": {
+      "label": "fermenting barrel",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "thing:DeepDrill": {
+      "label": "deep drill",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "thing:TrapSpike": {
+      "label": "spike trap",
+      "pack": "Core",
+      "category": "BuildingsSecurity"
+    },
+    "thing:TrapIED_HighExplosive": {
+      "label": "IED trap",
+      "pack": "Core",
+      "category": "BuildingsSecurity"
+    },
+    "thing:TrapIED_Incendiary": {
+      "label": "IED incendiary trap",
+      "pack": "Core",
+      "category": "BuildingsSecurity"
+    },
+    "thing:TrapIED_EMP": {
+      "label": "IED EMP trap",
+      "pack": "Core",
+      "category": "BuildingsSecurity"
+    },
+    "thing:TrapIED_Smoke": {
+      "label": "IED smoke trap",
+      "pack": "Core",
+      "category": "BuildingsSecurity"
+    },
+    "thing:TrapIED_Firefoam": {
+      "label": "IED firefoam trap",
+      "pack": "Core",
+      "category": "BuildingsSecurity"
+    },
+    "thing:TrapIED_AntigrainWarhead": {
+      "label": "IED antigrain warhead trap",
+      "pack": "Core",
+      "category": "BuildingsSecurity"
+    },
+    "thing:Turret_MiniTurret": {
+      "label": "mini-turret",
+      "pack": "Core",
+      "category": "BuildingsSecurity"
+    },
+    "thing:Turret_Mortar": {
+      "label": "mortar",
+      "pack": "Core",
+      "category": "BuildingsSecurity"
+    },
+    "thing:Turret_FoamTurret": {
+      "label": "foam turret",
+      "pack": "Core",
+      "category": "BuildingsSecurity"
+    },
+    "thing:PsychicEmanator": {
+      "label": "psychic emanator",
+      "pack": "Core",
+      "category": "BuildingsSpecial"
+    },
+    "thing:VanometricPowerCell": {
+      "label": "vanometric power cell",
+      "pack": "Core",
+      "category": "BuildingsSpecial"
+    },
+    "thing:InfiniteChemreactor": {
+      "label": "infinite chemreactor",
+      "pack": "Core",
+      "category": "BuildingsSpecial"
+    },
+    "thing:Heater": {
+      "label": "heater",
+      "pack": "Core",
+      "category": "BuildingsTemperature"
+    },
+    "thing:PsychicAnimalPulser": {
+      "label": "psychic animal pulser",
+      "pack": "Core",
+      "category": "Artifacts"
+    },
+    "thing:PsychicSoothePulser": {
+      "label": "psychic soothe pulser",
+      "pack": "Core",
+      "category": "Artifacts"
+    },
+    "thing:AIPersonaCore": {
+      "label": "persona core",
+      "pack": "Core",
+      "category": "ItemsMisc"
+    },
+    "thing:MechSerumHealer": {
+      "label": "healer mech serum",
+      "pack": "Core",
+      "category": "Drugs"
+    },
+    "thing:MechSerumResurrector": {
+      "label": "resurrector mech serum",
+      "pack": "Core",
+      "category": "Drugs"
+    },
+    "thing:TechprofSubpersonaCore": {
+      "label": "techprof subpersona core",
+      "pack": "Core",
+      "category": "ItemsMisc"
+    },
+    "thing:ThrumboHorn": {
+      "label": "thrumbo horn",
+      "pack": "Core",
+      "category": "ItemsMisc"
+    },
+    "thing:ElephantTusk": {
+      "label": "elephant tusk",
+      "pack": "Core",
+      "category": "ItemsMisc"
+    },
+    "thing:MealNutrientPaste": {
+      "label": "nutrient paste meal",
+      "pack": "Core",
+      "category": "FoodMeals"
+    },
+    "thing:Chocolate": {
+      "label": "chocolate",
+      "pack": "Core",
+      "category": "Foods"
+    },
+    "thing:Milk": {
+      "label": "milk",
+      "pack": "Core",
+      "category": "AnimalProductRaw"
+    },
+    "thing:InsectJelly": {
+      "label": "insect jelly",
+      "pack": "Core",
+      "category": "AnimalProductRaw"
+    },
+    "thing:Skull": {
+      "label": "skull",
+      "pack": "Core",
+      "category": "ItemsMisc"
+    },
+    "thing:EggChickenUnfertilized": {
+      "label": "chicken egg (unfert.)",
+      "pack": "Core",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggChickenFertilized": {
+      "label": "chicken egg (fert.)",
+      "pack": "Core",
+      "category": "EggsFertilized"
+    },
+    "thing:EggCobraFertilized": {
+      "label": "cobra egg (fert.)",
+      "pack": "Core",
+      "category": "EggsFertilized"
+    },
+    "thing:EggCobraUnfertilized": {
+      "label": "cobra egg (unfert.)",
+      "pack": "Core",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggIguanaFertilized": {
+      "label": "iguana egg (fert.)",
+      "pack": "Core",
+      "category": "EggsFertilized"
+    },
+    "thing:EggIguanaUnfertilized": {
+      "label": "iguana egg (unfert.)",
+      "pack": "Core",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggTortoiseFertilized": {
+      "label": "tortoise egg (fert.)",
+      "pack": "Core",
+      "category": "EggsFertilized"
+    },
+    "thing:EggTortoiseUnfertilized": {
+      "label": "tortoise egg (unfert.)",
+      "pack": "Core",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggCassowaryFertilized": {
+      "label": "cassowary egg (fert.)",
+      "pack": "Core",
+      "category": "EggsFertilized"
+    },
+    "thing:EggCassowaryUnfertilized": {
+      "label": "cassowary egg (unfert.)",
+      "pack": "Core",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggEmuFertilized": {
+      "label": "emu egg (fert.)",
+      "pack": "Core",
+      "category": "EggsFertilized"
+    },
+    "thing:EggEmuUnfertilized": {
+      "label": "emu egg (unfert.)",
+      "pack": "Core",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggOstrichFertilized": {
+      "label": "ostrich egg (fert.)",
+      "pack": "Core",
+      "category": "EggsFertilized"
+    },
+    "thing:EggOstrichUnfertilized": {
+      "label": "ostrich egg (unfert.)",
+      "pack": "Core",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggTurkeyFertilized": {
+      "label": "turkey egg (fert.)",
+      "pack": "Core",
+      "category": "EggsFertilized"
+    },
+    "thing:EggTurkeyUnfertilized": {
+      "label": "turkey egg (unfert.)",
+      "pack": "Core",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggDuckUnfertilized": {
+      "label": "duck egg (unfert.)",
+      "pack": "Core",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggDuckFertilized": {
+      "label": "duck egg (fert.)",
+      "pack": "Core",
+      "category": "EggsFertilized"
+    },
+    "thing:EggGooseUnfertilized": {
+      "label": "goose egg (unfert.)",
+      "pack": "Core",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggGooseFertilized": {
+      "label": "goose egg (fert.)",
+      "pack": "Core",
+      "category": "EggsFertilized"
+    },
+    "thing:MedicineUltratech": {
+      "label": "glitterworld medicine",
+      "pack": "Core",
+      "category": "Medicine"
+    },
+    "thing:ReinforcedBarrel": {
+      "label": "reinforced barrel",
+      "pack": "Core",
+      "category": "ItemsMisc"
+    },
+    "thing:RawPotatoes": {
+      "label": "potatoes",
+      "pack": "Core",
+      "category": "PlantFoodRaw"
+    },
+    "thing:RawFungus": {
+      "label": "raw fungus",
+      "pack": "Core",
+      "category": "PlantFoodRaw"
+    },
+    "thing:RawRice": {
+      "label": "rice",
+      "pack": "Core",
+      "category": "PlantFoodRaw"
+    },
+    "thing:RawAgave": {
+      "label": "agave fruit",
+      "pack": "Core",
+      "category": "PlantFoodRaw"
+    },
+    "thing:RawCorn": {
+      "label": "corn",
+      "pack": "Core",
+      "category": "PlantFoodRaw"
+    },
+    "thing:RawBerries": {
+      "label": "berries",
+      "pack": "Core",
+      "category": "PlantFoodRaw"
+    },
+    "thing:Shell_AntigrainWarhead": {
+      "label": "antigrain warhead",
+      "pack": "Core",
+      "category": "MortarShells"
+    },
+    "thing:Silver": {
+      "label": "silver",
+      "pack": "Core",
+      "category": "ResourcesRaw"
+    },
+    "thing:Jade": {
+      "label": "jade",
+      "pack": "Core",
+      "category": "ResourcesRaw"
+    },
+    "thing:Synthread": {
+      "label": "synthread",
+      "pack": "Core",
+      "category": "Textiles"
+    },
+    "thing:DevilstrandCloth": {
+      "label": "devilstrand",
+      "pack": "Core",
+      "category": "Textiles"
+    },
+    "thing:Hyperweave": {
+      "label": "hyperweave",
+      "pack": "Core",
+      "category": "Textiles"
+    },
+    "thing:WoolSheep": {
+      "label": "sheep wool",
+      "pack": "Core",
+      "category": "Wools"
+    },
+    "thing:WoolAlpaca": {
+      "label": "alpaca wool",
+      "pack": "Core",
+      "category": "Wools"
+    },
+    "thing:WoolMegasloth": {
+      "label": "megasloth wool",
+      "pack": "Core",
+      "category": "Wools"
+    },
+    "thing:WoolMuffalo": {
+      "label": "muffalo wool",
+      "pack": "Core",
+      "category": "Wools"
+    },
+    "thing:WoolBison": {
+      "label": "bison wool",
+      "pack": "Core",
+      "category": "Wools"
+    },
+    "thing:Leather_Plain": {
+      "label": "plainleather",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_Dog": {
+      "label": "dog leather",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_Wolf": {
+      "label": "wolfskin",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_Panthera": {
+      "label": "panthera fur",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_Camel": {
+      "label": "camelhide",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_Bluefur": {
+      "label": "bluefur",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_Bear": {
+      "label": "bearskin",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_GuineaPig": {
+      "label": "guinea pig fur",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_Human": {
+      "label": "human leather",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_Pig": {
+      "label": "pigskin",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_Light": {
+      "label": "lightleather",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_Bird": {
+      "label": "birdskin",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_Chinchilla": {
+      "label": "chinchilla fur",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_Fox": {
+      "label": "foxfur",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_Lizard": {
+      "label": "lizardskin",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_Elephant": {
+      "label": "elephant leather",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_Heavy": {
+      "label": "heavy fur",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_Rhinoceros": {
+      "label": "rhinoceros leather",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:Leather_Thrumbo": {
+      "label": "thrumbofur",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:UnfinishedSculpture": {
+      "label": "unfinished sculpture",
+      "pack": "Core",
+      "category": "Unfinished"
+    },
+    "thing:UnfinishedGun": {
+      "label": "unfinished gun",
+      "pack": "Core",
+      "category": "Unfinished"
+    },
+    "thing:UnfinishedWeapon": {
+      "label": "unfinished weapon",
+      "pack": "Core",
+      "category": "Unfinished"
+    },
+    "thing:UnfinishedArmor": {
+      "label": "unfinished simple armor",
+      "pack": "Core",
+      "category": "Unfinished"
+    },
+    "thing:UnfinishedTechArmor": {
+      "label": "unfinished advanced armor",
+      "pack": "Core",
+      "category": "Unfinished"
+    },
+    "thing:UnfinishedMetallicTechArmor": {
+      "label": "unfinished metal armor",
+      "pack": "Core",
+      "category": "Unfinished"
+    },
+    "thing:UnfinishedApparel": {
+      "label": "unfinished apparel",
+      "pack": "Core",
+      "category": "Unfinished"
+    },
+    "thing:UnfinishedBelt": {
+      "label": "unfinished belt",
+      "pack": "Core",
+      "category": "Unfinished"
+    },
+    "thing:UnfinishedPack": {
+      "label": "unfinished pack",
+      "pack": "Core",
+      "category": "Unfinished"
+    },
+    "thing:UnfinishedComponent": {
+      "label": "unfinished component",
+      "pack": "Core",
+      "category": "Unfinished"
+    },
+    "thing:UnfinishedHealthItemProsthetic": {
+      "label": "unfinished prosthetic",
+      "pack": "Core",
+      "category": "Unfinished"
+    },
+    "thing:UnfinishedHealthItemBionic": {
+      "label": "unfinished bionic",
+      "pack": "Core",
+      "category": "Unfinished"
+    },
+    "thing:UnfinishedMask": {
+      "label": "unfinished mask",
+      "pack": "Core",
+      "category": "Unfinished"
+    },
+    "thing:Apparel_PsychicFoilHelmet": {
+      "label": "psychic foil helmet",
+      "pack": "Core",
+      "category": "Headgear"
+    },
+    "thing:Apparel_PsychicShockLance": {
+      "label": "psychic shock lance",
+      "pack": "Core",
+      "category": "ApparelUtility"
+    },
+    "thing:Apparel_PsychicInsanityLance": {
+      "label": "psychic insanity lance",
+      "pack": "Core",
+      "category": "ApparelUtility"
+    },
+    "thing:Glowstool": {
+      "label": "glowstool",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Agarilux": {
+      "label": "agarilux",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Bryolux": {
+      "label": "bryolux",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Rose": {
+      "label": "rose",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Daylily": {
+      "label": "daylily",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Rice": {
+      "label": "rice plant",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Potato": {
+      "label": "potato plant",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Corn": {
+      "label": "corn plant",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Strawberry": {
+      "label": "strawberry plant",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Haygrass": {
+      "label": "haygrass",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Cotton": {
+      "label": "cotton plant",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Devilstrand": {
+      "label": "devilstrand",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Healroot": {
+      "label": "healroot",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Hops": {
+      "label": "hop plant",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Smokeleaf": {
+      "label": "smokeleaf plant",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Psychoid": {
+      "label": "psychoid plant",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_TreeCocoa": {
+      "label": "cocoa tree",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:BurnedTree": {
+      "label": "burned stump",
+      "pack": "Core",
+      "category": "Stumps"
+    },
+    "thing:ChoppedStump": {
+      "label": "chopped stump",
+      "pack": "Core",
+      "category": "Stumps"
+    },
+    "thing:SmashedStump": {
+      "label": "smashed stump",
+      "pack": "Core",
+      "category": "Stumps"
+    },
+    "thing:Plant_Ambrosia": {
+      "label": "ambrosia bush",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Tinctoria": {
+      "label": "tinctoria",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Dye": { "label": "dye", "pack": "Core", "category": "PlantMatter" },
+    "thing:Plant_Timbershroom": {
+      "label": "timbershroom",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Agave": {
+      "label": "agave",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_PincushionCactus": {
+      "label": "pincushion cactus",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_SaguaroCactus": {
+      "label": "saguaro cactus",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_TreeDrago": {
+      "label": "drago tree",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Grass": {
+      "label": "grass",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_TallGrass": {
+      "label": "tall grass",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Bush": {
+      "label": "bush",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Brambles": {
+      "label": "brambles",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_HealrootWild": {
+      "label": "wild healroot",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_TreeWillow": {
+      "label": "willow tree",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_TreeCypress": {
+      "label": "cypress tree",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_TreeMaple": {
+      "label": "maple tree",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Chokevine": {
+      "label": "chokevine",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Dandelion": {
+      "label": "dandelions",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Astragalus": {
+      "label": "astragalus",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Moss": {
+      "label": "moss",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Berry": {
+      "label": "berry bush",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_TreeOak": {
+      "label": "oak tree",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_TreePoplar": {
+      "label": "poplar tree",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_TreePine": {
+      "label": "pine tree",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_TreeBirch": {
+      "label": "birch tree",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_ShrubLow": {
+      "label": "low shrubs",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Alocasia": {
+      "label": "alocasia",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Clivia": {
+      "label": "clivia",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_Rafflesia": {
+      "label": "giant rafflesia",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_TreeTeak": {
+      "label": "teak tree",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_TreeCecropia": {
+      "label": "cecropia tree",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_TreePalm": {
+      "label": "palm tree",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Plant_TreeBamboo": {
+      "label": "bamboo tree",
+      "pack": "Core",
+      "category": "Plants"
+    },
+    "thing:Bear_Grizzly": {
+      "label": "grizzly bear",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Bear_Polar": {
+      "label": "polar bear",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Ostrich": {
+      "label": "ostrich",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Emu": { "label": "emu", "pack": "Core", "category": "Animals" },
+    "thing:Cassowary": {
+      "label": "cassowary",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Cougar": {
+      "label": "cougar",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Panther": {
+      "label": "panther",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Lynx": { "label": "lynx", "pack": "Core", "category": "Animals" },
+    "thing:Cat": { "label": "cat", "pack": "Core", "category": "Animals" },
+    "thing:YorkshireTerrier": {
+      "label": "yorkshire terrier",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:GuineaPig": {
+      "label": "guinea pig",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:LabradorRetriever": {
+      "label": "labrador retriever",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Husky": { "label": "husky", "pack": "Core", "category": "Animals" },
+    "thing:Monkey": {
+      "label": "monkey",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Chicken": {
+      "label": "chicken",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Duck": { "label": "duck", "pack": "Core", "category": "Animals" },
+    "thing:Turkey": {
+      "label": "turkey",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Goose": { "label": "goose", "pack": "Core", "category": "Animals" },
+    "thing:Cow": { "label": "cow", "pack": "Core", "category": "Animals" },
+    "thing:Boomalope": {
+      "label": "boomalope",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Muffalo": {
+      "label": "muffalo",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Bison": { "label": "bison", "pack": "Core", "category": "Animals" },
+    "thing:Dromedary": {
+      "label": "dromedary",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Goat": { "label": "goat", "pack": "Core", "category": "Animals" },
+    "thing:Elk": { "label": "elk", "pack": "Core", "category": "Animals" },
+    "thing:Yak": { "label": "yak", "pack": "Core", "category": "Animals" },
+    "thing:Caribou": {
+      "label": "caribou",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Horse": { "label": "horse", "pack": "Core", "category": "Animals" },
+    "thing:Donkey": {
+      "label": "donkey",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Elephant": {
+      "label": "elephant",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Rhinoceros": {
+      "label": "rhinoceros",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Hare": { "label": "hare", "pack": "Core", "category": "Animals" },
+    "thing:Snowhare": {
+      "label": "snowhare",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Megascarab": {
+      "label": "megascarab",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Spelopede": {
+      "label": "spelopede",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Megaspider": {
+      "label": "megaspider",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Thrumbo": {
+      "label": "thrumbo",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Cobra": { "label": "cobra", "pack": "Core", "category": "Animals" },
+    "thing:Tortoise": {
+      "label": "tortoise",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Alphabeaver": {
+      "label": "alphabeaver",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Pig": { "label": "pig", "pack": "Core", "category": "Animals" },
+    "thing:WildBoar": {
+      "label": "wild boar",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Ibex": { "label": "ibex", "pack": "Core", "category": "Animals" },
+    "thing:Deer": { "label": "deer", "pack": "Core", "category": "Animals" },
+    "thing:Gazelle": {
+      "label": "gazelle",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Chinchilla": {
+      "label": "chinchilla",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Sheep": { "label": "sheep", "pack": "Core", "category": "Animals" },
+    "thing:Alpaca": {
+      "label": "alpaca",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Megasloth": {
+      "label": "megasloth",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Capybara": {
+      "label": "capybara",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Squirrel": {
+      "label": "squirrel",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Rat": { "label": "rat", "pack": "Core", "category": "Animals" },
+    "thing:Boomrat": {
+      "label": "boomrat",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Raccoon": {
+      "label": "raccoon",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Iguana": {
+      "label": "iguana",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Warg": { "label": "warg", "pack": "Core", "category": "Animals" },
+    "thing:Wolf_Timber": {
+      "label": "timber wolf",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Wolf_Arctic": {
+      "label": "arctic wolf",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Fox_Fennec": {
+      "label": "fennec fox",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Fox_Red": {
+      "label": "red fox",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Fox_Arctic": {
+      "label": "arctic fox",
+      "pack": "Core",
+      "category": "Animals"
+    },
+    "thing:Mech_Termite": {
+      "label": "termite",
+      "pack": "Core",
+      "category": ""
+    },
+    "thing:ArchotechEye": {
+      "label": "archotech eye",
+      "pack": "Core",
+      "category": "BodyPartsArchotech"
+    },
+    "thing:ArchotechArm": {
+      "label": "archotech arm",
+      "pack": "Core",
+      "category": "BodyPartsArchotech"
+    },
+    "thing:ArchotechLeg": {
+      "label": "archotech leg",
+      "pack": "Core",
+      "category": "BodyPartsArchotech"
+    },
+    "thing:DeathAcidifier": {
+      "label": "death acidifier",
+      "pack": "Core",
+      "category": "BodyPartsBionic"
+    },
+    "thing:Heart": {
+      "label": "heart",
+      "pack": "Core",
+      "category": "BodyPartsNatural"
+    },
+    "thing:Lung": {
+      "label": "lung",
+      "pack": "Core",
+      "category": "BodyPartsNatural"
+    },
+    "thing:Kidney": {
+      "label": "kidney",
+      "pack": "Core",
+      "category": "BodyPartsNatural"
+    },
+    "thing:Liver": {
+      "label": "liver",
+      "pack": "Core",
+      "category": "BodyPartsNatural"
+    },
+    "thing:PowerClaw": {
+      "label": "power claw",
+      "pack": "Core",
+      "category": "BodyPartsProsthetic"
+    },
+    "thing:Joywire": {
+      "label": "joywire",
+      "pack": "Core",
+      "category": "BodyPartsProsthetic"
+    },
+    "thing:Painstopper": {
+      "label": "painstopper",
+      "pack": "Core",
+      "category": "BodyPartsProsthetic"
+    },
+    "thing:Gun_TripleRocket": {
+      "label": "triple rocket launcher",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_DoomsdayRocket": {
+      "label": "doomsday rocket launcher",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_ChargeBlasterHeavy": {
+      "label": "heavy charge blaster",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_InfernoCannon": {
+      "label": "inferno cannon",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_Needle": {
+      "label": "needle gun",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:OrbitalTargeterBombardment": {
+      "label": "orbital bombardment targeter",
+      "pack": "Core",
+      "category": "ApparelUtility"
+    },
+    "thing:OrbitalTargeterPowerBeam": {
+      "label": "orbital power beam targeter",
+      "pack": "Core",
+      "category": "ApparelUtility"
+    },
+    "thing:TornadoGenerator": {
+      "label": "tornado generator",
+      "pack": "Core",
+      "category": "ApparelUtility"
+    },
+    "thing:Gun_ThumpCannon": {
+      "label": "thump cannon",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:PsychicSensitizer": {
+      "label": "psychic sensitizer",
+      "pack": "Royalty",
+      "category": "BodyPartsArchotech"
+    },
+    "thing:PsychicHarmonizer": {
+      "label": "psychic harmonizer",
+      "pack": "Royalty",
+      "category": "BodyPartsArchotech"
+    },
+    "thing:PsychicReader": {
+      "label": "psychic reader",
+      "pack": "Royalty",
+      "category": "BodyPartsArchotech"
+    },
+    "thing:Drape": {
+      "label": "drape",
+      "pack": "Royalty",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Brazier": {
+      "label": "brazier",
+      "pack": "Royalty",
+      "category": "BuildingsFurniture"
+    },
+    "thing:DarklightBrazier": {
+      "label": "darklight brazier",
+      "pack": "Royalty",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Throne": {
+      "label": "meditation throne",
+      "pack": "Royalty",
+      "category": "BuildingsFurniture"
+    },
+    "thing:GrandThrone": {
+      "label": "grand meditation throne",
+      "pack": "Royalty",
+      "category": "BuildingsFurniture"
+    },
+    "thing:UnstablePowerCell": {
+      "label": "unstable power cell",
+      "pack": "Royalty",
+      "category": "BuildingsSpecial"
+    },
+    "thing:ShipLandingBeacon": {
+      "label": "ship landing beacon",
+      "pack": "Royalty",
+      "category": "BuildingsMisc"
+    },
+    "thing:NatureShrine_Small": {
+      "label": "small nature shrine",
+      "pack": "Royalty",
+      "category": "BuildingsMisc"
+    },
+    "thing:NatureShrine_Large": {
+      "label": "large nature shrine",
+      "pack": "Royalty",
+      "category": "BuildingsMisc"
+    },
+    "thing:AnimusStone": {
+      "label": "animus stone",
+      "pack": "Royalty",
+      "category": "BuildingsMisc"
+    },
+    "thing:UnfinishedPiano": {
+      "label": "unfinished piano",
+      "pack": "Royalty",
+      "category": "Unfinished"
+    },
+    "thing:Apparel_PsyfocusHelmet": {
+      "label": "eltex helmet",
+      "pack": "Royalty",
+      "category": "Headgear"
+    },
+    "thing:Apparel_EltexSkullcap": {
+      "label": "eltex skullcap",
+      "pack": "Royalty",
+      "category": "Headgear"
+    },
+    "thing:Apparel_PsyfocusShirt": {
+      "label": "eltex shirt",
+      "pack": "Royalty",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_PsyfocusVest": {
+      "label": "eltex vest",
+      "pack": "Royalty",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_PsyfocusRobe": {
+      "label": "eltex robe",
+      "pack": "Royalty",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_CrownStellic": {
+      "label": "stellic crown",
+      "pack": "Royalty",
+      "category": "HeadgearNoble"
+    },
+    "thing:MonumentMarker": {
+      "label": "monument marker",
+      "pack": "Royalty",
+      "category": "BuildingsSpecial"
+    },
+    "thing:Plant_TreeAnima": {
+      "label": "anima tree",
+      "pack": "Royalty",
+      "category": "Plants"
+    },
+    "thing:ChoppedStump_Anima": {
+      "label": "chopped anima stump",
+      "pack": "Royalty",
+      "category": "Stumps"
+    },
+    "thing:SmashedStump_Anima": {
+      "label": "smashed anima stump",
+      "pack": "Royalty",
+      "category": "Stumps"
+    },
+    "thing:Plant_GrassAnima": {
+      "label": "anima grass",
+      "pack": "Royalty",
+      "category": "Plants"
+    },
+    "thing:MeleeWeapon_MonoSwordBladelink": {
+      "label": "persona monosword",
+      "pack": "Royalty",
+      "category": "WeaponsMeleeBladelink"
+    },
+    "thing:MeleeWeapon_ZeusHammerBladelink": {
+      "label": "persona zeushammer",
+      "pack": "Royalty",
+      "category": "WeaponsMeleeBladelink"
+    },
+    "thing:MeleeWeapon_PlasmaSwordBladelink": {
+      "label": "persona plasmasword",
+      "pack": "Royalty",
+      "category": "WeaponsMeleeBladelink"
+    },
+    "thing:MeleeWeapon_MonoSword": {
+      "label": "monosword",
+      "pack": "Royalty",
+      "category": "WeaponsMelee"
+    },
+    "thing:MeleeWeapon_Zeushammer": {
+      "label": "zeushammer",
+      "pack": "Royalty",
+      "category": "WeaponsMelee"
+    },
+    "thing:MeleeWeapon_PlasmaSword": {
+      "label": "plasmasword",
+      "pack": "Royalty",
+      "category": "WeaponsMelee"
+    },
+    "thing:OrbitalTargeterMechCluster": {
+      "label": "orbital mech cluster targeter",
+      "pack": "Royalty",
+      "category": "ApparelUtility"
+    },
+    "thing:MeleeWeapon_PsyfocusStaff": {
+      "label": "eltex staff",
+      "pack": "Royalty",
+      "category": "WeaponsMelee"
+    },
+    "thing:SleepAccelerator": {
+      "label": "sleep accelerator",
+      "pack": "Ideology",
+      "category": "BuildingsMisc"
+    },
+    "thing:BiosculpterPod": {
+      "label": "biosculpter pod",
+      "pack": "Ideology",
+      "category": "BuildingsMisc"
+    },
+    "thing:NeuralSupercharger": {
+      "label": "neural supercharger",
+      "pack": "Ideology",
+      "category": "BuildingsMisc"
+    },
+    "thing:ChristmasTree": {
+      "label": "christmas tree",
+      "pack": "Ideology",
+      "category": "BuildingsMisc"
+    },
+    "thing:CannibalPlatter": {
+      "label": "cannibal platter",
+      "pack": "Ideology",
+      "category": "BuildingsMisc"
+    },
+    "thing:Effigy": {
+      "label": "effigy",
+      "pack": "Ideology",
+      "category": "BuildingsMisc"
+    },
+    "thing:SacrificialFlag": {
+      "label": "sacrificial flag",
+      "pack": "Ideology",
+      "category": "BuildingsMisc"
+    },
+    "thing:Pyre": {
+      "label": "pyre",
+      "pack": "Ideology",
+      "category": "BuildingsMisc"
+    },
+    "thing:Burnbong": {
+      "label": "burnbong",
+      "pack": "Ideology",
+      "category": "BuildingsMisc"
+    },
+    "thing:IncenseShrine": {
+      "label": "incense shrine",
+      "pack": "Ideology",
+      "category": "BuildingsMisc"
+    },
+    "thing:Lectern": {
+      "label": "lectern",
+      "pack": "Ideology",
+      "category": "BuildingsMisc"
+    },
+    "thing:StylingStation": {
+      "label": "styling station",
+      "pack": "Ideology",
+      "category": "BuildingsFurniture"
+    },
+    "thing:GibbetCage": {
+      "label": "gibbet cage",
+      "pack": "Ideology",
+      "category": "BuildingsMisc"
+    },
+    "thing:LightBall": {
+      "label": "lightball",
+      "pack": "Ideology",
+      "category": "BuildingsMisc"
+    },
+    "thing:Loudspeaker": {
+      "label": "loudspeaker",
+      "pack": "Ideology",
+      "category": "BuildingsMisc"
+    },
+    "thing:Drum": {
+      "label": "drum",
+      "pack": "Ideology",
+      "category": "BuildingsJoy"
+    },
+    "thing:Pew": {
+      "label": "pew",
+      "pack": "Ideology",
+      "category": "BuildingsFurniture"
+    },
+    "thing:KneelSheet": {
+      "label": "kneel sheet",
+      "pack": "Ideology",
+      "category": "BuildingsFurniture"
+    },
+    "thing:KneelPillow": {
+      "label": "kneel pillow",
+      "pack": "Ideology",
+      "category": "BuildingsFurniture"
+    },
+    "thing:PlantPot_Bonsai": {
+      "label": "bonsai pot",
+      "pack": "Ideology",
+      "category": "BuildingsFurniture"
+    },
+    "thing:SlabBed": {
+      "label": "slab bed",
+      "pack": "Ideology",
+      "category": "BuildingsFurniture"
+    },
+    "thing:SlabDoubleBed": {
+      "label": "slab double bed",
+      "pack": "Ideology",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Skullspike": {
+      "label": "skullspike",
+      "pack": "Ideology",
+      "category": "BuildingsMisc"
+    },
+    "thing:MorbidSlab_Medium": {
+      "label": "morbid slab (medium)",
+      "pack": "Ideology",
+      "category": "BuildingsFurniture"
+    },
+    "thing:MorbidSlab_Broad": {
+      "label": "morbid slab (broad)",
+      "pack": "Ideology",
+      "category": "BuildingsFurniture"
+    },
+    "thing:TotemicSlab_Medium": {
+      "label": "totemic slab (medium)",
+      "pack": "Ideology",
+      "category": "BuildingsFurniture"
+    },
+    "thing:TotemicSlab_Broad": {
+      "label": "totemic slab (broad)",
+      "pack": "Ideology",
+      "category": "BuildingsFurniture"
+    },
+    "thing:SpikecoreFloorStar_Medium": {
+      "label": "spikecore floor-star (medium)",
+      "pack": "Ideology",
+      "category": "BuildingsFurniture"
+    },
+    "thing:SpikecoreFloorStar_Broad": {
+      "label": "spikecore floor-star (broad)",
+      "pack": "Ideology",
+      "category": "BuildingsFurniture"
+    },
+    "thing:RusticRug_Medium": {
+      "label": "rustic rug (medium)",
+      "pack": "Ideology",
+      "category": "BuildingsFurniture"
+    },
+    "thing:RusticRug_Broad": {
+      "label": "rustic rug (broad)",
+      "pack": "Ideology",
+      "category": "BuildingsFurniture"
+    },
+    "thing:AnimalistSlab_Medium": {
+      "label": "animalist slab (medium)",
+      "pack": "Ideology",
+      "category": "BuildingsFurniture"
+    },
+    "thing:AnimalistSlab_Broad": {
+      "label": "animalist slab (broad)",
+      "pack": "Ideology",
+      "category": "BuildingsFurniture"
+    },
+    "thing:RelicInertCup": {
+      "label": "chalice",
+      "pack": "Ideology",
+      "category": "InertRelics"
+    },
+    "thing:RelicInertPendant": {
+      "label": "pendant",
+      "pack": "Ideology",
+      "category": "InertRelics"
+    },
+    "thing:RelicInertBox": {
+      "label": "box",
+      "pack": "Ideology",
+      "category": "InertRelics"
+    },
+    "thing:RelicInertTablet": {
+      "label": "tablet",
+      "pack": "Ideology",
+      "category": "InertRelics"
+    },
+    "thing:RelicInertFragment": {
+      "label": "fragment",
+      "pack": "Ideology",
+      "category": "InertRelics"
+    },
+    "thing:RelicInertSwordHandle": {
+      "label": "hilt",
+      "pack": "Ideology",
+      "category": "InertRelics"
+    },
+    "thing:RelicInertArk": {
+      "label": "ark",
+      "pack": "Ideology",
+      "category": "InertRelics"
+    },
+    "thing:RelicInertCube": {
+      "label": "cube",
+      "pack": "Ideology",
+      "category": "InertRelics"
+    },
+    "thing:Plant_Nutrifungus": {
+      "label": "nutrifungus",
+      "pack": "Ideology",
+      "category": "Plants"
+    },
+    "thing:Plant_TreeBonsai": {
+      "label": "bonsai tree",
+      "pack": "Ideology",
+      "category": "Plants"
+    },
+    "thing:Plant_Fibercorn": {
+      "label": "fibercorn",
+      "pack": "Ideology",
+      "category": "Plants"
+    },
+    "thing:Plant_TreeGauranlen": {
+      "label": "Gauranlen tree",
+      "pack": "Ideology",
+      "category": "Plants"
+    },
+    "thing:ChoppedStump_Gauranlen": {
+      "label": "chopped gauranlen stump",
+      "pack": "Ideology",
+      "category": "Stumps"
+    },
+    "thing:SmashedStump_Gauranlen": {
+      "label": "smashed gauranlen stump",
+      "pack": "Ideology",
+      "category": "Stumps"
+    },
+    "thing:Plant_MossGauranlen": {
+      "label": "Gauranlen moss",
+      "pack": "Ideology",
+      "category": "Plants"
+    },
+    "thing:Plant_PodGauranlen": {
+      "label": "Gauranlen pod",
+      "pack": "Ideology",
+      "category": "Plants"
+    },
+    "thing:GauranlenSeed": {
+      "label": "Gauranlen seed",
+      "pack": "Ideology",
+      "category": "ItemsMisc"
+    },
+    "thing:Dryad_Basic": {
+      "label": "immature dryad",
+      "pack": "Ideology",
+      "category": "Animals"
+    },
+    "thing:Dryad_Woodmaker": {
+      "label": "woodmaker dryad",
+      "pack": "Ideology",
+      "category": "Animals"
+    },
+    "thing:Dryad_Berrymaker": {
+      "label": "berrymaker dryad",
+      "pack": "Ideology",
+      "category": "Animals"
+    },
+    "thing:Dryad_Medicinemaker": {
+      "label": "medicinemaker dryad",
+      "pack": "Ideology",
+      "category": "Animals"
+    },
+    "thing:Dryad_Gaumaker": {
+      "label": "gaumaker dryad",
+      "pack": "Ideology",
+      "category": "Animals"
+    },
+    "thing:Dryad_Carrier": {
+      "label": "carrier dryad",
+      "pack": "Ideology",
+      "category": "Animals"
+    },
+    "thing:Dryad_Clawer": {
+      "label": "clawer dryad",
+      "pack": "Ideology",
+      "category": "Animals"
+    },
+    "thing:Dryad_Barkskin": {
+      "label": "barkskin dryad",
+      "pack": "Ideology",
+      "category": "Animals"
+    },
+    "thing:Mechlink": {
+      "label": "mechlink",
+      "pack": "Biotech",
+      "category": "BodyPartsMechtech"
+    },
+    "thing:DeathrestCasket": {
+      "label": "deathrest casket",
+      "pack": "Biotech",
+      "category": "BuildingsMisc"
+    },
+    "thing:Hemopump": {
+      "label": "hemopump",
+      "pack": "Biotech",
+      "category": "BuildingsMisc"
+    },
+    "thing:HemogenAmplifier": {
+      "label": "hemogen amplifier",
+      "pack": "Biotech",
+      "category": "BuildingsMisc"
+    },
+    "thing:GlucosoidPump": {
+      "label": "glucosoid pump",
+      "pack": "Biotech",
+      "category": "BuildingsMisc"
+    },
+    "thing:PsychofluidPump": {
+      "label": "psychofluid pump",
+      "pack": "Biotech",
+      "category": "BuildingsMisc"
+    },
+    "thing:DeathrestAccelerator": {
+      "label": "deathrest accelerator",
+      "pack": "Biotech",
+      "category": "BuildingsMisc"
+    },
+    "thing:ToyBox": {
+      "label": "toy box",
+      "pack": "Biotech",
+      "category": "BuildingsFurniture"
+    },
+    "thing:SchoolDesk": {
+      "label": "school desk",
+      "pack": "Biotech",
+      "category": "BuildingsFurniture"
+    },
+    "thing:BabyDecoration": {
+      "label": "baby decoration",
+      "pack": "Biotech",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Crib": {
+      "label": "crib",
+      "pack": "Biotech",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Blackboard": {
+      "label": "blackboard",
+      "pack": "Biotech",
+      "category": "BuildingsFurniture"
+    },
+    "thing:GeneBank": {
+      "label": "gene bank",
+      "pack": "Biotech",
+      "category": "BuildingsProduction"
+    },
+    "thing:PollutionPump": {
+      "label": "pollution pump",
+      "pack": "Biotech",
+      "category": "BuildingsMisc"
+    },
+    "thing:SanguphageMeetingTorch": {
+      "label": "blood torch",
+      "pack": "Biotech",
+      "category": "BuildingsMisc"
+    },
+    "thing:MechBooster": {
+      "label": "mech booster",
+      "pack": "Biotech",
+      "category": "BuildingsMisc"
+    },
+    "thing:TrapIED_ToxGas": {
+      "label": "IED tox trap",
+      "pack": "Biotech",
+      "category": "BuildingsSecurity"
+    },
+    "thing:HemogenPack": {
+      "label": "hemogen pack",
+      "pack": "Biotech",
+      "category": "Foods"
+    },
+    "thing:DeathrestCapacitySerum": {
+      "label": "deathrest capacity serum",
+      "pack": "Biotech",
+      "category": "Drugs"
+    },
+    "thing:Wastepack": {
+      "label": "toxic wastepack",
+      "pack": "Biotech",
+      "category": "ItemsMisc"
+    },
+    "thing:RawToxipotato": {
+      "label": "toxipotatoes",
+      "pack": "Biotech",
+      "category": "PlantFoodRaw"
+    },
+    "thing:UnfinishedSubcore": {
+      "label": "unfinished subcore",
+      "pack": "Biotech",
+      "category": "Unfinished"
+    },
+    "thing:Genepack": {
+      "label": "genepack",
+      "pack": "Biotech",
+      "category": "ItemsMisc"
+    },
+    "thing:Xenogerm": {
+      "label": "xenogerm",
+      "pack": "Biotech",
+      "category": "ItemsMisc"
+    },
+    "thing:ArchiteCapsule": {
+      "label": "archite capsule",
+      "pack": "Biotech",
+      "category": "ItemsMisc"
+    },
+    "thing:MechanoidTransponder": {
+      "label": "mechanoid transponder",
+      "pack": "Biotech",
+      "category": "ItemsMisc"
+    },
+    "thing:HumanOvum": {
+      "label": "ovum",
+      "pack": "Biotech",
+      "category": "ItemsMisc"
+    },
+    "thing:HumanEmbryo": {
+      "label": "embryo",
+      "pack": "Biotech",
+      "category": "ItemsMisc"
+    },
+    "thing:Plant_Toxipotato": {
+      "label": "toxipotato plant",
+      "pack": "Biotech",
+      "category": "Plants"
+    },
+    "thing:Plant_TreePolux": {
+      "label": "polux tree",
+      "pack": "Biotech",
+      "category": "Plants"
+    },
+    "thing:ChoppedStump_Polux": {
+      "label": "chopped polux stump",
+      "pack": "Biotech",
+      "category": "Stumps"
+    },
+    "thing:SmashedStump_Polux": {
+      "label": "smashed polux stump",
+      "pack": "Biotech",
+      "category": "Stumps"
+    },
+    "thing:PoluxSeed": {
+      "label": "polux seed",
+      "pack": "Biotech",
+      "category": "ItemsMisc"
+    },
+    "thing:Plant_GrayGrass": {
+      "label": "gray grass",
+      "pack": "Biotech",
+      "category": "Plants"
+    },
+    "thing:Plant_Ripthorn": {
+      "label": "ripthorn",
+      "pack": "Biotech",
+      "category": "Plants"
+    },
+    "thing:Plant_PebbleCactus": {
+      "label": "pebble cactus",
+      "pack": "Biotech",
+      "category": "Plants"
+    },
+    "thing:Plant_TreeGrayPine": {
+      "label": "gray pine tree",
+      "pack": "Biotech",
+      "category": "Plants"
+    },
+    "thing:Plant_Witchwood": {
+      "label": "witchwood tree",
+      "pack": "Biotech",
+      "category": "Plants"
+    },
+    "thing:Plant_RatPalm": {
+      "label": "rat palm tree",
+      "pack": "Biotech",
+      "category": "Plants"
+    },
+    "thing:ChoppedStump_Polluted": {
+      "label": "chopped stump",
+      "pack": "Biotech",
+      "category": "Stumps"
+    },
+    "thing:SmashedStump_Polluted": {
+      "label": "smashed stump",
+      "pack": "Biotech",
+      "category": "Stumps"
+    },
+    "thing:WasteRat": {
+      "label": "waste rat",
+      "pack": "Biotech",
+      "category": "Animals"
+    },
+    "thing:Toxalope": {
+      "label": "toxalope",
+      "pack": "Biotech",
+      "category": "Animals"
+    },
+    "thing:Mech_WarUrchin": {
+      "label": "war urchin",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:Mech_Apocriton": {
+      "label": "apocriton",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:Flamebow": {
+      "label": "flamebow",
+      "pack": "Biotech",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_HellsphereCannon": {
+      "label": "hellsphere cannon",
+      "pack": "Biotech",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_MiniShotgun": {
+      "label": "mini-shotgun",
+      "pack": "Biotech",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_Slugthrower": {
+      "label": "slugthrower",
+      "pack": "Biotech",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_Spiner": {
+      "label": "spiner",
+      "pack": "Biotech",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_MiniFlameblaster": {
+      "label": "mini-flameblaster",
+      "pack": "Biotech",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_ToxicNeedle": {
+      "label": "toxic needle gun",
+      "pack": "Biotech",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_NeedleLauncher": {
+      "label": "needle launcher",
+      "pack": "Biotech",
+      "category": "WeaponsRanged"
+    },
+    "thing:Tome": { "label": "tome", "pack": "Anomaly", "category": "Books" },
+    "thing:UnfinishedHealthItemGhoul": {
+      "label": "unfinished ghoul prosthetic",
+      "pack": "Anomaly",
+      "category": "Unfinished"
+    },
+    "thing:HoldingPlatform": {
+      "label": "holding platform",
+      "pack": "Anomaly",
+      "category": "BuildingsMisc"
+    },
+    "thing:DirtCubeSculpture": {
+      "label": "dirt cube sculpture",
+      "pack": "Anomaly",
+      "category": "BuildingsArt"
+    },
+    "thing:StoneCubeSculpture": {
+      "label": "stone cube sculpture",
+      "pack": "Anomaly",
+      "category": "BuildingsArt"
+    },
+    "thing:SandCubeSculpture": {
+      "label": "sand cube sculpture",
+      "pack": "Anomaly",
+      "category": "BuildingsArt"
+    },
+    "thing:ScrapCubeSculpture": {
+      "label": "scrap cube sculpture",
+      "pack": "Anomaly",
+      "category": "BuildingsArt"
+    },
+    "thing:ElectricInhibitor": {
+      "label": "electric inhibitor",
+      "pack": "Anomaly",
+      "category": "BuildingsMisc"
+    },
+    "thing:ShardInhibitor": {
+      "label": "shard inhibitor",
+      "pack": "Anomaly",
+      "category": "BuildingsMisc"
+    },
+    "thing:ProximityDetector": {
+      "label": "proximity detector",
+      "pack": "Anomaly",
+      "category": "BuildingsMisc"
+    },
+    "thing:FrenzyInducer": {
+      "label": "frenzy inducer",
+      "pack": "Anomaly",
+      "category": "BuildingsMisc"
+    },
+    "thing:SleepSuppressor": {
+      "label": "sleep suppressor",
+      "pack": "Anomaly",
+      "category": "BuildingsMisc"
+    },
+    "thing:TrapIED_Deadlife": {
+      "label": "IED deadlife trap",
+      "pack": "Anomaly",
+      "category": "BuildingsSecurity"
+    },
+    "thing:Electroharvester": {
+      "label": "electroharvester",
+      "pack": "Anomaly",
+      "category": "BuildingsPower"
+    },
+    "thing:BioferriteHarvester": {
+      "label": "bioferrite harvester",
+      "pack": "Anomaly",
+      "category": "BuildingsPower"
+    },
+    "thing:ShardBeacon": {
+      "label": "shard beacon",
+      "pack": "Anomaly",
+      "category": "BuildingsMisc"
+    },
+    "thing:Leather_Dread": {
+      "label": "dread leather",
+      "pack": "Anomaly",
+      "category": "Leathers"
+    },
+    "thing:GoldenCube": {
+      "label": "golden cube",
+      "pack": "Anomaly",
+      "category": "ItemsMisc"
+    },
+    "thing:GrayFleshSample": {
+      "label": "gray flesh sample",
+      "pack": "Anomaly",
+      "category": "ItemsMisc"
+    },
+    "thing:FleshmassNeuralLump": {
+      "label": "fleshmass neural lump",
+      "pack": "Anomaly",
+      "category": "ItemsMisc"
+    },
+    "thing:RevenantFleshChunk": {
+      "label": "revenant flesh chunk",
+      "pack": "Anomaly",
+      "category": "ItemsMisc"
+    },
+    "thing:MonolithFragment": {
+      "label": "monolith fragment",
+      "pack": "Anomaly",
+      "category": "ItemsMisc"
+    },
+    "thing:Plant_TreeHarbinger": {
+      "label": "harbinger tree",
+      "pack": "Anomaly",
+      "category": "Plants"
+    },
+    "thing:ChoppedStump_Harbinger": {
+      "label": "chopped harbinger stump",
+      "pack": "Anomaly",
+      "category": "Stumps"
+    },
+    "thing:SmashedStump_Harbinger": {
+      "label": "smashed harbinger stump",
+      "pack": "Anomaly",
+      "category": "Stumps"
+    },
+    "thing:HarbingerSeed": {
+      "label": "harbinger seed",
+      "pack": "Anomaly",
+      "category": "ItemsMisc"
+    },
+    "thing:Map": { "label": "map", "pack": "Odyssey", "category": "Books" },
+    "thing:Drug_Psilocap": {
+      "label": "psilocap",
+      "pack": "Odyssey",
+      "category": "Drugs"
+    },
+    "thing:Building_OutfitStand": {
+      "label": "outfit stand",
+      "pack": "Odyssey",
+      "category": "BuildingsFurniture"
+    },
+    "thing:Building_KidOutfitStand": {
+      "label": "kid outfit stand",
+      "pack": "Odyssey",
+      "category": "BuildingsFurniture"
+    },
+    "thing:GravEngine": {
+      "label": "grav engine",
+      "pack": "Odyssey",
+      "category": "BuildingsMisc"
+    },
+    "thing:GravFieldExtender": {
+      "label": "grav field extender",
+      "pack": "Odyssey",
+      "category": "BuildingsMisc"
+    },
+    "thing:PilotConsole": {
+      "label": "pilot console",
+      "pack": "Odyssey",
+      "category": "BuildingsMisc"
+    },
+    "thing:SmallThruster": {
+      "label": "small thruster",
+      "pack": "Odyssey",
+      "category": "BuildingsMisc"
+    },
+    "thing:LargeThruster": {
+      "label": "large thruster",
+      "pack": "Odyssey",
+      "category": "BuildingsMisc"
+    },
+    "thing:FuelOptimizer": {
+      "label": "fuel optimizer",
+      "pack": "Odyssey",
+      "category": "BuildingsMisc"
+    },
+    "thing:SignalJammer": {
+      "label": "signal jammer",
+      "pack": "Odyssey",
+      "category": "BuildingsMisc"
+    },
+    "thing:GravcorePowerCell": {
+      "label": "gravcore power cell",
+      "pack": "Odyssey",
+      "category": "BuildingsMisc"
+    },
+    "thing:PilotSubpersonaCore": {
+      "label": "pilot subpersona core",
+      "pack": "Odyssey",
+      "category": "BuildingsMisc"
+    },
+    "thing:GravshipShieldGenerator": {
+      "label": "gravship shield generator",
+      "pack": "Odyssey",
+      "category": "BuildingsMisc"
+    },
+    "thing:AncientMiningCharge": {
+      "label": "ancient mining charge",
+      "pack": "Odyssey",
+      "category": "BuildingsMisc"
+    },
+    "thing:OxygenPump": {
+      "label": "oxygen pump",
+      "pack": "Odyssey",
+      "category": "BuildingsMisc"
+    },
+    "thing:HunterDroneTrap": {
+      "label": "hunter trap",
+      "pack": "Odyssey",
+      "category": "BuildingsSecurity"
+    },
+    "thing:WaspDroneTrap": {
+      "label": "wasp trap",
+      "pack": "Odyssey",
+      "category": "BuildingsSecurity"
+    },
+    "thing:MastodonTusk": {
+      "label": "mastodon tusk",
+      "pack": "Odyssey",
+      "category": "ItemsMisc"
+    },
+    "thing:AlphaThrumboHorn": {
+      "label": "alpha thrumbo horn",
+      "pack": "Odyssey",
+      "category": "ItemsMisc"
+    },
+    "thing:SentienceCatalyst": {
+      "label": "sentience catalyst",
+      "pack": "Odyssey",
+      "category": "Drugs"
+    },
+    "thing:EggMonitorLizardFertilized": {
+      "label": "monitor lizard egg (fert.)",
+      "pack": "Odyssey",
+      "category": "EggsFertilized"
+    },
+    "thing:EggMonitorLizardUnfertilized": {
+      "label": "monitor lizard egg (unfert.)",
+      "pack": "Odyssey",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggFlamingoFertilized": {
+      "label": "flamingo egg (fert.)",
+      "pack": "Odyssey",
+      "category": "EggsFertilized"
+    },
+    "thing:EggFlamingoUnfertilized": {
+      "label": "flamingo egg (unfert.)",
+      "pack": "Odyssey",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggHeronFertilized": {
+      "label": "heron egg (fert.)",
+      "pack": "Odyssey",
+      "category": "EggsFertilized"
+    },
+    "thing:EggHeronUnfertilized": {
+      "label": "heron egg (unfert.)",
+      "pack": "Odyssey",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggSwanFertilized": {
+      "label": "swan egg (fert.)",
+      "pack": "Odyssey",
+      "category": "EggsFertilized"
+    },
+    "thing:EggSwanUnfertilized": {
+      "label": "swan egg (unfert.)",
+      "pack": "Odyssey",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggSparrowFertilized": {
+      "label": "sparrow egg (fert.)",
+      "pack": "Odyssey",
+      "category": "EggsFertilized"
+    },
+    "thing:EggSparrowUnfertilized": {
+      "label": "sparrow egg (unfert.)",
+      "pack": "Odyssey",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggCrowFertilized": {
+      "label": "crow egg (fert.)",
+      "pack": "Odyssey",
+      "category": "EggsFertilized"
+    },
+    "thing:EggCrowUnfertilized": {
+      "label": "crow egg (unfert.)",
+      "pack": "Odyssey",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggBluebirdFertilized": {
+      "label": "bluebird egg (fert.)",
+      "pack": "Odyssey",
+      "category": "EggsFertilized"
+    },
+    "thing:EggBluebirdUnfertilized": {
+      "label": "bluebird egg (unfert.)",
+      "pack": "Odyssey",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggQuailFertilized": {
+      "label": "quail egg (fert.)",
+      "pack": "Odyssey",
+      "category": "EggsFertilized"
+    },
+    "thing:EggQuailUnfertilized": {
+      "label": "quail egg (unfert.)",
+      "pack": "Odyssey",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggMacawFertilized": {
+      "label": "macaw egg (fert.)",
+      "pack": "Odyssey",
+      "category": "EggsFertilized"
+    },
+    "thing:EggMacawUnfertilized": {
+      "label": "macaw egg (unfert.)",
+      "pack": "Odyssey",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggPeacockFertilized": {
+      "label": "peafowl egg (fert.)",
+      "pack": "Odyssey",
+      "category": "EggsFertilized"
+    },
+    "thing:EggPeacockUnfertilized": {
+      "label": "peafowl egg (unfert.)",
+      "pack": "Odyssey",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggVultureFertilized": {
+      "label": "vulture egg (fert.)",
+      "pack": "Odyssey",
+      "category": "EggsFertilized"
+    },
+    "thing:EggVultureUnfertilized": {
+      "label": "vulture egg (unfert.)",
+      "pack": "Odyssey",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggPenguinFertilized": {
+      "label": "penguin egg (fert.)",
+      "pack": "Odyssey",
+      "category": "EggsFertilized"
+    },
+    "thing:EggPenguinUnfertilized": {
+      "label": "penguin egg (unfert.)",
+      "pack": "Odyssey",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggSeaTurtleFertilized": {
+      "label": "sea turtle egg (fert.)",
+      "pack": "Odyssey",
+      "category": "EggsFertilized"
+    },
+    "thing:EggSeaTurtleUnfertilized": {
+      "label": "sea turtle egg (unfert.)",
+      "pack": "Odyssey",
+      "category": "EggsUnfertilized"
+    },
+    "thing:EggAlligatorFertilized": {
+      "label": "alligator egg (fert.)",
+      "pack": "Odyssey",
+      "category": "EggsFertilized"
+    },
+    "thing:EggAlligatorUnfertilized": {
+      "label": "alligator egg (unfert.)",
+      "pack": "Odyssey",
+      "category": "EggsUnfertilized"
+    },
+    "thing:WoolMastodon": {
+      "label": "mastodon wool",
+      "pack": "Odyssey",
+      "category": "Wools"
+    },
+    "thing:WoolMuskox": {
+      "label": "muskox wool",
+      "pack": "Odyssey",
+      "category": "Wools"
+    },
+    "thing:Fish_Salmon": {
+      "label": "salmon",
+      "pack": "Odyssey",
+      "category": "Fish"
+    },
+    "thing:Fish_Bass": {
+      "label": "bass",
+      "pack": "Odyssey",
+      "category": "Fish"
+    },
+    "thing:Fish_Tilapia": {
+      "label": "tilapia",
+      "pack": "Odyssey",
+      "category": "Fish"
+    },
+    "thing:Fish_Cod": { "label": "cod", "pack": "Odyssey", "category": "Fish" },
+    "thing:Fish_Bluefish": {
+      "label": "bluefish",
+      "pack": "Odyssey",
+      "category": "Fish"
+    },
+    "thing:Fish_Guppy": {
+      "label": "guppy",
+      "pack": "Odyssey",
+      "category": "Fish"
+    },
+    "thing:Fish_Frostfish": {
+      "label": "frostfish",
+      "pack": "Odyssey",
+      "category": "Fish"
+    },
+    "thing:Fish_Catfish": {
+      "label": "catfish",
+      "pack": "Odyssey",
+      "category": "Fish"
+    },
+    "thing:Fish_Piranha": {
+      "label": "piranha",
+      "pack": "Odyssey",
+      "category": "Fish"
+    },
+    "thing:Fish_Dogfish": {
+      "label": "dogfish",
+      "pack": "Odyssey",
+      "category": "Fish"
+    },
+    "thing:Fish_Marlin": {
+      "label": "marlin",
+      "pack": "Odyssey",
+      "category": "Fish"
+    },
+    "thing:Fish_Tuna": {
+      "label": "tuna",
+      "pack": "Odyssey",
+      "category": "Fish"
+    },
+    "thing:Fish_Flounder": {
+      "label": "flounder",
+      "pack": "Odyssey",
+      "category": "Fish"
+    },
+    "thing:Fish_Toxfish": {
+      "label": "toxfish",
+      "pack": "Odyssey",
+      "category": "Fish"
+    },
+    "thing:Gravcore": {
+      "label": "gravcore",
+      "pack": "Odyssey",
+      "category": "Manufactured"
+    },
+    "thing:ShuttleEngine": {
+      "label": "shuttle engine",
+      "pack": "Odyssey",
+      "category": "Manufactured"
+    },
+    "thing:Obsidian": {
+      "label": "obsidian",
+      "pack": "Odyssey",
+      "category": "ResourcesRaw"
+    },
+    "thing:Leather_Mastodon": {
+      "label": "mastodon leather",
+      "pack": "Odyssey",
+      "category": "Leathers"
+    },
+    "thing:Leather_Sealskin": {
+      "label": "sealskin",
+      "pack": "Odyssey",
+      "category": "Leathers"
+    },
+    "thing:Leather_AlphaThrumbo": {
+      "label": "thrumbomane",
+      "pack": "Odyssey",
+      "category": "Leathers"
+    },
+    "thing:Leather_Mink": {
+      "label": "mink fur",
+      "pack": "Odyssey",
+      "category": "Leathers"
+    },
+    "thing:Leather_Hippo": {
+      "label": "hippo leather",
+      "pack": "Odyssey",
+      "category": "Leathers"
+    },
+    "thing:Leather_Armadillo": {
+      "label": "armadillo leather",
+      "pack": "Odyssey",
+      "category": "Leathers"
+    },
+    "thing:Gun_Revolver_Unique": {
+      "label": "unique revolver",
+      "pack": "Odyssey",
+      "category": "WeaponsUnique"
+    },
+    "thing:Gun_BoltActionRifle_Unique": {
+      "label": "unique bolt-action rifle",
+      "pack": "Odyssey",
+      "category": "WeaponsUnique"
+    },
+    "thing:Gun_ChainShotgun_Unique": {
+      "label": "unique chain shotgun",
+      "pack": "Odyssey",
+      "category": "WeaponsUnique"
+    },
+    "thing:Gun_HeavySMG_Unique": {
+      "label": "unique heavy SMG",
+      "pack": "Odyssey",
+      "category": "WeaponsUnique"
+    },
+    "thing:Gun_LMG_Unique": {
+      "label": "unique LMG",
+      "pack": "Odyssey",
+      "category": "WeaponsUnique"
+    },
+    "thing:Gun_AssaultRifle_Unique": {
+      "label": "unique assault rifle",
+      "pack": "Odyssey",
+      "category": "WeaponsUnique"
+    },
+    "thing:Gun_SniperRifle_Unique": {
+      "label": "unique sniper rifle",
+      "pack": "Odyssey",
+      "category": "WeaponsUnique"
+    },
+    "thing:Gun_Minigun_Unique": {
+      "label": "unique minigun",
+      "pack": "Odyssey",
+      "category": "WeaponsUnique"
+    },
+    "thing:Bow_Great_Unique": {
+      "label": "unique greatbow",
+      "pack": "Odyssey",
+      "category": "WeaponsUnique"
+    },
+    "thing:Gun_ChargeRifle_Unique": {
+      "label": "unique charge rifle",
+      "pack": "Odyssey",
+      "category": "WeaponsUnique"
+    },
+    "thing:Gun_ChargeLance_Unique": {
+      "label": "unique charge lance",
+      "pack": "Odyssey",
+      "category": "WeaponsUnique"
+    },
+    "thing:Gun_HellcatRifle_Unique": {
+      "label": "unique hellcat rifle",
+      "pack": "Odyssey",
+      "category": "WeaponsUnique"
+    },
+    "thing:Gun_BeamRepeater_Unique": {
+      "label": "unique beam repeater",
+      "pack": "Odyssey",
+      "category": "WeaponsUnique"
+    },
+    "thing:Apparel_CerebrexNode": {
+      "label": "cerebrex node",
+      "pack": "Odyssey",
+      "category": "ApparelUtility"
+    },
+    "thing:Plant_TreeArchean": {
+      "label": "archean tree",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:ChoppedStump_Archean": {
+      "label": "chopped Archean stump",
+      "pack": "Odyssey",
+      "category": "Stumps"
+    },
+    "thing:SmashedStump_Archean": {
+      "label": "smashed Archean stump",
+      "pack": "Odyssey",
+      "category": "Stumps"
+    },
+    "thing:ArcheanSeed": {
+      "label": "archean seed",
+      "pack": "Odyssey",
+      "category": "ItemsMisc"
+    },
+    "thing:Plant_Reeds": {
+      "label": "reeds",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_LilyPad": {
+      "label": "lily pad",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_Bulrush": {
+      "label": "bulrush",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_Lotus": {
+      "label": "lotus",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_Thornvine": {
+      "label": "thornvine",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_TreeSnagroot": {
+      "label": "snagroot tree",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_Berry_Leafless": {
+      "label": "berry bush",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_Bush_Leafless": {
+      "label": "bush",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_Brambles_Leafless": {
+      "label": "brambles",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_MagmaCactus": {
+      "label": "magma cactus",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_Nightgrass": {
+      "label": "night grass",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Boomshroom": {
+      "label": "boomshroom",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_Psilocap": {
+      "label": "psilocap",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_Willowgill": {
+      "label": "willowgill",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_NightRafflesia": {
+      "label": "night rafflesia",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_YellowGrass": {
+      "label": "yellow grass",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_YellowTallGrass": {
+      "label": "tall yellow grass",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_Fireweed": {
+      "label": "fireweed",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_Cotton_Wild": {
+      "label": "wild cotton plant",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_Psychoid_Wild": {
+      "label": "wild psychoid plant",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_Smokeleaf_Wild": {
+      "label": "wild smokeleaf plant",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_Tinctoria_Wild": {
+      "label": "wild tinctoria",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_Strawberry_Wild": {
+      "label": "wild strawberry plant",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_Fibercorn_Wild": {
+      "label": "wild fibercorn",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:Plant_TreeCocoa_Wild": {
+      "label": "wild cocoa tree",
+      "pack": "Odyssey",
+      "category": "Plants"
+    },
+    "thing:BogHound": {
+      "label": "bog hound",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:MonitorLizard": {
+      "label": "monitor lizard",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:PrairieDog": {
+      "label": "prairie dog",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Porcupine": {
+      "label": "porcupine",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Mastodon": {
+      "label": "mastodon",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Cat_Scimitar": {
+      "label": "scimitar cat",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Wolverine": {
+      "label": "wolverine",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Wolf_Great": {
+      "label": "greatwolf",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Moose": {
+      "label": "moose",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:AlphaThrumbo": {
+      "label": "alpha thrumbo",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Muskox": {
+      "label": "muskox",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Tiger": {
+      "label": "tiger",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Mink": { "label": "mink", "pack": "Odyssey", "category": "Animals" },
+    "thing:Gorilla": {
+      "label": "gorilla",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Badger": {
+      "label": "badger",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Panda": {
+      "label": "panda",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Hippo": {
+      "label": "hippo",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Megavole": {
+      "label": "megavole",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Armadillo": {
+      "label": "armadillo",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Alligator": {
+      "label": "alligator",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Bullfrog": {
+      "label": "bullfrog",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:ColossusToad": {
+      "label": "colossus toad",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:LavaSnail": {
+      "label": "lava snail",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Sparrow": {
+      "label": "sparrow",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Crow": { "label": "crow", "pack": "Odyssey", "category": "Animals" },
+    "thing:Bluebird": {
+      "label": "bluebird",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Quail": {
+      "label": "quail",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Macaw": {
+      "label": "macaw",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Flamingo": {
+      "label": "flamingo",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Heron": {
+      "label": "heron",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Swan": { "label": "swan", "pack": "Odyssey", "category": "Animals" },
+    "thing:Peacock": {
+      "label": "peafowl",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Vulture": {
+      "label": "vulture",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Penguin": {
+      "label": "penguin",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Walrus": {
+      "label": "walrus",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:SeaLion": {
+      "label": "sea lion",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Seal": { "label": "seal", "pack": "Odyssey", "category": "Animals" },
+    "thing:HermitCrab": {
+      "label": "hermit crab",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:StoneCrab": {
+      "label": "stone crab",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:SeaTurtle": {
+      "label": "sea turtle",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Otter": {
+      "label": "otter",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Larva": {
+      "label": "larva",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:HiveQueen": {
+      "label": "hive queen",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Locust": {
+      "label": "locust",
+      "pack": "Odyssey",
+      "category": "Animals"
+    },
+    "thing:Gun_Scattergun": {
+      "label": "scattergun",
       "pack": "Odyssey",
       "category": "WeaponsRanged"
     }

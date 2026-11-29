@@ -1,0 +1,22 @@
+{
+  "columns": 16,
+  "tiles": {
+    "Shell_HighExplosive": 0,
+    "Shell_Incendiary": 1,
+    "Shell_EMP": 2,
+    "Shell_Smoke": 3,
+    "Shell_Firefoam": 4,
+    "Weapon_GrenadeFrag": 5,
+    "Weapon_GrenadeMolotov": 6,
+    "Weapon_GrenadeEMP": 7,
+    "Shell_Toxic": 8,
+    "Weapon_GrenadeTox": 9,
+    "Shell_Deadlife": 10,
+    "Shell_AntigrainWarhead": 11,
+    "Steel": 12,
+    "Chemfuel": 13,
+    "ComponentIndustrial": 14,
+    "Cloth": 15,
+    "Bioferrite": 16
+  }
+}

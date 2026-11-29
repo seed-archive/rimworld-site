@@ -20,10 +20,17 @@
       "mechanoids": "Mechanoids",
       "art": "Art and recreation"
     },
+    "group": {
+      "gear": "Gear",
+      "body": "Body and medicine",
+      "colony": "Colony",
+      "people": "People and mechanoids"
+    },
     "tools": "Tools",
     "globe": "Planet",
     "map": "Colony map",
     "threats": "Raid size calculator",
+    "doll": "Colonist calculator",
     "guides": "Guides",
     "storytellers": "Storytellers",
     "colonyWealth": "Colony wealth and raids",
@@ -31,9 +38,14 @@
     "combat": "After a raid",
     "trade": "Trade",
     "relations": "Relations",
+    "factions": "Factions",
     "mechanoidsInsects": "Mechanoids and insects",
     "endings": "Endings",
     "xenotypes": "Xenotypes",
+    "landingSite": "Landing site",
+    "bionics": "Bionics",
+    "mood": "Mood and mental breaks",
+    "crafting": "Crafting",
     "quests": "Quests",
     "sanguophageShip": "Sanguophage ship",
     "sanguophageMeeting": "Sanguophage meeting",
@@ -218,7 +230,7 @@
       "weapons": {
         "title": "Weapons",
         "meta": "RimWorld weapons: every gun and blade, its quality and recipe — Seed Archive",
-        "lead": "Every ranged and melee weapon in RimWorld and its DLCs, by DLC and in the order you can make it, each with its recipe. The numbers are at normal quality; damage a second is before accuracy and armour; for a melee weapon made of a material, from the weakest material it takes to the strongest.",
+        "lead": "Every ranged and melee weapon in RimWorld and its DLCs, by DLC and in the order you can make it, each with its recipe. The numbers are at normal quality. Damage a second is before accuracy and armour: for a gun, as if every shot hit; for a melee weapon, as its info card gives it, over all its attacks, from the weakest material it takes to the strongest. What a colonist really deals, with his skill and at a distance, is in the colonist calculator among the tools.",
         "ranged": "Ranged weapons",
         "melee": "Melee weapons",
         "hit": "{power} {kind} every {cooldown} s",
@@ -275,56 +287,56 @@
       "ammoLine": "<b>Grenades and shells.</b> <link>Every grenade and mortar shell</link> and how it is made.",
       "apparelLine": "<b>Apparel.</b> <link>Every piece of clothing and headgear</link> that is not armour, and how it is made.",
       "utilityLine": "<b>Utility.</b> <link>Shield belts, jump packs and every other utility item</link>, and how it is made.",
-      "implantsLine": "<b>Implants.</b> <link>Every prosthetic, bionic and other body part</link> you can make, and from what.",
+      "implantsLine": "<b>Implants.</b> <link>Every prosthetic, bionic and other body part</link> and how it is made.",
       "drugsLine": "<b>Drugs and medicine.</b> <link>Every drug and medicine</link> and its recipe.",
       "foodLine": "<b>Food.</b> <link>Every meal and prepared food</link> and its recipe.",
-      "materialsLine": "<b>Materials.</b> <link>Components, stone blocks, chemfuel and the other materials</link> you make.",
-      "mechanoidsLine": "<b>Mechanoids.</b> <link>Every mechanoid a mechanitor can gestate</link> (Biotech) and what it costs.",
+      "materialsLine": "<b>Materials.</b> <link>Components, stone blocks, chemfuel and the other materials</link> and how they are made.",
+      "mechanoidsLine": "<b>Mechanoids.</b> <link>Every mechanoid</link> and what a mechanitor pays to gestate it (Biotech).",
       "artLine": "<b>Art and recreation.</b> <link>Sculptures and games</link> and what they are made from.",
       "ammo": {
         "meta": "RimWorld grenades and mortar shells: every recipe — Seed Archive",
         "title": "Grenades and shells",
-        "lead": "Every grenade and mortar shell you can make in RimWorld and its DLCs, by DLC."
+        "lead": "Every grenade and mortar shell in RimWorld and its DLCs, by DLC, with its recipe when it has one."
       },
       "apparel": {
         "meta": "RimWorld apparel: every recipe — Seed Archive",
         "title": "Apparel",
-        "lead": "Every piece of clothing and headgear that is not armour, by DLC, with its recipe. Armour has its own page."
+        "lead": "Every piece of clothing and headgear that is not armour, by DLC, with its recipe when it has one. Armour has its own page."
       },
       "utility": {
         "meta": "RimWorld utility items: every recipe — Seed Archive",
         "title": "Utility",
-        "lead": "Shield belts, jump packs, packs and every other item worn in the utility slot, by DLC, with its recipe."
+        "lead": "Shield belts, jump packs, lances, targeters and every other item worn in the utility slot, by DLC, with its recipe when it has one."
       },
       "implants": {
         "meta": "RimWorld implants and bionics: every recipe — Seed Archive",
         "title": "Implants",
-        "lead": "Every prosthetic, bionic and other body part you can make, by DLC, with its recipe."
+        "lead": "Every prosthetic, bionic and other body part, by DLC, with its recipe when it has one."
       },
       "drugs": {
         "meta": "RimWorld drugs and medicine: every recipe — Seed Archive",
         "title": "Drugs and medicine",
-        "lead": "Every drug and medicine you can make, by DLC, with its recipe."
+        "lead": "Every drug and medicine, by DLC, with its recipe when it has one."
       },
       "food": {
         "meta": "RimWorld food: every recipe — Seed Archive",
         "title": "Food",
-        "lead": "Every meal and prepared food, by DLC, with its recipe. Cooking ingredients are counted in nutrition."
+        "lead": "Every meal and prepared food, by DLC, with its recipe when it has one. Cooking ingredients are counted in nutrition."
       },
       "materials": {
         "meta": "RimWorld materials: every recipe — Seed Archive",
         "title": "Materials",
-        "lead": "Components, stone blocks, chemfuel and the other materials you make, by DLC, with their recipes."
+        "lead": "Components, stone blocks, chemfuel, leathers, textiles and the other materials, by DLC, with the recipe of each one you can make."
       },
       "mechanoids": {
         "meta": "RimWorld mechanoids to gestate: every recipe — Seed Archive",
         "title": "Mechanoids",
-        "lead": "Every mechanoid a mechanitor can gestate (Biotech), with what it costs and the research it needs."
+        "lead": "Every mechanoid, by DLC; for each one a mechanitor can gestate (Biotech), what it costs and the research it needs."
       },
       "art": {
         "meta": "RimWorld art and recreation: every recipe — Seed Archive",
         "title": "Art and recreation",
-        "lead": "Sculptures and recreation items you make at a bench, by DLC, with their recipes."
+        "lead": "Sculptures and recreation items, by DLC, with the recipe of each one you make at a bench."
       },
       "craft": {
         "head": {
@@ -335,6 +347,7 @@
           "work": "Work"
         },
         "nutrition": "{count} nutrition of ",
+        "notMade": "Not crafted",
         "skill": "{skill} {level}",
         "pack": {
           "Core": "Base game",
@@ -384,7 +397,110 @@
       "title": "Tools",
       "globe": "<b>Test planet.</b> A <link>planet as RimWorld generates it</link>: set the world as in a new game and read any tile as the game shows it.",
       "map": "<b>Test colony map.</b> The <link>map of the tile you picked</link>, in every map size the game offers; its terrain is a stand-in.",
-      "threats": "<b>Raid size calculator.</b> Your colony's <link>raid points, and the wealth at which drop pods, sieges, infestations and mechanoids begin</link>."
+      "threats": "<b>Raid size calculator.</b> Your colony's <link>raid points, and the wealth at which drop pods, sieges, infestations and mechanoids begin</link>.",
+      "doll": "<b>Colonist calculator.</b> <link>Dress a colonist and give him bionics</link>: his market value, damage per shot and per second, armour by body part, speed, work, comfort and pain."
+    },
+    "doll": {
+      "title": "Colonist calculator",
+      "lead": "Click a body part to give it a bionic part or an implant, and a clothes chip to dress him; set his age, skills, traits and weapon. The report counts everything as the game does.",
+      "dollLabel": "The colonist's body, coloured by the damage a hit leaves",
+      "colours": "Colours: the share of a hit's damage left after the armour, green none, red all, for the hit set below the report.",
+      "age": "Age",
+      "traits": "Traits",
+      "weapon": "Weapon",
+      "material": "Material",
+      "quality": "Quality",
+      "qualities": {
+        "awful": "awful",
+        "poor": "poor",
+        "normal": "normal",
+        "good": "good",
+        "excellent": "excellent",
+        "masterwork": "masterwork",
+        "legendary": "legendary"
+      },
+      "skills": {
+        "Shooting": "Shooting",
+        "Melee": "Melee",
+        "Construction": "Construction",
+        "Mining": "Mining",
+        "Cooking": "Cooking",
+        "Plants": "Plants",
+        "Animals": "Animals",
+        "Crafting": "Crafting",
+        "Artistic": "Artistic",
+        "Medicine": "Medicine",
+        "Social": "Social",
+        "Intellectual": "Intellectual"
+      },
+      "clothes": {
+        "head": "Head",
+        "body": "Body",
+        "legs": "Legs",
+        "belt": "Belt"
+      },
+      "slots": {
+        "arm": "{side} arm (whole-arm parts)",
+        "elbow": "{side} elbow (implant)"
+      },
+      "natural": "Natural",
+      "partLine": "{pack} · efficiency {efficiency, number, percent} · value {value, number}",
+      "wear": "Put on",
+      "takeOff": "Take off",
+      "done": "Done",
+      "report": "Report",
+      "value": "Market value",
+      "valueParts": "skills ×{skills}, body ×{body}, traits {traits}, beauty {beauty}, implants +{implants}, age ×{age}",
+      "ranged": "Ranged",
+      "rangedLine": "{damage} damage a shot, piercing {pierce}; {hit} of shots hit at {distance} cells; {dps} damage a second",
+      "noRanged": "No ranged weapon",
+      "melee": "Melee",
+      "meleeLine": "{damage} damage a hit on average, every {cooldown} s; hits {hit}, the target dodges {dodge}; {dps} damage a second",
+      "attacks": "Blows: {list}. Never used: {never}.",
+      "attack": "{label} {damage} ({share})",
+      "accuracy": "Accuracy",
+      "accuracyLine": "shooting {shooting} a cell; dodges {dodge} of melee attacks",
+      "armour": "Armour, as the gear tab shows it",
+      "kinds": {
+        "Sharp": "sharp",
+        "Blunt": "blunt",
+        "Heat": "heat"
+      },
+      "speed": "Move speed",
+      "speedLine": "{speed} cells a second",
+      "comfort": "Comfortable temperature",
+      "comfortLine": "{min} °C to {max} °C",
+      "pain": "Pain",
+      "painLine": "collapses at {threshold} pain; feels {felt} of it",
+      "distance": "Target distance, cells",
+      "targetMelee": "Target's Melee skill",
+      "hitKind": "Hit on the doll",
+      "pierce": "Its armour piercing (0–2)",
+      "capacities": {
+        "Consciousness": "Consciousness",
+        "Sight": "Sight",
+        "Hearing": "Hearing",
+        "Moving": "Moving",
+        "Manipulation": "Manipulation",
+        "Talking": "Talking",
+        "Eating": "Eating",
+        "Breathing": "Breathing",
+        "BloodFiltration": "Blood filtration",
+        "BloodPumping": "Blood pumping",
+        "Metabolism": "Digestion"
+      },
+      "work": {
+        "ConstructionSpeed": "Construction speed",
+        "MiningSpeed": "Mining speed",
+        "PlantWorkSpeed": "Plant work speed",
+        "GeneralLaborSpeed": "Crafting and labour speed",
+        "ResearchSpeed": "Research speed",
+        "MedicalTendSpeed": "Tend speed",
+        "MedicalTendQuality": "Tend quality",
+        "MedicalSurgerySuccessChance": "Surgery success",
+        "CarryingCapacity": "Carrying capacity"
+      },
+      "note": "Work is shown against the same colonist with healthy hands and eyes; skills set the rest. A colonist's own value counts his body, skills and traits; his clothes and weapon count apart in colony wealth."
     },
     "guides": {
       "title": "Guides",
@@ -394,8 +510,13 @@
       "combat": "<b>After a raid.</b> <link>What to do with corpses and loot</link> so they do not raise your next raid.",
       "trade": "<b>Trade.</b> <link>Who sells and buys what</link>, what a trader charges, and selling or gifting prisoners.",
       "relations": "<b>Relations.</b> <link>What raises and lowers a faction's goodwill</link>, and what an ally gives you.",
+      "factions": "<b>Factions.</b> <link>Who each faction is</link>, what adding more of them changes, and the Traders Guild in space.",
       "genes": "<b>Genes.</b> <link>What a gene costs and how genes combine</link>, where genepacks come from, and how genes pass by xenogerm, reimplanting and birth.",
       "xenotypes": "<b>Xenotypes.</b> <link>Every kind of human</link>, from hussars to starjacks: what each is good and bad at, how hungry, and where to find them.",
+      "landingSite": "<b>Landing site.</b> <link>Where to land</link>: what hills, biome, rivers, coast and roads put on your map that the site panel does not say.",
+      "bionics": "<b>Bionics.</b> <link>Every part you can replace or implant</link>: what each gives, how to get it, and which are worth it.",
+      "mood": "<b>Mood.</b> <link>When a colonist breaks and how</link>, breaking a tortured artist for inspiration, and what moves each trait's mood.",
+      "crafting": "<b>Crafting.</b> <link>How to make legendary items</link>: the skill, the boosts, a crafter who only crafts, and inspirations.",
       "mechanoidsInsects": "<b>Mechanoids and insects.</b> <link>When they come and what you get from them</link>: steel, chips for the great mechs, insect jelly.",
       "endings": "<b>Endings.</b> <link>Every way to win</link>: what each ending asks, whether your colony plays on, and what you keep."
     },
@@ -472,6 +593,8 @@
       "show": "Show",
       "town": "{town}, {faction}",
       "ownArt": "Our own pictures instead of RimWorld's",
+      "dayNight": "Day and night",
+      "alwaysDay": "Always day",
       "artCredit": "Pictures from RimWorld, art © Ludeon Studios.",
       "cell": "Tile {id}",
       "badge": {
