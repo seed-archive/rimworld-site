@@ -25,7 +25,7 @@ export default async function CraftingGuidePage(
   return (
     <MarkdownGuide
       guide={await readGuide(NAME, lang)}
-      crumb="archive.crafting"
+      crumb="archive.craftingGuide"
       lang={lang}
     />
   );

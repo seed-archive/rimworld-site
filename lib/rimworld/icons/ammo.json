@@ -17,6 +17,9 @@
     "Chemfuel": 13,
     "ComponentIndustrial": 14,
     "Cloth": 15,
-    "Bioferrite": 16
+    "Bioferrite": 16,
+    "ChunkSlagSteel": 17,
+    "ChunkMechanoidSlag": 18,
+    "WoodLog": 19
   }
 }

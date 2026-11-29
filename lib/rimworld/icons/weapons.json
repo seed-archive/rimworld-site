@@ -79,6 +79,9 @@
     "ComponentSpacer": 75,
     "ComponentIndustrial": 76,
     "WoodLog": 77,
-    "Bioferrite": 78
+    "Bioferrite": 78,
+    "ChunkSlagSteel": 79,
+    "ChunkMechanoidSlag": 80,
+    "Gold": 81
   }
 }

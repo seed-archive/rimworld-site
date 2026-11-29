@@ -41,6 +41,9 @@
     "Chemfuel": 37,
     "PowerfocusChip": 38,
     "SignalChip": 39,
-    "NanostructuringChip": 40
+    "NanostructuringChip": 40,
+    "ChunkSlagSteel": 41,
+    "ChunkMechanoidSlag": 42,
+    "WoodLog": 43
   }
 }

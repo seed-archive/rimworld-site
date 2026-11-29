@@ -12,7 +12,8 @@ import {
   Head,
   PackSections,
   QualityTable,
-  RecipeCells,
+  CraftingScope,
+  RecipeCell,
   Thing,
 } from "@/components/database/Craft";
 import { DatabasePage } from "@/components/database/DatabasePage";
@@ -85,114 +86,106 @@ export function WeaponsPage(props: {
     v == null ? "—" : intl.formatNumber(v, { maximumFractionDigits: digits });
   const pct = (v: number | null | undefined) =>
     v == null ? "—" : intl.formatNumber(v, { style: "percent" });
-  const name = (w: Weapon) => (
-    <Thing id={`thing:${w.def}`} book={props.book}>
-      {w.label}
-    </Thing>
-  );
+  const name = (w: Weapon) => <Thing id={`thing:${w.def}`} />;
   return (
     <DatabasePage page="weapons" crumb="archive.weapons">
       <QualityTable quality={props.quality} stats={WEAPON_QUALITY} />
-      <PackSections
-        items={[...props.weapons].sort(byTech)}
-        packOf={(w) => w.pack}
-        render={(weapons) => (
-          <>
-            {weapons.some((w) => w.ranged) ? (
-              <>
-                <Typography variant="h6" component="h3" gutterBottom>
-                  <FormattedMessage id="pages.database.weapons.ranged" />
-                </Typography>
-                <TableContainer sx={{ mb: 3 }}>
-                  <Table size="small">
-                    <Head
-                      ids={[
-                        "name",
-                        "damage",
-                        "pierce",
-                        "range",
-                        "dps",
-                        "accuracy",
-                      ]}
-                      prefix="pages.database.weapons.head"
-                    />
-                    <TableBody>
-                      {weapons
-                        .filter((w) => w.ranged)
-                        .map((w) => (
-                          <TableRow key={w.def}>
-                            <TableCell>{name(w)}</TableCell>
-                            <TableCell>
-                              {n(w.ranged!.damage, 0)}
-                              {w.ranged!.burst > 1
-                                ? ` × ${w.ranged!.burst}`
-                                : null}
-                            </TableCell>
-                            <TableCell>{pct(w.ranged!.pierce)}</TableCell>
-                            <TableCell>{n(w.ranged!.range)}</TableCell>
-                            <TableCell>{n(w.ranged!.dps)}</TableCell>
-                            <TableCell>
-                              {w
-                                .ranged!.accuracy.map((a) => pct(a))
-                                .join(" / ")}
-                            </TableCell>
-                            <RecipeCells
-                              row={recipe(props.book, w.def)}
-                              book={props.book}
-                            />
-                          </TableRow>
-                        ))}
-                    </TableBody>
-                  </Table>
-                </TableContainer>
-              </>
-            ) : null}
-            {weapons.some((w) => w.melee) ? (
-              <>
-                <Typography variant="h6" component="h3" gutterBottom>
-                  <FormattedMessage id="pages.database.weapons.melee" />
-                </Typography>
-                <TableContainer sx={{ mb: 3 }}>
-                  <Table size="small">
-                    <Head
-                      ids={["name", "hit", "dpsMelee"]}
-                      prefix="pages.database.weapons.head"
-                    />
-                    <TableBody>
-                      {weapons
-                        .filter((w) => w.melee)
-                        .map((w) => (
-                          <TableRow key={w.def}>
-                            <TableCell>{name(w)}</TableCell>
-                            <TableCell>
-                              {intl.formatMessage(
-                                { id: "pages.database.weapons.hit" },
-                                {
-                                  power: w.melee!.power,
-                                  cooldown: n(w.melee!.cooldown),
-                                  kind: w.melee!.kind.toLowerCase(),
-                                },
-                              )}
-                            </TableCell>
-                            <TableCell>
-                              {w.melee!.dps === w.melee!.dpsMax
-                                ? n(w.melee!.dps)
-                                : `${n(w.melee!.dps)}–${n(w.melee!.dpsMax)}`}
-                            </TableCell>
-                            <RecipeCells
-                              row={recipe(props.book, w.def)}
-                              book={props.book}
-                            />
-                          </TableRow>
-                        ))}
-                    </TableBody>
-                  </Table>
-                </TableContainer>
-              </>
-            ) : null}
-          </>
-        )}
-      />
+      <CraftingScope data={props.book}>
+        <PackSections
+          items={[...props.weapons].sort(byTech)}
+          packOf={(w) => w.pack}
+          render={(weapons) => (
+            <>
+              {weapons.some((w) => w.ranged) ? (
+                <>
+                  <Typography variant="h6" component="h3" gutterBottom>
+                    <FormattedMessage id="pages.database.weapons.ranged" />
+                  </Typography>
+                  <TableContainer sx={{ mb: 3 }}>
+                    <Table size="small">
+                      <Head
+                        ids={[
+                          "name",
+                          "damage",
+                          "pierce",
+                          "range",
+                          "dps",
+                          "accuracy",
+                        ]}
+                        prefix="pages.database.weapons.head"
+                      />
+                      <TableBody>
+                        {weapons
+                          .filter((w) => w.ranged)
+                          .map((w) => (
+                            <TableRow key={w.def}>
+                              <TableCell>{name(w)}</TableCell>
+                              <TableCell>
+                                {n(w.ranged!.damage, 0)}
+                                {w.ranged!.burst > 1
+                                  ? ` × ${w.ranged!.burst}`
+                                  : null}
+                              </TableCell>
+                              <TableCell>{pct(w.ranged!.pierce)}</TableCell>
+                              <TableCell>{n(w.ranged!.range)}</TableCell>
+                              <TableCell>{n(w.ranged!.dps)}</TableCell>
+                              <TableCell>
+                                {w
+                                  .ranged!.accuracy.map((a) => pct(a))
+                                  .join(" / ")}
+                              </TableCell>
+                              <RecipeCell row={recipe(props.book, w.def)} />
+                            </TableRow>
+                          ))}
+                      </TableBody>
+                    </Table>
+                  </TableContainer>
+                </>
+              ) : null}
+              {weapons.some((w) => w.melee) ? (
+                <>
+                  <Typography variant="h6" component="h3" gutterBottom>
+                    <FormattedMessage id="pages.database.weapons.melee" />
+                  </Typography>
+                  <TableContainer sx={{ mb: 3 }}>
+                    <Table size="small">
+                      <Head
+                        ids={["name", "hit", "dpsMelee"]}
+                        prefix="pages.database.weapons.head"
+                      />
+                      <TableBody>
+                        {weapons
+                          .filter((w) => w.melee)
+                          .map((w) => (
+                            <TableRow key={w.def}>
+                              <TableCell>{name(w)}</TableCell>
+                              <TableCell>
+                                {intl.formatMessage(
+                                  { id: "pages.database.weapons.hit" },
+                                  {
+                                    power: w.melee!.power,
+                                    cooldown: n(w.melee!.cooldown),
+                                    kind: w.melee!.kind.toLowerCase(),
+                                  },
+                                )}
+                              </TableCell>
+                              <TableCell>
+                                {w.melee!.dps === w.melee!.dpsMax
+                                  ? n(w.melee!.dps)
+                                  : `${n(w.melee!.dps)}–${n(w.melee!.dpsMax)}`}
+                              </TableCell>
+                              <RecipeCell row={recipe(props.book, w.def)} />
+                            </TableRow>
+                          ))}
+                      </TableBody>
+                    </Table>
+                  </TableContainer>
+                </>
+              ) : null}
+            </>
+          )}
+        />
+      </CraftingScope>
     </DatabasePage>
   );
 }

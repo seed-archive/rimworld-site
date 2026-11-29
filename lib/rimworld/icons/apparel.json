@@ -63,6 +63,9 @@
     "Steel": 59,
     "ComponentIndustrial": 60,
     "Chemfuel": 61,
-    "Bioferrite": 62
+    "Bioferrite": 62,
+    "ChunkSlagSteel": 63,
+    "ChunkMechanoidSlag": 64,
+    "WoodLog": 65
   }
 }

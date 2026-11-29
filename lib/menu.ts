@@ -136,7 +136,7 @@ export const MENU: MenuItem[] = [
       },
       {
         href: "/guides/crafting",
-        id: "archive.crafting",
+        id: "archive.craftingGuide",
         line: "pages.guides.crafting",
       },
       {

@@ -78,6 +78,10 @@
     "Bioferrite": 74,
     "Shard": 75,
     "RevenantSpine": 76,
-    "Chemfuel": 77
+    "Chemfuel": 77,
+    "Gold": 78,
+    "ChunkSlagSteel": 79,
+    "ChunkMechanoidSlag": 80,
+    "WoodLog": 81
   }
 }
