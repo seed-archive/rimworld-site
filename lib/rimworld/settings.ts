@@ -20,7 +20,20 @@ export type Settings = {
   size: number;
   // The starting season: "auto" or a season.
   season: string;
+  // The DLC the world is made with, one bit each in `DLCS`' order.
+  dlc: number;
 };
+
+// The game's DLC, each a bit of `Settings.dlc` in this order (the generator's
+// packs). The latest game version only.
+export const DLCS = [
+  "royalty",
+  "ideology",
+  "biotech",
+  "anomaly",
+  "odyssey",
+] as const;
+export const ALL_DLC = (1 << DLCS.length) - 1;
 
 // The game's choices. Coverage and map sizes past the usual ones only appear
 // in the game's development mode.
@@ -50,9 +63,12 @@ export const DEFAULTS: Settings = {
   tile: null,
   size: 250,
   season: "auto",
+  // Every DLC, as the owner plays.
+  dlc: ALL_DLC,
 };
 
 const NUMBERS = [
+  "dlc",
   "coverage",
   "rainfall",
   "temperature",
@@ -109,6 +125,24 @@ export function generatorKey(s: Settings): string {
     s.pollution,
     s.tile ?? 0,
     s.size,
+    s.dlc,
+  ].join("\n");
+}
+
+// The part of the key that shapes the planet itself (the rest empty, so the
+// generator takes its defaults): one key for every tile picked.
+export function planetKey(s: Settings): string {
+  return [
+    s.seed,
+    s.coverage,
+    s.temperature,
+    s.rainfall,
+    "",
+    s.landmarks,
+    s.pollution,
+    "",
+    "",
+    s.dlc,
   ].join("\n");
 }
 

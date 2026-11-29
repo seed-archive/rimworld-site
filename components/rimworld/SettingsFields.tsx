@@ -2,6 +2,8 @@
 
 import { type Control, Controller } from "react-hook-form";
 import Box from "@mui/material/Box";
+import Checkbox from "@mui/material/Checkbox";
+import ListItemText from "@mui/material/ListItemText";
 import MenuItem from "@mui/material/MenuItem";
 import Slider from "@mui/material/Slider";
 import TextField from "@mui/material/TextField";
@@ -12,6 +14,7 @@ import {
   COVERAGES,
   DEV_COVERAGES,
   DEV_MAP_SIZES,
+  DLCS,
   LARGE_MAP,
   MAP_SIZES,
   POLLUTION_STEP,
@@ -74,7 +77,7 @@ function StepSlider({
   );
 }
 
-// The world page's settings.
+// The world page's seed and globe coverage.
 export function WorldFields({
   control,
   dev,
@@ -108,6 +111,7 @@ export function WorldFields({
             id="settings-coverage"
             select
             size="small"
+            sx={{ minWidth: 170, flexShrink: 0 }}
             label={intl.formatMessage({ id: "settings.coverage" })}
             onChange={(event) => field.onChange(Number(event.target.value))}
           >
@@ -119,6 +123,66 @@ export function WorldFields({
           </TextField>
         )}
       />
+    </>
+  );
+}
+
+// The DLC the world is made with: a list of checkboxes (the owner,
+// 2026-11-26), kept as one bit a DLC.
+export function DlcField({ control }: { control: Control<Settings> }) {
+  const intl = useIntl();
+  const name = (d: (typeof DLCS)[number]) =>
+    intl.formatMessage({ id: `settings.dlcs.${d}` });
+  return (
+    <Controller
+      name="dlc"
+      control={control}
+      render={({ field }) => {
+        const chosen = DLCS.filter((_, i) => field.value & (1 << i));
+        return (
+          <TextField
+            id="settings-dlc"
+            select
+            size="small"
+            sx={{ minWidth: 170, flexShrink: 0 }}
+            label={intl.formatMessage({ id: "settings.dlc" })}
+            value={chosen}
+            onChange={(event) => {
+              const value = event.target.value as unknown as string[];
+              field.onChange(
+                DLCS.reduce(
+                  (mask, d, i) => (value.includes(d) ? mask | (1 << i) : mask),
+                  0,
+                ),
+              );
+            }}
+            slotProps={{
+              select: {
+                multiple: true,
+                renderValue: () =>
+                  chosen.length === 0
+                    ? intl.formatMessage({ id: "settings.dlcNone" })
+                    : intl.formatList(chosen.map(name)),
+              },
+            }}
+          >
+            {DLCS.map((d) => (
+              <MenuItem key={d} value={d}>
+                <Checkbox size="small" checked={chosen.includes(d)} />
+                <ListItemText primary={name(d)} />
+              </MenuItem>
+            ))}
+          </TextField>
+        );
+      }}
+    />
+  );
+}
+
+// The world page's sliders: climate, population, landmarks, pollution.
+export function WorldSliders({ control }: { control: Control<Settings> }) {
+  return (
+    <>
       {SLIDERS.map((name) => (
         <StepSlider key={name} name={name} control={control} />
       ))}
@@ -183,7 +247,7 @@ export function MapFields({
               <MenuItem key={s} value={s}>
                 <FormattedMessage
                   id="settings.sizeOption"
-                  values={{ side: s, cells: intl.formatNumber(s * s) }}
+                  values={{ side: s, cells: s * s }}
                 />
               </MenuItem>
             ))}

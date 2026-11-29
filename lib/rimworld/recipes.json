@@ -1,0 +1,5483 @@
+{
+  "rows": [
+    [
+      "thing:Wort",
+      5,
+      [["thing:RawHops", 25]],
+      1000,
+      ["Brewery"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Kibble",
+      50,
+      [
+        ["cat:MeatRaw|cat:AnimalProductRaw", 1],
+        ["thing:Hay|cat:PlantFoodRaw", 1]
+      ],
+      450,
+      ["ButcherSpot", "TableButcher"],
+      null,
+      null,
+      true,
+      "Core"
+    ],
+    [
+      "thing:Pemmican",
+      16,
+      [
+        ["cat:MeatRaw", 0.25],
+        ["cat:PlantFoodRaw", 0.25]
+      ],
+      700,
+      ["ElectricStove", "FueledStove", "Campfire"],
+      "Pemmican",
+      null,
+      true,
+      "Core"
+    ],
+    [
+      "thing:Pemmican",
+      64,
+      [
+        ["cat:MeatRaw", 1],
+        ["cat:PlantFoodRaw", 1]
+      ],
+      2800,
+      ["ElectricStove", "FueledStove", "Campfire"],
+      "Pemmican",
+      null,
+      true,
+      "Core"
+    ],
+    [
+      "thing:MealSimple",
+      1,
+      [["cat:FoodRaw", 0.5]],
+      300,
+      ["ElectricStove", "FueledStove", "Campfire"],
+      null,
+      null,
+      true,
+      "Core"
+    ],
+    [
+      "thing:MealSimple",
+      4,
+      [["cat:FoodRaw", 2]],
+      1200,
+      ["ElectricStove", "FueledStove", "Campfire"],
+      null,
+      null,
+      true,
+      "Core"
+    ],
+    [
+      "thing:MealFine",
+      1,
+      [
+        ["cat:MeatRaw|cat:AnimalProductRaw", 0.25],
+        ["cat:PlantFoodRaw", 0.25]
+      ],
+      450,
+      ["ElectricStove", "FueledStove"],
+      null,
+      ["Cooking", 6],
+      true,
+      "Core"
+    ],
+    [
+      "thing:MealFine_Veg",
+      1,
+      [["cat:PlantFoodRaw|cat:AnimalProductRaw", 0.75]],
+      450,
+      ["ElectricStove", "FueledStove"],
+      null,
+      ["Cooking", 6],
+      true,
+      "Core"
+    ],
+    [
+      "thing:MealFine_Meat",
+      1,
+      [["cat:MeatRaw", 0.75]],
+      450,
+      ["ElectricStove", "FueledStove"],
+      null,
+      ["Cooking", 6],
+      true,
+      "Core"
+    ],
+    [
+      "thing:MealFine",
+      4,
+      [
+        ["cat:MeatRaw|cat:AnimalProductRaw", 1],
+        ["cat:PlantFoodRaw", 1]
+      ],
+      1800,
+      ["ElectricStove", "FueledStove"],
+      null,
+      ["Cooking", 6],
+      true,
+      "Core"
+    ],
+    [
+      "thing:MealFine_Meat",
+      4,
+      [["cat:MeatRaw", 3]],
+      1800,
+      ["ElectricStove", "FueledStove"],
+      null,
+      ["Cooking", 6],
+      true,
+      "Core"
+    ],
+    [
+      "thing:MealFine_Veg",
+      4,
+      [["cat:PlantFoodRaw|cat:AnimalProductRaw", 3]],
+      1800,
+      ["ElectricStove", "FueledStove"],
+      null,
+      ["Cooking", 6],
+      true,
+      "Core"
+    ],
+    [
+      "thing:MealLavish",
+      1,
+      [
+        ["cat:MeatRaw|cat:AnimalProductRaw", 0.5],
+        ["cat:PlantFoodRaw", 0.5]
+      ],
+      800,
+      ["ElectricStove", "FueledStove"],
+      null,
+      ["Cooking", 8],
+      true,
+      "Core"
+    ],
+    [
+      "thing:MealLavish_Meat",
+      1,
+      [["cat:MeatRaw", 1.25]],
+      800,
+      ["ElectricStove", "FueledStove"],
+      null,
+      ["Cooking", 8],
+      true,
+      "Core"
+    ],
+    [
+      "thing:MealLavish_Veg",
+      1,
+      [["cat:PlantFoodRaw|cat:AnimalProductRaw", 1.25]],
+      800,
+      ["ElectricStove", "FueledStove"],
+      null,
+      ["Cooking", 8],
+      true,
+      "Core"
+    ],
+    [
+      "thing:MealLavish",
+      4,
+      [
+        ["cat:MeatRaw|cat:AnimalProductRaw", 2],
+        ["cat:PlantFoodRaw", 2]
+      ],
+      3200,
+      ["ElectricStove", "FueledStove"],
+      null,
+      ["Cooking", 8],
+      true,
+      "Core"
+    ],
+    [
+      "thing:MealLavish_Veg",
+      4,
+      [["cat:PlantFoodRaw|cat:AnimalProductRaw", 5]],
+      3200,
+      ["ElectricStove", "FueledStove"],
+      null,
+      ["Cooking", 8],
+      true,
+      "Core"
+    ],
+    [
+      "thing:MealLavish_Meat",
+      4,
+      [["cat:MeatRaw", 5]],
+      3200,
+      ["ElectricStove", "FueledStove"],
+      null,
+      ["Cooking", 8],
+      true,
+      "Core"
+    ],
+    [
+      "thing:MealSurvivalPack",
+      1,
+      [
+        ["cat:MeatRaw|cat:AnimalProductRaw", 0.3],
+        ["cat:PlantFoodRaw", 0.3]
+      ],
+      450,
+      ["ElectricStove", "FueledStove"],
+      "PackagedSurvivalMeal",
+      ["Cooking", 8],
+      true,
+      "Core"
+    ],
+    [
+      "thing:MealSurvivalPack",
+      4,
+      [
+        ["cat:MeatRaw|cat:AnimalProductRaw", 1.2],
+        ["cat:PlantFoodRaw", 1.2]
+      ],
+      1440,
+      ["ElectricStove", "FueledStove"],
+      "PackagedSurvivalMeal",
+      ["Cooking", 8],
+      true,
+      "Core"
+    ],
+    [
+      "thing:Steel",
+      15,
+      [["thing:ChunkSlagSteel|thing:ChunkMechanoidSlag", 1]],
+      400,
+      ["ElectricSmelter"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Chemfuel",
+      35,
+      [["thing:WoodLog", 70]],
+      2000,
+      ["BiofuelRefinery"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Chemfuel",
+      35,
+      [["cat:Foods|cat:PlantMatter", 3.5]],
+      2500,
+      ["BiofuelRefinery"],
+      null,
+      null,
+      true,
+      "Core"
+    ],
+    [
+      "thing:ComponentIndustrial",
+      1,
+      [["thing:Steel", 12]],
+      5000,
+      ["FabricationBench"],
+      null,
+      ["Crafting", 8],
+      false,
+      "Core"
+    ],
+    [
+      "thing:ComponentSpacer",
+      1,
+      [
+        ["thing:ComponentIndustrial", 1],
+        ["thing:Steel", 20],
+        ["thing:Plasteel", 10],
+        ["thing:Gold", 3]
+      ],
+      10000,
+      ["FabricationBench"],
+      "AdvancedFabrication",
+      ["Crafting", 8],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Leather_Patch",
+      50,
+      [["cat:Leathers", 50]],
+      900,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:BlocksSandstone",
+      20,
+      [["thing:ChunkSandstone", 1]],
+      1600,
+      ["TableStonecutter"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:BlocksGranite",
+      20,
+      [["thing:ChunkGranite", 1]],
+      1600,
+      ["TableStonecutter"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:BlocksLimestone",
+      20,
+      [["thing:ChunkLimestone", 1]],
+      1600,
+      ["TableStonecutter"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:BlocksSlate",
+      20,
+      [["thing:ChunkSlate", 1]],
+      1600,
+      ["TableStonecutter"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:BlocksMarble",
+      20,
+      [["thing:ChunkMarble", 1]],
+      1600,
+      ["TableStonecutter"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:BabyFood",
+      10,
+      [["cat:PlantFoodRaw|cat:AnimalProductRaw", 0.25]],
+      450,
+      ["ElectricStove", "FueledStove", "Campfire"],
+      null,
+      null,
+      true,
+      "Biotech"
+    ],
+    [
+      "thing:BabyFood",
+      40,
+      [["cat:PlantFoodRaw|cat:AnimalProductRaw", 1]],
+      1800,
+      ["ElectricStove", "FueledStove", "Campfire"],
+      null,
+      null,
+      true,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Tunneler",
+      1,
+      [
+        ["thing:Steel", 150],
+        ["thing:Plasteel", 75],
+        ["thing:ComponentIndustrial", 4],
+        ["thing:SubcoreRegular", 1]
+      ],
+      1800,
+      ["LargeMechGestator"],
+      "StandardMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_CentipedeGunner",
+      1,
+      [
+        ["thing:Steel", 255],
+        ["thing:Plasteel", 255],
+        ["thing:ComponentIndustrial", 8],
+        ["thing:SubcoreHigh", 1]
+      ],
+      1800,
+      ["LargeMechGestator"],
+      "HighMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_CentipedeBurner",
+      1,
+      [
+        ["thing:Steel", 255],
+        ["thing:Plasteel", 255],
+        ["thing:ComponentIndustrial", 8],
+        ["thing:SubcoreHigh", 1]
+      ],
+      1800,
+      ["LargeMechGestator"],
+      "HighMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Diabolus",
+      1,
+      [
+        ["thing:Steel", 300],
+        ["thing:Plasteel", 300],
+        ["thing:SignalChip", 2],
+        ["thing:SubcoreHigh", 1]
+      ],
+      1800,
+      ["LargeMechGestator"],
+      "HighMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Militor",
+      1,
+      [
+        ["thing:Steel", 50],
+        ["thing:SubcoreBasic", 1]
+      ],
+      1800,
+      ["MechGestator"],
+      "BasicMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Lifter",
+      1,
+      [
+        ["thing:Steel", 50],
+        ["thing:SubcoreBasic", 1]
+      ],
+      1800,
+      ["MechGestator"],
+      "BasicMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Constructoid",
+      1,
+      [
+        ["thing:Steel", 50],
+        ["thing:SubcoreBasic", 1]
+      ],
+      1800,
+      ["MechGestator"],
+      "BasicMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Fabricor",
+      1,
+      [
+        ["thing:Steel", 100],
+        ["thing:SubcoreHigh", 1]
+      ],
+      1800,
+      ["MechGestator"],
+      "HighMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Agrihand",
+      1,
+      [
+        ["thing:Steel", 50],
+        ["thing:SubcoreBasic", 1]
+      ],
+      1800,
+      ["MechGestator"],
+      "BasicMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Cleansweeper",
+      1,
+      [
+        ["thing:Steel", 50],
+        ["thing:SubcoreBasic", 1]
+      ],
+      1800,
+      ["MechGestator"],
+      "BasicMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Paramedic",
+      1,
+      [
+        ["thing:Steel", 100],
+        ["thing:SubcoreHigh", 1]
+      ],
+      1800,
+      ["MechGestator"],
+      "HighMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Scyther",
+      1,
+      [
+        ["thing:Steel", 75],
+        ["thing:Plasteel", 75],
+        ["thing:ComponentIndustrial", 4],
+        ["thing:SubcoreRegular", 1]
+      ],
+      1800,
+      ["LargeMechGestator"],
+      "StandardMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Pikeman",
+      1,
+      [
+        ["thing:Steel", 100],
+        ["thing:Plasteel", 40],
+        ["thing:ComponentIndustrial", 4],
+        ["thing:SubcoreRegular", 1]
+      ],
+      1800,
+      ["LargeMechGestator"],
+      "StandardMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Lancer",
+      1,
+      [
+        ["thing:Steel", 75],
+        ["thing:Plasteel", 75],
+        ["thing:ComponentIndustrial", 4],
+        ["thing:SubcoreRegular", 1]
+      ],
+      1800,
+      ["LargeMechGestator"],
+      "HighMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_CentipedeBlaster",
+      1,
+      [
+        ["thing:Steel", 255],
+        ["thing:Plasteel", 355],
+        ["thing:ComponentIndustrial", 8],
+        ["thing:SubcoreHigh", 1]
+      ],
+      1800,
+      ["LargeMechGestator"],
+      "UltraMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Legionary",
+      1,
+      [
+        ["thing:Plasteel", 100],
+        ["thing:ComponentIndustrial", 6],
+        ["thing:SubcoreHigh", 1]
+      ],
+      1800,
+      ["LargeMechGestator"],
+      "UltraMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Tesseron",
+      1,
+      [
+        ["thing:Plasteel", 110],
+        ["thing:ComponentIndustrial", 7],
+        ["thing:SubcoreHigh", 1]
+      ],
+      1800,
+      ["LargeMechGestator"],
+      "UltraMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Scorcher",
+      1,
+      [
+        ["thing:Steel", 80],
+        ["thing:Plasteel", 32],
+        ["thing:ComponentIndustrial", 3],
+        ["thing:SubcoreRegular", 1]
+      ],
+      1800,
+      ["LargeMechGestator"],
+      "StandardMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Centurion",
+      1,
+      [
+        ["thing:Steel", 300],
+        ["thing:Plasteel", 200],
+        ["thing:ComponentSpacer", 2],
+        ["thing:PowerfocusChip", 1],
+        ["thing:SubcoreHigh", 1]
+      ],
+      1800,
+      ["LargeMechGestator"],
+      "UltraMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Warqueen",
+      1,
+      [
+        ["thing:Steel", 600],
+        ["thing:Plasteel", 300],
+        ["thing:ComponentSpacer", 3],
+        ["thing:NanostructuringChip", 1],
+        ["thing:SubcoreHigh", 1]
+      ],
+      1800,
+      ["LargeMechGestator"],
+      "UltraMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Mech_Cyclops",
+      1,
+      [
+        ["thing:Steel", 120],
+        ["thing:Plasteel", 40],
+        ["thing:ComponentIndustrial", 5],
+        ["thing:SubcoreRegular", 1]
+      ],
+      1800,
+      ["LargeMechGestator"],
+      "StandardMechtech",
+      null,
+      false,
+      "Odyssey"
+    ],
+    [
+      "thing:Gun_BeamGraser",
+      1,
+      [
+        ["thing:Plasteel", 30],
+        ["thing:Steel", 30],
+        ["thing:ComponentSpacer", 4]
+      ],
+      47000,
+      ["FabricationBench"],
+      "BeamWeapons",
+      ["Crafting", 8],
+      false,
+      "Odyssey"
+    ],
+    [
+      "thing:BlocksVacstone",
+      20,
+      [["thing:ChunkVacstone", 1]],
+      1600,
+      ["TableStonecutter"],
+      null,
+      null,
+      false,
+      "Odyssey"
+    ],
+    [
+      "thing:GoJuice",
+      1,
+      [
+        ["thing:Neutroamine", 2],
+        ["thing:Yayo", 1]
+      ],
+      600,
+      ["DrugLab"],
+      "GoJuiceProduction",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Penoxycyline",
+      1,
+      [["thing:Neutroamine", 2]],
+      600,
+      ["DrugLab"],
+      "PenoxycylineProduction",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Flake",
+      1,
+      [["thing:PsychoidLeaves", 4]],
+      250,
+      ["DrugLab"],
+      "PsychiteRefining",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:PsychiteTea",
+      1,
+      [["thing:PsychoidLeaves", 4]],
+      400,
+      ["Campfire", "ElectricStove", "FueledStove"],
+      "PsychoidBrewing",
+      ["Cooking", 2],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Yayo",
+      1,
+      [["thing:PsychoidLeaves", 8]],
+      350,
+      ["DrugLab"],
+      "PsychiteRefining",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:SmokeleafJoint",
+      1,
+      [["thing:SmokeleafLeaves", 4]],
+      450,
+      ["CraftingSpot", "DrugLab"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:WakeUp",
+      1,
+      [["thing:Neutroamine", 2]],
+      900,
+      ["DrugLab"],
+      "WakeUpProduction",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:SculptureSmall",
+      1,
+      [["stuff:Metallic|stuff:Woody|stuff:Stony", 50]],
+      18000,
+      ["TableSculpting"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:SculptureLarge",
+      1,
+      [["stuff:Metallic|stuff:Woody|stuff:Stony", 100]],
+      30000,
+      ["TableSculpting"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:SculptureGrand",
+      1,
+      [["stuff:Metallic|stuff:Woody|stuff:Stony", 400]],
+      105000,
+      ["TableSculpting"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:MedicineIndustrial",
+      1,
+      [
+        ["thing:MedicineHerbal", 1],
+        ["thing:Neutroamine", 1],
+        ["thing:Cloth", 3]
+      ],
+      700,
+      ["DrugLab"],
+      "MedicineProduction",
+      ["Crafting", 4],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Shell_HighExplosive",
+      1,
+      [
+        ["thing:Steel", 15],
+        ["thing:Chemfuel", 15]
+      ],
+      0,
+      ["TableMachining"],
+      "Mortars",
+      ["Crafting", 4],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Shell_Incendiary",
+      1,
+      [
+        ["thing:Steel", 10],
+        ["thing:Chemfuel", 20]
+      ],
+      0,
+      ["TableMachining"],
+      "Mortars",
+      ["Crafting", 4],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Shell_EMP",
+      1,
+      [
+        ["thing:Steel", 15],
+        ["thing:ComponentIndustrial", 2]
+      ],
+      0,
+      ["TableMachining"],
+      "MicroelectronicsBasics",
+      ["Crafting", 4],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Shell_Smoke",
+      1,
+      [["thing:Steel", 25]],
+      0,
+      ["TableMachining"],
+      "Mortars",
+      ["Crafting", 4],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Shell_Firefoam",
+      1,
+      [["thing:Steel", 25]],
+      0,
+      ["TableMachining"],
+      "Firefoam",
+      ["Crafting", 4],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_ShieldBelt",
+      1,
+      [
+        ["thing:ComponentIndustrial", 2],
+        ["thing:Steel", 50],
+        ["thing:Plasteel", 20]
+      ],
+      14000,
+      ["TableMachining"],
+      "ShieldBelt",
+      ["Crafting", 6],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_CowboyHat",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 25]],
+      1800,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "ComplexClothing",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_BowlerHat",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 20]],
+      1800,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "ComplexClothing",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_TribalHeaddress",
+      1,
+      [["stuff:Fabric", 50]],
+      6000,
+      [
+        "ElectricTailoringBench",
+        "HandTailoringBench",
+        "ElectricTailoringBench",
+        "HandTailoringBench",
+        "CraftingSpot"
+      ],
+      "",
+      ["Crafting", 4],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_Tuque",
+      1,
+      [["stuff:Fabric", 20]],
+      1200,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "ComplexClothing",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_WarMask",
+      1,
+      [["stuff:Woody", 25]],
+      3000,
+      ["ElectricTailoringBench", "HandTailoringBench", "CraftingSpot"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_WarVeil",
+      1,
+      [["stuff:Fabric", 20]],
+      1400,
+      [
+        "ElectricTailoringBench",
+        "HandTailoringBench",
+        "CraftingSpot",
+        "ElectricTailoringBench",
+        "HandTailoringBench"
+      ],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_SimpleHelmet",
+      1,
+      [["stuff:Metallic", 40]],
+      3200,
+      ["TableMachining", "ElectricSmithy", "FueledSmithy"],
+      "Smithing",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_AdvancedHelmet",
+      1,
+      [
+        ["stuff:Metallic", 40],
+        ["thing:ComponentIndustrial", 2],
+        ["thing:Plasteel", 10]
+      ],
+      8000,
+      ["TableMachining"],
+      "FlakArmor",
+      ["Crafting", 5],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_PowerArmorHelmet",
+      1,
+      [
+        ["thing:ComponentSpacer", 1],
+        ["thing:Plasteel", 40]
+      ],
+      21000,
+      ["FabricationBench"],
+      "PoweredArmor",
+      ["Crafting", 7],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_ArmorHelmetRecon",
+      1,
+      [
+        ["thing:ComponentSpacer", 1],
+        ["thing:Plasteel", 30]
+      ],
+      15750,
+      ["FabricationBench"],
+      "ReconArmor",
+      ["Crafting", 6],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_HatHood",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 50]],
+      6000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_ClothMask",
+      1,
+      [["stuff:Fabric", 10]],
+      800,
+      [
+        "ElectricTailoringBench",
+        "HandTailoringBench",
+        "ElectricTailoringBench",
+        "HandTailoringBench"
+      ],
+      "ComplexClothing",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_SmokepopBelt",
+      1,
+      [
+        ["thing:ComponentIndustrial", 1],
+        ["thing:Steel", 20],
+        ["thing:Chemfuel", 40]
+      ],
+      3600,
+      ["TableMachining"],
+      "SmokepopBelt",
+      ["Crafting", 3],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_FirefoampopPack",
+      1,
+      [
+        ["thing:ComponentIndustrial", 1],
+        ["thing:Steel", 20],
+        ["thing:Chemfuel", 30]
+      ],
+      3600,
+      ["TableMachining"],
+      "Firefoam",
+      ["Crafting", 3],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_TribalA",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 60]],
+      1800,
+      [
+        "ElectricTailoringBench",
+        "HandTailoringBench",
+        "ElectricTailoringBench",
+        "HandTailoringBench",
+        "CraftingSpot"
+      ],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_Parka",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 80]],
+      8000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_Pants",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 40]],
+      1600,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "ComplexClothing",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_BasicShirt",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 40]],
+      1600,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "ComplexClothing",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_CollarShirt",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 45]],
+      2700,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "ComplexClothing",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_Duster",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 80]],
+      10000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "ComplexClothing",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_Jacket",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 70]],
+      7000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "ComplexClothing",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_PlateArmor",
+      1,
+      [["stuff:Metallic|stuff:Woody", 170]],
+      38000,
+      ["ElectricSmithy", "FueledSmithy"],
+      "PlateArmor",
+      ["Crafting", 7],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_FlakVest",
+      1,
+      [
+        ["thing:Cloth", 30],
+        ["thing:Steel", 60],
+        ["thing:ComponentIndustrial", 1]
+      ],
+      9000,
+      ["TableMachining"],
+      "FlakArmor",
+      ["Crafting", 4],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_FlakPants",
+      1,
+      [
+        ["thing:Cloth", 30],
+        ["thing:Steel", 60],
+        ["thing:ComponentIndustrial", 1]
+      ],
+      9000,
+      ["TableMachining"],
+      "FlakArmor",
+      ["Crafting", 4],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_FlakJacket",
+      1,
+      [
+        ["thing:Cloth", 50],
+        ["thing:Steel", 70],
+        ["thing:ComponentIndustrial", 1]
+      ],
+      14000,
+      ["TableMachining"],
+      "FlakArmor",
+      ["Crafting", 4],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_PowerArmor",
+      1,
+      [
+        ["thing:ComponentSpacer", 4],
+        ["thing:Plasteel", 100],
+        ["thing:Uranium", 20]
+      ],
+      60000,
+      ["FabricationBench"],
+      "PoweredArmor",
+      ["Crafting", 7],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_ArmorRecon",
+      1,
+      [
+        ["thing:ComponentSpacer", 3],
+        ["thing:Plasteel", 80],
+        ["thing:Uranium", 10]
+      ],
+      45000,
+      ["FabricationBench"],
+      "ReconArmor",
+      ["Crafting", 6],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_Cape",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 80]],
+      16000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Apparel_Robe",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 80]],
+      5000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:BionicEye",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench"],
+      "Bionics",
+      ["Crafting", 8],
+      false,
+      "Core"
+    ],
+    [
+      "thing:BionicArm",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench"],
+      "Bionics",
+      ["Crafting", 8],
+      false,
+      "Core"
+    ],
+    [
+      "thing:BionicLeg",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench"],
+      "Bionics",
+      ["Crafting", 8],
+      false,
+      "Core"
+    ],
+    [
+      "thing:BionicSpine",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench"],
+      "Bionics",
+      ["Crafting", 8],
+      false,
+      "Core"
+    ],
+    [
+      "thing:BionicHeart",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench"],
+      "Bionics",
+      ["Crafting", 8],
+      false,
+      "Core"
+    ],
+    [
+      "thing:BionicStomach",
+      1,
+      [
+        ["thing:Plasteel", 10],
+        ["thing:ComponentSpacer", 3]
+      ],
+      26000,
+      ["FabricationBench"],
+      "Bionics",
+      ["Crafting", 8],
+      false,
+      "Core"
+    ],
+    [
+      "thing:BionicEar",
+      1,
+      [
+        ["thing:Plasteel", 10],
+        ["thing:ComponentSpacer", 3]
+      ],
+      26000,
+      ["FabricationBench"],
+      "Bionics",
+      ["Crafting", 8],
+      false,
+      "Core"
+    ],
+    [
+      "thing:BionicTongue",
+      1,
+      [
+        ["thing:Plasteel", 8],
+        ["thing:ComponentSpacer", 2]
+      ],
+      26000,
+      ["FabricationBench"],
+      "Bionics",
+      ["Crafting", 8],
+      false,
+      "Core"
+    ],
+    [
+      "thing:BionicJaw",
+      1,
+      [
+        ["thing:Plasteel", 10],
+        ["thing:ComponentSpacer", 3]
+      ],
+      26000,
+      ["FabricationBench"],
+      "Bionics",
+      ["Crafting", 8],
+      false,
+      "Core"
+    ],
+    [
+      "thing:SimpleProstheticLeg",
+      1,
+      [
+        ["thing:Steel", 40],
+        ["thing:ComponentIndustrial", 4]
+      ],
+      15000,
+      ["TableMachining"],
+      "Prosthetics",
+      ["Crafting", 5],
+      false,
+      "Core"
+    ],
+    [
+      "thing:SimpleProstheticArm",
+      1,
+      [
+        ["thing:Steel", 40],
+        ["thing:ComponentIndustrial", 4]
+      ],
+      15000,
+      ["TableMachining"],
+      "Prosthetics",
+      ["Crafting", 5],
+      false,
+      "Core"
+    ],
+    [
+      "thing:SimpleProstheticHeart",
+      1,
+      [
+        ["thing:Steel", 25],
+        ["thing:ComponentIndustrial", 4]
+      ],
+      15000,
+      ["TableMachining"],
+      "Prosthetics",
+      ["Crafting", 5],
+      false,
+      "Core"
+    ],
+    [
+      "thing:CochlearImplant",
+      1,
+      [
+        ["thing:Steel", 20],
+        ["thing:ComponentIndustrial", 4]
+      ],
+      15000,
+      ["TableMachining"],
+      "Prosthetics",
+      ["Crafting", 5],
+      false,
+      "Core"
+    ],
+    [
+      "thing:MeleeWeapon_BreachAxe",
+      1,
+      [["stuff:Metallic", 50]],
+      5000,
+      ["ElectricSmithy", "FueledSmithy"],
+      "Smithing",
+      ["Crafting", 3],
+      false,
+      "Core"
+    ],
+    [
+      "thing:MeleeWeapon_Mace",
+      1,
+      [["stuff:Metallic|stuff:Woody", 50]],
+      6000,
+      ["ElectricSmithy", "FueledSmithy"],
+      "Smithing",
+      ["Crafting", 3],
+      false,
+      "Core"
+    ],
+    [
+      "thing:MeleeWeapon_Gladius",
+      1,
+      [["stuff:Metallic|stuff:Woody", 50]],
+      12000,
+      ["ElectricSmithy", "FueledSmithy"],
+      "Smithing",
+      ["Crafting", 3],
+      false,
+      "Core"
+    ],
+    [
+      "thing:MeleeWeapon_LongSword",
+      1,
+      [["stuff:Metallic|stuff:Woody", 100]],
+      18000,
+      ["ElectricSmithy", "FueledSmithy"],
+      "LongBlades",
+      ["Crafting", 5],
+      false,
+      "Core"
+    ],
+    [
+      "thing:MeleeWeapon_Club",
+      1,
+      [["stuff:Metallic|stuff:Woody|stuff:Stony", 40]],
+      1200,
+      ["ElectricSmithy", "FueledSmithy", "CraftingSpot"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:MeleeWeapon_Knife",
+      1,
+      [["stuff:Metallic", 30]],
+      1800,
+      ["ElectricSmithy", "FueledSmithy", "CraftingSpot"],
+      null,
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:MeleeWeapon_Ikwa",
+      1,
+      [["stuff:Metallic|stuff:Woody", 50]],
+      5000,
+      ["ElectricSmithy", "FueledSmithy"],
+      "Smithing",
+      ["Crafting", 3],
+      false,
+      "Core"
+    ],
+    [
+      "thing:MeleeWeapon_Spear",
+      1,
+      [["stuff:Metallic|stuff:Woody", 75]],
+      12000,
+      ["ElectricSmithy", "FueledSmithy"],
+      "LongBlades",
+      ["Crafting", 4],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Gun_Revolver",
+      1,
+      [
+        ["thing:Steel", 30],
+        ["thing:ComponentIndustrial", 2]
+      ],
+      4000,
+      ["TableMachining"],
+      "Gunsmithing",
+      ["Crafting", 3],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Gun_Autopistol",
+      1,
+      [
+        ["thing:Steel", 30],
+        ["thing:ComponentIndustrial", 2]
+      ],
+      5000,
+      ["TableMachining"],
+      "BlowbackOperation",
+      ["Crafting", 4],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Gun_MachinePistol",
+      1,
+      [
+        ["thing:Steel", 45],
+        ["thing:ComponentIndustrial", 3]
+      ],
+      11000,
+      ["TableMachining"],
+      "BlowbackOperation",
+      ["Crafting", 4],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Gun_IncendiaryLauncher",
+      1,
+      [
+        ["thing:Steel", 75],
+        ["thing:ComponentIndustrial", 4]
+      ],
+      20000,
+      ["TableMachining"],
+      "Gunsmithing",
+      ["Crafting", 4],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Gun_SmokeLauncher",
+      1,
+      [
+        ["thing:Steel", 75],
+        ["thing:ComponentIndustrial", 4]
+      ],
+      30000,
+      ["TableMachining"],
+      "Gunsmithing",
+      ["Crafting", 4],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Gun_EmpLauncher",
+      1,
+      [
+        ["thing:Steel", 75],
+        ["thing:ComponentIndustrial", 8]
+      ],
+      30000,
+      ["TableMachining"],
+      "MicroelectronicsBasics",
+      ["Crafting", 4],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Gun_BoltActionRifle",
+      1,
+      [
+        ["thing:Steel", 60],
+        ["thing:ComponentIndustrial", 3]
+      ],
+      12000,
+      ["TableMachining"],
+      "Gunsmithing",
+      ["Crafting", 5],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Gun_PumpShotgun",
+      1,
+      [
+        ["thing:Steel", 60],
+        ["thing:ComponentIndustrial", 3]
+      ],
+      12000,
+      ["TableMachining"],
+      "Gunsmithing",
+      ["Crafting", 5],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Gun_ChainShotgun",
+      1,
+      [
+        ["thing:Steel", 70],
+        ["thing:ComponentIndustrial", 5]
+      ],
+      31000,
+      ["TableMachining"],
+      "GasOperation",
+      ["Crafting", 6],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Gun_HeavySMG",
+      1,
+      [
+        ["thing:Steel", 75],
+        ["thing:ComponentIndustrial", 4]
+      ],
+      24000,
+      ["TableMachining"],
+      "GasOperation",
+      ["Crafting", 5],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Gun_LMG",
+      1,
+      [
+        ["thing:Steel", 75],
+        ["thing:ComponentIndustrial", 5]
+      ],
+      34000,
+      ["TableMachining"],
+      "GasOperation",
+      ["Crafting", 6],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Gun_AssaultRifle",
+      1,
+      [
+        ["thing:Steel", 60],
+        ["thing:ComponentIndustrial", 7]
+      ],
+      40000,
+      ["TableMachining"],
+      "PrecisionRifling",
+      ["Crafting", 6],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Gun_SniperRifle",
+      1,
+      [
+        ["thing:Steel", 60],
+        ["thing:ComponentIndustrial", 8]
+      ],
+      45000,
+      ["TableMachining"],
+      "PrecisionRifling",
+      ["Crafting", 7],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Gun_Minigun",
+      1,
+      [
+        ["thing:Steel", 160],
+        ["thing:ComponentIndustrial", 20]
+      ],
+      60000,
+      ["TableMachining"],
+      "MultibarrelWeapons",
+      ["Crafting", 7],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Weapon_GrenadeFrag",
+      1,
+      [
+        ["thing:Steel", 20],
+        ["thing:Chemfuel", 80]
+      ],
+      12000,
+      ["TableMachining"],
+      "Machining",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Weapon_GrenadeMolotov",
+      1,
+      [
+        ["thing:Cloth", 25],
+        ["thing:Chemfuel", 80]
+      ],
+      6000,
+      ["TableMachining"],
+      "Machining",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Weapon_GrenadeEMP",
+      1,
+      [
+        ["thing:Steel", 20],
+        ["thing:ComponentIndustrial", 6]
+      ],
+      24000,
+      ["TableMachining"],
+      "MicroelectronicsBasics",
+      null,
+      false,
+      "Core"
+    ],
+    [
+      "thing:Bow_Short",
+      1,
+      [["thing:WoodLog", 30]],
+      2400,
+      ["ElectricSmithy", "FueledSmithy", "CraftingSpot"],
+      null,
+      ["Crafting", 2],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Pila",
+      1,
+      [["thing:WoodLog", 70]],
+      7000,
+      ["ElectricSmithy", "FueledSmithy"],
+      null,
+      ["Crafting", 3],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Bow_Recurve",
+      1,
+      [["thing:WoodLog", 40]],
+      5000,
+      ["ElectricSmithy", "FueledSmithy", "CraftingSpot"],
+      "RecurveBow",
+      ["Crafting", 5],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Bow_Great",
+      1,
+      [["thing:WoodLog", 60]],
+      9000,
+      ["ElectricSmithy", "FueledSmithy", "CraftingSpot"],
+      "Greatbow",
+      ["Crafting", 6],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Gun_ChargeRifle",
+      1,
+      [
+        ["thing:Plasteel", 50],
+        ["thing:ComponentSpacer", 2]
+      ],
+      45000,
+      ["FabricationBench"],
+      "ChargedShot",
+      ["Crafting", 7],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Gun_ChargeLance",
+      1,
+      [
+        ["thing:Plasteel", 60],
+        ["thing:ComponentSpacer", 3]
+      ],
+      60000,
+      ["FabricationBench"],
+      "ChargedShot",
+      ["Crafting", 9],
+      false,
+      "Core"
+    ],
+    [
+      "thing:Neurocalculator",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench"],
+      "NeuralComputation",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:LearningAssistant",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench"],
+      "NeuralComputation",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:GastroAnalyzer",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 3]
+      ],
+      26000,
+      ["FabricationBench"],
+      "MolecularAnalysis",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Immunoenhancer",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench"],
+      "MolecularAnalysis",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Coagulator",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench"],
+      "HealingFactors",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:HealingEnhancer",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench"],
+      "HealingFactors",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:ToughskinGland",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench"],
+      "SkinHardening",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:ArmorskinGland",
+      1,
+      [
+        ["thing:Plasteel", 20],
+        ["thing:ComponentSpacer", 6]
+      ],
+      26000,
+      ["FabricationBench"],
+      "SkinHardening",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:StoneskinGland",
+      1,
+      [
+        ["thing:Plasteel", 25],
+        ["thing:ComponentSpacer", 8]
+      ],
+      26000,
+      ["FabricationBench"],
+      "SkinHardening",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:AestheticShaper",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 3]
+      ],
+      26000,
+      ["FabricationBench"],
+      "FleshShaping",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:AestheticNose",
+      1,
+      [
+        ["thing:Plasteel", 10],
+        ["thing:ComponentSpacer", 2]
+      ],
+      26000,
+      ["FabricationBench"],
+      "FleshShaping",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:LoveEnhancer",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench"],
+      "FleshShaping",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:DetoxifierStomach",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench"],
+      "ArtificialMetabolism",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:ReprocessorStomach",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench"],
+      "ArtificialMetabolism",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:NuclearStomach",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench"],
+      "ArtificialMetabolism",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:CircadianAssistant",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench"],
+      "CircadianInfluence",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:CircadianHalfCycler",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench"],
+      "CircadianInfluence",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Mindscrew",
+      1,
+      [
+        ["thing:Steel", 15],
+        ["thing:ComponentIndustrial", 4]
+      ],
+      15000,
+      ["TableMachining"],
+      "BrainWiring",
+      ["Crafting", 5],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:DrillArm",
+      1,
+      [
+        ["thing:Steel", 60],
+        ["thing:ComponentIndustrial", 8]
+      ],
+      15000,
+      ["TableMachining"],
+      "SpecializedLimbs",
+      ["Crafting", 5],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:FieldHand",
+      1,
+      [
+        ["thing:Steel", 60],
+        ["thing:ComponentIndustrial", 8]
+      ],
+      15000,
+      ["TableMachining"],
+      "SpecializedLimbs",
+      ["Crafting", 5],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:HandTalon",
+      1,
+      [
+        ["thing:Steel", 40],
+        ["thing:ComponentIndustrial", 7]
+      ],
+      15000,
+      ["TableMachining"],
+      "CompactWeaponry",
+      ["Crafting", 5],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:ElbowBlade",
+      1,
+      [
+        ["thing:Steel", 40],
+        ["thing:ComponentIndustrial", 7]
+      ],
+      15000,
+      ["TableMachining"],
+      "CompactWeaponry",
+      ["Crafting", 5],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:KneeSpike",
+      1,
+      [
+        ["thing:Steel", 40],
+        ["thing:ComponentIndustrial", 7]
+      ],
+      15000,
+      ["TableMachining"],
+      "CompactWeaponry",
+      ["Crafting", 5],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:VenomFangs",
+      1,
+      [
+        ["thing:Steel", 40],
+        ["thing:ComponentIndustrial", 7]
+      ],
+      15000,
+      ["TableMachining"],
+      "VenomSynthesis",
+      ["Crafting", 5],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:VenomTalon",
+      1,
+      [
+        ["thing:Steel", 40],
+        ["thing:ComponentIndustrial", 7]
+      ],
+      15000,
+      ["TableMachining"],
+      "VenomSynthesis",
+      ["Crafting", 5],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Harp",
+      1,
+      [["thing:WoodLog", 150]],
+      18000,
+      ["CraftingSpot", "FueledSmithy", "ElectricSmithy"],
+      "Harp",
+      ["Crafting", 3],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Harpsichord",
+      1,
+      [["thing:WoodLog", 250]],
+      32000,
+      ["FueledSmithy", "ElectricSmithy"],
+      "Harpsichord",
+      ["Crafting", 5],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Piano",
+      1,
+      [
+        ["thing:WoodLog", 220],
+        ["thing:Steel", 120]
+      ],
+      50000,
+      ["FueledSmithy", "ElectricSmithy"],
+      "Piano",
+      ["Crafting", 6],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_PackJump",
+      1,
+      [
+        ["thing:Plasteel", 30],
+        ["thing:ComponentIndustrial", 3],
+        ["thing:Chemfuel", 100]
+      ],
+      14000,
+      ["TableMachining"],
+      "JumpPack",
+      ["Crafting", 4],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_PackBroadshield",
+      1,
+      [
+        ["thing:BroadshieldCore", 1],
+        ["thing:ComponentIndustrial", 1]
+      ],
+      14000,
+      ["TableMachining"],
+      "ShieldBelt",
+      ["Crafting", 4],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_ShirtRuffle",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 65]],
+      6000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "NobleApparel",
+      null,
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_Corset",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 45]],
+      12000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "NobleApparel",
+      null,
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_VestRoyal",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 45]],
+      12000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "NobleApparel",
+      null,
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_RobeRoyal",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 100]],
+      20000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "RoyalApparel",
+      null,
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_HatLadies",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 50]],
+      6000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "NobleApparel",
+      null,
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_HatTop",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 50]],
+      6000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "NobleApparel",
+      null,
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_Coronet",
+      1,
+      [["stuff:Metallic", 50]],
+      8000,
+      ["ElectricSmithy", "FueledSmithy"],
+      "RoyalApparel",
+      null,
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_Crown",
+      1,
+      [["stuff:Metallic", 75]],
+      12000,
+      ["ElectricSmithy", "FueledSmithy"],
+      "RoyalApparel",
+      null,
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_Beret",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 35]],
+      4000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "NobleApparel",
+      null,
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_ArmorReconPrestige",
+      1,
+      [
+        ["thing:ComponentSpacer", 3],
+        ["thing:Plasteel", 100],
+        ["thing:Uranium", 10],
+        ["thing:Gold", 9]
+      ],
+      90000,
+      ["FabricationBench"],
+      "ReconArmor",
+      ["Crafting", 6],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_ArmorHelmetReconPrestige",
+      1,
+      [
+        ["thing:ComponentSpacer", 1],
+        ["thing:Plasteel", 40],
+        ["thing:Gold", 4]
+      ],
+      31500,
+      ["FabricationBench"],
+      "ReconArmor",
+      ["Crafting", 6],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_ArmorMarinePrestige",
+      1,
+      [
+        ["thing:ComponentSpacer", 4],
+        ["thing:Plasteel", 120],
+        ["thing:Uranium", 20],
+        ["thing:Gold", 10]
+      ],
+      120000,
+      ["FabricationBench"],
+      "PoweredArmor",
+      ["Crafting", 7],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_ArmorMarineHelmetPrestige",
+      1,
+      [
+        ["thing:ComponentSpacer", 1],
+        ["thing:Plasteel", 50],
+        ["thing:Gold", 5]
+      ],
+      42000,
+      ["FabricationBench"],
+      "PoweredArmor",
+      ["Crafting", 7],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_ArmorCataphract",
+      1,
+      [
+        ["thing:ComponentSpacer", 6],
+        ["thing:Plasteel", 150],
+        ["thing:Uranium", 50]
+      ],
+      75000,
+      ["FabricationBench"],
+      "CataphractArmor",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_ArmorHelmetCataphract",
+      1,
+      [
+        ["thing:ComponentSpacer", 1],
+        ["thing:Plasteel", 50]
+      ],
+      26250,
+      ["FabricationBench"],
+      "CataphractArmor",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_ArmorCataphractPrestige",
+      1,
+      [
+        ["thing:ComponentSpacer", 6],
+        ["thing:Plasteel", 190],
+        ["thing:Uranium", 50],
+        ["thing:Gold", 18]
+      ],
+      150000,
+      ["FabricationBench"],
+      "CataphractArmor",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_ArmorHelmetCataphractPrestige",
+      1,
+      [
+        ["thing:ComponentSpacer", 1],
+        ["thing:Plasteel", 75],
+        ["thing:Gold", 9]
+      ],
+      52500,
+      ["FabricationBench"],
+      "CataphractArmor",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_ArmorLocust",
+      1,
+      [
+        ["thing:ComponentSpacer", 3],
+        ["thing:Plasteel", 120],
+        ["thing:Uranium", 10],
+        ["thing:ComponentIndustrial", 3],
+        ["thing:Chemfuel", 100]
+      ],
+      45000,
+      ["FabricationBench"],
+      "ReconArmor",
+      ["Crafting", 6],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_ArmorMarineGrenadier",
+      1,
+      [
+        ["thing:ComponentSpacer", 4],
+        ["thing:Plasteel", 100],
+        ["thing:Uranium", 20],
+        ["thing:Steel", 75],
+        ["thing:ComponentIndustrial", 4]
+      ],
+      60000,
+      ["FabricationBench"],
+      "PoweredArmor",
+      ["Crafting", 7],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_ArmorCataphractPhoenix",
+      1,
+      [
+        ["thing:ComponentSpacer", 6],
+        ["thing:Plasteel", 150],
+        ["thing:Uranium", 50],
+        ["thing:Steel", 75],
+        ["thing:ComponentIndustrial", 4],
+        ["thing:Chemfuel", 40]
+      ],
+      75000,
+      ["FabricationBench"],
+      "CataphractArmor",
+      ["Crafting", 8],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:Apparel_Gunlink",
+      1,
+      [
+        ["thing:ComponentSpacer", 1],
+        ["thing:Plasteel", 10]
+      ],
+      15750,
+      ["FabricationBench"],
+      "Gunlink",
+      ["Crafting", 6],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:MeleeWeapon_Axe",
+      1,
+      [["stuff:Metallic|stuff:Woody", 50]],
+      7000,
+      ["ElectricSmithy", "FueledSmithy"],
+      "Smithing",
+      ["Crafting", 3],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:MeleeWeapon_Warhammer",
+      1,
+      [["stuff:Metallic|stuff:Woody", 150]],
+      18000,
+      ["ElectricSmithy", "FueledSmithy"],
+      "LongBlades",
+      ["Crafting", 5],
+      false,
+      "Royalty"
+    ],
+    [
+      "thing:SculptureTerror",
+      1,
+      [["stuff:Metallic|stuff:Woody|stuff:Stony", 100]],
+      30000,
+      ["TableSculpting"],
+      null,
+      null,
+      false,
+      "Ideology"
+    ],
+    [
+      "thing:Apparel_Headwrap",
+      1,
+      [["stuff:Fabric", 20]],
+      1400,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      null,
+      null,
+      false,
+      "Ideology"
+    ],
+    [
+      "thing:Apparel_Broadwrap",
+      1,
+      [["stuff:Fabric", 30]],
+      1800,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      null,
+      null,
+      false,
+      "Ideology"
+    ],
+    [
+      "thing:Apparel_VisageMask",
+      1,
+      [["stuff:Woody|stuff:Metallic", 15]],
+      2000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      null,
+      null,
+      false,
+      "Ideology"
+    ],
+    [
+      "thing:Apparel_Slicecap",
+      1,
+      [["stuff:Woody|stuff:Metallic", 15]],
+      2000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      null,
+      null,
+      false,
+      "Ideology"
+    ],
+    [
+      "thing:Apparel_Collar",
+      1,
+      [["stuff:Metallic|stuff:Leathery", 25]],
+      1800,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      null,
+      null,
+      false,
+      "Ideology"
+    ],
+    [
+      "thing:Apparel_AuthorityCap",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 25]],
+      1500,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      null,
+      null,
+      false,
+      "Ideology"
+    ],
+    [
+      "thing:Apparel_Tailcap",
+      1,
+      [["stuff:Leathery", 20]],
+      1400,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "ComplexClothing",
+      null,
+      false,
+      "Ideology"
+    ],
+    [
+      "thing:Apparel_Shadecone",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 25]],
+      1800,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "ComplexClothing",
+      null,
+      false,
+      "Ideology"
+    ],
+    [
+      "thing:Apparel_Flophat",
+      1,
+      [["stuff:Fabric", 20]],
+      1200,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "ComplexClothing",
+      null,
+      false,
+      "Ideology"
+    ],
+    [
+      "thing:Apparel_BodyStrap",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 70]],
+      7000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      null,
+      null,
+      false,
+      "Ideology"
+    ],
+    [
+      "thing:Apparel_Burka",
+      1,
+      [["stuff:Fabric", 60]],
+      4000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      null,
+      null,
+      false,
+      "Ideology"
+    ],
+    [
+      "thing:Apparel_TortureCrown",
+      1,
+      [["stuff:Metallic|stuff:Woody", 25]],
+      1200,
+      ["ElectricSmithy", "FueledSmithy"],
+      null,
+      null,
+      false,
+      "Ideology"
+    ],
+    [
+      "thing:Apparel_Blindfold",
+      1,
+      [["stuff:Fabric", 20]],
+      1200,
+      [
+        "ElectricTailoringBench",
+        "HandTailoringBench",
+        "ElectricTailoringBench",
+        "HandTailoringBench"
+      ],
+      null,
+      null,
+      false,
+      "Ideology"
+    ],
+    [
+      "thing:DetoxifierLung",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 4]
+      ],
+      26000,
+      ["FabricationBench", "FabricationBench"],
+      "ToxFiltration",
+      ["Crafting", 8],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:DetoxifierKidney",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 2]
+      ],
+      26000,
+      ["FabricationBench", "FabricationBench"],
+      "ToxFiltration",
+      ["Crafting", 8],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:ControlSublink",
+      1,
+      [
+        ["thing:SignalChip", 1],
+        ["thing:ComponentIndustrial", 4]
+      ],
+      3200,
+      ["TableMachining"],
+      "StandardMechtech",
+      ["Crafting", 6],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:ControlSublinkHigh",
+      1,
+      [
+        ["thing:PowerfocusChip", 1],
+        ["thing:ComponentIndustrial", 3],
+        ["thing:ComponentSpacer", 3]
+      ],
+      3200,
+      ["TableMachining"],
+      "HighMechtech",
+      ["Crafting", 6],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:RemoteRepairer",
+      1,
+      [
+        ["thing:PowerfocusChip", 1],
+        ["thing:ComponentIndustrial", 6]
+      ],
+      3200,
+      ["TableMachining"],
+      "HighMechtech",
+      ["Crafting", 6],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:MechFormfeeder",
+      1,
+      [
+        ["thing:SignalChip", 1],
+        ["thing:ComponentIndustrial", 6]
+      ],
+      3200,
+      ["TableMachining"],
+      "StandardMechtech",
+      ["Crafting", 6],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:RemoteShielder",
+      1,
+      [
+        ["thing:PowerfocusChip", 1],
+        ["thing:ComponentIndustrial", 6]
+      ],
+      3200,
+      ["TableMachining"],
+      "HighMechtech",
+      ["Crafting", 6],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:RepairProbe",
+      1,
+      [
+        ["thing:NanostructuringChip", 1],
+        ["thing:ComponentSpacer", 2]
+      ],
+      3200,
+      ["TableMachining"],
+      "UltraMechtech",
+      ["Crafting", 6],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:SubcoreBasic",
+      1,
+      [
+        ["thing:Steel", 50],
+        ["thing:ComponentIndustrial", 2]
+      ],
+      3000,
+      ["SubcoreEncoder"],
+      "BasicMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Shell_Toxic",
+      1,
+      [
+        ["thing:Steel", 10],
+        ["thing:Chemfuel", 10]
+      ],
+      0,
+      ["TableMachining"],
+      "ToxGas",
+      ["Crafting", 4],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_KidRomper",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 30]],
+      2000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "ComplexClothing",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_KidShirt",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 20]],
+      1280,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "ComplexClothing",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_KidPants",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 20]],
+      1280,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "ComplexClothing",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_KidParka",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 40]],
+      6400,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_KidTribal",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 30]],
+      1400,
+      [
+        "ElectricTailoringBench",
+        "HandTailoringBench",
+        "ElectricTailoringBench",
+        "HandTailoringBench",
+        "CraftingSpot"
+      ],
+      "",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_KidHelmet",
+      1,
+      [["stuff:Metallic", 20]],
+      2000,
+      ["TableMachining", "ElectricSmithy", "FueledSmithy"],
+      "Smithing",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_AirwireHeadset",
+      1,
+      [
+        ["thing:Steel", 50],
+        ["thing:ComponentIndustrial", 4]
+      ],
+      2100,
+      ["TableMachining"],
+      "BasicMechtech",
+      ["Crafting", 4],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_ArrayHeadset",
+      1,
+      [
+        ["thing:Steel", 50],
+        ["thing:ComponentIndustrial", 8]
+      ],
+      2100,
+      ["TableMachining"],
+      "StandardMechtech",
+      ["Crafting", 5],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_IntegratorHeadset",
+      1,
+      [
+        ["thing:ComponentSpacer", 4],
+        ["thing:Plasteel", 50],
+        ["thing:ComponentIndustrial", 4],
+        ["thing:PowerfocusChip", 1]
+      ],
+      15750,
+      ["FabricationBench"],
+      "HighMechtech",
+      ["Crafting", 6],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_ArmorHelmetMechCommander",
+      1,
+      [
+        ["thing:SignalChip", 1],
+        ["thing:Plasteel", 60],
+        ["thing:ComponentIndustrial", 6]
+      ],
+      15750,
+      ["TableMachining"],
+      "StandardMechtech",
+      ["Crafting", 6],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_ArmorHelmetMechlordHelmet",
+      1,
+      [
+        ["thing:Plasteel", 120],
+        ["thing:ComponentSpacer", 6],
+        ["thing:NanostructuringChip", 2]
+      ],
+      15750,
+      ["FabricationBench"],
+      "UltraMechtech",
+      ["Crafting", 7],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_GasMask",
+      1,
+      [
+        ["thing:Steel", 20],
+        ["thing:Chemfuel", 20]
+      ],
+      6000,
+      ["TableMachining"],
+      "Machining",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_PackControl",
+      1,
+      [
+        ["thing:Steel", 100],
+        ["thing:ComponentIndustrial", 6]
+      ],
+      3200,
+      ["TableMachining"],
+      "BasicMechtech",
+      ["Crafting", 4],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_PackBandwidth",
+      1,
+      [
+        ["thing:SignalChip", 2],
+        ["thing:Steel", 50],
+        ["thing:ComponentIndustrial", 8]
+      ],
+      3200,
+      ["TableMachining"],
+      "StandardMechtech",
+      ["Crafting", 4],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_PackTox",
+      1,
+      [
+        ["thing:Steel", 10],
+        ["thing:ComponentIndustrial", 1],
+        ["thing:Chemfuel", 35]
+      ],
+      3600,
+      ["TableMachining"],
+      "ToxGas",
+      ["Crafting", 3],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_MechlordSuit",
+      1,
+      [
+        ["thing:ComponentSpacer", 8],
+        ["thing:Plasteel", 120],
+        ["thing:Uranium", 20],
+        ["thing:NanostructuringChip", 2],
+        ["thing:PowerfocusChip", 1]
+      ],
+      60000,
+      ["FabricationBench"],
+      "UltraMechtech",
+      ["Crafting", 7],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_Bandolier",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 75]],
+      3500,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "ComplexClothing",
+      ["Crafting", 4],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Apparel_Sash",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 25]],
+      1000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "ComplexClothing",
+      ["Crafting", 3],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Gun_ToxbombLauncher",
+      1,
+      [
+        ["thing:Steel", 75],
+        ["thing:ComponentIndustrial", 4]
+      ],
+      30000,
+      ["TableMachining"],
+      "ToxGas",
+      ["Crafting", 4],
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:Weapon_GrenadeTox",
+      1,
+      [
+        ["thing:Steel", 20],
+        ["thing:ComponentIndustrial", 6]
+      ],
+      24000,
+      ["TableMachining"],
+      "ToxGas",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:GhoulPlating",
+      1,
+      [["thing:Bioferrite", 70]],
+      9000,
+      ["CraftingSpot", "BioferriteShaper"],
+      "GhoulEnhancements",
+      null,
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:GhoulBarbs",
+      1,
+      [["thing:Bioferrite", 35]],
+      6000,
+      ["CraftingSpot", "BioferriteShaper"],
+      "GhoulEnhancements",
+      null,
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:AdrenalHeart",
+      1,
+      [
+        ["thing:Bioferrite", 20],
+        ["thing:ComponentIndustrial", 1]
+      ],
+      13200,
+      ["BioferriteShaper"],
+      "GhoulEnhancements",
+      ["Crafting", 4],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:CorrosiveHeart",
+      1,
+      [
+        ["thing:Bioferrite", 20],
+        ["thing:ComponentIndustrial", 1]
+      ],
+      13200,
+      ["BioferriteShaper"],
+      "GhoulEnhancements",
+      ["Crafting", 4],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:MetalbloodHeart",
+      1,
+      [
+        ["thing:Bioferrite", 20],
+        ["thing:ComponentIndustrial", 1]
+      ],
+      13200,
+      ["BioferriteShaper"],
+      "GhoulEnhancements",
+      ["Crafting", 4],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:RevenantVertebrae",
+      1,
+      [
+        ["thing:Bioferrite", 10],
+        ["thing:Shard", 2],
+        ["thing:RevenantSpine", 1]
+      ],
+      24000,
+      ["BioferriteShaper"],
+      "RevenantInvisibility",
+      ["Crafting", 8],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:VoidSculpture",
+      1,
+      [["thing:Bioferrite", 50]],
+      24000,
+      ["TableSculpting", "TableSculpting"],
+      "VoidSculptures",
+      null,
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:ShardAnimalPulser",
+      1,
+      [
+        ["thing:Shard", 1],
+        ["thing:Bioferrite", 75]
+      ],
+      19200,
+      ["BioferriteShaper"],
+      "InsanityWeaponry",
+      ["Crafting", 6],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:BiomutationPulser",
+      1,
+      [
+        ["thing:Shard", 1],
+        ["thing:Bioferrite", 40],
+        ["thing:Meat_Twisted", 30]
+      ],
+      19200,
+      ["BioferriteShaper"],
+      "MutationWeaponry",
+      ["Crafting", 6],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:Shell_Deadlife",
+      1,
+      [["thing:Bioferrite", 25]],
+      0,
+      ["BioferriteShaper"],
+      "DeadlifeDust",
+      ["Crafting", 4],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:VoidsightSerum",
+      1,
+      [
+        ["thing:Neutroamine", 2],
+        ["thing:Bioferrite", 10]
+      ],
+      0,
+      ["SerumCentrifuge"],
+      "SerumSynthesis",
+      null,
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:MetalbloodSerum",
+      1,
+      [
+        ["thing:Meat_Twisted", 10],
+        ["thing:Bioferrite", 20]
+      ],
+      0,
+      ["SerumCentrifuge"],
+      "MetalbloodSerum",
+      ["Crafting", 4],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:JuggernautSerum",
+      1,
+      [
+        ["thing:Meat_Twisted", 20],
+        ["thing:Bioferrite", 10]
+      ],
+      0,
+      ["SerumCentrifuge"],
+      "JuggernautSerum",
+      ["Crafting", 4],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:MindNumbSerum",
+      1,
+      [
+        ["thing:Neutroamine", 2],
+        ["thing:Bioferrite", 30]
+      ],
+      0,
+      ["SerumCentrifuge"],
+      "MindNumbSerum",
+      ["Crafting", 3],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:GhoulResurrectionSerum",
+      1,
+      [
+        ["thing:Meat_Twisted", 20],
+        ["thing:Bioferrite", 20]
+      ],
+      0,
+      ["SerumCentrifuge"],
+      "GhoulResurrection",
+      null,
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:Apparel_CultistMask",
+      1,
+      [["stuff:Bioferrite", 25]],
+      3000,
+      ["CraftingSpot", "BioferriteShaper"],
+      "BioferriteExtraction",
+      null,
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:Apparel_CeremonialCultistMask",
+      1,
+      [
+        ["stuff:Fabric", 20],
+        ["thing:Bioferrite", 10]
+      ],
+      2000,
+      ["CraftingSpot", "BioferriteShaper"],
+      "BioferriteExtraction",
+      null,
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:Apparel_DisruptorFlarePack",
+      1,
+      [
+        ["thing:ComponentIndustrial", 1],
+        ["thing:Bioferrite", 30]
+      ],
+      7200,
+      ["BioferriteShaper"],
+      "DisruptorFlares",
+      ["Crafting", 4],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:Apparel_PackTurret",
+      1,
+      [
+        ["thing:Steel", 70],
+        ["thing:ComponentIndustrial", 2]
+      ],
+      10000,
+      ["TableMachining"],
+      "TurretPack",
+      ["Crafting", 5],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:Apparel_DeadlifePack",
+      1,
+      [
+        ["thing:Bioferrite", 30],
+        ["thing:Shard", 1]
+      ],
+      6500,
+      ["BioferriteShaper"],
+      "DeadlifeDust",
+      ["Crafting", 4],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:Apparel_ShardPsychicShockLance",
+      1,
+      [
+        ["thing:Shard", 1],
+        ["thing:Bioferrite", 60]
+      ],
+      18000,
+      ["BioferriteShaper"],
+      "InsanityWeaponry",
+      ["Crafting", 4],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:Apparel_ShardPsychicInsanityLance",
+      1,
+      [
+        ["thing:Shard", 1],
+        ["thing:Bioferrite", 75]
+      ],
+      21000,
+      ["BioferriteShaper"],
+      "InsanityWeaponry",
+      ["Crafting", 5],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:Apparel_BiomutationLance",
+      1,
+      [
+        ["thing:Shard", 1],
+        ["thing:Bioferrite", 50],
+        ["thing:Meat_Twisted", 20]
+      ],
+      21000,
+      ["BioferriteShaper"],
+      "MutationWeaponry",
+      ["Crafting", 6],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:Apparel_LabCoat",
+      1,
+      [["stuff:Fabric|stuff:Leathery", 70]],
+      5000,
+      ["ElectricTailoringBench", "HandTailoringBench"],
+      "ComplexClothing",
+      null,
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:Gun_HellcatRifle",
+      1,
+      [
+        ["thing:Steel", 60],
+        ["thing:Bioferrite", 20],
+        ["thing:ComponentIndustrial", 7]
+      ],
+      40000,
+      ["BioferriteShaper"],
+      "BioferriteIgnition",
+      ["Crafting", 6],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:Gun_Incinerator",
+      1,
+      [
+        ["thing:Steel", 75],
+        ["thing:ComponentIndustrial", 6],
+        ["thing:Bioferrite", 30]
+      ],
+      48000,
+      ["BioferriteShaper"],
+      "BioferriteIgnition",
+      ["Crafting", 6],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:NerveSpiker",
+      1,
+      [["thing:Bioferrite", 40]],
+      9000,
+      ["CraftingSpot", "BioferriteShaper"],
+      "BioferriteExtraction",
+      ["Crafting", 3],
+      false,
+      "Anomaly"
+    ],
+    [
+      "thing:BloodWarmer",
+      1,
+      [
+        ["thing:Bioferrite", 10],
+        ["thing:ComponentIndustrial", 1],
+        ["thing:Chemfuel", 10]
+      ],
+      13200,
+      ["BioferriteShaper"],
+      "GhoulEnhancements",
+      ["Crafting", 4],
+      false,
+      "Odyssey"
+    ],
+    [
+      "thing:PilotAssistant",
+      1,
+      [
+        ["thing:Plasteel", 10],
+        ["thing:ComponentSpacer", 2]
+      ],
+      26000,
+      ["FabricationBench"],
+      "AdvancedGravtech",
+      ["Crafting", 8],
+      false,
+      "Odyssey"
+    ],
+    [
+      "thing:VacskinGland",
+      1,
+      [
+        ["thing:Plasteel", 15],
+        ["thing:ComponentSpacer", 5]
+      ],
+      26000,
+      ["FabricationBench"],
+      "SkinHardening",
+      ["Crafting", 8],
+      false,
+      "Odyssey"
+    ],
+    [
+      "thing:Statue",
+      1,
+      [["stuff:Metallic|stuff:Woody|stuff:Stony", 65]],
+      21000,
+      ["TableSculpting"],
+      null,
+      ["Artistic", 4],
+      false,
+      "Odyssey"
+    ],
+    [
+      "thing:GravlitePanel",
+      1,
+      [
+        ["thing:Plasteel", 1],
+        ["thing:BlocksVacstone", 5]
+      ],
+      1800,
+      ["FabricationBench"],
+      "AdvancedGravtech",
+      ["Crafting", 8],
+      false,
+      "Odyssey"
+    ],
+    [
+      "thing:Apparel_VacsuitHelmet",
+      1,
+      [
+        ["thing:ComponentIndustrial", 2],
+        ["thing:Steel", 40]
+      ],
+      15000,
+      ["TableMachining", "TableMachining"],
+      "OrbitalTech",
+      null,
+      false,
+      "Odyssey"
+    ],
+    [
+      "thing:Apparel_PackHunter",
+      1,
+      [
+        ["thing:Steel", 60],
+        ["thing:Chemfuel", 40],
+        ["thing:ComponentIndustrial", 2]
+      ],
+      10000,
+      ["TableMachining"],
+      "HunterDrones",
+      ["Crafting", 6],
+      false,
+      "Odyssey"
+    ],
+    [
+      "thing:Apparel_Vacsuit",
+      1,
+      [
+        ["thing:ComponentIndustrial", 3],
+        ["thing:Steel", 90],
+        ["thing:Plasteel", 20]
+      ],
+      48000,
+      ["TableMachining"],
+      "OrbitalTech",
+      null,
+      false,
+      "Odyssey"
+    ],
+    [
+      "thing:Apparel_VacsuitChildren",
+      1,
+      [
+        ["thing:ComponentIndustrial", 3],
+        ["thing:Steel", 45],
+        ["thing:Plasteel", 10]
+      ],
+      20000,
+      ["TableMachining"],
+      "OrbitalTech",
+      null,
+      false,
+      "Odyssey"
+    ],
+    [
+      "thing:Gun_BeamRepeater",
+      1,
+      [
+        ["thing:Plasteel", 40],
+        ["thing:Steel", 30],
+        ["thing:ComponentSpacer", 3]
+      ],
+      60000,
+      ["FabricationBench"],
+      "BeamWeapons",
+      ["Crafting", 8],
+      false,
+      "Odyssey"
+    ]
+  ],
+  "items": {
+    "thing:RawHops": {
+      "label": "hops",
+      "pack": "Core",
+      "category": "PlantMatter"
+    },
+    "thing:Brewery": {
+      "label": "brewery",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "thing:Wort": {
+      "label": "wort",
+      "pack": "Core",
+      "category": "Manufactured"
+    },
+    "cat:MeatRaw": { "label": "meat", "pack": "Core", "category": "" },
+    "cat:AnimalProductRaw": {
+      "label": "animal products",
+      "pack": "Core",
+      "category": ""
+    },
+    "thing:Hay": { "label": "hay", "pack": "Core", "category": "Foods" },
+    "cat:PlantFoodRaw": {
+      "label": "vegetarian",
+      "pack": "Core",
+      "category": ""
+    },
+    "thing:ButcherSpot": {
+      "label": "butcher spot",
+      "pack": "Core",
+      "category": ""
+    },
+    "thing:TableButcher": {
+      "label": "butcher table",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "thing:Kibble": { "label": "kibble", "pack": "Core", "category": "Foods" },
+    "thing:ElectricStove": {
+      "label": "electric stove",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "thing:FueledStove": {
+      "label": "fueled stove",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "thing:Campfire": { "label": "campfire", "pack": "Core", "category": "" },
+    "thing:Pemmican": {
+      "label": "pemmican",
+      "pack": "Core",
+      "category": "Foods"
+    },
+    "cat:FoodRaw": { "label": "raw food", "pack": "Core", "category": "" },
+    "thing:MealSimple": {
+      "label": "simple meal",
+      "pack": "Core",
+      "category": "FoodMeals"
+    },
+    "thing:MealFine": {
+      "label": "fine meal",
+      "pack": "Core",
+      "category": "FoodMeals"
+    },
+    "thing:MealFine_Veg": {
+      "label": "vegetarian fine meal",
+      "pack": "Core",
+      "category": "FoodMeals"
+    },
+    "thing:MealFine_Meat": {
+      "label": "carnivore fine meal",
+      "pack": "Core",
+      "category": "FoodMeals"
+    },
+    "thing:MealLavish": {
+      "label": "lavish meal",
+      "pack": "Core",
+      "category": "FoodMeals"
+    },
+    "thing:MealLavish_Meat": {
+      "label": "carnivore lavish meal",
+      "pack": "Core",
+      "category": "FoodMeals"
+    },
+    "thing:MealLavish_Veg": {
+      "label": "vegetarian lavish meal",
+      "pack": "Core",
+      "category": "FoodMeals"
+    },
+    "thing:MealSurvivalPack": {
+      "label": "packaged survival meal",
+      "pack": "Core",
+      "category": "FoodMeals"
+    },
+    "thing:ChunkSlagSteel": {
+      "label": "steel slag chunk",
+      "pack": "Core",
+      "category": "Chunks"
+    },
+    "thing:ChunkMechanoidSlag": {
+      "label": "mechanoid slag chunk",
+      "pack": "Core",
+      "category": "Chunks"
+    },
+    "thing:ElectricSmelter": {
+      "label": "electric smelter",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "thing:Steel": {
+      "label": "steel",
+      "pack": "Core",
+      "category": "ResourcesRaw"
+    },
+    "thing:WoodLog": {
+      "label": "wood",
+      "pack": "Core",
+      "category": "ResourcesRaw"
+    },
+    "thing:BiofuelRefinery": {
+      "label": "biofuel refinery",
+      "pack": "Core",
+      "category": ""
+    },
+    "thing:Chemfuel": {
+      "label": "chemfuel",
+      "pack": "Core",
+      "category": "Manufactured"
+    },
+    "cat:Foods": { "label": "foods", "pack": "Core", "category": "" },
+    "cat:PlantMatter": {
+      "label": "plant matter",
+      "pack": "Core",
+      "category": ""
+    },
+    "thing:FabricationBench": {
+      "label": "fabrication bench",
+      "pack": "Core",
+      "category": ""
+    },
+    "thing:ComponentIndustrial": {
+      "label": "component",
+      "pack": "Core",
+      "category": "Manufactured"
+    },
+    "thing:Plasteel": {
+      "label": "plasteel",
+      "pack": "Core",
+      "category": "ResourcesRaw"
+    },
+    "thing:Gold": {
+      "label": "gold",
+      "pack": "Core",
+      "category": "ResourcesRaw"
+    },
+    "thing:ComponentSpacer": {
+      "label": "advanced component",
+      "pack": "Core",
+      "category": "Manufactured"
+    },
+    "cat:Leathers": { "label": "leathers", "pack": "Core", "category": "" },
+    "thing:ElectricTailoringBench": {
+      "label": "electric tailor bench",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "thing:HandTailoringBench": {
+      "label": "hand tailor bench",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "thing:Leather_Patch": {
+      "label": "patchleather",
+      "pack": "Core",
+      "category": "Leathers"
+    },
+    "thing:ChunkSandstone": {
+      "label": "sandstone chunk",
+      "pack": "Core",
+      "category": "StoneChunks"
+    },
+    "thing:TableStonecutter": {
+      "label": "stonecutter's table",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "thing:BlocksSandstone": {
+      "label": "sandstone blocks",
+      "pack": "Core",
+      "category": "StoneBlocks"
+    },
+    "thing:ChunkGranite": {
+      "label": "granite chunk",
+      "pack": "Core",
+      "category": "StoneChunks"
+    },
+    "thing:BlocksGranite": {
+      "label": "granite blocks",
+      "pack": "Core",
+      "category": "StoneBlocks"
+    },
+    "thing:ChunkLimestone": {
+      "label": "limestone chunk",
+      "pack": "Core",
+      "category": "StoneChunks"
+    },
+    "thing:BlocksLimestone": {
+      "label": "limestone blocks",
+      "pack": "Core",
+      "category": "StoneBlocks"
+    },
+    "thing:ChunkSlate": {
+      "label": "slate chunk",
+      "pack": "Core",
+      "category": "StoneChunks"
+    },
+    "thing:BlocksSlate": {
+      "label": "slate blocks",
+      "pack": "Core",
+      "category": "StoneBlocks"
+    },
+    "thing:ChunkMarble": {
+      "label": "marble chunk",
+      "pack": "Core",
+      "category": "StoneChunks"
+    },
+    "thing:BlocksMarble": {
+      "label": "marble blocks",
+      "pack": "Core",
+      "category": "StoneBlocks"
+    },
+    "thing:BabyFood": {
+      "label": "baby food",
+      "pack": "Biotech",
+      "category": "Foods"
+    },
+    "thing:SubcoreRegular": {
+      "label": "standard subcore",
+      "pack": "Biotech",
+      "category": "Manufactured"
+    },
+    "thing:LargeMechGestator": {
+      "label": "large mech gestator",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:Mech_Tunneler": {
+      "label": "tunneler",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:SubcoreHigh": {
+      "label": "high subcore",
+      "pack": "Biotech",
+      "category": "Manufactured"
+    },
+    "thing:Mech_CentipedeGunner": {
+      "label": "centipede gunner",
+      "pack": "Core",
+      "category": ""
+    },
+    "thing:Mech_CentipedeBurner": {
+      "label": "centipede burner",
+      "pack": "Core",
+      "category": ""
+    },
+    "thing:SignalChip": {
+      "label": "signal chip",
+      "pack": "Biotech",
+      "category": "Manufactured"
+    },
+    "thing:Mech_Diabolus": {
+      "label": "diabolus",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:SubcoreBasic": {
+      "label": "basic subcore",
+      "pack": "Biotech",
+      "category": "Manufactured"
+    },
+    "thing:MechGestator": {
+      "label": "mech gestator",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:Mech_Militor": {
+      "label": "militor",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:Mech_Lifter": {
+      "label": "lifter",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:Mech_Constructoid": {
+      "label": "constructoid",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:Mech_Fabricor": {
+      "label": "fabricor",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:Mech_Agrihand": {
+      "label": "agrihand",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:Mech_Cleansweeper": {
+      "label": "cleansweeper",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:Mech_Paramedic": {
+      "label": "paramedic",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:Mech_Scyther": {
+      "label": "scyther",
+      "pack": "Core",
+      "category": ""
+    },
+    "thing:Mech_Pikeman": {
+      "label": "pikeman",
+      "pack": "Core",
+      "category": ""
+    },
+    "thing:Mech_Lancer": { "label": "lancer", "pack": "Core", "category": "" },
+    "thing:Mech_CentipedeBlaster": {
+      "label": "centipede blaster",
+      "pack": "Core",
+      "category": ""
+    },
+    "thing:Mech_Legionary": {
+      "label": "legionary",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:Mech_Tesseron": {
+      "label": "tesseron",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:Mech_Scorcher": {
+      "label": "scorcher",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:PowerfocusChip": {
+      "label": "powerfocus chip",
+      "pack": "Biotech",
+      "category": "Manufactured"
+    },
+    "thing:Mech_Centurion": {
+      "label": "centurion",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:NanostructuringChip": {
+      "label": "nano structuring chip",
+      "pack": "Biotech",
+      "category": "Manufactured"
+    },
+    "thing:Mech_Warqueen": {
+      "label": "war queen",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:Mech_Cyclops": {
+      "label": "cyclops",
+      "pack": "Odyssey",
+      "category": ""
+    },
+    "thing:Gun_BeamGraser": {
+      "label": "beam graser",
+      "pack": "Biotech",
+      "category": "WeaponsRanged"
+    },
+    "thing:ChunkVacstone": {
+      "label": "vacstone chunk",
+      "pack": "Odyssey",
+      "category": "StoneChunks"
+    },
+    "thing:BlocksVacstone": {
+      "label": "vacstone blocks",
+      "pack": "Odyssey",
+      "category": "StoneBlocks"
+    },
+    "thing:Neutroamine": {
+      "label": "neutroamine",
+      "pack": "Core",
+      "category": "Manufactured"
+    },
+    "thing:Yayo": { "label": "yayo", "pack": "Core", "category": "Drugs" },
+    "thing:DrugLab": {
+      "label": "drug lab",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "thing:GoJuice": {
+      "label": "go-juice",
+      "pack": "Core",
+      "category": "Drugs"
+    },
+    "thing:Penoxycyline": {
+      "label": "penoxycyline",
+      "pack": "Core",
+      "category": "Drugs"
+    },
+    "thing:PsychoidLeaves": {
+      "label": "psychoid leaves",
+      "pack": "Core",
+      "category": "PlantMatter"
+    },
+    "thing:Flake": { "label": "flake", "pack": "Core", "category": "Drugs" },
+    "thing:PsychiteTea": {
+      "label": "psychite tea",
+      "pack": "Core",
+      "category": "Drugs"
+    },
+    "thing:SmokeleafLeaves": {
+      "label": "smokeleaf leaves",
+      "pack": "Core",
+      "category": "PlantMatter"
+    },
+    "thing:CraftingSpot": {
+      "label": "crafting spot",
+      "pack": "Core",
+      "category": ""
+    },
+    "thing:SmokeleafJoint": {
+      "label": "smokeleaf joint",
+      "pack": "Core",
+      "category": "Drugs"
+    },
+    "thing:WakeUp": { "label": "wake-up", "pack": "Core", "category": "Drugs" },
+    "stuff:Metallic": { "label": "metallic", "pack": "Core", "category": "" },
+    "stuff:Woody": { "label": "woody", "pack": "Core", "category": "" },
+    "stuff:Stony": { "label": "stony", "pack": "Core", "category": "" },
+    "thing:TableSculpting": {
+      "label": "art bench",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "thing:SculptureSmall": {
+      "label": "small sculpture",
+      "pack": "Core",
+      "category": "BuildingsArt"
+    },
+    "thing:SculptureLarge": {
+      "label": "large sculpture",
+      "pack": "Core",
+      "category": "BuildingsArt"
+    },
+    "thing:SculptureGrand": {
+      "label": "grand sculpture",
+      "pack": "Core",
+      "category": "BuildingsArt"
+    },
+    "thing:MedicineHerbal": {
+      "label": "herbal medicine",
+      "pack": "Core",
+      "category": "Medicine"
+    },
+    "thing:Cloth": { "label": "cloth", "pack": "Core", "category": "Textiles" },
+    "thing:MedicineIndustrial": {
+      "label": "medicine",
+      "pack": "Core",
+      "category": "Medicine"
+    },
+    "thing:TableMachining": {
+      "label": "machining table",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "thing:Shell_HighExplosive": {
+      "label": "high-explosive shell",
+      "pack": "Core",
+      "category": "MortarShells"
+    },
+    "thing:Shell_Incendiary": {
+      "label": "incendiary shell",
+      "pack": "Core",
+      "category": "MortarShells"
+    },
+    "thing:Shell_EMP": {
+      "label": "EMP shell",
+      "pack": "Core",
+      "category": "MortarShells"
+    },
+    "thing:Shell_Smoke": {
+      "label": "smoke shell",
+      "pack": "Core",
+      "category": "MortarShells"
+    },
+    "thing:Shell_Firefoam": {
+      "label": "firefoam shell",
+      "pack": "Core",
+      "category": "MortarShells"
+    },
+    "thing:Apparel_ShieldBelt": {
+      "label": "shield belt",
+      "pack": "Core",
+      "category": "ApparelUtility"
+    },
+    "stuff:Fabric": { "label": "fabric", "pack": "Core", "category": "" },
+    "stuff:Leathery": { "label": "leathery", "pack": "Core", "category": "" },
+    "thing:Apparel_CowboyHat": {
+      "label": "cowboy hat",
+      "pack": "Core",
+      "category": "Headgear"
+    },
+    "thing:Apparel_BowlerHat": {
+      "label": "bowler hat",
+      "pack": "Core",
+      "category": "Headgear"
+    },
+    "thing:Apparel_TribalHeaddress": {
+      "label": "tribal headdress",
+      "pack": "Core",
+      "category": "Headgear"
+    },
+    "thing:Apparel_Tuque": {
+      "label": "tuque",
+      "pack": "Core",
+      "category": "Headgear"
+    },
+    "thing:Apparel_WarMask": {
+      "label": "war mask",
+      "pack": "Core",
+      "category": "Headgear"
+    },
+    "thing:Apparel_WarVeil": {
+      "label": "veil",
+      "pack": "Core",
+      "category": "Headgear"
+    },
+    "thing:ElectricSmithy": {
+      "label": "electric smithy",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "thing:FueledSmithy": {
+      "label": "fueled smithy",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "thing:Apparel_SimpleHelmet": {
+      "label": "simple helmet",
+      "pack": "Core",
+      "category": "ArmorHeadgear"
+    },
+    "thing:Apparel_AdvancedHelmet": {
+      "label": "flak helmet",
+      "pack": "Core",
+      "category": "ArmorHeadgear"
+    },
+    "thing:Apparel_PowerArmorHelmet": {
+      "label": "marine helmet",
+      "pack": "Core",
+      "category": "ArmorHeadgear"
+    },
+    "thing:Apparel_ArmorHelmetRecon": {
+      "label": "recon helmet",
+      "pack": "Core",
+      "category": "ArmorHeadgear"
+    },
+    "thing:Apparel_HatHood": {
+      "label": "hood",
+      "pack": "Core",
+      "category": "Headgear"
+    },
+    "thing:Apparel_ClothMask": {
+      "label": "face mask",
+      "pack": "Core",
+      "category": "Headgear"
+    },
+    "thing:Apparel_SmokepopBelt": {
+      "label": "smokepop pack",
+      "pack": "Core",
+      "category": "ApparelUtility"
+    },
+    "thing:Apparel_FirefoampopPack": {
+      "label": "firefoam pop pack",
+      "pack": "Core",
+      "category": "ApparelUtility"
+    },
+    "thing:Apparel_TribalA": {
+      "label": "tribalwear",
+      "pack": "Core",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_Parka": {
+      "label": "parka",
+      "pack": "Core",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_Pants": {
+      "label": "pants",
+      "pack": "Core",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_BasicShirt": {
+      "label": "T-shirt",
+      "pack": "Core",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_CollarShirt": {
+      "label": "button-down shirt",
+      "pack": "Core",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_Duster": {
+      "label": "duster",
+      "pack": "Core",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_Jacket": {
+      "label": "jacket",
+      "pack": "Core",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_PlateArmor": {
+      "label": "plate armor",
+      "pack": "Core",
+      "category": "ApparelArmor"
+    },
+    "thing:Apparel_FlakVest": {
+      "label": "flak vest",
+      "pack": "Core",
+      "category": "ApparelArmor"
+    },
+    "thing:Apparel_FlakPants": {
+      "label": "flak pants",
+      "pack": "Core",
+      "category": "ApparelArmor"
+    },
+    "thing:Apparel_FlakJacket": {
+      "label": "flak jacket",
+      "pack": "Core",
+      "category": "ApparelArmor"
+    },
+    "thing:Uranium": {
+      "label": "uranium",
+      "pack": "Core",
+      "category": "ResourcesRaw"
+    },
+    "thing:Apparel_PowerArmor": {
+      "label": "marine armor",
+      "pack": "Core",
+      "category": "ApparelArmor"
+    },
+    "thing:Apparel_ArmorRecon": {
+      "label": "recon armor",
+      "pack": "Core",
+      "category": "ApparelArmor"
+    },
+    "thing:Apparel_Cape": {
+      "label": "cape",
+      "pack": "Core",
+      "category": "ApparelNoble"
+    },
+    "thing:Apparel_Robe": {
+      "label": "robe",
+      "pack": "Core",
+      "category": "ApparelMisc"
+    },
+    "thing:BionicEye": {
+      "label": "bionic eye",
+      "pack": "Core",
+      "category": "BodyPartsBionic"
+    },
+    "thing:BionicArm": {
+      "label": "bionic arm",
+      "pack": "Core",
+      "category": "BodyPartsBionic"
+    },
+    "thing:BionicLeg": {
+      "label": "bionic leg",
+      "pack": "Core",
+      "category": "BodyPartsBionic"
+    },
+    "thing:BionicSpine": {
+      "label": "bionic spine",
+      "pack": "Core",
+      "category": "BodyPartsBionic"
+    },
+    "thing:BionicHeart": {
+      "label": "bionic heart",
+      "pack": "Core",
+      "category": "BodyPartsBionic"
+    },
+    "thing:BionicStomach": {
+      "label": "bionic stomach",
+      "pack": "Core",
+      "category": "BodyPartsBionic"
+    },
+    "thing:BionicEar": {
+      "label": "bionic ear",
+      "pack": "Core",
+      "category": "BodyPartsBionic"
+    },
+    "thing:BionicTongue": {
+      "label": "bionic tongue",
+      "pack": "Core",
+      "category": "BodyPartsBionic"
+    },
+    "thing:BionicJaw": {
+      "label": "bionic jaw",
+      "pack": "Core",
+      "category": "BodyPartsBionic"
+    },
+    "thing:SimpleProstheticLeg": {
+      "label": "prosthetic leg",
+      "pack": "Core",
+      "category": "BodyPartsProsthetic"
+    },
+    "thing:SimpleProstheticArm": {
+      "label": "prosthetic arm",
+      "pack": "Core",
+      "category": "BodyPartsProsthetic"
+    },
+    "thing:SimpleProstheticHeart": {
+      "label": "prosthetic heart",
+      "pack": "Core",
+      "category": "BodyPartsProsthetic"
+    },
+    "thing:CochlearImplant": {
+      "label": "cochlear implant",
+      "pack": "Core",
+      "category": "BodyPartsProsthetic"
+    },
+    "thing:MeleeWeapon_BreachAxe": {
+      "label": "breach axe",
+      "pack": "Core",
+      "category": "WeaponsMelee"
+    },
+    "thing:MeleeWeapon_Mace": {
+      "label": "mace",
+      "pack": "Core",
+      "category": "WeaponsMelee"
+    },
+    "thing:MeleeWeapon_Gladius": {
+      "label": "gladius",
+      "pack": "Core",
+      "category": "WeaponsMelee"
+    },
+    "thing:MeleeWeapon_LongSword": {
+      "label": "longsword",
+      "pack": "Core",
+      "category": "WeaponsMelee"
+    },
+    "thing:MeleeWeapon_Club": {
+      "label": "club",
+      "pack": "Core",
+      "category": "WeaponsMelee"
+    },
+    "thing:MeleeWeapon_Knife": {
+      "label": "knife",
+      "pack": "Core",
+      "category": "WeaponsMelee"
+    },
+    "thing:MeleeWeapon_Ikwa": {
+      "label": "ikwa",
+      "pack": "Core",
+      "category": "WeaponsMelee"
+    },
+    "thing:MeleeWeapon_Spear": {
+      "label": "spear",
+      "pack": "Core",
+      "category": "WeaponsMelee"
+    },
+    "thing:Gun_Revolver": {
+      "label": "revolver",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_Autopistol": {
+      "label": "autopistol",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_MachinePistol": {
+      "label": "machine pistol",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_IncendiaryLauncher": {
+      "label": "incendiary launcher",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_SmokeLauncher": {
+      "label": "smoke launcher",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_EmpLauncher": {
+      "label": "EMP launcher",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_BoltActionRifle": {
+      "label": "bolt-action rifle",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_PumpShotgun": {
+      "label": "pump shotgun",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_ChainShotgun": {
+      "label": "chain shotgun",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_HeavySMG": {
+      "label": "heavy SMG",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_LMG": {
+      "label": "LMG",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_AssaultRifle": {
+      "label": "assault rifle",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_SniperRifle": {
+      "label": "sniper rifle",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_Minigun": {
+      "label": "minigun",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Weapon_GrenadeFrag": {
+      "label": "frag grenades",
+      "pack": "Core",
+      "category": "Grenades"
+    },
+    "thing:Weapon_GrenadeMolotov": {
+      "label": "molotov cocktails",
+      "pack": "Core",
+      "category": "Grenades"
+    },
+    "thing:Weapon_GrenadeEMP": {
+      "label": "EMP grenades",
+      "pack": "Core",
+      "category": "Grenades"
+    },
+    "thing:Bow_Short": {
+      "label": "short bow",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Pila": {
+      "label": "pila",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Bow_Recurve": {
+      "label": "recurve bow",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Bow_Great": {
+      "label": "greatbow",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_ChargeRifle": {
+      "label": "charge rifle",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_ChargeLance": {
+      "label": "charge lance",
+      "pack": "Core",
+      "category": "WeaponsRanged"
+    },
+    "thing:Neurocalculator": {
+      "label": "neurocalculator",
+      "pack": "Royalty",
+      "category": "BodyPartsBionic"
+    },
+    "thing:LearningAssistant": {
+      "label": "learning assistant",
+      "pack": "Royalty",
+      "category": "BodyPartsBionic"
+    },
+    "thing:GastroAnalyzer": {
+      "label": "gastro-analyzer",
+      "pack": "Royalty",
+      "category": "BodyPartsBionic"
+    },
+    "thing:Immunoenhancer": {
+      "label": "immunoenhancer",
+      "pack": "Royalty",
+      "category": "BodyPartsBionic"
+    },
+    "thing:Coagulator": {
+      "label": "coagulator",
+      "pack": "Royalty",
+      "category": "BodyPartsBionic"
+    },
+    "thing:HealingEnhancer": {
+      "label": "healing enhancer",
+      "pack": "Royalty",
+      "category": "BodyPartsBionic"
+    },
+    "thing:ToughskinGland": {
+      "label": "toughskin gland",
+      "pack": "Royalty",
+      "category": "BodyPartsBionic"
+    },
+    "thing:ArmorskinGland": {
+      "label": "armorskin gland",
+      "pack": "Royalty",
+      "category": "BodyPartsBionic"
+    },
+    "thing:StoneskinGland": {
+      "label": "stoneskin gland",
+      "pack": "Royalty",
+      "category": "BodyPartsBionic"
+    },
+    "thing:AestheticShaper": {
+      "label": "aesthetic shaper",
+      "pack": "Royalty",
+      "category": "BodyPartsBionic"
+    },
+    "thing:AestheticNose": {
+      "label": "aesthetic nose",
+      "pack": "Royalty",
+      "category": "BodyPartsBionic"
+    },
+    "thing:LoveEnhancer": {
+      "label": "love enhancer",
+      "pack": "Royalty",
+      "category": "BodyPartsBionic"
+    },
+    "thing:DetoxifierStomach": {
+      "label": "sterilizing stomach",
+      "pack": "Royalty",
+      "category": "BodyPartsBionic"
+    },
+    "thing:ReprocessorStomach": {
+      "label": "reprocessor stomach",
+      "pack": "Royalty",
+      "category": "BodyPartsBionic"
+    },
+    "thing:NuclearStomach": {
+      "label": "nuclear stomach",
+      "pack": "Royalty",
+      "category": "BodyPartsBionic"
+    },
+    "thing:CircadianAssistant": {
+      "label": "circadian assistant",
+      "pack": "Royalty",
+      "category": "BodyPartsBionic"
+    },
+    "thing:CircadianHalfCycler": {
+      "label": "circadian half-cycler",
+      "pack": "Royalty",
+      "category": "BodyPartsBionic"
+    },
+    "thing:Mindscrew": {
+      "label": "mindscrew",
+      "pack": "Royalty",
+      "category": "BodyPartsProsthetic"
+    },
+    "thing:DrillArm": {
+      "label": "drill arm",
+      "pack": "Royalty",
+      "category": "BodyPartsProsthetic"
+    },
+    "thing:FieldHand": {
+      "label": "field hand",
+      "pack": "Royalty",
+      "category": "BodyPartsProsthetic"
+    },
+    "thing:HandTalon": {
+      "label": "hand talon",
+      "pack": "Royalty",
+      "category": "BodyPartsProsthetic"
+    },
+    "thing:ElbowBlade": {
+      "label": "elbow blade",
+      "pack": "Royalty",
+      "category": "BodyPartsProsthetic"
+    },
+    "thing:KneeSpike": {
+      "label": "knee spike",
+      "pack": "Royalty",
+      "category": "BodyPartsProsthetic"
+    },
+    "thing:VenomFangs": {
+      "label": "venom fangs",
+      "pack": "Royalty",
+      "category": "BodyPartsProsthetic"
+    },
+    "thing:VenomTalon": {
+      "label": "venom talon",
+      "pack": "Royalty",
+      "category": "BodyPartsProsthetic"
+    },
+    "thing:Harp": {
+      "label": "harp",
+      "pack": "Royalty",
+      "category": "BuildingsJoy"
+    },
+    "thing:Harpsichord": {
+      "label": "harpsichord",
+      "pack": "Royalty",
+      "category": "BuildingsJoy"
+    },
+    "thing:Piano": {
+      "label": "piano",
+      "pack": "Royalty",
+      "category": "BuildingsJoy"
+    },
+    "thing:Apparel_PackJump": {
+      "label": "jump pack",
+      "pack": "Royalty",
+      "category": "ApparelUtility"
+    },
+    "thing:BroadshieldCore": {
+      "label": "shield core",
+      "pack": "Royalty",
+      "category": "ItemsMisc"
+    },
+    "thing:Apparel_PackBroadshield": {
+      "label": "low-shield pack",
+      "pack": "Royalty",
+      "category": "ApparelUtility"
+    },
+    "thing:Apparel_ShirtRuffle": {
+      "label": "formal shirt",
+      "pack": "Royalty",
+      "category": "ApparelNoble"
+    },
+    "thing:Apparel_Corset": {
+      "label": "corset",
+      "pack": "Royalty",
+      "category": "ApparelNoble"
+    },
+    "thing:Apparel_VestRoyal": {
+      "label": "formal vest",
+      "pack": "Royalty",
+      "category": "ApparelNoble"
+    },
+    "thing:Apparel_RobeRoyal": {
+      "label": "prestige robe",
+      "pack": "Royalty",
+      "category": "ApparelNoble"
+    },
+    "thing:Apparel_HatLadies": {
+      "label": "ladies hat",
+      "pack": "Royalty",
+      "category": "HeadgearNoble"
+    },
+    "thing:Apparel_HatTop": {
+      "label": "top hat",
+      "pack": "Royalty",
+      "category": "HeadgearNoble"
+    },
+    "thing:Apparel_Coronet": {
+      "label": "coronet",
+      "pack": "Royalty",
+      "category": "HeadgearNoble"
+    },
+    "thing:Apparel_Crown": {
+      "label": "crown",
+      "pack": "Royalty",
+      "category": "HeadgearNoble"
+    },
+    "thing:Apparel_Beret": {
+      "label": "beret",
+      "pack": "Royalty",
+      "category": "HeadgearNoble"
+    },
+    "thing:Apparel_ArmorReconPrestige": {
+      "label": "prestige recon armor",
+      "pack": "Royalty",
+      "category": "ApparelArmor"
+    },
+    "thing:Apparel_ArmorHelmetReconPrestige": {
+      "label": "prestige recon helmet",
+      "pack": "Royalty",
+      "category": "ArmorHeadgear"
+    },
+    "thing:Apparel_ArmorMarinePrestige": {
+      "label": "prestige marine armor",
+      "pack": "Royalty",
+      "category": "ApparelArmor"
+    },
+    "thing:Apparel_ArmorMarineHelmetPrestige": {
+      "label": "prestige marine helmet",
+      "pack": "Royalty",
+      "category": "ArmorHeadgear"
+    },
+    "thing:Apparel_ArmorCataphract": {
+      "label": "cataphract armor",
+      "pack": "Royalty",
+      "category": "ApparelArmor"
+    },
+    "thing:Apparel_ArmorHelmetCataphract": {
+      "label": "cataphract helmet",
+      "pack": "Royalty",
+      "category": "ArmorHeadgear"
+    },
+    "thing:Apparel_ArmorCataphractPrestige": {
+      "label": "prestige cataphract armor",
+      "pack": "Royalty",
+      "category": "ApparelArmor"
+    },
+    "thing:Apparel_ArmorHelmetCataphractPrestige": {
+      "label": "prestige cataphract helmet",
+      "pack": "Royalty",
+      "category": "ArmorHeadgear"
+    },
+    "thing:Apparel_ArmorLocust": {
+      "label": "locust armor",
+      "pack": "Royalty",
+      "category": "ApparelArmor"
+    },
+    "thing:Apparel_ArmorMarineGrenadier": {
+      "label": "grenadier armor",
+      "pack": "Royalty",
+      "category": "ApparelArmor"
+    },
+    "thing:Apparel_ArmorCataphractPhoenix": {
+      "label": "phoenix armor",
+      "pack": "Royalty",
+      "category": "ApparelArmor"
+    },
+    "thing:Apparel_Gunlink": {
+      "label": "gunlink",
+      "pack": "Royalty",
+      "category": "ArmorHeadgear"
+    },
+    "thing:MeleeWeapon_Axe": {
+      "label": "axe",
+      "pack": "Royalty",
+      "category": "WeaponsMelee"
+    },
+    "thing:MeleeWeapon_Warhammer": {
+      "label": "warhammer",
+      "pack": "Royalty",
+      "category": "WeaponsMelee"
+    },
+    "thing:SculptureTerror": {
+      "label": "terror sculpture",
+      "pack": "Ideology",
+      "category": "BuildingsArt"
+    },
+    "thing:Apparel_Headwrap": {
+      "label": "headwrap",
+      "pack": "Ideology",
+      "category": "Headgear"
+    },
+    "thing:Apparel_Broadwrap": {
+      "label": "broadwrap",
+      "pack": "Ideology",
+      "category": "Headgear"
+    },
+    "thing:Apparel_VisageMask": {
+      "label": "visage mask",
+      "pack": "Ideology",
+      "category": "Headgear"
+    },
+    "thing:Apparel_Slicecap": {
+      "label": "slicecap",
+      "pack": "Ideology",
+      "category": "Headgear"
+    },
+    "thing:Apparel_Collar": {
+      "label": "slave collar",
+      "pack": "Ideology",
+      "category": "Headgear"
+    },
+    "thing:Apparel_AuthorityCap": {
+      "label": "authority cap",
+      "pack": "Ideology",
+      "category": "Headgear"
+    },
+    "thing:Apparel_Tailcap": {
+      "label": "tailcap",
+      "pack": "Ideology",
+      "category": "Headgear"
+    },
+    "thing:Apparel_Shadecone": {
+      "label": "shadecone",
+      "pack": "Ideology",
+      "category": "Headgear"
+    },
+    "thing:Apparel_Flophat": {
+      "label": "flophat",
+      "pack": "Ideology",
+      "category": "Headgear"
+    },
+    "thing:Apparel_BodyStrap": {
+      "label": "slave body strap",
+      "pack": "Ideology",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_Burka": {
+      "label": "burka",
+      "pack": "Ideology",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_TortureCrown": {
+      "label": "torture crown",
+      "pack": "Ideology",
+      "category": "Headgear"
+    },
+    "thing:Apparel_Blindfold": {
+      "label": "blindfold",
+      "pack": "Ideology",
+      "category": "Headgear"
+    },
+    "thing:DetoxifierLung": {
+      "label": "detoxifier lung",
+      "pack": "Biotech",
+      "category": "BodyPartsBionic"
+    },
+    "thing:DetoxifierKidney": {
+      "label": "detoxifier kidney",
+      "pack": "Biotech",
+      "category": "BodyPartsBionic"
+    },
+    "thing:ControlSublink": {
+      "label": "control sublink (standard)",
+      "pack": "Biotech",
+      "category": "BodyPartsMechtech"
+    },
+    "thing:ControlSublinkHigh": {
+      "label": "control sublink (high)",
+      "pack": "Biotech",
+      "category": "BodyPartsMechtech"
+    },
+    "thing:RemoteRepairer": {
+      "label": "remote repairer",
+      "pack": "Biotech",
+      "category": "BodyPartsMechtech"
+    },
+    "thing:MechFormfeeder": {
+      "label": "mech gestation processor",
+      "pack": "Biotech",
+      "category": "BodyPartsMechtech"
+    },
+    "thing:RemoteShielder": {
+      "label": "remote shielder",
+      "pack": "Biotech",
+      "category": "BodyPartsMechtech"
+    },
+    "thing:RepairProbe": {
+      "label": "repair probe",
+      "pack": "Biotech",
+      "category": "BodyPartsMechtech"
+    },
+    "thing:SubcoreEncoder": {
+      "label": "subcore encoder",
+      "pack": "Biotech",
+      "category": "BuildingsProduction"
+    },
+    "thing:Shell_Toxic": {
+      "label": "tox shell",
+      "pack": "Biotech",
+      "category": "MortarShells"
+    },
+    "thing:Apparel_KidRomper": {
+      "label": "kid romper",
+      "pack": "Biotech",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_KidShirt": {
+      "label": "kid shirt",
+      "pack": "Biotech",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_KidPants": {
+      "label": "kid pants",
+      "pack": "Biotech",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_KidParka": {
+      "label": "kid parka",
+      "pack": "Biotech",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_KidTribal": {
+      "label": "kid tribalwear",
+      "pack": "Biotech",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_KidHelmet": {
+      "label": "kid helmet",
+      "pack": "Biotech",
+      "category": "ArmorHeadgear"
+    },
+    "thing:Apparel_AirwireHeadset": {
+      "label": "airwire headset",
+      "pack": "Biotech",
+      "category": "Headgear"
+    },
+    "thing:Apparel_ArrayHeadset": {
+      "label": "array headset",
+      "pack": "Biotech",
+      "category": "Headgear"
+    },
+    "thing:Apparel_IntegratorHeadset": {
+      "label": "integrator headset",
+      "pack": "Biotech",
+      "category": "ArmorHeadgear"
+    },
+    "thing:Apparel_ArmorHelmetMechCommander": {
+      "label": "mechcommander helmet",
+      "pack": "Biotech",
+      "category": "ArmorHeadgear"
+    },
+    "thing:Apparel_ArmorHelmetMechlordHelmet": {
+      "label": "mechlord helmet",
+      "pack": "Biotech",
+      "category": "ArmorHeadgear"
+    },
+    "thing:Apparel_GasMask": {
+      "label": "gas mask",
+      "pack": "Biotech",
+      "category": "Headgear"
+    },
+    "thing:Apparel_PackControl": {
+      "label": "control pack",
+      "pack": "Biotech",
+      "category": "ApparelUtility"
+    },
+    "thing:Apparel_PackBandwidth": {
+      "label": "bandwidth pack",
+      "pack": "Biotech",
+      "category": "ApparelUtility"
+    },
+    "thing:Apparel_PackTox": {
+      "label": "tox pack",
+      "pack": "Biotech",
+      "category": "ApparelUtility"
+    },
+    "thing:Apparel_MechlordSuit": {
+      "label": "mechlord suit",
+      "pack": "Biotech",
+      "category": "ApparelArmor"
+    },
+    "thing:Apparel_Bandolier": {
+      "label": "heavy bandolier",
+      "pack": "Biotech",
+      "category": "ApparelMisc"
+    },
+    "thing:Apparel_Sash": {
+      "label": "sash",
+      "pack": "Biotech",
+      "category": "ApparelMisc"
+    },
+    "thing:Gun_ToxbombLauncher": {
+      "label": "toxbomb launcher",
+      "pack": "Biotech",
+      "category": "WeaponsRanged"
+    },
+    "thing:Weapon_GrenadeTox": {
+      "label": "tox grenades",
+      "pack": "Biotech",
+      "category": "Grenades"
+    },
+    "thing:Bioferrite": {
+      "label": "bioferrite",
+      "pack": "Anomaly",
+      "category": "ResourcesRaw"
+    },
+    "thing:BioferriteShaper": {
+      "label": "bioferrite shaper",
+      "pack": "Anomaly",
+      "category": "BuildingsProduction"
+    },
+    "thing:GhoulPlating": {
+      "label": "ghoul plating",
+      "pack": "Anomaly",
+      "category": "BodyPartsGhoul"
+    },
+    "thing:GhoulBarbs": {
+      "label": "ghoul barbs",
+      "pack": "Anomaly",
+      "category": "BodyPartsGhoul"
+    },
+    "thing:AdrenalHeart": {
+      "label": "adrenal heart",
+      "pack": "Anomaly",
+      "category": "BodyPartsGhoul"
+    },
+    "thing:CorrosiveHeart": {
+      "label": "corrosive heart",
+      "pack": "Anomaly",
+      "category": "BodyPartsGhoul"
+    },
+    "thing:MetalbloodHeart": {
+      "label": "metalblood heart",
+      "pack": "Anomaly",
+      "category": "BodyPartsGhoul"
+    },
+    "thing:Shard": {
+      "label": "shard",
+      "pack": "Anomaly",
+      "category": "Manufactured"
+    },
+    "thing:RevenantSpine": {
+      "label": "revenant spine",
+      "pack": "Anomaly",
+      "category": "ItemsMisc"
+    },
+    "thing:RevenantVertebrae": {
+      "label": "revenant vertebrae",
+      "pack": "Anomaly",
+      "category": "BodyPartsBionic"
+    },
+    "thing:VoidSculpture": {
+      "label": "void sculpture",
+      "pack": "Anomaly",
+      "category": "BuildingsArt"
+    },
+    "thing:ShardAnimalPulser": {
+      "label": "shard animal pulser",
+      "pack": "Anomaly",
+      "category": "Artifacts"
+    },
+    "thing:Meat_Twisted": {
+      "label": "twisted meat",
+      "pack": "Anomaly",
+      "category": "MeatRaw"
+    },
+    "thing:BiomutationPulser": {
+      "label": "biomutation pulser",
+      "pack": "Anomaly",
+      "category": "Artifacts"
+    },
+    "thing:Shell_Deadlife": {
+      "label": "deadlife shell",
+      "pack": "Anomaly",
+      "category": "MortarShells"
+    },
+    "thing:SerumCentrifuge": {
+      "label": "serum lab",
+      "pack": "Anomaly",
+      "category": "BuildingsProduction"
+    },
+    "thing:VoidsightSerum": {
+      "label": "voidsight serum",
+      "pack": "Anomaly",
+      "category": "Drugs"
+    },
+    "thing:MetalbloodSerum": {
+      "label": "metalblood serum",
+      "pack": "Anomaly",
+      "category": "Drugs"
+    },
+    "thing:JuggernautSerum": {
+      "label": "juggernaut serum",
+      "pack": "Anomaly",
+      "category": "Drugs"
+    },
+    "thing:MindNumbSerum": {
+      "label": "mind-numb serum",
+      "pack": "Anomaly",
+      "category": "Drugs"
+    },
+    "thing:GhoulResurrectionSerum": {
+      "label": "ghoul resurrection serum",
+      "pack": "Anomaly",
+      "category": "Drugs"
+    },
+    "stuff:Bioferrite": {
+      "label": "bioferrite",
+      "pack": "Anomaly",
+      "category": ""
+    },
+    "thing:Apparel_CultistMask": {
+      "label": "ritual mask",
+      "pack": "Anomaly",
+      "category": "Headgear"
+    },
+    "thing:Apparel_CeremonialCultistMask": {
+      "label": "ceremonial hood",
+      "pack": "Anomaly",
+      "category": "Headgear"
+    },
+    "thing:Apparel_DisruptorFlarePack": {
+      "label": "disruptor flare pack",
+      "pack": "Anomaly",
+      "category": "ApparelUtility"
+    },
+    "thing:Apparel_PackTurret": {
+      "label": "turret pack",
+      "pack": "Anomaly",
+      "category": "ApparelUtility"
+    },
+    "thing:Apparel_DeadlifePack": {
+      "label": "deadlife pack",
+      "pack": "Anomaly",
+      "category": "ApparelUtility"
+    },
+    "thing:Apparel_ShardPsychicShockLance": {
+      "label": "shard shock lance",
+      "pack": "Anomaly",
+      "category": "ApparelUtility"
+    },
+    "thing:Apparel_ShardPsychicInsanityLance": {
+      "label": "shard insanity lance",
+      "pack": "Anomaly",
+      "category": "ApparelUtility"
+    },
+    "thing:Apparel_BiomutationLance": {
+      "label": "biomutation lance",
+      "pack": "Anomaly",
+      "category": "ApparelUtility"
+    },
+    "thing:Apparel_LabCoat": {
+      "label": "lab coat",
+      "pack": "Anomaly",
+      "category": "ApparelMisc"
+    },
+    "thing:Gun_HellcatRifle": {
+      "label": "hellcat rifle",
+      "pack": "Anomaly",
+      "category": "WeaponsRanged"
+    },
+    "thing:Gun_Incinerator": {
+      "label": "incinerator",
+      "pack": "Anomaly",
+      "category": "WeaponsRanged"
+    },
+    "thing:NerveSpiker": {
+      "label": "nerve spiker",
+      "pack": "Anomaly",
+      "category": "WeaponsRanged"
+    },
+    "thing:BloodWarmer": {
+      "label": "blood warmer",
+      "pack": "Odyssey",
+      "category": "BodyPartsGhoul"
+    },
+    "thing:PilotAssistant": {
+      "label": "pilot assistant",
+      "pack": "Odyssey",
+      "category": "BodyPartsBionic"
+    },
+    "thing:VacskinGland": {
+      "label": "vacskin gland",
+      "pack": "Odyssey",
+      "category": "BodyPartsBionic"
+    },
+    "thing:Statue": {
+      "label": "statue",
+      "pack": "Odyssey",
+      "category": "BuildingsArt"
+    },
+    "thing:GravlitePanel": {
+      "label": "gravlite panel",
+      "pack": "Odyssey",
+      "category": "ResourcesRaw"
+    },
+    "thing:Apparel_VacsuitHelmet": {
+      "label": "vacsuit helmet",
+      "pack": "Odyssey",
+      "category": "ArmorHeadgear"
+    },
+    "thing:Apparel_PackHunter": {
+      "label": "hunter pack",
+      "pack": "Odyssey",
+      "category": "ApparelUtility"
+    },
+    "thing:Apparel_Vacsuit": {
+      "label": "vacsuit",
+      "pack": "Odyssey",
+      "category": "ApparelArmor"
+    },
+    "thing:Apparel_VacsuitChildren": {
+      "label": "kid vacsuit",
+      "pack": "Odyssey",
+      "category": "ApparelArmor"
+    },
+    "thing:Gun_BeamRepeater": {
+      "label": "beam repeater",
+      "pack": "Odyssey",
+      "category": "WeaponsRanged"
+    }
+  },
+  "research": {
+    "PsychoidBrewing": "psychoid brewing",
+    "TreeSowing": "tree sowing",
+    "Brewing": "beer brewing",
+    "ComplexFurniture": "complex furniture",
+    "PassiveCooler": "passive cooler",
+    "Stonecutting": "stonecutting",
+    "ComplexClothing": "complex clothing",
+    "DrugProduction": "drug production",
+    "Cocoa": "cocoa",
+    "Devilstrand": "devilstrand",
+    "CarpetMaking": "carpet-making",
+    "Pemmican": "pemmican",
+    "Smithing": "smithing",
+    "RecurveBow": "recurve bow",
+    "PsychiteRefining": "psychite refining",
+    "WakeUpProduction": "wake-up production",
+    "GoJuiceProduction": "go-juice production",
+    "PenoxycylineProduction": "penoxycyline production",
+    "LongBlades": "long blades",
+    "PlateArmor": "plate armor",
+    "Greatbow": "greatbow",
+    "Electricity": "electricity",
+    "Batteries": "battery",
+    "BiofuelRefining": "biofuel refining",
+    "WatermillGenerator": "watermill generator",
+    "NutrientPaste": "nutrient paste",
+    "SolarPanels": "solar panel",
+    "AirConditioning": "air conditioning",
+    "Autodoors": "autodoor",
+    "Hydroponics": "hydroponics",
+    "TubeTelevision": "tube television",
+    "PackagedSurvivalMeal": "packaged survival meal",
+    "Firefoam": "firefoam",
+    "IEDs": "IEDs",
+    "GeothermalPower": "geothermal power",
+    "SterileMaterials": "sterile materials",
+    "ColoredLights": "advanced lights",
+    "Machining": "machining",
+    "SmokepopBelt": "smokepop packs",
+    "Prosthetics": "prosthetics",
+    "Gunsmithing": "gunsmithing",
+    "FlakArmor": "flak armor",
+    "Mortars": "mortars",
+    "BlowbackOperation": "blowback operation",
+    "GasOperation": "gas operation",
+    "GunTurrets": "gun turrets",
+    "FoamTurret": "foam turret",
+    "MicroelectronicsBasics": "microelectronics",
+    "FlatscreenTelevision": "flatscreen television",
+    "MoisturePump": "moisture pump",
+    "HospitalBed": "hospital bed",
+    "DeepDrilling": "deep drilling",
+    "GroundPenetratingScanner": "ground-penetrating scanner",
+    "TransportPod": "transport pod",
+    "MedicineProduction": "medicine production",
+    "LongRangeMineralScanner": "long-range mineral scanner",
+    "ShieldBelt": "shields",
+    "PrecisionRifling": "precision rifling",
+    "HeavyTurrets": "autocannon turret",
+    "MultibarrelWeapons": "multibarrel weapons",
+    "MultiAnalyzer": "multi-analyzer",
+    "VitalsMonitor": "vitals monitor",
+    "Fabrication": "fabrication",
+    "AdvancedFabrication": "advanced fabrication",
+    "Cryptosleep": "cryptosleep casket",
+    "ReconArmor": "recon armor",
+    "PoweredArmor": "marine armor",
+    "ChargedShot": "pulse-charged munitions",
+    "Bionics": "bionic replacements",
+    "SniperTurret": "uranium slug turret",
+    "RocketswarmLauncher": "rocketswarm launcher",
+    "ShipBasics": "starflight basics",
+    "ShipCryptosleep": "vacuum cryptosleep casket",
+    "ShipReactor": "starship reactor",
+    "ShipEngine": "Johnson-Tanaka drive",
+    "ShipComputerCore": "machine persuasion",
+    "ShipSensorCluster": "starflight sensors",
+    "NobleApparel": "noble apparel",
+    "RoyalApparel": "royal apparel",
+    "CataphractArmor": "cataphract armor",
+    "JumpPack": "jump packs",
+    "Gunlink": "gunlink",
+    "BrainWiring": "brain wiring",
+    "SpecializedLimbs": "specialized limbs",
+    "CompactWeaponry": "compact weaponry",
+    "VenomSynthesis": "poison synthesis",
+    "ArtificialMetabolism": "artificial metabolism",
+    "NeuralComputation": "neural computation",
+    "SkinHardening": "skin hardening",
+    "HealingFactors": "healing factors",
+    "FleshShaping": "flesh shaping",
+    "MolecularAnalysis": "molecular analysis",
+    "CircadianInfluence": "circadian influence",
+    "Harp": "harp",
+    "Harpsichord": "harpsichord",
+    "Piano": "piano",
+    "Biosculpting": "biosculpting",
+    "Bioregeneration": "bioregeneration",
+    "NeuralSupercharger": "neural supercharger",
+    "BasicMechtech": "basic mechtech",
+    "StandardMechtech": "standard mechtech",
+    "HighMechtech": "high mechtech",
+    "UltraMechtech": "ultra mechtech",
+    "WastepackAtomizer": "wastepack atomizer",
+    "ToxifierGenerator": "toxifier generator",
+    "Xenogermination": "xenogenetics",
+    "GeneProcessor": "gene processor",
+    "Archogenetics": "archogenetics",
+    "Deathrest": "deathrest",
+    "FertilityProcedures": "fertility procedures",
+    "ToxGas": "tox gas",
+    "ToxFiltration": "toxin filtration",
+    "GrowthVats": "growth vats",
+    "BioferriteExtraction": "bioferrite extraction",
+    "BioferriteHarvesting": "bioferrite harvester",
+    "BioferriteShaping": "bioferrite shaping",
+    "BioferriteIgnition": "bioferrite weaponry",
+    "BioferriteGenerator": "bioferrite generator",
+    "VoidSculptures": "void sculptures",
+    "InsanityWeaponry": "insanity weaponry",
+    "MutationWeaponry": "mutation weaponry",
+    "AtmosphericHeater": "atmospheric heater",
+    "FrenzyInducer": "frenzy inducer",
+    "SleepSuppressor": "sleep suppressor",
+    "EntityContainment": "entity containment",
+    "Electroharvester": "electroharvester",
+    "DisruptorFlares": "disruptor flares",
+    "ProximityDetector": "proximity detector",
+    "BasicPsychicRituals": "void provocation",
+    "SummonAnimals": "draw animals",
+    "SummonShamblers": "draw shamblers",
+    "Chronophagy": "chronophagy",
+    "Psychophagy": "psychophagy",
+    "SkipAbductionPlayer": "skip abduction",
+    "SummonFleshbeastsPlayer": "summon fleshbeasts",
+    "AdvancedPsychicRituals": "advanced psychic rituals",
+    "SummonPitGate": "provoke pit gate",
+    "DeathRefusal": "death refusal",
+    "Philophagy": "philophagy",
+    "PleasurePulse": "pleasure pulse",
+    "NeurosisPulse": "neurosis pulse",
+    "BloodRain": "blood rain",
+    "Brainwipe": "brainwipe",
+    "SerumSynthesis": "serum synthesis",
+    "MetalbloodSerum": "metalblood serum",
+    "MindNumbSerum": "mind-numb serum",
+    "JuggernautSerum": "juggernaut serum",
+    "BlissLobotomy": "bliss lobotomy",
+    "GhoulInfusion": "ghoul infusion",
+    "GhoulEnhancements": "ghoul enhancements",
+    "GhoulResurrection": "ghoul resurrection",
+    "DeadlifeDust": "deadlife dust",
+    "RevenantInvisibility": "revenant invisibility",
+    "TurretPack": "turret pack",
+    "SecurityDoor": "security door",
+    "Fishing": "fishing",
+    "BasicGravtech": "basic gravtech",
+    "StandardGravtech": "standard gravtech",
+    "AdvancedGravtech": "advanced gravtech",
+    "OrbitalTech": "orbital tech",
+    "HeavyBridges": "heavy bridges",
+    "BeamWeapons": "beam weapons",
+    "Shuttles": "shuttle",
+    "HunterDrones": "hunter drone"
+  }
+}

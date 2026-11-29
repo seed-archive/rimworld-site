@@ -3,15 +3,48 @@
     "title": "Seed Archive",
     "game": "RimWorld",
     "home": "Home",
+    "database": "Database",
+    "armour": "Armour",
+    "recipes": "Recipes",
+    "weapons": "Weapons",
+    "genes": "Genes",
+    "traits": "Traits",
+    "db": {
+      "ammo": "Grenades and shells",
+      "apparel": "Apparel",
+      "utility": "Utility",
+      "implants": "Implants",
+      "drugs": "Drugs and medicine",
+      "food": "Food",
+      "materials": "Materials",
+      "mechanoids": "Mechanoids",
+      "art": "Art and recreation"
+    },
     "tools": "Tools",
     "globe": "Planet",
     "map": "Colony map",
+    "threats": "Raid size calculator",
+    "guides": "Guides",
+    "storytellers": "Storytellers",
+    "colonyWealth": "Colony wealth and raids",
+    "threatsGuide": "Threats",
+    "combat": "After a raid",
+    "trade": "Trade",
+    "relations": "Relations",
+    "mechanoidsInsects": "Mechanoids and insects",
+    "endings": "Endings",
+    "xenotypes": "Xenotypes",
+    "quests": "Quests",
+    "sanguophageShip": "Sanguophage ship",
+    "sanguophageMeeting": "Sanguophage meeting",
+    "peaceTalks": "Peace talks",
     "account": "Account",
     "signOut": "Sign out",
     "privacy": "Privacy",
     "terms": "Terms",
     "releaseNotes": "Release notes",
-    "all": "All {section}"
+    "support": "Support the archive",
+    "language": "Language"
   },
   "settings": {
     "seed": "Seed",
@@ -31,7 +64,7 @@
     "landmarks": { "label": "Landmarks", "low": "Sparse", "high": "Crowded" },
     "pollution": "Pollution",
     "size": "Map size",
-    "sizeOption": "{side}×{side} ({cells} cells)",
+    "sizeOption": "{side}×{side} ({cells, plural, one {# cell} other {# cells}})",
     "sizeWarning": "The game warns that maps this large break its balance.",
     "season": "Starting season",
     "seasons": {
@@ -41,9 +74,303 @@
       "fall": "Fall",
       "winter": "Winter"
     },
-    "dev": "Development mode choices"
+    "dev": "Development mode choices",
+    "dlc": "DLC",
+    "dlcNone": "None",
+    "dlcs": {
+      "royalty": "Royalty",
+      "ideology": "Ideology",
+      "biotech": "Biotech",
+      "anomaly": "Anomaly",
+      "odyssey": "Odyssey"
+    }
   },
   "pages": {
+    "database": {
+      "title": "Database",
+      "armourLine": "<b>Armour.</b> <link>Every piece of body armour and headgear</link>: its protection, what it covers and how it is made.",
+      "weaponsLine": "<b>Weapons.</b> <link>Every gun and melee weapon</link>: damage, armour piercing, range, damage a second and how it is made.",
+      "genesLine": "<b>Genes.</b> <link>Every gene of Biotech and Odyssey</link>: complexity, metabolism, archite, what it does, and which xenotypes carry it.",
+      "genes": {
+        "title": "Genes",
+        "meta": "RimWorld genes: every gene's complexity, metabolism and effect, and every xenotype — Seed Archive",
+        "lead": "Every gene in RimWorld, in the game's order, with its category, DLC, complexity, metabolism, archite capsules, what it changes and the xenotypes that carry it; then every xenotype with its totals.",
+        "guide": "What the numbers mean, how genes combine and how to pass them on is in the <link>genes guide</link>.",
+        "filter": {
+          "text": "Name or effect",
+          "category": "Category",
+          "pack": "DLC",
+          "xenotype": "Xenotype",
+          "any": "Any"
+        },
+        "head": {
+          "gene": "Gene",
+          "category": "Category",
+          "pack": "DLC",
+          "complexity": "Complexity",
+          "metabolism": "Metabolism",
+          "archite": "Archite",
+          "effects": "What it does",
+          "xenotypes": "Xenotypes",
+          "xenotype": "Xenotype",
+          "inherited": "Passed to children",
+          "genes": "Genes",
+          "hunger": "Hunger rate"
+        },
+        "xenotypes": "Xenotypes",
+        "germline": "germline",
+        "xenogenes": "xenogenes",
+        "requires": "Needs {gene}.",
+        "effect": {
+          "stat": "{label} {value}",
+          "capacity": "{label} {value}",
+          "damage": "{label} damage taken {value}",
+          "aptitude": "{label} aptitude {value}",
+          "ability": "Ability: {label}",
+          "trait": "Trait: {label}",
+          "suppressed": "Never has the trait {label}",
+          "immune": "Immune to {label}",
+          "needOn": "Has the need {label}",
+          "needOff": "No need for {label}",
+          "dependency": "Dependent on {label}: without it, sick after 5 days, in a coma after 30, dead after 60",
+          "addiction": "{label} addiction chance {value}",
+          "overdose": "{label} overdose chance {value}",
+          "tolerance": "{label} tolerance build-up {value}"
+        },
+        "if": {
+          "Clothed": "{label} {value} when clothed",
+          "Unclothed": "{label} {value} when naked",
+          "InSunlight": "{label} {value} in sunlight",
+          "InSpace": "{label} {value} in space",
+          "NotInSpace": "{label} {value} outside space"
+        },
+        "passion": {
+          "AddOneLevel": "{label} passion one level higher",
+          "DropAll": "No passion for {label}"
+        },
+        "work": {
+          "Violent": "Incapable of violence"
+        },
+        "factor": {
+          "painFactor": "Pain {value}",
+          "foodPoisoningChanceFactor": "Food poisoning chance {value}",
+          "lovinMTBFactor": "Time between lovin' {value}",
+          "socialFightChanceFactor": "Social fight chance {value}",
+          "aggroMentalBreakSelectionChanceFactor": "Chance of an aggressive mental break {value}",
+          "missingGeneRomanceChanceFactor": "Romance chance with someone lacking the gene {value}",
+          "prisonBreakMTBFactor": "Time between prison breaks {value}"
+        },
+        "flag": {
+          "immuneToToxGasExposure": "Immune to tox gas",
+          "immuneToVacuumBurns": "Immune to vacuum burns",
+          "dislikesSunlight": "Dislikes sunlight",
+          "ignoreDarkness": "Not bothered by darkness",
+          "preventPermanentWounds": "Wounds never leave scars",
+          "dontMindRawFood": "Does not mind raw food",
+          "neverGrayHair": "Hair never turns gray",
+          "womenCanHaveBeards": "Women can have beards",
+          "sterilize": "Sterile"
+        }
+      },
+      "traitsLine": "<b>Traits.</b> <link>Every trait and each of its degrees</link>: what it changes, what it rules out and how often colonists have it.",
+      "traits": {
+        "title": "Traits",
+        "meta": "RimWorld traits: every trait's effects, conflicts and commonality — Seed Archive",
+        "lead": "Every trait in RimWorld, each degree on its own row, with its DLC, the game's description, what it changes, the traits it cannot be held with and how common it is.",
+        "filter": {
+          "text": "Name, description or effect",
+          "pack": "DLC",
+          "any": "Any"
+        },
+        "head": {
+          "trait": "Trait",
+          "pack": "DLC",
+          "description": "Description",
+          "effects": "What it does",
+          "conflicts": "Never together with",
+          "commonality": "Commonality"
+        },
+        "effect": {
+          "stat": "{label} {value}",
+          "skill": "{label} skill {value}",
+          "passion": "Always has a passion for {label}",
+          "workOff": {
+            "Firefighting": "Incapable of firefighting"
+          },
+          "workNeed": {
+            "Violent": "Never given to a colonist incapable of violence",
+            "Intellectual": "Never given to a colonist incapable of intellectual work",
+            "Social": "Never given to a colonist incapable of social work"
+          },
+          "needOn": "Has the need {label}",
+          "needOff": "No need for {label}",
+          "breakOnly": "His mental breaks of the same intensity are always {label}",
+          "noBreak": "Never has the mental break {label}",
+          "randomBreak": "Falls into {label} now and then, more often the lower his mood",
+          "breakInspiration": "{chance} chance of the inspiration {label} after a mental break",
+          "noInspiration": "Never has the inspiration {label}",
+          "hunger": "Hunger rate {value}",
+          "socialFight": "Social fight chance {value}",
+          "disease": "Falls ill with a random disease every {days, plural, one {# day} other {# days}} on average",
+          "value": "Market value {value}"
+        }
+      },
+      "weapons": {
+        "title": "Weapons",
+        "meta": "RimWorld weapons: every gun and blade, its quality and recipe — Seed Archive",
+        "lead": "Every ranged and melee weapon in RimWorld and its DLCs, by DLC and in the order you can make it, each with its recipe. The numbers are at normal quality; damage a second is before accuracy and armour; for a melee weapon made of a material, from the weakest material it takes to the strongest.",
+        "ranged": "Ranged weapons",
+        "melee": "Melee weapons",
+        "hit": "{power} {kind} every {cooldown} s",
+        "head": {
+          "name": "Weapon",
+          "damage": "Damage",
+          "pierce": "Armour piercing",
+          "range": "Range",
+          "dps": "Damage a second",
+          "accuracy": "Accuracy: touch / short / medium / long",
+          "hit": "Strongest hit",
+          "dpsMelee": "Damage a second"
+        }
+      },
+      "recipesLine": "<b>Recipes.</b> <link>What makes what</link>: find a recipe by what it makes, what it takes or its bench.",
+      "recipes": {
+        "title": "Recipes",
+        "lead": "Every crafting, cooking and production recipe in RimWorld and its DLCs. Pick what you want to make, what you have, or a bench; click any item to see what it is made from and what it goes into.",
+        "find": {
+          "product": "I want to make",
+          "ingredient": "I have",
+          "bench": "At the bench"
+        },
+        "clear": "Clear",
+        "count": "{total, plural, one {# recipe} other {# recipes}}, {shown} shown",
+        "head": {
+          "product": "Makes",
+          "ingredients": "From",
+          "bench": "Bench",
+          "research": "Research",
+          "work": "Work"
+        },
+        "nutrition": "{count} nutrition of ",
+        "or": " or ",
+        "skill": "{skill} {level}",
+        "madeFrom": "Made from",
+        "usedIn": "Used in",
+        "close": "Close"
+      },
+      "armour": {
+        "title": "Armour",
+        "meta": "RimWorld armour: every piece, its quality and recipe — Seed Archive",
+        "lead": "Every piece of armour in RimWorld and its DLCs, by DLC and in the order you can make it, each with its recipe. Protection is at normal quality; for armour made of a material, from the weakest material it takes to the strongest.",
+        "body": "Body armour",
+        "headgear": "Headgear",
+        "head": {
+          "name": "Armour",
+          "covers": "Covers",
+          "sharp": "Sharp",
+          "blunt": "Blunt",
+          "heat": "Heat"
+        }
+      },
+      "ammoLine": "<b>Grenades and shells.</b> <link>Every grenade and mortar shell</link> and how it is made.",
+      "apparelLine": "<b>Apparel.</b> <link>Every piece of clothing and headgear</link> that is not armour, and how it is made.",
+      "utilityLine": "<b>Utility.</b> <link>Shield belts, jump packs and every other utility item</link>, and how it is made.",
+      "implantsLine": "<b>Implants.</b> <link>Every prosthetic, bionic and other body part</link> you can make, and from what.",
+      "drugsLine": "<b>Drugs and medicine.</b> <link>Every drug and medicine</link> and its recipe.",
+      "foodLine": "<b>Food.</b> <link>Every meal and prepared food</link> and its recipe.",
+      "materialsLine": "<b>Materials.</b> <link>Components, stone blocks, chemfuel and the other materials</link> you make.",
+      "mechanoidsLine": "<b>Mechanoids.</b> <link>Every mechanoid a mechanitor can gestate</link> (Biotech) and what it costs.",
+      "artLine": "<b>Art and recreation.</b> <link>Sculptures and games</link> and what they are made from.",
+      "ammo": {
+        "meta": "RimWorld grenades and mortar shells: every recipe — Seed Archive",
+        "title": "Grenades and shells",
+        "lead": "Every grenade and mortar shell you can make in RimWorld and its DLCs, by DLC."
+      },
+      "apparel": {
+        "meta": "RimWorld apparel: every recipe — Seed Archive",
+        "title": "Apparel",
+        "lead": "Every piece of clothing and headgear that is not armour, by DLC, with its recipe. Armour has its own page."
+      },
+      "utility": {
+        "meta": "RimWorld utility items: every recipe — Seed Archive",
+        "title": "Utility",
+        "lead": "Shield belts, jump packs, packs and every other item worn in the utility slot, by DLC, with its recipe."
+      },
+      "implants": {
+        "meta": "RimWorld implants and bionics: every recipe — Seed Archive",
+        "title": "Implants",
+        "lead": "Every prosthetic, bionic and other body part you can make, by DLC, with its recipe."
+      },
+      "drugs": {
+        "meta": "RimWorld drugs and medicine: every recipe — Seed Archive",
+        "title": "Drugs and medicine",
+        "lead": "Every drug and medicine you can make, by DLC, with its recipe."
+      },
+      "food": {
+        "meta": "RimWorld food: every recipe — Seed Archive",
+        "title": "Food",
+        "lead": "Every meal and prepared food, by DLC, with its recipe. Cooking ingredients are counted in nutrition."
+      },
+      "materials": {
+        "meta": "RimWorld materials: every recipe — Seed Archive",
+        "title": "Materials",
+        "lead": "Components, stone blocks, chemfuel and the other materials you make, by DLC, with their recipes."
+      },
+      "mechanoids": {
+        "meta": "RimWorld mechanoids to gestate: every recipe — Seed Archive",
+        "title": "Mechanoids",
+        "lead": "Every mechanoid a mechanitor can gestate (Biotech), with what it costs and the research it needs."
+      },
+      "art": {
+        "meta": "RimWorld art and recreation: every recipe — Seed Archive",
+        "title": "Art and recreation",
+        "lead": "Sculptures and recreation items you make at a bench, by DLC, with their recipes."
+      },
+      "craft": {
+        "head": {
+          "product": "Makes",
+          "from": "From",
+          "bench": "Bench",
+          "research": "Research and skill",
+          "work": "Work"
+        },
+        "nutrition": "{count} nutrition of ",
+        "skill": "{skill} {level}",
+        "pack": {
+          "Core": "Base game",
+          "Royalty": "Royalty",
+          "Ideology": "Ideology",
+          "Biotech": "Biotech",
+          "Anomaly": "Anomaly",
+          "Odyssey": "Odyssey"
+        }
+      },
+      "quality": {
+        "title": "Quality",
+        "text": "A crafted thing comes out at one of seven qualities, and the quality multiplies its stats. Every number below the table is at normal quality; multiply it by the factor of yours, material included. Accuracy never goes above 100 %, and quality adds at most 500 to a thing's value at good, 1,000 at excellent, 2,000 at masterwork and 3,000 at legendary.",
+        "level": "Quality",
+        "levels": {
+          "awful": "Awful",
+          "poor": "Poor",
+          "normal": "Normal",
+          "good": "Good",
+          "excellent": "Excellent",
+          "masterwork": "Masterwork",
+          "legendary": "Legendary"
+        },
+        "stat": {
+          "MeleeWeapon_DamageMultiplier": "Melee damage",
+          "RangedWeapon_DamageMultiplier": "Ranged damage",
+          "RangedWeapon_ArmorPenetrationMultiplier": "Armour piercing",
+          "AccuracyShort": "Accuracy",
+          "ArmorRating_Sharp": "Sharp armour",
+          "ArmorRating_Blunt": "Blunt armour",
+          "ArmorRating_Heat": "Heat armour",
+          "Insulation_Cold": "Insulation",
+          "MarketValue": "Value"
+        }
+      }
+    },
     "notFound": {
       "title": "This page does not exist",
       "home": "Back to RimWorld"
@@ -55,40 +382,174 @@
     },
     "tools": {
       "title": "Tools",
-      "globe": "<b>Test planet.</b> A <link>planet of the game's own tiles</link>: set the world as in a new game and pick a tile; its land is a stand-in, not RimWorld's.",
-      "map": "<b>Test colony map.</b> The <link>map of the tile you picked</link>, in every map size the game offers; its terrain is a stand-in."
+      "globe": "<b>Test planet.</b> A <link>planet as RimWorld generates it</link>: set the world as in a new game and read any tile as the game shows it.",
+      "map": "<b>Test colony map.</b> The <link>map of the tile you picked</link>, in every map size the game offers; its terrain is a stand-in.",
+      "threats": "<b>Raid size calculator.</b> Your colony's <link>raid points, and the wealth at which drop pods, sieges, infestations and mechanoids begin</link>."
+    },
+    "guides": {
+      "title": "Guides",
+      "storytellers": "<b>Storytellers.</b> <link>Cassandra, Phoebe and Randy compared</link>: when each sends threats, how strong, and which to pick.",
+      "colonyWealth": "<b>Colony wealth and raids.</b> <link>What counts as wealth and at which wealth</link> drop pods, infestations, sieges and sappers begin.",
+      "threats": "<b>Threats.</b> <link>Every danger a storyteller can send</link>: raids and their mixes, disasters, and what your tile lets in.",
+      "combat": "<b>After a raid.</b> <link>What to do with corpses and loot</link> so they do not raise your next raid.",
+      "trade": "<b>Trade.</b> <link>Who sells and buys what</link>, what a trader charges, and selling or gifting prisoners.",
+      "relations": "<b>Relations.</b> <link>What raises and lowers a faction's goodwill</link>, and what an ally gives you.",
+      "genes": "<b>Genes.</b> <link>What a gene costs and how genes combine</link>, where genepacks come from, and how genes pass by xenogerm, reimplanting and birth.",
+      "xenotypes": "<b>Xenotypes.</b> <link>Every kind of human</link>, from hussars to starjacks: what each is good and bad at, how hungry, and where to find them.",
+      "mechanoidsInsects": "<b>Mechanoids and insects.</b> <link>When they come and what you get from them</link>: steel, chips for the great mechs, insect jelly.",
+      "endings": "<b>Endings.</b> <link>Every way to win</link>: what each ending asks, whether your colony plays on, and what you keep."
+    },
+    "quests": {
+      "title": "Quests",
+      "sanguophageShip": "<b>Sanguophage ship.</b> <link>A crashed shuttle with a sanguophage master</link>: how many thralls come with him and how to take him alive.",
+      "sanguophageMeeting": "<b>Sanguophage meeting.</b> <link>Sanguophages meet in your colony</link>: who attacks them, who may join you, and the reward that turns a colonist.",
+      "peaceTalks": "<b>Peace talks.</b> <link>A faction offers to talk</link>: the chances of each outcome by your negotiator's Social skill, and the goodwill each gives."
+    },
+    "threats": {
+      "title": "Raid size calculator",
+      "lead": "Enter your colony as the History tab shows it. The storyteller's threat points come from wealth and colonists; each kind of threat starts at its own number of points.",
+      "fields": {
+        "items": "Wealth (items)",
+        "buildings": "Wealth (buildings)",
+        "creatures": "Wealth (creatures)",
+        "colonists": "Free colonists",
+        "day": "Day of the colony",
+        "difficulty": "Difficulty",
+        "storyteller": "Storyteller"
+      },
+      "difficulties": {
+        "0": "Peaceful",
+        "1": "Community builder",
+        "2": "Adventure story",
+        "3": "Strive to survive",
+        "4": "Blood and dust",
+        "5": "Losing is fun"
+      },
+      "storytellers": {
+        "cassandra": "Cassandra Classic",
+        "phoebe": "Phoebe Chillax",
+        "randy": "Randy Random"
+      },
+      "points": "A raid now: {points} points",
+      "pointsRandy": "A raid now: {low} to {high} points ({mid} on average)",
+      "explain": "Wealth {total}, of which the storyteller counts {counted} (buildings at half). Adaptation: {adapt, plural, one {# day} other {# days}} with no colonist lost. Never fewer than {min} points.",
+      "axisWealth": "Total wealth",
+      "axisPoints": "Threat points",
+      "series": "Raid points",
+      "thousands": "{k}k",
+      "you": "You",
+      "head": {
+        "threat": "Threat",
+        "points": "From points",
+        "day": "From day",
+        "wealth": "From total wealth",
+        "now": "Now"
+      },
+      "thresholds": {
+        "dropPods": "Raiders in drop pods, also into the base",
+        "mechanoids": "Mechanoid raids",
+        "infestation": "Infestation",
+        "shipParts": "Defoliator and psychic ship parts",
+        "mechCluster": "Mech cluster",
+        "siege": "Siege",
+        "sappers": "Sappers",
+        "breachers": "Breachers",
+        "problemCauser": "Problem causer quest",
+        "hateChanters": "Hate chanters",
+        "shamblers": "Shambler assault",
+        "revenant": "Revenant",
+        "pitGate": "Pit gate"
+      },
+      "open": "possible",
+      "closed": "not yet",
+      "never": "beyond 1,000,000",
+      "notes": "The wealth is your colony grown in the same shares. With Randy each threat's points are multiplied by 0.5 to 1.5, so its wealth is a range: from his luckiest roll to his kindest. A colonist lost or downed lowers the points for a while. Mechanoid raids also need day 45; the problem causer four colonists, the revenant five.",
+      "loading": "Loading…"
     },
     "globe": {
       "title": "Test planet",
-      "lead": "The tiles are the game's; the biomes and hills are a stand-in, not RimWorld's world generation.",
+      "lead": "Tiles, biomes, hills, rivers, temperature and rainfall as RimWorld generates them; for a world without DLC or with one of Royalty, Biotech, Anomaly and Odyssey, also its settlements and roads.",
       "show": "Show",
-      "borders": "Tile borders",
-      "hover": "Point at a tile",
+      "town": "{town}, {faction}",
+      "ownArt": "Our own pictures instead of RimWorld's",
+      "artCredit": "Pictures from RimWorld, art © Ludeon Studios.",
       "cell": "Tile {id}",
+      "badge": {
+        "landmark": "{name} ({kind})",
+        "roads": "Roads",
+        "pollution": "Pollution",
+        "features": "Features"
+      },
+      "roadKinds": {
+        "DirtPath": "dirt path",
+        "DirtRoad": "dirt road",
+        "StoneRoad": "stone road",
+        "AncientAsphaltRoad": "ancient asphalt road",
+        "AncientAsphaltHighway": "ancient asphalt highway"
+      },
       "pick": "Click a tile to settle",
       "picked": "Tile {id}",
       "latLon": "{lat}°, {lon}°",
-      "mapSeed": "Map seed {seed}",
+      "mapSeedLabel": "Map seed",
       "openMap": "Open the colony map",
       "water": "Water tiles cannot be settled.",
       "link": "A colony map is made from the world seed and the tile's number; the map size does not change it. A smaller map shows the corner of a larger one, while geysers, ore and ruins are placed again for each size.",
       "loading": "Loading…",
       "classes": {
-        "1": "Ocean",
-        "2": "Shallow water",
-        "3": "Ice",
-        "4": "Tundra",
-        "5": "Boreal forest",
+        "1": "Boreal forest",
+        "2": "Tundra",
+        "3": "Cold bog",
+        "4": "Ice sheet",
+        "5": "Sea ice",
         "6": "Temperate forest",
-        "7": "Arid shrubland",
-        "8": "Tropical rainforest"
+        "7": "Temperate swamp",
+        "8": "Tropical rainforest",
+        "9": "Tropical swamp",
+        "10": "Arid shrubland",
+        "11": "Desert",
+        "12": "Extreme desert",
+        "13": "Ocean",
+        "14": "Lake",
+        "15": "Glacial plain",
+        "16": "Glowforest",
+        "17": "Grassland",
+        "18": "Lava field",
+        "19": "Scarlands"
       },
       "hills": {
         "1": "Flat",
         "2": "Small hills",
         "3": "Large hills",
         "4": "Mountainous",
-        "5": "Impassable mountains"
+        "5": "Impassable"
+      },
+      "terrain": "Terrain",
+      "elevation": "Elevation",
+      "elevationValue": "{m} m",
+      "avgTemp": "Average temperature",
+      "avgTempValue": "{avg}°C ({min}°C to {max}°C)",
+      "growing": "Outdoor growing period",
+      "growingDays": "{days}/60 days",
+      "growingAll": "Year-round",
+      "growingNone": "Never",
+      "rainfall": "Rainfall",
+      "rainfallValue": "{mm} mm",
+      "stones": "Stone types here",
+      "timeZone": "Time zone",
+      "quadrums": "Average by quadrum",
+      "quadrum": {
+        "0": "Aprimay",
+        "1": "Jugust",
+        "2": "Septober",
+        "3": "Decembary"
+      },
+      "rocks": {
+        "0": "Sandstone",
+        "1": "Granite",
+        "2": "Limestone",
+        "3": "Slate",
+        "4": "Marble",
+        "5": "Solid ice"
       }
     },
     "map": {
@@ -99,7 +560,7 @@
       "toGlobe": "Back to the planet",
       "pin": "Pin",
       "removePin": "Remove pin",
-      "length": "{n} cells",
+      "length": "{n, plural, one {# cell} other {# cells}}",
       "places": { "geyser": "Steam geyser" },
       "terrain": {
         "1": "Deep water",
