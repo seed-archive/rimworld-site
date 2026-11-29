@@ -15,7 +15,7 @@ The RimWorld section of Seed Archive, to be served at https://seedarchive.gg/rim
 Languages (D20): `/rimworld/<lang>/…` with `en`, `ru`, `es`, `de`; only `PUBLISHED` (`en` today) is built. No
 language → 308 to `/en/…`; an unpublished one → 307 to the English page; any other → 404 (`next.config.ts`). A
 translation adds `lib/i18n/<lang>.json`, `content/<lang>/`, and the language to `MESSAGES` and `PUBLISHED`.
-| `public`     | static files; `wasm/` the RimWorld generator built to WebAssembly (`rimworld.js`, `rimworld_bg.wasm`, generated) |
+| `public`     | static files; `wasm/` the RimWorld generator built to WebAssembly (`rimworld.js`, `rimworld_bg.wasm`, generated); `globe/` the globe's pictures and `factions-<dlc>.bin`, the factions data for each set of DLC the globe settles (generated; the page fetches the chosen set's) |
 
 ## Run
 

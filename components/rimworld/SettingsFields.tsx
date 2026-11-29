@@ -2,6 +2,8 @@
 
 import { type Control, Controller } from "react-hook-form";
 import Box from "@mui/material/Box";
+import Checkbox from "@mui/material/Checkbox";
+import ListItemText from "@mui/material/ListItemText";
 import MenuItem from "@mui/material/MenuItem";
 import Slider from "@mui/material/Slider";
 import TextField from "@mui/material/TextField";
@@ -12,6 +14,7 @@ import {
   COVERAGES,
   DEV_COVERAGES,
   DEV_MAP_SIZES,
+  DLCS,
   LARGE_MAP,
   MAP_SIZES,
   POLLUTION_STEP,
@@ -121,6 +124,58 @@ export function WorldFields({
         )}
       />
     </>
+  );
+}
+
+// The DLC the world is made with: a list of checkboxes (the owner,
+// 2026-11-26), kept as one bit a DLC.
+export function DlcField({ control }: { control: Control<Settings> }) {
+  const intl = useIntl();
+  const name = (d: (typeof DLCS)[number]) =>
+    intl.formatMessage({ id: `settings.dlcs.${d}` });
+  return (
+    <Controller
+      name="dlc"
+      control={control}
+      render={({ field }) => {
+        const chosen = DLCS.filter((_, i) => field.value & (1 << i));
+        return (
+          <TextField
+            id="settings-dlc"
+            select
+            size="small"
+            sx={{ minWidth: 170, flexShrink: 0 }}
+            label={intl.formatMessage({ id: "settings.dlc" })}
+            value={chosen}
+            onChange={(event) => {
+              const value = event.target.value as unknown as string[];
+              field.onChange(
+                DLCS.reduce(
+                  (mask, d, i) => (value.includes(d) ? mask | (1 << i) : mask),
+                  0,
+                ),
+              );
+            }}
+            slotProps={{
+              select: {
+                multiple: true,
+                renderValue: () =>
+                  chosen.length === 0
+                    ? intl.formatMessage({ id: "settings.dlcNone" })
+                    : intl.formatList(chosen.map(name)),
+              },
+            }}
+          >
+            {DLCS.map((d) => (
+              <MenuItem key={d} value={d}>
+                <Checkbox size="small" checked={chosen.includes(d)} />
+                <ListItemText primary={name(d)} />
+              </MenuItem>
+            ))}
+          </TextField>
+        );
+      }}
+    />
   );
 }
 

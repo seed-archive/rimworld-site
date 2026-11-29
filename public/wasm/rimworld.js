@@ -32,8 +32,6 @@ export function globeCellCorners(coverage) {
 }
 
 /**
- * A palette byte a tile. Layer 0, the ground: the biome (`planet::BIOMES`, place plus one). Layer 1: the
- * hilliness, 1 flat .. 5 impassable, 0 under water. No other layer yet: all zeros.
  * @param {string} seed
  * @param {number} coverage
  * @param {number} layer
@@ -63,7 +61,83 @@ export function globeCorners(coverage) {
 }
 
 /**
- * The world's lines through tile centres (`planet::rivers::Rivers::lines`): `count`, then `count` pairs `tile,
+ * The factions step's data for one set of DLC (the packs bit mask), as the page fetched it: a static file the
+ * RimWorld generator writes for each set whose world is Tested against a save (the game's tables as numbers and
+ * strings, no field names). Fetched only when that set is chosen, so the WebAssembly stays small. True when it
+ * reads.
+ * @param {number} packs
+ * @param {Uint8Array | number[]} bytes
+ * @returns {boolean}
+ */
+export function globeFactionData(packs, bytes) {
+    const val2 = +packs;
+    const ptr0 = passArray8ToWasm0(bytes, wasm.__wbindgen_malloc);
+    const len0 = WASM_VECTOR_LEN;
+    const ret = wasm.globeFactionData(val2, ptr0, len0);
+    return ret !== 0;
+}
+
+/**
+ * The world's factions, one a line, by tabs: the def's name, the faction's name, its world map icon (empty when
+ * none) and its colour as `#rrggbb`.
+ * @param {string} seed
+ * @param {number} coverage
+ * @returns {string}
+ */
+export function globeFactions(seed, coverage) {
+    let deferred3_0;
+    let deferred3_1;
+    try {
+        const val2 = +coverage;
+        const ptr0 = passStringToWasm0(seed, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+        const len0 = WASM_VECTOR_LEN;
+        const ret = wasm.globeFactions(ptr0, len0, val2);
+        deferred3_0 = ret[0];
+        deferred3_1 = ret[1];
+        return getStringFromWasm0(ret[0], ret[1]);
+    } finally {
+        wasm.__wbindgen_free(deferred3_0, deferred3_1, 1);
+    }
+}
+
+/**
+ * The coastal landmarks' water (islands, bays, fjords…, which the game draws as a mask in the tile's own ground):
+ * 14 numbers a landmark as `globeLandmarkSprites`, the cell in the site's mask sheet. Empty without Odyssey or
+ * before the set's data.
+ * @param {string} seed
+ * @param {number} coverage
+ * @returns {Float32Array}
+ */
+export function globeLandmarkMasks(seed, coverage) {
+    const val2 = +coverage;
+    const ptr0 = passStringToWasm0(seed, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+    const len0 = WASM_VECTOR_LEN;
+    const ret = wasm.globeLandmarkMasks(ptr0, len0, val2);
+    var v3 = getArrayF32FromWasm0(ret[0], ret[1]).slice();
+    wasm.__wbindgen_free(ret[0], ret[1] * 4, 4);
+    return v3;
+}
+
+/**
+ * The landmarks' pictures: 14 numbers a landmark, the quad's corners on the unit
+ * sphere then the column and row of its 128-pixel cell in the site's landmark sheet. Empty without Odyssey or
+ * before the set's data.
+ * @param {string} seed
+ * @param {number} coverage
+ * @returns {Float32Array}
+ */
+export function globeLandmarkSprites(seed, coverage) {
+    const val2 = +coverage;
+    const ptr0 = passStringToWasm0(seed, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+    const len0 = WASM_VECTOR_LEN;
+    const ret = wasm.globeLandmarkSprites(ptr0, len0, val2);
+    var v3 = getArrayF32FromWasm0(ret[0], ret[1]).slice();
+    wasm.__wbindgen_free(ret[0], ret[1] * 4, 4);
+    return v3;
+}
+
+/**
+ * The world's lines through tile centres: `count`, then `count` pairs `tile,
  * kind`, the kind that of the segment leaving the tile, the last tile's the segment it ends. Kinds 0–3 the rivers,
  * HugeRiver, LargeRiver, River, Creek; 4–8 kept for the roads (DirtPath, DirtRoad, StoneRoad, AncientAsphaltRoad,
  * AncientAsphaltHighway), not generated yet; 255 a segment not drawn, which gives a branch its direction into
@@ -86,7 +160,47 @@ export function globeLines(seed, coverage, mouths) {
 }
 
 /**
- * The rivers as the game draws them (`planet::river_mesh`): triangles, three vertices each, four numbers a vertex,
+ * The orbit settlements' names, one a line in `globeOrbitTowns`' order.
+ * @param {string} seed
+ * @param {number} coverage
+ * @returns {string}
+ */
+export function globeOrbitNames(seed, coverage) {
+    let deferred3_0;
+    let deferred3_1;
+    try {
+        const val2 = +coverage;
+        const ptr0 = passStringToWasm0(seed, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+        const len0 = WASM_VECTOR_LEN;
+        const ret = wasm.globeOrbitNames(ptr0, len0, val2);
+        deferred3_0 = ret[0];
+        deferred3_1 = ret[1];
+        return getStringFromWasm0(ret[0], ret[1]);
+    } finally {
+        wasm.__wbindgen_free(deferred3_0, deferred3_1, 1);
+    }
+}
+
+/**
+ * Odyssey's orbit settlements, three numbers each: faction (an index into `globeFactions`' lines, after the
+ * surface's factions), latitude and longitude in degrees; empty without Odyssey or before the set's data is in.
+ * Their names, one a line in the same order, are `globeOrbitNames`.
+ * @param {string} seed
+ * @param {number} coverage
+ * @returns {Float64Array}
+ */
+export function globeOrbitTowns(seed, coverage) {
+    const val2 = +coverage;
+    const ptr0 = passStringToWasm0(seed, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+    const len0 = WASM_VECTOR_LEN;
+    const ret = wasm.globeOrbitTowns(ptr0, len0, val2);
+    var v3 = getArrayF64FromWasm0(ret[0], ret[1]).slice();
+    wasm.__wbindgen_free(ret[0], ret[1] * 8, 8);
+    return v3;
+}
+
+/**
+ * The rivers as the game draws them: triangles, three vertices each, four numbers a vertex,
  * xyz on the unit sphere (lifted about 1e-4) and the opacity 0–1. Pass 0 the border, 1 the water.
  * @param {string} seed
  * @param {number} coverage
@@ -105,7 +219,25 @@ export function globeRiverMesh(seed, coverage, pass) {
 }
 
 /**
- * The world map's hill sprites (`planet::hills::sprites`): 14 numbers a sprite, the quad's four corners on the
+ * The roads as `globeLines` gives lines: `count`, then `count` pairs `tile, kind`, kinds 4–8 for DirtPath,
+ * DirtRoad, StoneRoad, AncientAsphaltRoad, AncientAsphaltHighway (the road defs' order, plus 4). Empty for a set
+ * of DLC not ported yet. A line is one kind; one that joins a better road begins with a hidden segment (255).
+ * @param {string} seed
+ * @param {number} coverage
+ * @returns {Uint32Array}
+ */
+export function globeRoads(seed, coverage) {
+    const val2 = +coverage;
+    const ptr0 = passStringToWasm0(seed, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+    const len0 = WASM_VECTOR_LEN;
+    const ret = wasm.globeRoads(ptr0, len0, val2);
+    var v3 = getArrayU32FromWasm0(ret[0], ret[1]).slice();
+    wasm.__wbindgen_free(ret[0], ret[1] * 4, 4);
+    return v3;
+}
+
+/**
+ * The world map's hill sprites: 14 numbers a sprite, the quad's four corners on the
  * unit sphere (texture u, v = 0 0, 0 1, 1 1, 1 0, v up), then the column and row of its 64-pixel cell in the
  * site's hill sheet.
  * @param {string} seed
@@ -119,6 +251,72 @@ export function globeSprites(seed, coverage) {
     const ret = wasm.globeSprites(ptr0, len0, val2);
     var v3 = getArrayF32FromWasm0(ret[0], ret[1]).slice();
     wasm.__wbindgen_free(ret[0], ret[1] * 4, 4);
+    return v3;
+}
+
+/**
+ * What is on a tile beyond its ground, one line a thing, by tabs, in the game's English labels:
+ * `settlement	name	faction name`, `landmark	name	kind`, `mutator	label`, `road	def`, `pollution	0..1`.
+ * Empty before the set's data.
+ * @param {string} seed
+ * @param {number} coverage
+ * @param {number} tile
+ * @returns {string}
+ */
+export function globeTileFeatures(seed, coverage, tile) {
+    let deferred4_0;
+    let deferred4_1;
+    try {
+        const val2 = +coverage;
+        const val3 = +tile;
+        const ptr0 = passStringToWasm0(seed, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+        const len0 = WASM_VECTOR_LEN;
+        const ret = wasm.globeTileFeatures(ptr0, len0, val2, val3);
+        deferred4_0 = ret[0];
+        deferred4_1 = ret[1];
+        return getStringFromWasm0(ret[0], ret[1]);
+    } finally {
+        wasm.__wbindgen_free(deferred4_0, deferred4_1, 1);
+    }
+}
+
+/**
+ * The settlements' names, one a line in `globeTowns`' order (the game's name grammar).
+ * @param {string} seed
+ * @param {number} coverage
+ * @returns {string}
+ */
+export function globeTownNames(seed, coverage) {
+    let deferred3_0;
+    let deferred3_1;
+    try {
+        const val2 = +coverage;
+        const ptr0 = passStringToWasm0(seed, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+        const len0 = WASM_VECTOR_LEN;
+        const ret = wasm.globeTownNames(ptr0, len0, val2);
+        deferred3_0 = ret[0];
+        deferred3_1 = ret[1];
+        return getStringFromWasm0(ret[0], ret[1]);
+    } finally {
+        wasm.__wbindgen_free(deferred3_0, deferred3_1, 1);
+    }
+}
+
+/**
+ * The settlements, five numbers each in add order: the tile, the faction (an index into `globeFactions`),
+ * whether it is that faction's first, and the tile centre's latitude and longitude in the globe's frame (degrees,
+ * `asin(y)` and `atan2(x, z)`). Empty for a set of DLC not ported yet.
+ * @param {string} seed
+ * @param {number} coverage
+ * @returns {Float64Array}
+ */
+export function globeTowns(seed, coverage) {
+    const val2 = +coverage;
+    const ptr0 = passStringToWasm0(seed, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+    const len0 = WASM_VECTOR_LEN;
+    const ret = wasm.globeTowns(ptr0, len0, val2);
+    var v3 = getArrayF64FromWasm0(ret[0], ret[1]).slice();
+    wasm.__wbindgen_free(ret[0], ret[1] * 8, 8);
     return v3;
 }
 
@@ -336,6 +534,11 @@ function getFloat64ArrayMemory0() {
     return cachedFloat64ArrayMemory0;
 }
 
+function getStringFromWasm0(ptr, len) {
+    ptr = ptr >>> 0;
+    return decodeText(getUint8ArrayMemory0().subarray(ptr, ptr + len));
+}
+
 let cachedUint32ArrayMemory0 = null;
 function getUint32ArrayMemory0() {
     if (cachedUint32ArrayMemory0 === null || cachedUint32ArrayMemory0.byteLength === 0) {
@@ -350,6 +553,13 @@ function getUint8ArrayMemory0() {
         cachedUint8ArrayMemory0 = new Uint8Array(wasm.memory.buffer);
     }
     return cachedUint8ArrayMemory0;
+}
+
+function passArray8ToWasm0(arg, malloc) {
+    const ptr = malloc(arg.length * 1, 1) >>> 0;
+    getUint8ArrayMemory0().set(arg, ptr / 1);
+    WASM_VECTOR_LEN = arg.length;
+    return ptr;
 }
 
 function passStringToWasm0(arg, malloc, realloc) {
@@ -387,6 +597,20 @@ function passStringToWasm0(arg, malloc, realloc) {
 
     WASM_VECTOR_LEN = offset;
     return ptr;
+}
+
+let cachedTextDecoder = new TextDecoder('utf-8', { ignoreBOM: true });
+cachedTextDecoder.decode();
+const MAX_SAFARI_DECODE_BYTES = 2146435072;
+let numBytesDecoded = 0;
+function decodeText(bytes) {
+    numBytesDecoded += bytes.length;
+    if (numBytesDecoded >= MAX_SAFARI_DECODE_BYTES) {
+        cachedTextDecoder = new TextDecoder('utf-8', { ignoreBOM: true });
+        cachedTextDecoder.decode();
+        numBytesDecoded = bytes.length;
+    }
+    return cachedTextDecoder.decode(bytes);
 }
 
 const cachedTextEncoder = new TextEncoder();

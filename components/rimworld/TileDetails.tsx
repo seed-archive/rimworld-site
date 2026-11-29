@@ -6,7 +6,7 @@ import TableBody from "@mui/material/TableBody";
 import TableCell from "@mui/material/TableCell";
 import TableRow from "@mui/material/TableRow";
 import Typography from "@mui/material/Typography";
-import type { GlobeClient } from "@seed-archive/globe/client";
+import type { CellsClient } from "@seed-archive/globe-cells/client";
 import { FormattedMessage, FormattedNumber } from "react-intl";
 
 // The game's growing temperatures for a twelfth's average, °C (a plant's
@@ -41,7 +41,7 @@ export const isWater = (tile: Tile) => WATER.has(tile.biome);
 
 // A tile read in the generator's worker; null past the last tile.
 export async function readTile(
-  client: GlobeClient,
+  client: CellsClient,
   key: string,
   coverage: number,
   id: number,
