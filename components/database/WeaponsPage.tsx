@@ -1,0 +1,193 @@
+"use client";
+
+import Table from "@mui/material/Table";
+import TableBody from "@mui/material/TableBody";
+import TableCell from "@mui/material/TableCell";
+import TableContainer from "@mui/material/TableContainer";
+import TableRow from "@mui/material/TableRow";
+import Typography from "@mui/material/Typography";
+import { FormattedMessage, useIntl } from "react-intl";
+
+import {
+  Head,
+  PackSections,
+  QualityTable,
+  RecipeCells,
+} from "@/components/database/Craft";
+import { DatabasePage } from "@/components/database/DatabasePage";
+import type { RecipeData } from "@/lib/rimworld/craft";
+
+// One weapon as the RimWorld generator writes it (`lib/rimworld/weapons.json`).
+export type Weapon = {
+  def: string;
+  label: string;
+  pack: string;
+  category: string;
+  tech: string | null;
+  mass: number | null;
+  ranged?: {
+    damage: number | null;
+    pierce: number | null;
+    burst: number;
+    range: number | null;
+    warmup: number;
+    cooldown: number;
+    accuracy: (number | null)[];
+    dps: number | null;
+  };
+  melee?: {
+    power: number;
+    cooldown: number;
+    kind: string;
+    dps: number;
+    dpsMax: number;
+  };
+};
+
+export type Quality = Record<
+  string,
+  { factors: number[]; maxGain: (number | null)[] }
+>;
+
+// What quality changes on a weapon (`StatPart_Quality` of these stats).
+const WEAPON_QUALITY = [
+  "MeleeWeapon_DamageMultiplier",
+  "RangedWeapon_DamageMultiplier",
+  "RangedWeapon_ArmorPenetrationMultiplier",
+  "AccuracyShort",
+  "MarketValue",
+];
+
+// The game's tech levels in order, for sorting within a DLC.
+const TECH_ORDER = [
+  "Neolithic",
+  "Medieval",
+  "Industrial",
+  "Spacer",
+  "Ultra",
+  "Archotech",
+];
+const byTech = (a: Weapon, b: Weapon) =>
+  TECH_ORDER.indexOf(a.tech ?? "") - TECH_ORDER.indexOf(b.tech ?? "");
+const recipe = (book: RecipeData, def: string) =>
+  book.rows.find((r) => r[0] === `thing:${def}`) ?? null;
+
+// The database's weapons (the owner, 2026-11-27: what quality does first, then
+// a section a DLC, each weapon with its recipe): ranged and melee tables.
+export function WeaponsPage(props: {
+  weapons: Weapon[];
+  book: RecipeData;
+  quality: Quality;
+}) {
+  const intl = useIntl();
+  const n = (v: number | null | undefined, digits = 1) =>
+    v == null ? "—" : intl.formatNumber(v, { maximumFractionDigits: digits });
+  const pct = (v: number | null | undefined) =>
+    v == null ? "—" : intl.formatNumber(v, { style: "percent" });
+  const name = (w: Weapon) => w.label;
+  return (
+    <DatabasePage page="weapons" crumb="archive.weapons">
+      <QualityTable quality={props.quality} stats={WEAPON_QUALITY} />
+      <PackSections
+        items={[...props.weapons].sort(byTech)}
+        packOf={(w) => w.pack}
+        render={(weapons) => (
+          <>
+            {weapons.some((w) => w.ranged) ? (
+              <>
+                <Typography variant="h6" component="h3" gutterBottom>
+                  <FormattedMessage id="pages.database.weapons.ranged" />
+                </Typography>
+                <TableContainer sx={{ mb: 3 }}>
+                  <Table size="small">
+                    <Head
+                      ids={[
+                        "name",
+                        "damage",
+                        "pierce",
+                        "range",
+                        "dps",
+                        "accuracy",
+                      ]}
+                      prefix="pages.database.weapons.head"
+                    />
+                    <TableBody>
+                      {weapons
+                        .filter((w) => w.ranged)
+                        .map((w) => (
+                          <TableRow key={w.def}>
+                            <TableCell>{name(w)}</TableCell>
+                            <TableCell>
+                              {n(w.ranged!.damage, 0)}
+                              {w.ranged!.burst > 1
+                                ? ` × ${w.ranged!.burst}`
+                                : null}
+                            </TableCell>
+                            <TableCell>{pct(w.ranged!.pierce)}</TableCell>
+                            <TableCell>{n(w.ranged!.range)}</TableCell>
+                            <TableCell>{n(w.ranged!.dps)}</TableCell>
+                            <TableCell>
+                              {w
+                                .ranged!.accuracy.map((a) => pct(a))
+                                .join(" / ")}
+                            </TableCell>
+                            <RecipeCells
+                              row={recipe(props.book, w.def)}
+                              book={props.book}
+                            />
+                          </TableRow>
+                        ))}
+                    </TableBody>
+                  </Table>
+                </TableContainer>
+              </>
+            ) : null}
+            {weapons.some((w) => w.melee) ? (
+              <>
+                <Typography variant="h6" component="h3" gutterBottom>
+                  <FormattedMessage id="pages.database.weapons.melee" />
+                </Typography>
+                <TableContainer sx={{ mb: 3 }}>
+                  <Table size="small">
+                    <Head
+                      ids={["name", "hit", "dpsMelee"]}
+                      prefix="pages.database.weapons.head"
+                    />
+                    <TableBody>
+                      {weapons
+                        .filter((w) => w.melee)
+                        .map((w) => (
+                          <TableRow key={w.def}>
+                            <TableCell>{name(w)}</TableCell>
+                            <TableCell>
+                              {intl.formatMessage(
+                                { id: "pages.database.weapons.hit" },
+                                {
+                                  power: w.melee!.power,
+                                  cooldown: n(w.melee!.cooldown),
+                                  kind: w.melee!.kind.toLowerCase(),
+                                },
+                              )}
+                            </TableCell>
+                            <TableCell>
+                              {w.melee!.dps === w.melee!.dpsMax
+                                ? n(w.melee!.dps)
+                                : `${n(w.melee!.dps)}–${n(w.melee!.dpsMax)}`}
+                            </TableCell>
+                            <RecipeCells
+                              row={recipe(props.book, w.def)}
+                              book={props.book}
+                            />
+                          </TableRow>
+                        ))}
+                    </TableBody>
+                  </Table>
+                </TableContainer>
+              </>
+            ) : null}
+          </>
+        )}
+      />
+    </DatabasePage>
+  );
+}

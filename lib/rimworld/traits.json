@@ -1,0 +1,823 @@
+{
+  "traits": [
+    [
+      "Nudist",
+      0,
+      "nudist",
+      "Core",
+      "This colonist enjoys the feeling of freedom that comes from being nude. He can handle clothing, but will be happier without it.",
+      [],
+      [],
+      0.7
+    ],
+    [
+      "Bloodlust",
+      0,
+      "bloodlust",
+      "Core",
+      "This colonist gets a rush from hurting people, and never minds the sight of blood or death. He is four times as likely to start a social fight as others.",
+      [
+        ["workNeed", "Violent"],
+        ["socialFight", 4]
+      ],
+      [],
+      0.8
+    ],
+    [
+      "Kind",
+      0,
+      "kind",
+      "Core",
+      "This colonist is an exceptionally agreeable and giving person. He rarely insults others or starts fights, and will sometimes offer kind words to brighten the moods of those around him. He also never judges people by their appearance.",
+      [["stat", "global certainty loss factor", "×", 2, "PercentZero"]],
+      ["abrasive", "psychopath"],
+      2
+    ],
+    [
+      "Psychopath",
+      0,
+      "psychopath",
+      "Core",
+      "This colonist has no empathy. The suffering of others doesn't bother him at all. He doesn't mind if others are butchered, left unburied, imprisoned, or sold to slavery - unless it affects him. He also feels no mood boost from socializing.",
+      [["stat", "global certainty loss factor", "×", 0.5, "PercentZero"]],
+      ["kind"],
+      1
+    ],
+    [
+      "Cannibal",
+      0,
+      "cannibal",
+      "Core",
+      "This colonist was taught that eating human meat is wrong and horrible. But one time, long ago, he tried it... And he liked it.",
+      [],
+      [],
+      0.6
+    ],
+    [
+      "Abrasive",
+      0,
+      "abrasive",
+      "Core",
+      "This colonist always says exactly what's on his mind, especially if it's bugging him. That tends to rub people the wrong way.",
+      [
+        ["workNeed", "Social"],
+        ["stat", "global certainty loss factor", "×", 0.5, "PercentZero"],
+        ["value", -0.15]
+      ],
+      ["kind"],
+      1
+    ],
+    [
+      "TooSmart",
+      0,
+      "too smart",
+      "Core",
+      "This colonist is too smart for his own good. He learns everything much faster than everyone, but can be quite eccentric.",
+      [
+        ["workNeed", "Intellectual"],
+        ["stat", "global learning factor", "+", 0.75, "PercentZero"],
+        ["stat", "mental break threshold", "+", 0.12, "PercentZero"],
+        ["stat", "global certainty loss factor", "×", 0.5, "PercentZero"]
+      ],
+      ["iron-willed", "slow learner"],
+      1
+    ],
+    [
+      "Brawler",
+      0,
+      "brawler",
+      "Core",
+      "This colonist likes to fight up close and personal. His accuracy is greatly increased in melee combat, but he'll be very unhappy if asked to carry a ranged weapon.",
+      [
+        ["workNeed", "Violent"],
+        ["stat", "melee hit chance", "+", 4, "PercentZero"],
+        ["skill", "melee", 4],
+        ["skill", "shooting", -10],
+        ["noInspiration", "shoot frenzy"]
+      ],
+      ["careful shooter", "wimp"],
+      1
+    ],
+    [
+      "Masochist",
+      0,
+      "masochist",
+      "Core",
+      "For this colonist, there's something exciting about getting hurt. He doesn't know why, he's just wired differently.",
+      [],
+      ["wimp"],
+      0.5
+    ],
+    [
+      "NightOwl",
+      0,
+      "night owl",
+      "Core",
+      "This colonist likes to be up during the night, and sleep during the day. He gets a mood bonus if awake at night (23h-6h) and mood loss if awake during the day (11h-18h). He doesn't get a mood penalty for being in the dark.",
+      [],
+      [],
+      1.3
+    ],
+    [
+      "Greedy",
+      0,
+      "greedy",
+      "Core",
+      "This colonist needs a really impressive bedroom. He gets a mood loss if he doesn't get what he wants.",
+      [],
+      ["ascetic", "jealous"],
+      1
+    ],
+    [
+      "Jealous",
+      0,
+      "jealous",
+      "Core",
+      "For this colonist, it's degrading to have a less impressive bedroom than someone else. He gets a mood loss if any colonist has a more impressive bedroom.",
+      [],
+      ["ascetic", "greedy"],
+      1
+    ],
+    [
+      "Ascetic",
+      0,
+      "ascetic",
+      "Core",
+      "This colonist has forsaken physical comforts and enjoyments in favor of a simple, pure lifestyle. He will become unhappy if he has a bedroom that's too impressive. He also dislikes fancy food and prefers to eat raw. He never judges others by their appearance.",
+      [["stat", "global certainty loss factor", "×", 0.5, "PercentZero"]],
+      ["gourmand", "greedy", "jealous"],
+      0.7
+    ],
+    [
+      "Gay",
+      0,
+      "gay",
+      "Core",
+      "This colonist is romantically attracted to people of his own gender.",
+      [],
+      ["asexual", "bisexual"],
+      0.3
+    ],
+    [
+      "Bisexual",
+      0,
+      "bisexual",
+      "Core",
+      "This colonist is romantically attracted to both men and women.",
+      [],
+      ["asexual", "gay"],
+      0.2
+    ],
+    [
+      "Asexual",
+      0,
+      "asexual",
+      "Core",
+      "This colonist has no sexual attraction to anyone at all.",
+      [],
+      ["bisexual", "gay"],
+      0.2
+    ],
+    [
+      "AnnoyingVoice",
+      0,
+      "annoying voice",
+      "Core",
+      "This colonist's voice has a particularly grating, nasal quality to it, and he tends to talk in barked, garbled phrases. This predisposes others to dislike him.",
+      [["value", -0.2]],
+      [],
+      0.5
+    ],
+    [
+      "CreepyBreathing",
+      0,
+      "creepy breathing",
+      "Core",
+      "This colonist breathes heavily all the time, and sweats constantly. People find it creepy.",
+      [["value", -0.1]],
+      [],
+      0.5
+    ],
+    [
+      "Pyromaniac",
+      0,
+      "pyromaniac",
+      "Core",
+      "This colonist loves fire. He will never extinguish fires, and will occasionally go on random fire starting sprees. He will be happy around flames, and happier when wielding an incendiary weapon.",
+      [
+        ["workOff", "Firefighting"],
+        ["breakOnly", "fire starting spree"],
+        ["randomBreak", "fire starting spree"],
+        ["value", -0.2]
+      ],
+      [],
+      0.8
+    ],
+    [
+      "Wimp",
+      0,
+      "wimp",
+      "Core",
+      "This colonist is weak and cowardly. Even a little pain will immobilize him.",
+      [
+        ["stat", "pain shock threshold", "+", -0.5, "PercentZero"],
+        ["stat", "global certainty loss factor", "×", 2, "PercentZero"],
+        ["value", -0.15]
+      ],
+      ["brawler", "masochist"],
+      1
+    ],
+    [
+      "Nimble",
+      0,
+      "nimble",
+      "Core",
+      "This colonist has remarkable kinesthetic intelligence. He seems to dance around danger with preternatural grace.",
+      [
+        ["stat", "melee dodge chance", "+", 15, "PercentZero"],
+        ["stat", "trap spring chance", "×", 0.1, "PercentZero"]
+      ],
+      [],
+      1
+    ],
+    [
+      "FastLearner",
+      0,
+      "fast learner",
+      "Core",
+      "This colonist has a knack for learning. He picks things up much faster than others.",
+      [["stat", "global learning factor", "+", 0.75, "PercentZero"]],
+      ["slow learner"],
+      1
+    ],
+    [
+      "SlowLearner",
+      0,
+      "slow learner",
+      "Core",
+      "This colonist is slow on the uptake. He learns much slower than others.",
+      [
+        ["stat", "global learning factor", "+", -0.75, "PercentZero"],
+        ["stat", "global certainty loss factor", "×", 0.5, "PercentZero"]
+      ],
+      ["fast learner", "too smart"],
+      1
+    ],
+    [
+      "Undergrounder",
+      0,
+      "undergrounder",
+      "Core",
+      "This colonist has no need to experience the outdoors or light. He will never feel cooped up or get cabin fever and is not bothered by darkness. However, this colonist will be unhappy while outdoors.",
+      [
+        ["needOn", "indoors"],
+        ["needOff", "outdoors"]
+      ],
+      [],
+      0.2
+    ],
+    [
+      "Transhumanist",
+      0,
+      "body modder",
+      "Core",
+      "This colonist feels limited in his feeble human body. He often dreams of being enhanced with artificial body parts or xenogenetics.",
+      [],
+      ["body purist"],
+      0.9
+    ],
+    [
+      "BodyPurist",
+      0,
+      "body purist",
+      "Core",
+      "This colonist believes the human body is limited for a reason. To him, artificial body parts and xenogenes are unethical and disgusting.",
+      [],
+      ["body modder"],
+      0.7
+    ],
+    [
+      "DislikesMen",
+      0,
+      "misandrist",
+      "Core",
+      "This colonist really dislikes and distrusts men.",
+      [],
+      [],
+      0.3
+    ],
+    [
+      "DislikesWomen",
+      0,
+      "misogynist",
+      "Core",
+      "This colonist really dislikes and distrusts women.",
+      [],
+      [],
+      1.7
+    ],
+    [
+      "GreatMemory",
+      0,
+      "great memory",
+      "Core",
+      "This colonist has a fantastic memory for detail. He will lose unused skills at half the rate of other people.",
+      [],
+      [],
+      1.1
+    ],
+    [
+      "Tough",
+      0,
+      "tough",
+      "Core",
+      "This colonist has thick skin, dense flesh, and durable bones. He takes much less damage than other people from the same blows. He is extremely hard to kill.",
+      [["stat", "incoming damage multiplier", "×", 0.5, "PercentZero"]],
+      ["delicate"],
+      1.1
+    ],
+    [
+      "TorturedArtist",
+      0,
+      "tortured artist",
+      "Core",
+      "This colonist feels alienated and misunderstood by other human beings. He will have a constant mood debuff, but gain a chance (50%) to get a creativity inspiration after a mental break.",
+      [
+        ["passion", "artistic"],
+        ["breakInspiration", 0.5, "inspired creativity"]
+      ],
+      [],
+      0.6
+    ],
+    [
+      "Gourmand",
+      0,
+      "gourmand",
+      "Core",
+      "This colonist's life revolves around food. He gets hungry quickly, and will occasionally be overcome with the urge to eat ravenously, even when not hungry.",
+      [
+        ["skill", "cooking", 4],
+        ["breakOnly", "binging on food"],
+        ["randomBreak", "binging on food"],
+        ["hunger", 1.5]
+      ],
+      ["ascetic"],
+      1.0
+    ],
+    [
+      "QuickSleeper",
+      0,
+      "quick sleeper",
+      "Core",
+      "This colonist doesn't need as much sleep as the average person. Whether he's sleeping on a bed or on the ground, he will be fully rested in about two thirds the usual time.",
+      [["stat", "rest rate multiplier", "+", 0.5, "PercentZero"]],
+      [],
+      1
+    ],
+    [
+      "SpeedOffset",
+      -1,
+      "slowpoke",
+      "Core",
+      "This colonist is always falling behind the group whenever he goes anywhere.",
+      [
+        ["stat", "move speed", "+", -0.2, "FloatTwo"],
+        ["noInspiration", "go frenzy"]
+      ],
+      [],
+      2
+    ],
+    [
+      "SpeedOffset",
+      1,
+      "fast walker",
+      "Core",
+      "This colonist likes to be where he's going. He walks quicker than most people.",
+      [["stat", "move speed", "+", 0.2, "FloatTwo"]],
+      [],
+      2
+    ],
+    [
+      "SpeedOffset",
+      2,
+      "jogger",
+      "Core",
+      "This colonist always moves with a sense of urgency - so much so that others often fail to keep up.",
+      [["stat", "move speed", "+", 0.4, "FloatTwo"]],
+      [],
+      2
+    ],
+    [
+      "DrugDesire",
+      2,
+      "chemical fascination",
+      "Core",
+      "This colonist is utterly fascinated with chemical sources of enjoyment. Consuming recreational drugs will create a good mood, while abstaining will lead to increasing frustration over time and possibly drug binges. He will ignore directives to not use recreational drugs, and will consume more than a normal person.",
+      [["value", -0.15]],
+      [],
+      3
+    ],
+    [
+      "DrugDesire",
+      1,
+      "chemical interest",
+      "Core",
+      "This colonist has an unusual interest in chemical sources of enjoyment. Consuming recreational drugs will create a good mood, while abstaining will lead to increasing frustration over time and possible drug binges. He will ignore directives to not use recreational drugs, and will consume more than a normal person.",
+      [["value", -0.1]],
+      [],
+      3
+    ],
+    [
+      "DrugDesire",
+      -1,
+      "teetotaler",
+      "Core",
+      "This colonist abhors the idea of gaining pleasure from chemicals. He strictly avoids alcohol and recreational drugs.",
+      [
+        ["noBreak", "binging on drug"],
+        ["noBreak", "binging on drug"]
+      ],
+      [],
+      3
+    ],
+    [
+      "NaturalMood",
+      2,
+      "sanguine",
+      "Core",
+      "This colonist is just naturally upbeat about his situation, pretty much all the time, no matter what it is.",
+      [],
+      [],
+      2
+    ],
+    [
+      "NaturalMood",
+      1,
+      "optimist",
+      "Core",
+      "This colonist is naturally optimistic about life. It's hard to get him down.",
+      [],
+      [],
+      2
+    ],
+    [
+      "NaturalMood",
+      -1,
+      "pessimist",
+      "Core",
+      "This colonist tends to look on the bad side of life.",
+      [],
+      [],
+      2
+    ],
+    [
+      "NaturalMood",
+      -2,
+      "depressive",
+      "Core",
+      "This colonist is perenially unhappy. He has trouble sustaining a good mood even when everything is fine.",
+      [],
+      [],
+      2
+    ],
+    [
+      "Nerves",
+      2,
+      "iron-willed",
+      "Core",
+      "This colonist's will is an iron shield. He keeps going through thick and thin, when others broke down long before.",
+      [
+        ["stat", "mental break threshold", "+", -0.18, "PercentZero"],
+        ["stat", "global certainty loss factor", "×", 0.25, "PercentZero"]
+      ],
+      ["too smart"],
+      2
+    ],
+    [
+      "Nerves",
+      1,
+      "steadfast",
+      "Core",
+      "This colonist is mentally tough and won't break down under stresses that would crack most people.",
+      [
+        ["stat", "mental break threshold", "+", -0.09, "PercentZero"],
+        ["stat", "global certainty loss factor", "×", 0.5, "PercentZero"]
+      ],
+      ["too smart"],
+      2
+    ],
+    [
+      "Nerves",
+      -1,
+      "nervous",
+      "Core",
+      "This colonist tends to crack under pressure.",
+      [
+        ["stat", "mental break threshold", "+", 0.08, "PercentZero"],
+        ["stat", "global certainty loss factor", "×", 2, "PercentZero"]
+      ],
+      ["too smart"],
+      2
+    ],
+    [
+      "Nerves",
+      -2,
+      "volatile",
+      "Core",
+      "This colonist is on a hair-trigger all the time. He is the first to break in any tough situation.",
+      [
+        ["stat", "mental break threshold", "+", 0.15, "PercentZero"],
+        ["stat", "global certainty loss factor", "×", 3, "PercentZero"]
+      ],
+      ["too smart"],
+      2
+    ],
+    [
+      "Neurotic",
+      1,
+      "neurotic",
+      "Core",
+      "This colonist likes to have things squared away. He will work harder than most to attain this state of affairs, but his nerves can get the better of him.",
+      [
+        ["stat", "global work speed", "+", 0.2, "PercentZero"],
+        ["stat", "mental break threshold", "+", 0.08, "PercentZero"]
+      ],
+      [],
+      1
+    ],
+    [
+      "Neurotic",
+      2,
+      "very neurotic",
+      "Core",
+      "This colonist feels constantly nervous about everything that has to get done. He will work extremely hard to attain this state of affairs, but his nerves can easily get the better of him.",
+      [
+        ["stat", "global work speed", "+", 0.4, "PercentZero"],
+        ["stat", "mental break threshold", "+", 0.14, "PercentZero"]
+      ],
+      [],
+      1
+    ],
+    [
+      "Industriousness",
+      2,
+      "industrious",
+      "Core",
+      "This colonist has an easy time staying on-task and focused, and gets things done much faster than the average person.",
+      [["stat", "global work speed", "+", 0.35, "PercentZero"]],
+      [],
+      2
+    ],
+    [
+      "Industriousness",
+      1,
+      "hard worker",
+      "Core",
+      "This colonist is a natural hard worker and will finish tasks faster than most.",
+      [["stat", "global work speed", "+", 0.2, "PercentZero"]],
+      [],
+      2
+    ],
+    [
+      "Industriousness",
+      -1,
+      "lazy",
+      "Core",
+      "This colonist is a little bit lazy.",
+      [["stat", "global work speed", "+", -0.2, "PercentZero"]],
+      [],
+      2
+    ],
+    [
+      "Industriousness",
+      -2,
+      "slothful",
+      "Core",
+      "This colonist loves idleness and hates anything productive. He moves slowly and rarely stays focused on a task.",
+      [["stat", "global work speed", "+", -0.35, "PercentZero"]],
+      [],
+      2
+    ],
+    [
+      "PsychicSensitivity",
+      2,
+      "psychically hypersensitive",
+      "Core",
+      "This colonist's mind is like a psychic tuning fork. He is extremely sensitive to psychic phenomena.",
+      [["stat", "psychic sensitivity", "+", 0.8, "PercentZero"]],
+      [],
+      2
+    ],
+    [
+      "PsychicSensitivity",
+      1,
+      "psychically sensitive",
+      "Core",
+      "This colonist's mind is unusually sensitive to psychic phenomena.",
+      [["stat", "psychic sensitivity", "+", 0.4, "PercentZero"]],
+      [],
+      2
+    ],
+    [
+      "PsychicSensitivity",
+      -1,
+      "psychically dull",
+      "Core",
+      "This colonist's mind is psychically out of tune with others. He isn't as affected by psychic phenomena.",
+      [["stat", "psychic sensitivity", "+", -0.5, "PercentZero"]],
+      [],
+      2
+    ],
+    [
+      "PsychicSensitivity",
+      -2,
+      "psychically deaf",
+      "Core",
+      "This colonist's mind works on a psychic frequency different from everyone else. He just isn't affected by psychic phenomena.",
+      [["stat", "psychic sensitivity", "+", -1, "PercentZero"]],
+      [],
+      2
+    ],
+    [
+      "ShootingAccuracy",
+      1,
+      "careful shooter",
+      "Core",
+      "This colonist takes more time to aim when shooting. He shoots less often than others, but with more accuracy.",
+      [
+        ["workNeed", "Violent"],
+        ["stat", "aiming time", "+", 0.25, "PercentZero"],
+        ["stat", "shooting accuracy", "+", 5, "PercentOne"]
+      ],
+      ["brawler"],
+      2
+    ],
+    [
+      "ShootingAccuracy",
+      -1,
+      "trigger-happy",
+      "Core",
+      "Pew! Pew! Pew! This colonist just likes pulling the trigger. He shoots faster than others, but less accurately.",
+      [
+        ["workNeed", "Violent"],
+        ["stat", "aiming time", "+", -0.5, "PercentZero"],
+        ["stat", "shooting accuracy", "+", -5, "PercentOne"]
+      ],
+      ["brawler"],
+      2
+    ],
+    [
+      "Beauty",
+      2,
+      "beautiful",
+      "Core",
+      "This colonist is exceptionally beautiful, with an exotic-yet-familiar facial structure and an arresting gaze. People are attracted to him before he even opens his mouth.",
+      [["stat", "beauty", "+", 2, "FloatOne"]],
+      [],
+      2
+    ],
+    [
+      "Beauty",
+      1,
+      "pretty",
+      "Core",
+      "This colonist has a pretty face, which predisposes people to like him.",
+      [["stat", "beauty", "+", 1, "FloatOne"]],
+      [],
+      2
+    ],
+    [
+      "Beauty",
+      -1,
+      "ugly",
+      "Core",
+      "This colonist is somewhat ugly. This subtly repels others during social interactions.",
+      [["stat", "beauty", "+", -1, "FloatOne"]],
+      [],
+      2
+    ],
+    [
+      "Beauty",
+      -2,
+      "staggeringly ugly",
+      "Core",
+      "This colonist is staggeringly ugly. His face looks like a cross between a drawing by an untalented child, a malformed fetus in a jar of formaldehyde, and a piece of modern art. Others must exert conscious effort to look at him while conversing.",
+      [["stat", "beauty", "+", -2, "FloatOne"]],
+      [],
+      2
+    ],
+    [
+      "Immunity",
+      1,
+      "super-immune",
+      "Core",
+      "This colonist has a naturally powerful immune system. He will gain immunity much faster than a normal person would, and can survive illnesses that would kill others.",
+      [["stat", "immunity gain speed", "+", 0.3, "PercentZero"]],
+      [],
+      1
+    ],
+    [
+      "Immunity",
+      -1,
+      "sickly",
+      "Core",
+      "This colonist has an awful immune system. He gets sick more often than usual, frequently with illnesses that nobody in the colony has been afflicted by.",
+      [
+        ["skill", "medical", 4],
+        ["disease", 30]
+      ],
+      [],
+      1
+    ],
+    [
+      "Delicate",
+      0,
+      "delicate",
+      "Biotech",
+      "This colonist has fragile skin and bones. He takes more damage than other people from the same blows.",
+      [["stat", "incoming damage multiplier", "×", 1.15, "PercentZero"]],
+      ["tough"],
+      1
+    ],
+    [
+      "Recluse",
+      0,
+      "recluse",
+      "Biotech",
+      "The fewer people in this colonist's faction, the happier he is. Being alone is best of all.",
+      [],
+      [],
+      0.5
+    ],
+    [
+      "PerfectMemory",
+      0,
+      "perfect memory",
+      "Anomaly",
+      "This colonist has outstanding memory, both in terms of retaining information but also muscle memory. His skills will never decay.",
+      [],
+      [],
+      0
+    ],
+    [
+      "Occultist",
+      0,
+      "occultist",
+      "Anomaly",
+      "This colonist has deep knowledge of the twisted patterns of dark psychic energy. He can study unnatural entities faster than others. He will also periodically teach this inhuman knowledge to others when he gets the chance.",
+      [
+        ["stat", "study efficiency", "+", 1, "PercentZero"],
+        ["stat", "entity study rate", "+", 0.5, "PercentZero"]
+      ],
+      [],
+      0
+    ],
+    [
+      "Joyous",
+      0,
+      "joyous",
+      "Anomaly",
+      "This colonist has the ability to make everyone feel better and inspire them to be the best version of themselves.",
+      [],
+      [],
+      0
+    ],
+    [
+      "BodyMastery",
+      0,
+      "body mastery",
+      "Anomaly",
+      "This colonist doesn't have basic needs like eating, sleeping, or comfort. His body is driven by some unknown mechanism, which has turned his eyes completely white.",
+      [
+        ["needOff", "food"],
+        ["needOff", "sleep"],
+        ["needOff", "comfort"]
+      ],
+      [],
+      0
+    ],
+    [
+      "Disturbing",
+      0,
+      "disturbing",
+      "Anomaly",
+      "This colonist is a peculiar person who seems fixated on horrendous ideas. Talking to him is often upsetting.",
+      [],
+      [],
+      0
+    ],
+    [
+      "VoidFascination",
+      0,
+      "void fascination",
+      "Anomaly",
+      "This colonist is strangely intrigued by unnatural entities and is easily enthralled by them.",
+      [
+        ["breakOnly", "entity liberator"],
+        ["randomBreak", "entity liberator"]
+      ],
+      [],
+      0
+    ]
+  ]
+}

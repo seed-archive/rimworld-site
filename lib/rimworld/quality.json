@@ -1,0 +1,106 @@
+{
+  "ArmorRating_Sharp": {
+    "factors": [0.6, 0.8, 1, 1.15, 1.3, 1.45, 1.8],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "ArmorRating_Blunt": {
+    "factors": [0.6, 0.8, 1, 1.15, 1.3, 1.45, 1.8],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "ArmorRating_Heat": {
+    "factors": [0.6, 0.8, 1, 1.15, 1.3, 1.45, 1.8],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "Insulation_Cold": {
+    "factors": [0.8, 0.9, 1, 1.1, 1.2, 1.5, 1.8],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "Insulation_Heat": {
+    "factors": [0.8, 0.9, 1, 1.1, 1.2, 1.5, 1.8],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "EnergyShieldEnergyMax": {
+    "factors": [0.6, 0.8, 1, 1.2, 1.4, 1.7, 2.1],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "EnergyShieldRechargeRate": {
+    "factors": [0.9, 0.95, 1, 1.05, 1.1, 1.2, 1.3],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "PackRadius": {
+    "factors": [0.84, 0.92, 1, 1.08, 1.16, 1.3, 1.5],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "MarketValue": {
+    "factors": [0.5, 0.75, 1, 1.25, 1.5, 2.5, 5],
+    "maxGain": [null, null, null, 500, 1000, 2000, 3000]
+  },
+  "MarketValueIgnoreHp": {
+    "factors": [0.5, 0.75, 1, 1.25, 1.5, 2.5, 5],
+    "maxGain": [null, null, null, 500, 1000, 2000, 3000]
+  },
+  "DeteriorationRate": {
+    "factors": [2, 1.5, 1, 0.8, 0.6, 0.3, 0.1],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "Beauty": {
+    "factors": [-0.1, 0.5, 1, 2, 3, 5, 8],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "BeautyOutdoors": {
+    "factors": [-0.1, 0.5, 1, 2, 3, 5, 8],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "Comfort": {
+    "factors": [0.76, 0.88, 1, 1.12, 1.24, 1.45, 1.7],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "PsychicSensitivityOffset": {
+    "factors": [0.5, 0.66, 0.83, 1, 1.16, 1.32, 1.5],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "BedRestEffectiveness": {
+    "factors": [0.86, 0.92, 1, 1.08, 1.14, 1.25, 1.6],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "JoyGainFactor": {
+    "factors": [0.76, 0.88, 1, 1.12, 1.24, 1.4, 1.8],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "SurgerySuccessChanceFactor": {
+    "factors": [0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.3],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "MeleeWeapon_DamageMultiplier": {
+    "factors": [0.8, 0.9, 1, 1.1, 1.2, 1.45, 1.65],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "AccuracyTouch": {
+    "factors": [0.8, 0.9, 1, 1.1, 1.2, 1.35, 1.5],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "AccuracyShort": {
+    "factors": [0.8, 0.9, 1, 1.1, 1.2, 1.35, 1.5],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "AccuracyMedium": {
+    "factors": [0.8, 0.9, 1, 1.1, 1.2, 1.35, 1.5],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "AccuracyLong": {
+    "factors": [0.8, 0.9, 1, 1.1, 1.2, 1.35, 1.5],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "RangedWeapon_DamageMultiplier": {
+    "factors": [0.9, 1, 1, 1, 1, 1.25, 1.5],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "RangedWeapon_ArmorPenetrationMultiplier": {
+    "factors": [0.9, 1, 1, 1, 1, 1.25, 1.5],
+    "maxGain": [null, null, null, null, null, null, null]
+  },
+  "JumpRange": {
+    "factors": [0.75, 0.9, 1, 1.06, 1.13, 1.19, 1.25],
+    "maxGain": [null, null, null, null, null, null, null]
+  }
+}

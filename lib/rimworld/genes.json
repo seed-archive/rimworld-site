@@ -1,0 +1,3339 @@
+{
+  "metabolism": [
+    [-5, 2.25],
+    [0, 1],
+    [5, 0.5]
+  ],
+  "categories": [
+    ["Archite", "archite"],
+    ["Ability", "special abilities"],
+    ["Hemogen", "hemogen"],
+    ["Healing", "health"],
+    ["Psychic", "psychics"],
+    ["Movement", "movement"],
+    ["Mood", "mood"],
+    ["Temperature", "temperature"],
+    ["ResistanceAndWeakness", "resistance and sensitivity"],
+    ["Violence", "violence"],
+    ["Sleep", "sleep"],
+    ["Pain", "pain"],
+    ["Reproduction", "reproduction"],
+    ["Beauty", "beauty"],
+    ["Cosmetic", "cosmetic"],
+    ["Cosmetic_Body", "cosmetic - body type"],
+    ["Cosmetic_Hair", "cosmetic - hair"],
+    ["Cosmetic_Skin", "cosmetic - skin"],
+    ["Miscellaneous", "miscellaneous"],
+    ["Aptitudes", "aptitudes"],
+    ["Drugs", "drugs"]
+  ],
+  "genes": [
+    [
+      "XenogermReimplanter",
+      "gene implanter",
+      "Archite",
+      3,
+      0,
+      1,
+      "Biotech",
+      [["ability", "implant genes"]],
+      [],
+      null
+    ],
+    [
+      "PerfectImmunity",
+      "perfect immunity",
+      "Archite",
+      3,
+      0,
+      1,
+      "Biotech",
+      [
+        ["immune", "flu"],
+        ["immune", "malaria"],
+        ["immune", "sleeping sickness"],
+        ["immune", "plague"],
+        ["immune", "infection"],
+        ["immune", "lung rot"],
+        ["immune", "gut worms"],
+        ["immune", "muscle parasites"],
+        ["immune", "organ decay"]
+      ],
+      ["Immunity"],
+      null
+    ],
+    [
+      "DiseaseFree",
+      "non-senescent",
+      "Archite",
+      3,
+      0,
+      1,
+      "Biotech",
+      [
+        [
+          "text",
+          "Carriers of this gene do not go through senescence in the normal way. They never get chronic age-related diseases like cancer, bad back, cataracts, or dementia."
+        ]
+      ],
+      [],
+      null
+    ],
+    [
+      "TotalHealing",
+      "scarless",
+      "Archite",
+      4,
+      0,
+      1,
+      "Biotech",
+      [
+        ["flag", "preventPermanentWounds"],
+        [
+          "text",
+          "Every (*DateTime)15-30 days(/DateTime), one old wound or chronic illness is healed."
+        ]
+      ],
+      [],
+      null
+    ],
+    [
+      "Ageless",
+      "ageless",
+      "Archite",
+      3,
+      0,
+      1,
+      "Biotech",
+      [
+        [
+          "text",
+          "Carriers of this gene have archites in the bloodstream which continuously reverse the process of aging. Starting at the age of 13, carriers begin to biologically age slower. By 18, the aging process stops completely."
+        ]
+      ],
+      [],
+      null
+    ],
+    [
+      "Deathless",
+      "deathless",
+      "Archite",
+      7,
+      0,
+      1,
+      "Biotech",
+      [["text", "Can only die from destruction of brain."]],
+      [],
+      null
+    ],
+    [
+      "ArchiteMetabolism",
+      "archite metabolism",
+      "Archite",
+      6,
+      6,
+      2,
+      "Biotech",
+      [
+        [
+          "text",
+          "Carriers of this gene have special archites in their cells that facilitate and optimize metabolism. This improves overall genetic and metabolic quality."
+        ]
+      ],
+      [],
+      null
+    ],
+    [
+      "VacuumResistance_Total",
+      "breathless",
+      "Archite",
+      3,
+      0,
+      1,
+      "Odyssey",
+      [
+        ["stat", "toxic environment resistance", "+", 1, "PercentZero"],
+        ["stat", "vacuum resistance", "+", 1, "PercentZero"],
+        ["stat", "min comfortable temperature", "+", -5, "Temperature"],
+        ["flag", "immuneToToxGasExposure"],
+        ["flag", "immuneToVacuumBurns"],
+        ["text", "Tox gas immunity"]
+      ],
+      ["ToxicEnvironmentResistance", "VacuumResistance"],
+      null
+    ],
+    [
+      "FireSpew",
+      "fire spew",
+      "Ability",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [["ability", "fire spew"]],
+      [],
+      null
+    ],
+    [
+      "FoamSpray",
+      "foam spray",
+      "Ability",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [["ability", "foam spray"]],
+      [],
+      null
+    ],
+    [
+      "AnimalWarcall",
+      "animal warcall",
+      "Ability",
+      1,
+      -3,
+      0,
+      "Biotech",
+      [["ability", "animal warcall"]],
+      [],
+      null
+    ],
+    [
+      "AcidSpray",
+      "acid spray",
+      "Ability",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [["ability", "acid spray"]],
+      [],
+      null
+    ],
+    [
+      "Hemogenic",
+      "hemogenic",
+      "Hemogen",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["text", "Gives hemogen supply."]],
+      [],
+      null
+    ],
+    [
+      "HemogenDrain",
+      "hemogen drain",
+      "Hemogen",
+      1,
+      6,
+      0,
+      "Biotech",
+      [
+        [
+          "text",
+          "Carriers lose an additional 8 hemogen per day from biological entropy."
+        ]
+      ],
+      [],
+      "Hemogenic"
+    ],
+    [
+      "LongjumpLegs",
+      "longjump legs",
+      "Hemogen",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [["ability", "longjump"]],
+      [],
+      "Hemogenic"
+    ],
+    [
+      "Bloodfeeder",
+      "bloodfeeder",
+      "Hemogen",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["ability", "bloodfeed"]],
+      [],
+      "Hemogenic"
+    ],
+    [
+      "Coagulate",
+      "coagulate",
+      "Hemogen",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["ability", "coagulate"]],
+      [],
+      "Hemogenic"
+    ],
+    [
+      "PiercingSpine",
+      "piercing spine",
+      "Hemogen",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["ability", "piercing spine"]],
+      [],
+      "Hemogenic"
+    ],
+    [
+      "Deathrest",
+      "deathrest",
+      "Hemogen",
+      1,
+      6,
+      0,
+      "Biotech",
+      [["needOn", "deathrest"]],
+      [],
+      "Hemogenic"
+    ],
+    [
+      "Immunity_Weak",
+      "weak immunity",
+      "Healing",
+      1,
+      2,
+      0,
+      "Biotech",
+      [["stat", "immunity gain speed", "×", 0.9, "PercentZero"]],
+      ["Immunity"],
+      null
+    ],
+    [
+      "Immunity_Strong",
+      "strong immunity",
+      "Healing",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["stat", "immunity gain speed", "×", 1.1, "PercentZero"]],
+      ["Immunity"],
+      null
+    ],
+    [
+      "Immunity_SuperStrong",
+      "super immunity",
+      "Healing",
+      2,
+      -2,
+      0,
+      "Biotech",
+      [["stat", "immunity gain speed", "×", 1.5, "PercentZero"]],
+      ["Immunity"],
+      null
+    ],
+    [
+      "WoundHealing_Slow",
+      "slow wound healing",
+      "Healing",
+      1,
+      2,
+      0,
+      "Biotech",
+      [["stat", "injury healing factor", "×", 0.5, "PercentZero"]],
+      ["WoundHealingRate"],
+      null
+    ],
+    [
+      "WoundHealing_Fast",
+      "fast wound healing",
+      "Healing",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [["stat", "injury healing factor", "×", 2, "PercentZero"]],
+      ["WoundHealingRate"],
+      null
+    ],
+    [
+      "WoundHealing_SuperFast",
+      "superfast wound healing",
+      "Healing",
+      1,
+      -3,
+      0,
+      "Biotech",
+      [["stat", "injury healing factor", "×", 4, "PercentZero"]],
+      ["WoundHealingRate"],
+      null
+    ],
+    [
+      "Superclotting",
+      "superclotting",
+      "Healing",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["text", "Bleeding wounds close very quickly."]],
+      [],
+      null
+    ],
+    [
+      "PsychicAbility_Deaf",
+      "psychically deaf",
+      "Psychic",
+      1,
+      2,
+      0,
+      "Biotech",
+      [["trait", "psychically deaf"]],
+      ["PsychicAbility"],
+      null
+    ],
+    [
+      "PsychicAbility_Dull",
+      "psychically dull",
+      "Psychic",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["trait", "psychically dull"]],
+      ["PsychicAbility"],
+      null
+    ],
+    [
+      "PsychicAbility_Enhanced",
+      "psy-sensitive",
+      "Psychic",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [
+        ["stat", "psychic sensitivity", "+", 0.2, "PercentZero"],
+        ["stat", "meditation psyfocus gain", "+", 0.1, "PercentZero"],
+        ["stat", "neural heat recovery rate", "+", 0.1, "FloatTwo"]
+      ],
+      ["PsychicAbility"],
+      null
+    ],
+    [
+      "PsychicAbility_Extreme",
+      "super psy-sensitive",
+      "Psychic",
+      2,
+      -5,
+      0,
+      "Biotech",
+      [
+        ["stat", "psychic sensitivity", "+", 0.4, "PercentZero"],
+        ["stat", "meditation psyfocus gain", "+", 0.2, "PercentZero"],
+        ["stat", "neural heat recovery rate", "+", 0.2, "FloatTwo"]
+      ],
+      ["PsychicAbility"],
+      null
+    ],
+    [
+      "PsychicBonding",
+      "psychic bonding",
+      "Psychic",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [
+        ["text", "Romance attempts always succeed."],
+        ["text", "Gains psychic bond with first romantic partner."]
+      ],
+      [],
+      null
+    ],
+    [
+      "MoveSpeed_Slow",
+      "slow runner",
+      "Movement",
+      1,
+      3,
+      0,
+      "Biotech",
+      [["stat", "move speed", "+", -0.2, "FloatTwo"]],
+      ["MoveSpeed"],
+      null
+    ],
+    [
+      "MoveSpeed_Quick",
+      "fast runner",
+      "Movement",
+      1,
+      -3,
+      0,
+      "Biotech",
+      [["stat", "move speed", "+", 0.2, "FloatTwo"]],
+      ["MoveSpeed"],
+      null
+    ],
+    [
+      "MoveSpeed_VeryQuick",
+      "very fast runner",
+      "Movement",
+      1,
+      -5,
+      0,
+      "Biotech",
+      [["stat", "move speed", "+", 0.4, "FloatTwo"]],
+      ["MoveSpeed"],
+      null
+    ],
+    [
+      "NakedSpeed",
+      "naked speed",
+      "Movement",
+      1,
+      2,
+      0,
+      "Biotech",
+      [
+        ["if", "Clothed", "stat", "move speed", "+", -0.2, "FloatTwo"],
+        ["if", "Unclothed", "stat", "move speed", "+", 0.1, "FloatTwo"]
+      ],
+      [],
+      null
+    ],
+    [
+      "WebbedPhalanges",
+      "webbed phalanges",
+      "Movement",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["capacity", "manipulation", "+", -0.05]],
+      [],
+      null
+    ],
+    [
+      "Mood_Depressive",
+      "very unhappy",
+      "Mood",
+      1,
+      5,
+      0,
+      "Biotech",
+      [
+        [
+          "text",
+          "Carriers of this gene are highly predisposed to negative emotion. They'll see the bad in every situation and have a much lower mood than others."
+        ]
+      ],
+      ["Mood"],
+      null
+    ],
+    [
+      "Mood_Pessimist",
+      "unhappy",
+      "Mood",
+      1,
+      3,
+      0,
+      "Biotech",
+      [
+        [
+          "text",
+          "Carriers of this gene are predisposed to pessimistic perceptions. They'll tend to interpret things negatively and have lower mood than others."
+        ]
+      ],
+      ["Mood"],
+      null
+    ],
+    [
+      "Mood_Optimist",
+      "happy",
+      "Mood",
+      2,
+      -1,
+      0,
+      "Biotech",
+      [
+        [
+          "text",
+          "Carriers of this gene are predisposed to optimistic feelings. They'll have higher mood than others."
+        ]
+      ],
+      ["Mood"],
+      null
+    ],
+    [
+      "Mood_Sanguine",
+      "very happy",
+      "Mood",
+      3,
+      -2,
+      0,
+      "Biotech",
+      [
+        [
+          "text",
+          "Carriers of this gene are highly predisposed to optimism and not at all inclined to think negatively. They'll have much higher mood than others."
+        ]
+      ],
+      ["Mood"],
+      null
+    ],
+    [
+      "MinTemp_SmallIncrease",
+      "cold weakness",
+      "Temperature",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["stat", "min comfortable temperature", "+", 5, "Temperature"]],
+      ["MinTemperature"],
+      null
+    ],
+    [
+      "MinTemp_SmallDecrease",
+      "cold tolerant",
+      "Temperature",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["stat", "min comfortable temperature", "+", -10, "Temperature"]],
+      ["MinTemperature"],
+      null
+    ],
+    [
+      "MinTemp_LargeDecrease",
+      "cold super-tolerant",
+      "Temperature",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [["stat", "min comfortable temperature", "+", -20, "Temperature"]],
+      ["MinTemperature"],
+      null
+    ],
+    [
+      "MaxTemp_SmallDecrease",
+      "heat weakness",
+      "Temperature",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["stat", "max comfortable temperature", "+", -5, "Temperature"]],
+      ["MaxTemperature"],
+      null
+    ],
+    [
+      "MaxTemp_SmallIncrease",
+      "heat tolerant",
+      "Temperature",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["stat", "max comfortable temperature", "+", 10, "Temperature"]],
+      ["MaxTemperature"],
+      null
+    ],
+    [
+      "MaxTemp_LargeIncrease",
+      "heat super-tolerant",
+      "Temperature",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [["stat", "max comfortable temperature", "+", 20, "Temperature"]],
+      ["MaxTemperature"],
+      null
+    ],
+    [
+      "ToxResist_Partial",
+      "tox resistance",
+      "ResistanceAndWeakness",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [["stat", "toxic resistance", "+", 0.5, "PercentZero"]],
+      ["ToxResistance"],
+      null
+    ],
+    [
+      "ToxResist_Total",
+      "tox immunity",
+      "ResistanceAndWeakness",
+      2,
+      -4,
+      0,
+      "Biotech",
+      [
+        ["stat", "toxic resistance", "+", 1, "PercentZero"],
+        ["flag", "immuneToToxGasExposure"],
+        ["text", "Tox gas immunity"]
+      ],
+      ["ToxResistance"],
+      null
+    ],
+    [
+      "ToxicEnvironmentResistance_Partial",
+      "partial antitoxic lungs",
+      "ResistanceAndWeakness",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["stat", "toxic environment resistance", "+", 0.5, "PercentZero"]],
+      ["ToxicEnvironmentResistance"],
+      null
+    ],
+    [
+      "VacuumResistance_Partial",
+      "vacuum resistant",
+      "ResistanceAndWeakness",
+      1,
+      -1,
+      0,
+      "Odyssey",
+      [
+        ["stat", "vacuum resistance", "+", 0.45, "PercentZero"],
+        ["stat", "min comfortable temperature", "+", -5, "Temperature"],
+        ["flag", "immuneToVacuumBurns"]
+      ],
+      ["VacuumResistance"],
+      null
+    ],
+    [
+      "ToxicEnvironmentResistance_Total",
+      "total antitoxic lungs",
+      "ResistanceAndWeakness",
+      2,
+      -3,
+      0,
+      "Biotech",
+      [
+        ["stat", "toxic environment resistance", "+", 1, "PercentZero"],
+        ["flag", "immuneToToxGasExposure"],
+        ["text", "Tox gas immunity"]
+      ],
+      ["ToxicEnvironmentResistance"],
+      null
+    ],
+    [
+      "UVSensitivity_Mild",
+      "mild UV sensitivity",
+      "ResistanceAndWeakness",
+      1,
+      3,
+      0,
+      "Biotech",
+      [
+        ["if", "InSunlight", "stat", "move speed", "×", 0.9, "FloatTwo"],
+        ["flag", "dislikesSunlight"]
+      ],
+      ["UVSensitivity"],
+      null
+    ],
+    [
+      "UVSensitivity_Intense",
+      "intense UV sensitivity",
+      "ResistanceAndWeakness",
+      2,
+      4,
+      0,
+      "Biotech",
+      [
+        ["if", "InSunlight", "stat", "move speed", "×", 0.8, "FloatTwo"],
+        ["flag", "dislikesSunlight"]
+      ],
+      ["UVSensitivity"],
+      null
+    ],
+    [
+      "FireResistant",
+      "fire resistant",
+      "ResistanceAndWeakness",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [
+        ["stat", "flammability", "×", 0.1, "PercentZero"],
+        ["damage", "flame", 0.25]
+      ],
+      ["FireDamage"],
+      null
+    ],
+    [
+      "FireWeakness",
+      "tinderskin",
+      "ResistanceAndWeakness",
+      1,
+      2,
+      0,
+      "Biotech",
+      [["damage", "flame", 4]],
+      ["FireDamage"],
+      null
+    ],
+    [
+      "FireTerror",
+      "pyrophobia",
+      "ResistanceAndWeakness",
+      1,
+      4,
+      0,
+      "Biotech",
+      [
+        ["suppressed", "pyromaniac"],
+        ["text", "May have a mental breakdown when near fires."]
+      ],
+      [],
+      null
+    ],
+    [
+      "Aggression_DeadCalm",
+      "dead calm",
+      "Violence",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [
+        ["factor", "socialFightChanceFactor", 0],
+        ["factor", "aggroMentalBreakSelectionChanceFactor", 0],
+        ["factor", "prisonBreakMTBFactor", -1]
+      ],
+      ["Aggression"],
+      null
+    ],
+    [
+      "Aggression_Aggressive",
+      "aggressive",
+      "Violence",
+      1,
+      2,
+      0,
+      "Biotech",
+      [
+        ["factor", "socialFightChanceFactor", 2],
+        ["factor", "aggroMentalBreakSelectionChanceFactor", 2],
+        ["factor", "prisonBreakMTBFactor", 0.6]
+      ],
+      ["Aggression", "Aggressive"],
+      null
+    ],
+    [
+      "Aggression_HyperAggressive",
+      "hyper-aggressive",
+      "Violence",
+      1,
+      3,
+      0,
+      "Biotech",
+      [
+        ["factor", "socialFightChanceFactor", 3],
+        ["factor", "aggroMentalBreakSelectionChanceFactor", 999],
+        ["factor", "prisonBreakMTBFactor", 0.4]
+      ],
+      ["Aggression", "Aggressive"],
+      null
+    ],
+    [
+      "MeleeDamage_Weak",
+      "weak melee damage",
+      "Violence",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["stat", "melee damage factor", "×", 0.5, "PercentZero"]],
+      ["MeleeDamage"],
+      null
+    ],
+    [
+      "MeleeDamage_Strong",
+      "strong melee damage",
+      "Violence",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [["stat", "melee damage factor", "×", 1.5, "PercentZero"]],
+      ["MeleeDamage"],
+      null
+    ],
+    [
+      "ViolenceDisabled",
+      "violence disabled",
+      "Violence",
+      1,
+      3,
+      0,
+      "Biotech",
+      [["work", "Violent"]],
+      ["MeleeDamage", "ShootingAccuracy", "Aggressive", "KillThirst"],
+      null
+    ],
+    [
+      "KindInstinct",
+      "kind instinct",
+      "Violence",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["trait", "kind"]],
+      [],
+      null
+    ],
+    [
+      "KillThirst",
+      "kill thirst",
+      "Violence",
+      1,
+      4,
+      0,
+      "Biotech",
+      [["needOn", "kill satiety"]],
+      ["KillThirst"],
+      null
+    ],
+    [
+      "VerySleepy",
+      "very sleepy",
+      "Sleep",
+      1,
+      4,
+      0,
+      "Biotech",
+      [["stat", "sleep fall rate", "×", 1.8, "PercentZero"]],
+      ["Sleep"],
+      null
+    ],
+    [
+      "Sleepy",
+      "sleepy",
+      "Sleep",
+      1,
+      2,
+      0,
+      "Biotech",
+      [["stat", "sleep fall rate", "×", 1.4, "PercentZero"]],
+      ["Sleep"],
+      null
+    ],
+    [
+      "LowSleep",
+      "low sleep",
+      "Sleep",
+      2,
+      -4,
+      0,
+      "Biotech",
+      [["stat", "sleep fall rate", "×", 0.4, "PercentZero"]],
+      ["Sleep"],
+      null
+    ],
+    [
+      "Neversleep",
+      "never sleep",
+      "Sleep",
+      3,
+      -6,
+      0,
+      "Biotech",
+      [["needOff", "sleep"]],
+      ["Sleep"],
+      null
+    ],
+    [
+      "Delicate",
+      "delicate",
+      "Pain",
+      1,
+      3,
+      0,
+      "Biotech",
+      [["trait", "delicate"]],
+      ["Toughness"],
+      null
+    ],
+    [
+      "Robust",
+      "robust",
+      "Pain",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [["stat", "incoming damage multiplier", "×", 0.75, "PercentZero"]],
+      ["Toughness"],
+      null
+    ],
+    [
+      "Pain_Extra",
+      "extra pain",
+      "Pain",
+      1,
+      2,
+      0,
+      "Biotech",
+      [["trait", "wimp"]],
+      ["Pain"],
+      null
+    ],
+    [
+      "Pain_Reduced",
+      "reduced pain",
+      "Pain",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["factor", "painFactor", 0.5]],
+      ["Pain"],
+      null
+    ],
+    [
+      "Libido_Low",
+      "low libido",
+      "Reproduction",
+      1,
+      0,
+      0,
+      "Biotech",
+      [
+        ["factor", "lovinMTBFactor", 2],
+        ["text", "Decreases the chance of lovin'."]
+      ],
+      ["Libido"],
+      null
+    ],
+    [
+      "Libido_High",
+      "high libido",
+      "Reproduction",
+      1,
+      0,
+      0,
+      "Biotech",
+      [
+        ["factor", "lovinMTBFactor", 0.5],
+        ["text", "Increases the chance of lovin'."]
+      ],
+      ["Libido"],
+      null
+    ],
+    [
+      "Sterile",
+      "sterile",
+      "Reproduction",
+      1,
+      1,
+      0,
+      "Biotech",
+      [
+        ["stat", "fertility", "×", 0, "PercentZero"],
+        ["flag", "sterilize"]
+      ],
+      ["Fertility"],
+      null
+    ],
+    [
+      "Fertile",
+      "fertile",
+      "Reproduction",
+      1,
+      0,
+      0,
+      "Biotech",
+      [["stat", "fertility", "×", 2, "PercentZero"]],
+      ["Fertility"],
+      null
+    ],
+    [
+      "Beauty_VeryUgly",
+      "very unattractive",
+      "Beauty",
+      1,
+      2,
+      0,
+      "Biotech",
+      [["stat", "beauty", "+", -2, "FloatOne"]],
+      ["Beauty"],
+      null
+    ],
+    [
+      "Beauty_Ugly",
+      "unattractive",
+      "Beauty",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["stat", "beauty", "+", -1, "FloatOne"]],
+      ["Beauty"],
+      null
+    ],
+    [
+      "Beauty_Pretty",
+      "attractive",
+      "Beauty",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["stat", "beauty", "+", 1, "FloatOne"]],
+      ["Beauty"],
+      null
+    ],
+    [
+      "Beauty_Beautiful",
+      "very attractive",
+      "Beauty",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [["stat", "beauty", "+", 2, "FloatOne"]],
+      ["Beauty"],
+      null
+    ],
+    [
+      "Eyes_Red",
+      "red eyes",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["EyeColor"],
+      null
+    ],
+    [
+      "Eyes_Gray",
+      "gray eyes",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["EyeColor"],
+      null
+    ],
+    [
+      "Hair_BaldOnly",
+      "no hair",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["HairStyle"],
+      null
+    ],
+    [
+      "Hair_ShortOnly",
+      "short-haired",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["HairStyle"],
+      null
+    ],
+    [
+      "Hair_LongOnly",
+      "long-haired",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["HairStyle"],
+      null
+    ],
+    [
+      "Beard_BushyOnly",
+      "only bushy beards",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["BeardStyle"],
+      null
+    ],
+    [
+      "Beard_NoBeardOnly",
+      "beardless",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["BeardStyle"],
+      null
+    ],
+    [
+      "Beard_Always",
+      "unisex beards",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [["flag", "womenCanHaveBeards"]],
+      ["BeardStyle"],
+      null
+    ],
+    [
+      "Ears_Human",
+      "human ears",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["Ears"],
+      null
+    ],
+    [
+      "Ears_Pig",
+      "pig ears",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["Ears"],
+      null
+    ],
+    [
+      "Ears_Floppy",
+      "floppy ears",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["Ears"],
+      null
+    ],
+    [
+      "Ears_Cat",
+      "cat ears",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["Ears"],
+      null
+    ],
+    [
+      "Ears_Pointed",
+      "pointed ears",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["Ears"],
+      null
+    ],
+    [
+      "Nose_Human",
+      "human nose",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["Nose"],
+      null
+    ],
+    [
+      "Jaw_Baseline",
+      "human jaw",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["Jaw"],
+      null
+    ],
+    [
+      "Jaw_Heavy",
+      "heavy jaw",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["Jaw"],
+      null
+    ],
+    [
+      "Head_Gaunt",
+      "gaunt head",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["Jaw"],
+      null
+    ],
+    ["Brow_Heavy", "heavy brow", "Cosmetic", 0, 0, 0, "Biotech", [], [], null],
+    [
+      "Headbone_Human",
+      "human headbone",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["Headbone"],
+      null
+    ],
+    [
+      "Headbone_MiniHorns",
+      "mini-horns",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["Headbone"],
+      null
+    ],
+    [
+      "Headbone_CenterHorn",
+      "center-horn",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["Headbone"],
+      null
+    ],
+    [
+      "Voice_Human",
+      "human voice",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["Voice"],
+      null
+    ],
+    [
+      "VoicePig",
+      "pig voice",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["Voice"],
+      null
+    ],
+    [
+      "VoiceRoar",
+      "roar voice",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["Voice"],
+      null
+    ],
+    [
+      "FacialRidges",
+      "facial ridges",
+      "Cosmetic",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      [],
+      null
+    ],
+    [
+      "Body_Standard",
+      "standard body",
+      "Cosmetic_Body",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["BodyType"],
+      null
+    ],
+    [
+      "Body_Thin",
+      "thin body",
+      "Cosmetic_Body",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["BodyType"],
+      null
+    ],
+    [
+      "Body_Fat",
+      "fat body",
+      "Cosmetic_Body",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["BodyType"],
+      null
+    ],
+    [
+      "Body_Hulk",
+      "hulk body",
+      "Cosmetic_Body",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["BodyType"],
+      null
+    ],
+    [
+      "Hair_SnowWhite",
+      "snow-white hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Hair_Gray",
+      "gray hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Hair_Blonde",
+      "blonde hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Hair_SandyBlonde",
+      "sandy-blonde hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Hair_LightOrange",
+      "orange hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Hair_ReddishBrown",
+      "reddish-brown hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Hair_DarkBrown",
+      "brown hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Hair_DarkSaturatedReddish",
+      "dark-brown hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Hair_DarkReddish",
+      "dark-reddish hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Hair_MidBlack",
+      "mid-black hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Hair_DarkBlack",
+      "dark-black hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Hair_InkBlack",
+      "ink-black hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Hair_LightBlue",
+      "blue hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Hair_LightTeal",
+      "teal hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Hair_LightGreen",
+      "green hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Hair_Pink",
+      "pink hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Hair_LightPurple",
+      "purple hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Hair_BrightRed",
+      "red hair",
+      "Cosmetic_Hair",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["HairColor"],
+      null
+    ],
+    [
+      "Skin_Green",
+      "green skin",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["SkinColorOverride"],
+      null
+    ],
+    [
+      "Skin_Melanin1",
+      "skin color",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["SkinColor"],
+      null
+    ],
+    [
+      "Skin_Melanin2",
+      "skin color",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["SkinColor"],
+      null
+    ],
+    [
+      "Skin_Melanin3",
+      "skin color",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["SkinColor"],
+      null
+    ],
+    [
+      "Skin_Melanin4",
+      "skin color",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["SkinColor"],
+      null
+    ],
+    [
+      "Skin_Melanin5",
+      "skin color",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["SkinColor"],
+      null
+    ],
+    [
+      "Skin_Melanin6",
+      "skin color",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["SkinColor"],
+      null
+    ],
+    [
+      "Skin_Melanin7",
+      "skin color",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["SkinColor"],
+      null
+    ],
+    [
+      "Skin_Melanin8",
+      "skin color",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["SkinColor"],
+      null
+    ],
+    [
+      "Skin_Melanin9",
+      "skin color",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Core",
+      [],
+      ["SkinColor"],
+      null
+    ],
+    [
+      "Skin_DeepYellow",
+      "deep yellow skin",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["SkinColorOverride"],
+      null
+    ],
+    [
+      "Skin_PaleYellow",
+      "pale yellow skin",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["SkinColorOverride"],
+      null
+    ],
+    [
+      "Skin_Orange",
+      "orange skin",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["SkinColorOverride"],
+      null
+    ],
+    [
+      "Skin_DeepRed",
+      "deep red skin",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["SkinColorOverride"],
+      null
+    ],
+    [
+      "Skin_PaleRed",
+      "pale red skin",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["SkinColorOverride"],
+      null
+    ],
+    [
+      "Skin_Purple",
+      "purple skin",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["SkinColorOverride"],
+      null
+    ],
+    [
+      "Skin_Blue",
+      "blue skin",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["SkinColorOverride"],
+      null
+    ],
+    [
+      "Skin_SheerWhite",
+      "sheer white skin",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["SkinColorOverride"],
+      null
+    ],
+    [
+      "Skin_LightGray",
+      "light gray skin",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["SkinColorOverride"],
+      null
+    ],
+    [
+      "Skin_SlateGray",
+      "slate gray skin",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["SkinColorOverride"],
+      null
+    ],
+    [
+      "Skin_InkBlack",
+      "ink black skin",
+      "Cosmetic_Skin",
+      0,
+      0,
+      0,
+      "Biotech",
+      [],
+      ["SkinColorOverride"],
+      null
+    ],
+    [
+      "StrongStomach",
+      "strong stomach",
+      "Miscellaneous",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["factor", "foodPoisoningChanceFactor", 0]],
+      [],
+      null
+    ],
+    [
+      "RobustDigestion",
+      "robust digestion",
+      "Miscellaneous",
+      2,
+      -2,
+      0,
+      "Biotech",
+      [
+        ["stat", "raw nutrition multiplier", "×", 1.8, "PercentZero"],
+        ["flag", "dontMindRawFood"]
+      ],
+      [],
+      null
+    ],
+    [
+      "MoveSpeed_Space",
+      "low gravity adapted",
+      "Miscellaneous",
+      1,
+      1,
+      0,
+      "Odyssey",
+      [
+        ["if", "NotInSpace", "stat", "move speed", "+", -0.2, "FloatTwo"],
+        [
+          "if",
+          "NotInSpace",
+          "stat",
+          "global work speed",
+          "+",
+          -0.1,
+          "PercentZero"
+        ],
+        ["if", "InSpace", "stat", "move speed", "+", 0.4, "FloatTwo"],
+        ["if", "InSpace", "stat", "global work speed", "+", 0.1, "PercentZero"]
+      ],
+      [],
+      null
+    ],
+    [
+      "Learning_Slow",
+      "slow study",
+      "Miscellaneous",
+      1,
+      2,
+      0,
+      "Biotech",
+      [["stat", "global learning factor", "×", 0.5, "PercentZero"]],
+      ["Learning"],
+      null
+    ],
+    [
+      "Learning_Fast",
+      "quick study",
+      "Miscellaneous",
+      2,
+      -3,
+      0,
+      "Biotech",
+      [["stat", "global learning factor", "+", 0.5, "PercentZero"]],
+      ["Learning"],
+      null
+    ],
+    [
+      "Nearsighted",
+      "nearsighted",
+      "Miscellaneous",
+      1,
+      2,
+      0,
+      "Biotech",
+      [
+        ["stat", "accuracy factor (long)", "×", 0.25, "PercentZero"],
+        ["stat", "accuracy factor (medium)", "×", 0.5, "PercentZero"]
+      ],
+      ["ShootingAccuracy"],
+      null
+    ],
+    [
+      "DarkVision",
+      "dark vision",
+      "Miscellaneous",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["flag", "ignoreDarkness"]],
+      [],
+      null
+    ],
+    [
+      "CaveDweller",
+      "indoor dweller",
+      "Miscellaneous",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["needOff", "outdoors"]],
+      [],
+      null
+    ],
+    [
+      "Inbred",
+      "inbred",
+      "Miscellaneous",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [
+        ["stat", "fertility", "×", 0.5, "PercentZero"],
+        ["stat", "immunity gain speed", "×", 0.85, "PercentZero"],
+        ["trait", "slow learner"]
+      ],
+      [],
+      null
+    ],
+    [
+      "Instability_Mild",
+      "mild cell instability",
+      "Miscellaneous",
+      1,
+      2,
+      0,
+      "Biotech",
+      [
+        ["stat", "lifespan factor", "×", 0.8, "PercentZero"],
+        ["stat", "cancer rate factor", "×", 3, "PercentZero"],
+        ["stat", "immunity gain speed", "×", 0.96, "PercentZero"]
+      ],
+      ["CellInstability"],
+      null
+    ],
+    [
+      "Instability_Major",
+      "major cell instability",
+      "Miscellaneous",
+      1,
+      4,
+      0,
+      "Biotech",
+      [
+        ["stat", "lifespan factor", "×", 0.6, "PercentZero"],
+        ["stat", "cancer rate factor", "×", 5, "PercentZero"],
+        ["stat", "immunity gain speed", "×", 0.92, "PercentZero"]
+      ],
+      ["CellInstability"],
+      null
+    ],
+    [
+      "Hair_Grayless",
+      "grayless hair",
+      "Miscellaneous",
+      1,
+      0,
+      0,
+      "Biotech",
+      [
+        ["flag", "neverGrayHair"],
+        ["text", "No age-related gray hair."]
+      ],
+      [],
+      null
+    ],
+    [
+      "Hands_Human",
+      "human hands",
+      "Miscellaneous",
+      0,
+      0,
+      0,
+      "Biotech",
+      [["text", "Carriers of this gene have regular human hands."]],
+      ["Hands"],
+      null
+    ],
+    [
+      "Hands_Pig",
+      "trotter hands",
+      "Miscellaneous",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["capacity", "manipulation", "×", 0.85]],
+      ["Hands"],
+      null
+    ],
+    [
+      "ElongatedFingers",
+      "elongated fingers",
+      "Miscellaneous",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["capacity", "manipulation", "×", 1.1]],
+      ["Hands"],
+      null
+    ],
+    [
+      "Furskin",
+      "furskin",
+      "Miscellaneous",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [
+        ["stat", "min comfortable temperature", "+", -10, "Temperature"],
+        ["factor", "missingGeneRomanceChanceFactor", 0.2]
+      ],
+      ["HairStyle", "Fur", "BeardStyle"],
+      null
+    ],
+    [
+      "Nose_Pig",
+      "pig nose",
+      "Miscellaneous",
+      0,
+      0,
+      0,
+      "Biotech",
+      [["factor", "missingGeneRomanceChanceFactor", 0.2]],
+      ["Nose"],
+      null
+    ],
+    [
+      "PollutionRush",
+      "pollution stimulus",
+      "Miscellaneous",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["text", "Gain stat bonuses when exposed to pollution."]],
+      [],
+      null
+    ],
+    [
+      "Unstoppable",
+      "unstoppable",
+      "Miscellaneous",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [["stat", "stagger time multiplier", "×", 0, "PercentZero"]],
+      [],
+      null
+    ],
+    [
+      "Tail_Furry",
+      "furry tail",
+      "Miscellaneous",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["stat", "min comfortable temperature", "+", -10, "Temperature"]],
+      ["Tail"],
+      null
+    ],
+    [
+      "Tail_Smooth",
+      "smooth tail",
+      "Miscellaneous",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [["capacity", "manipulation", "+", 0.05]],
+      ["Tail"],
+      null
+    ],
+    [
+      "AptitudeTerrible_Shooting",
+      "awful shooting",
+      "Aptitudes",
+      1,
+      2,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "shooting", -8],
+        ["passion", "shooting", "DropAll"]
+      ],
+      ["Aptitude_Shooting"],
+      null
+    ],
+    [
+      "AptitudePoor_Shooting",
+      "poor shooting",
+      "Aptitudes",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["aptitude", "shooting", -4]],
+      ["Aptitude_Shooting"],
+      null
+    ],
+    [
+      "AptitudeStrong_Shooting",
+      "strong shooting",
+      "Aptitudes",
+      2,
+      -1,
+      0,
+      "Biotech",
+      [["aptitude", "shooting", 4]],
+      ["Aptitude_Shooting"],
+      null
+    ],
+    [
+      "AptitudeRemarkable_Shooting",
+      "great shooting",
+      "Aptitudes",
+      2,
+      -3,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "shooting", 8],
+        ["passion", "shooting", "AddOneLevel"]
+      ],
+      ["Aptitude_Shooting"],
+      null
+    ],
+    [
+      "AptitudeTerrible_Melee",
+      "awful melee",
+      "Aptitudes",
+      1,
+      2,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "melee", -8],
+        ["passion", "melee", "DropAll"]
+      ],
+      ["Aptitude_Melee"],
+      null
+    ],
+    [
+      "AptitudePoor_Melee",
+      "poor melee",
+      "Aptitudes",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["aptitude", "melee", -4]],
+      ["Aptitude_Melee"],
+      null
+    ],
+    [
+      "AptitudeStrong_Melee",
+      "strong melee",
+      "Aptitudes",
+      2,
+      -1,
+      0,
+      "Biotech",
+      [["aptitude", "melee", 4]],
+      ["Aptitude_Melee"],
+      null
+    ],
+    [
+      "AptitudeRemarkable_Melee",
+      "great melee",
+      "Aptitudes",
+      2,
+      -3,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "melee", 8],
+        ["passion", "melee", "AddOneLevel"]
+      ],
+      ["Aptitude_Melee"],
+      null
+    ],
+    [
+      "AptitudeTerrible_Construction",
+      "awful construction",
+      "Aptitudes",
+      1,
+      2,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "construction", -8],
+        ["passion", "construction", "DropAll"]
+      ],
+      ["Aptitude_Construction"],
+      null
+    ],
+    [
+      "AptitudePoor_Construction",
+      "poor construction",
+      "Aptitudes",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["aptitude", "construction", -4]],
+      ["Aptitude_Construction"],
+      null
+    ],
+    [
+      "AptitudeStrong_Construction",
+      "strong construction",
+      "Aptitudes",
+      2,
+      -1,
+      0,
+      "Biotech",
+      [["aptitude", "construction", 4]],
+      ["Aptitude_Construction"],
+      null
+    ],
+    [
+      "AptitudeRemarkable_Construction",
+      "great construction",
+      "Aptitudes",
+      2,
+      -3,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "construction", 8],
+        ["passion", "construction", "AddOneLevel"]
+      ],
+      ["Aptitude_Construction"],
+      null
+    ],
+    [
+      "AptitudeTerrible_Mining",
+      "awful mining",
+      "Aptitudes",
+      1,
+      2,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "mining", -8],
+        ["passion", "mining", "DropAll"]
+      ],
+      ["Aptitude_Mining"],
+      null
+    ],
+    [
+      "AptitudePoor_Mining",
+      "poor mining",
+      "Aptitudes",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["aptitude", "mining", -4]],
+      ["Aptitude_Mining"],
+      null
+    ],
+    [
+      "AptitudeStrong_Mining",
+      "strong mining",
+      "Aptitudes",
+      2,
+      -1,
+      0,
+      "Biotech",
+      [["aptitude", "mining", 4]],
+      ["Aptitude_Mining"],
+      null
+    ],
+    [
+      "AptitudeRemarkable_Mining",
+      "great mining",
+      "Aptitudes",
+      2,
+      -3,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "mining", 8],
+        ["passion", "mining", "AddOneLevel"]
+      ],
+      ["Aptitude_Mining"],
+      null
+    ],
+    [
+      "AptitudeTerrible_Cooking",
+      "awful cooking",
+      "Aptitudes",
+      1,
+      2,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "cooking", -8],
+        ["passion", "cooking", "DropAll"]
+      ],
+      ["Aptitude_Cooking"],
+      null
+    ],
+    [
+      "AptitudePoor_Cooking",
+      "poor cooking",
+      "Aptitudes",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["aptitude", "cooking", -4]],
+      ["Aptitude_Cooking"],
+      null
+    ],
+    [
+      "AptitudeStrong_Cooking",
+      "strong cooking",
+      "Aptitudes",
+      2,
+      -1,
+      0,
+      "Biotech",
+      [["aptitude", "cooking", 4]],
+      ["Aptitude_Cooking"],
+      null
+    ],
+    [
+      "AptitudeRemarkable_Cooking",
+      "great cooking",
+      "Aptitudes",
+      2,
+      -3,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "cooking", 8],
+        ["passion", "cooking", "AddOneLevel"]
+      ],
+      ["Aptitude_Cooking"],
+      null
+    ],
+    [
+      "AptitudeTerrible_Plants",
+      "awful plants",
+      "Aptitudes",
+      1,
+      2,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "plants", -8],
+        ["passion", "plants", "DropAll"]
+      ],
+      ["Aptitude_Plants"],
+      null
+    ],
+    [
+      "AptitudePoor_Plants",
+      "poor plants",
+      "Aptitudes",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["aptitude", "plants", -4]],
+      ["Aptitude_Plants"],
+      null
+    ],
+    [
+      "AptitudeStrong_Plants",
+      "strong plants",
+      "Aptitudes",
+      2,
+      -1,
+      0,
+      "Biotech",
+      [["aptitude", "plants", 4]],
+      ["Aptitude_Plants"],
+      null
+    ],
+    [
+      "AptitudeRemarkable_Plants",
+      "great plants",
+      "Aptitudes",
+      2,
+      -3,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "plants", 8],
+        ["passion", "plants", "AddOneLevel"]
+      ],
+      ["Aptitude_Plants"],
+      null
+    ],
+    [
+      "AptitudeTerrible_Animals",
+      "awful animals",
+      "Aptitudes",
+      1,
+      2,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "animals", -8],
+        ["passion", "animals", "DropAll"]
+      ],
+      ["Aptitude_Animals"],
+      null
+    ],
+    [
+      "AptitudePoor_Animals",
+      "poor animals",
+      "Aptitudes",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["aptitude", "animals", -4]],
+      ["Aptitude_Animals"],
+      null
+    ],
+    [
+      "AptitudeStrong_Animals",
+      "strong animals",
+      "Aptitudes",
+      2,
+      -1,
+      0,
+      "Biotech",
+      [["aptitude", "animals", 4]],
+      ["Aptitude_Animals"],
+      null
+    ],
+    [
+      "AptitudeRemarkable_Animals",
+      "great animals",
+      "Aptitudes",
+      2,
+      -3,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "animals", 8],
+        ["passion", "animals", "AddOneLevel"]
+      ],
+      ["Aptitude_Animals"],
+      null
+    ],
+    [
+      "AptitudeTerrible_Crafting",
+      "awful crafting",
+      "Aptitudes",
+      1,
+      2,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "crafting", -8],
+        ["passion", "crafting", "DropAll"]
+      ],
+      ["Aptitude_Crafting"],
+      null
+    ],
+    [
+      "AptitudePoor_Crafting",
+      "poor crafting",
+      "Aptitudes",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["aptitude", "crafting", -4]],
+      ["Aptitude_Crafting"],
+      null
+    ],
+    [
+      "AptitudeStrong_Crafting",
+      "strong crafting",
+      "Aptitudes",
+      2,
+      -1,
+      0,
+      "Biotech",
+      [["aptitude", "crafting", 4]],
+      ["Aptitude_Crafting"],
+      null
+    ],
+    [
+      "AptitudeRemarkable_Crafting",
+      "great crafting",
+      "Aptitudes",
+      2,
+      -3,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "crafting", 8],
+        ["passion", "crafting", "AddOneLevel"]
+      ],
+      ["Aptitude_Crafting"],
+      null
+    ],
+    [
+      "AptitudeTerrible_Artistic",
+      "awful artistic",
+      "Aptitudes",
+      1,
+      2,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "artistic", -8],
+        ["passion", "artistic", "DropAll"]
+      ],
+      ["Aptitude_Artistic"],
+      null
+    ],
+    [
+      "AptitudePoor_Artistic",
+      "poor artistic",
+      "Aptitudes",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["aptitude", "artistic", -4]],
+      ["Aptitude_Artistic"],
+      null
+    ],
+    [
+      "AptitudeStrong_Artistic",
+      "strong artistic",
+      "Aptitudes",
+      2,
+      -1,
+      0,
+      "Biotech",
+      [["aptitude", "artistic", 4]],
+      ["Aptitude_Artistic"],
+      null
+    ],
+    [
+      "AptitudeRemarkable_Artistic",
+      "great artistic",
+      "Aptitudes",
+      2,
+      -3,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "artistic", 8],
+        ["passion", "artistic", "AddOneLevel"]
+      ],
+      ["Aptitude_Artistic"],
+      null
+    ],
+    [
+      "AptitudeTerrible_Medicine",
+      "awful medical",
+      "Aptitudes",
+      1,
+      2,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "medical", -8],
+        ["passion", "medical", "DropAll"]
+      ],
+      ["Aptitude_Medicine"],
+      null
+    ],
+    [
+      "AptitudePoor_Medicine",
+      "poor medical",
+      "Aptitudes",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["aptitude", "medical", -4]],
+      ["Aptitude_Medicine"],
+      null
+    ],
+    [
+      "AptitudeStrong_Medicine",
+      "strong medical",
+      "Aptitudes",
+      2,
+      -1,
+      0,
+      "Biotech",
+      [["aptitude", "medical", 4]],
+      ["Aptitude_Medicine"],
+      null
+    ],
+    [
+      "AptitudeRemarkable_Medicine",
+      "great medical",
+      "Aptitudes",
+      2,
+      -3,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "medical", 8],
+        ["passion", "medical", "AddOneLevel"]
+      ],
+      ["Aptitude_Medicine"],
+      null
+    ],
+    [
+      "AptitudeTerrible_Social",
+      "awful social",
+      "Aptitudes",
+      1,
+      2,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "social", -8],
+        ["passion", "social", "DropAll"]
+      ],
+      ["Aptitude_Social"],
+      null
+    ],
+    [
+      "AptitudePoor_Social",
+      "poor social",
+      "Aptitudes",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["aptitude", "social", -4]],
+      ["Aptitude_Social"],
+      null
+    ],
+    [
+      "AptitudeStrong_Social",
+      "strong social",
+      "Aptitudes",
+      2,
+      -1,
+      0,
+      "Biotech",
+      [["aptitude", "social", 4]],
+      ["Aptitude_Social"],
+      null
+    ],
+    [
+      "AptitudeRemarkable_Social",
+      "great social",
+      "Aptitudes",
+      2,
+      -3,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "social", 8],
+        ["passion", "social", "AddOneLevel"]
+      ],
+      ["Aptitude_Social"],
+      null
+    ],
+    [
+      "AptitudeTerrible_Intellectual",
+      "awful intellectual",
+      "Aptitudes",
+      1,
+      2,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "intellectual", -8],
+        ["passion", "intellectual", "DropAll"]
+      ],
+      ["Aptitude_Intellectual"],
+      null
+    ],
+    [
+      "AptitudePoor_Intellectual",
+      "poor intellectual",
+      "Aptitudes",
+      1,
+      1,
+      0,
+      "Biotech",
+      [["aptitude", "intellectual", -4]],
+      ["Aptitude_Intellectual"],
+      null
+    ],
+    [
+      "AptitudeStrong_Intellectual",
+      "strong intellectual",
+      "Aptitudes",
+      2,
+      -1,
+      0,
+      "Biotech",
+      [["aptitude", "intellectual", 4]],
+      ["Aptitude_Intellectual"],
+      null
+    ],
+    [
+      "AptitudeRemarkable_Intellectual",
+      "great intellectual",
+      "Aptitudes",
+      2,
+      -3,
+      0,
+      "Biotech",
+      [
+        ["aptitude", "intellectual", 8],
+        ["passion", "intellectual", "AddOneLevel"]
+      ],
+      ["Aptitude_Intellectual"],
+      null
+    ],
+    [
+      "ChemicalDependency_Alcohol",
+      "alcohol dependency",
+      "Drugs",
+      1,
+      3,
+      0,
+      "Biotech",
+      [["dependency", "alcohol"]],
+      ["Addiction_Alcohol"],
+      null
+    ],
+    [
+      "AddictionResistant_Alcohol",
+      "alcohol resistant",
+      "Drugs",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [
+        ["addiction", "alcohol", 0.5],
+        ["tolerance", "alcohol", 0.5]
+      ],
+      ["Addiction_Alcohol"],
+      null
+    ],
+    [
+      "AddictionImmune_Alcohol",
+      "alcohol impervious",
+      "Drugs",
+      2,
+      -3,
+      0,
+      "Biotech",
+      [
+        ["addiction", "alcohol", 0],
+        ["tolerance", "alcohol", 0]
+      ],
+      ["Addiction_Alcohol"],
+      null
+    ],
+    [
+      "ChemicalDependency_GoJuice",
+      "go-juice dependency",
+      "Drugs",
+      1,
+      4,
+      0,
+      "Biotech",
+      [["dependency", "go-juice"]],
+      ["Addiction_GoJuice"],
+      null
+    ],
+    [
+      "AddictionResistant_GoJuice",
+      "go-juice resistant",
+      "Drugs",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [
+        ["addiction", "go-juice", 0.5],
+        ["overdose", "go-juice", 0.5]
+      ],
+      ["Addiction_GoJuice"],
+      null
+    ],
+    [
+      "AddictionImmune_GoJuice",
+      "go-juice impervious",
+      "Drugs",
+      2,
+      -5,
+      0,
+      "Biotech",
+      [
+        ["addiction", "go-juice", 0],
+        ["overdose", "go-juice", 0]
+      ],
+      ["Addiction_GoJuice"],
+      null
+    ],
+    [
+      "ChemicalDependency_Psychite",
+      "psychite dependency",
+      "Drugs",
+      1,
+      4,
+      0,
+      "Biotech",
+      [["dependency", "psychite"]],
+      ["Addiction_Psychite"],
+      null
+    ],
+    [
+      "AddictionResistant_Psychite",
+      "psychite resistant",
+      "Drugs",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [
+        ["addiction", "psychite", 0.5],
+        ["overdose", "psychite", 0.5],
+        ["tolerance", "psychite", 0.5]
+      ],
+      ["Addiction_Psychite"],
+      null
+    ],
+    [
+      "AddictionImmune_Psychite",
+      "psychite impervious",
+      "Drugs",
+      2,
+      -5,
+      0,
+      "Biotech",
+      [
+        ["addiction", "psychite", 0],
+        ["overdose", "psychite", 0],
+        ["tolerance", "psychite", 0]
+      ],
+      ["Addiction_Psychite"],
+      null
+    ],
+    [
+      "ChemicalDependency_Smokeleaf",
+      "Smokeleaf dependency",
+      "Drugs",
+      1,
+      3,
+      0,
+      "Biotech",
+      [["dependency", "Smokeleaf"]],
+      ["Addiction_Smokeleaf"],
+      null
+    ],
+    [
+      "AddictionResistant_Smokeleaf",
+      "Smokeleaf resistant",
+      "Drugs",
+      1,
+      -1,
+      0,
+      "Biotech",
+      [
+        ["addiction", "Smokeleaf", 0.5],
+        ["tolerance", "Smokeleaf", 0.5]
+      ],
+      ["Addiction_Smokeleaf"],
+      null
+    ],
+    [
+      "AddictionImmune_Smokeleaf",
+      "Smokeleaf impervious",
+      "Drugs",
+      2,
+      -3,
+      0,
+      "Biotech",
+      [
+        ["addiction", "Smokeleaf", 0],
+        ["tolerance", "Smokeleaf", 0]
+      ],
+      ["Addiction_Smokeleaf"],
+      null
+    ],
+    [
+      "ChemicalDependency_WakeUp",
+      "wake-up dependency",
+      "Drugs",
+      1,
+      4,
+      0,
+      "Biotech",
+      [["dependency", "wake-up"]],
+      ["Addiction_WakeUp"],
+      null
+    ],
+    [
+      "AddictionResistant_WakeUp",
+      "wake-up resistant",
+      "Drugs",
+      1,
+      -2,
+      0,
+      "Biotech",
+      [
+        ["addiction", "wake-up", 0.5],
+        ["overdose", "wake-up", 0.5]
+      ],
+      ["Addiction_WakeUp"],
+      null
+    ],
+    [
+      "AddictionImmune_WakeUp",
+      "wake-up impervious",
+      "Drugs",
+      2,
+      -5,
+      0,
+      "Biotech",
+      [
+        ["addiction", "wake-up", 0],
+        ["overdose", "wake-up", 0]
+      ],
+      ["Addiction_WakeUp"],
+      null
+    ]
+  ],
+  "xenotypes": [
+    ["Baseliner", "baseliner", "Biotech", false, []],
+    [
+      "Dirtmole",
+      "dirtmole",
+      "Biotech",
+      true,
+      [
+        "Eyes_Gray",
+        "Skin_LightGray",
+        "AptitudeRemarkable_Mining",
+        "DarkVision",
+        "MeleeDamage_Strong",
+        "WoundHealing_Fast",
+        "Nearsighted",
+        "UVSensitivity_Intense",
+        "MoveSpeed_Slow",
+        "CaveDweller"
+      ]
+    ],
+    [
+      "Genie",
+      "genie",
+      "Biotech",
+      false,
+      [
+        "Hair_BaldOnly",
+        "Beard_NoBeardOnly",
+        "Body_Thin",
+        "ElongatedFingers",
+        "AptitudeRemarkable_Intellectual",
+        "AptitudeRemarkable_Crafting",
+        "AptitudeTerrible_Social",
+        "AptitudePoor_Animals",
+        "AptitudePoor_Plants",
+        "Pain_Extra",
+        "Delicate",
+        "Aggression_DeadCalm"
+      ]
+    ],
+    [
+      "Hussar",
+      "hussar",
+      "Biotech",
+      false,
+      [
+        "Hair_ShortOnly",
+        "Body_Standard",
+        "Eyes_Red",
+        "Body_Hulk",
+        "WoundHealing_SuperFast",
+        "Pain_Reduced",
+        "Unstoppable",
+        "MaxTemp_SmallIncrease",
+        "MinTemp_SmallDecrease",
+        "AptitudeRemarkable_Shooting",
+        "AptitudeRemarkable_Melee",
+        "ToxicEnvironmentResistance_Partial",
+        "Aggression_HyperAggressive",
+        "PsychicAbility_Deaf",
+        "AptitudeTerrible_Plants",
+        "AptitudeTerrible_Animals",
+        "AptitudeTerrible_Social",
+        "AptitudeTerrible_Artistic",
+        "ChemicalDependency_GoJuice"
+      ]
+    ],
+    [
+      "Sanguophage",
+      "sanguophage",
+      "Biotech",
+      false,
+      [
+        "Hemogenic",
+        "HemogenDrain",
+        "Bloodfeeder",
+        "Coagulate",
+        "XenogermReimplanter",
+        "LongjumpLegs",
+        "Ageless",
+        "Deathless",
+        "Deathrest",
+        "PiercingSpine",
+        "PsychicAbility_Enhanced",
+        "LowSleep",
+        "Beauty_Pretty",
+        "MoveSpeed_Quick",
+        "MeleeDamage_Strong",
+        "DarkVision",
+        "TotalHealing",
+        "PerfectImmunity",
+        "DiseaseFree",
+        "ToxResist_Total",
+        "WoundHealing_SuperFast",
+        "AptitudeStrong_Melee",
+        "AptitudeStrong_Social",
+        "AptitudeStrong_Intellectual",
+        "UVSensitivity_Mild",
+        "FireWeakness",
+        "FireTerror",
+        "ArchiteMetabolism",
+        "Aggression_Aggressive",
+        "Robust"
+      ]
+    ],
+    [
+      "Neanderthal",
+      "neanderthal",
+      "Biotech",
+      true,
+      [
+        "Body_Standard",
+        "Body_Fat",
+        "Body_Hulk",
+        "Jaw_Heavy",
+        "Brow_Heavy",
+        "MeleeDamage_Strong",
+        "Robust",
+        "Immunity_Strong",
+        "Aggression_Aggressive",
+        "AptitudePoor_Intellectual",
+        "AptitudePoor_Social",
+        "Learning_Slow",
+        "MoveSpeed_Slow",
+        "Pain_Reduced",
+        "MinTemp_SmallDecrease",
+        "MaxTemp_SmallIncrease",
+        "AptitudePoor_Shooting"
+      ]
+    ],
+    [
+      "Pigskin",
+      "pigskin",
+      "Biotech",
+      true,
+      [
+        "Nose_Pig",
+        "Ears_Pig",
+        "Body_Fat",
+        "Body_Hulk",
+        "Hands_Pig",
+        "VoicePig",
+        "Pain_Reduced",
+        "Immunity_Strong",
+        "StrongStomach",
+        "RobustDigestion",
+        "Nearsighted",
+        "AptitudePoor_Cooking"
+      ]
+    ],
+    [
+      "Impid",
+      "impid",
+      "Biotech",
+      true,
+      [
+        "Skin_PaleYellow",
+        "Skin_Orange",
+        "Skin_DeepRed",
+        "Hair_LightOrange",
+        "Hair_SandyBlonde",
+        "Beard_NoBeardOnly",
+        "Headbone_MiniHorns",
+        "FireSpew",
+        "MoveSpeed_VeryQuick",
+        "FireResistant",
+        "MaxTemp_LargeIncrease",
+        "MinTemp_SmallIncrease",
+        "Immunity_Weak",
+        "WoundHealing_Slow",
+        "AptitudePoor_Plants",
+        "AptitudePoor_Animals",
+        "MeleeDamage_Weak",
+        "Mood_Pessimist"
+      ]
+    ],
+    [
+      "Waster",
+      "waster",
+      "Biotech",
+      true,
+      [
+        "Skin_SlateGray",
+        "Hair_Gray",
+        "Head_Gaunt",
+        "AddictionImmune_WakeUp",
+        "ToxicEnvironmentResistance_Total",
+        "Aggression_Aggressive",
+        "AptitudePoor_Artistic",
+        "AptitudeTerrible_Animals",
+        "AptitudePoor_Cooking",
+        "ChemicalDependency_Psychite",
+        "Beauty_Ugly",
+        "Immunity_SuperStrong",
+        "PollutionRush"
+      ]
+    ],
+    [
+      "Yttakin",
+      "yttakin",
+      "Biotech",
+      true,
+      [
+        "Body_Hulk",
+        "VoiceRoar",
+        "Furskin",
+        "Hair_BaldOnly",
+        "Tail_Furry",
+        "Beard_Always",
+        "AnimalWarcall",
+        "Robust",
+        "AptitudeRemarkable_Animals",
+        "MeleeDamage_Strong",
+        "Sleepy",
+        "PsychicAbility_Dull",
+        "NakedSpeed",
+        "WoundHealing_Slow",
+        "Aggression_Aggressive",
+        "AptitudeTerrible_Mining"
+      ]
+    ],
+    [
+      "Highmate",
+      "highmate",
+      "Biotech",
+      false,
+      [
+        "Body_Thin",
+        "Body_Standard",
+        "Skin_SheerWhite",
+        "Skin_Blue",
+        "Skin_Purple",
+        "Hair_Grayless",
+        "Hair_SnowWhite",
+        "Hair_LongOnly",
+        "Beauty_Beautiful",
+        "PsychicAbility_Enhanced",
+        "ViolenceDisabled",
+        "KindInstinct",
+        "Delicate",
+        "AptitudeTerrible_Mining",
+        "AptitudeTerrible_Plants",
+        "AptitudeRemarkable_Social",
+        "Mood_Sanguine",
+        "MaxTemp_SmallDecrease",
+        "Libido_High",
+        "PsychicBonding"
+      ]
+    ],
+    [
+      "Starjack",
+      "starjack",
+      "Odyssey",
+      false,
+      [
+        "Hair_BaldOnly",
+        "FacialRidges",
+        "Skin_SheerWhite",
+        "MinTemp_LargeDecrease",
+        "MaxTemp_SmallIncrease",
+        "VacuumResistance_Partial",
+        "MeleeDamage_Weak",
+        "CaveDweller",
+        "AptitudeRemarkable_Construction",
+        "AptitudeTerrible_Melee",
+        "AptitudeTerrible_Mining",
+        "AptitudeTerrible_Animals",
+        "MoveSpeed_Space"
+      ]
+    ]
+  ]
+}
