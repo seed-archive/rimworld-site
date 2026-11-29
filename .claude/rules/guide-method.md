@@ -1,7 +1,9 @@
+<!-- Repository rule. Source: .agents/rules/guide-method.md (rendered for every agent); edit the source, not this copy. -->
+
 # Writing RimWorld's guides
 
 RimWorld's own method (the owner, 2026-11-21: a game builds its method from its game and reads Valheim's and No Man's
-Sky's only as examples; `../../.claude/guides/guide-method.md`, `guide-method-open.md`). Written 2026-11-24 for the
+Sky's only as examples, the archive's guide methods named in `site-text.md`). Written 2026-11-24 for the
 first group, storytellers and colony wealth; **a plan until the owner has read a page made by it**. What the first
 pages teach goes into this file.
 
@@ -57,7 +59,7 @@ keeps its home in the Endings guide; the Quests index links it there.
 4. **State the conditions of a number.** Difficulty (Strive to survive unless said), storyteller, colonist count, and
    the DLC a rule comes from (Royalty, Ideology, Biotech, Anomaly, Odyssey; the site computes vanilla with all five).
 5. **The game is written down before it is told.** Every claim is in the generator's docs first with its label
-   (`../../.claude/rules/docs.md`): the code and data it comes from. A page states only what is known; what is only
+   (`docs.md`): the code and data it comes from. A page states only what is known; what is only
    Traced and not Tested in the game is still stated, but never more exactly than the code allows (a random range
    stays a range).
 6. **Do not repeat the game.** The storyteller's own description on the selection screen, the difficulty screen's
