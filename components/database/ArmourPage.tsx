@@ -75,7 +75,7 @@ function ArmourTable({ rows, book }: { rows: Armour[]; book: RecipeData }) {
         />
         <TableBody>
           {rows.map((a) => (
-            <TableRow key={a.def}>
+            <TableRow key={a.def} id={a.def}>
               <TableCell>
                 <Thing id={`thing:${a.def}`} />
               </TableCell>

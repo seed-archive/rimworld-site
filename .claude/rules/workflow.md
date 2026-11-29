@@ -45,7 +45,7 @@ Keep three statements apart: **test written**, **test run**, **test passed**. "V
 ## Git
 
 - Never write code on the base branch or on someone else's branch. Check `git branch --show-current` right before every commit and push; if it is not the task's branch, stop.
-- Commit messages follow conventional commits (`fix:`, `feat:`, `feat!:` / `BREAKING CHANGE:` for a major, `chore:`, `docs:`, `test:`), one logical change per commit.
+- Commit messages follow conventional commits (`fix:`, `feat:`, `chore:`, `docs:`, `test:`; never `!` or `BREAKING CHANGE:`, since no package releases a major), one logical change per commit.
 - A pull request targets the base branch. Its description says what changes and why, how it was verified (commands and results), and what is not verified.
 - Do not force-push shared branches and do not rewrite pushed history. Tags are not deleted without the user's yes.
 - Pull requests are merged with **squash** (one commit per PR on the base branch), except a release: the merge of the base branch into the production branch is a merge commit, so both keep the same history.

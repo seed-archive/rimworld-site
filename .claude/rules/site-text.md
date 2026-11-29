@@ -26,7 +26,7 @@ What a visitor reads on any section of seedarchive.gg. Titles, headings, links a
   section as a reference; prose that explains the obvious makes them close the site. Even beside tables, the text
   must be a pleasure to read: a story with stakes and pace, told to "you", every sentence giving a reason, a choice
   or a consequence the reader did not know. A game's site sets its own story (Valheim's: `valheim-site`'s
-  `site-text.md` → The voice).
+  `site-voice.md` → The voice).
 - Every claim is proven in the generator's docs; a page states only what is known. "Not researched yet" never appears
   on a page: the claim is left out and the open question stays in the docs (2026-11-11).
 - No sample sizes anywhere on a page: no counts of what was checked, no "none of N", no "every". State the finding;

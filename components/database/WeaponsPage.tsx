@@ -118,7 +118,7 @@ export function WeaponsPage(props: {
                         {weapons
                           .filter((w) => w.ranged)
                           .map((w) => (
-                            <TableRow key={w.def}>
+                            <TableRow key={w.def} id={w.def}>
                               <TableCell>{name(w)}</TableCell>
                               <TableCell>
                                 {n(w.ranged!.damage, 0)}
@@ -157,7 +157,7 @@ export function WeaponsPage(props: {
                         {weapons
                           .filter((w) => w.melee)
                           .map((w) => (
-                            <TableRow key={w.def}>
+                            <TableRow key={w.def} id={w.def}>
                               <TableCell>{name(w)}</TableCell>
                               <TableCell>
                                 {intl.formatMessage(

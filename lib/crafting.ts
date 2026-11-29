@@ -1,6 +1,5 @@
 import type {
   Book,
-  Choose,
   Ingredient,
   Item,
   Recipe,
@@ -16,10 +15,6 @@ import type { RecipeData, RecipeRow } from "@/lib/rimworld/craft";
 // The game shows work divided by sixty, rounded up (`GenText.ToStringWorkAmount`):
 // the number on its bills and info cards.
 const WORK_TICKS = 60;
-
-// How deep a full tree goes: our own choice, deeper than any chain of the
-// game's recipes (power armour, three steps down to steel).
-export const FULL_DEPTH = 6;
 
 // The keys of the picture sheets an item's icon names.
 const PAGE = "page";
@@ -55,7 +50,9 @@ export function recipeOf(row: RecipeRow): Recipe {
 }
 
 // The book of a page: every recipe, its items named, pictured from the page's
-// sheet or, failing that, the recipe book's, each linking to its home page.
+// sheet or, failing that, the recipe book's, each linking to its row on its
+// home page. A tree takes the first recipe the game lists (a meal's single
+// cooking before its bulk one).
 // `href` makes the address of an item's home in the page's language.
 export function toBook(
   data: RecipeData,
@@ -93,22 +90,18 @@ export function toBook(
   return { recipes, items };
 }
 
-// The sheets of a page's tables, and of its item window, which also draws what
-// lies below and above from the recipe book's sheet.
-export function sheetsOf(data: RecipeData): {
-  page: Record<string, Sheet>;
-  card: Record<string, Sheet>;
-  up: Record<string, Sheet>;
-} {
-  const page: Record<string, Sheet> = data.sheet
-    ? { [PAGE]: { src: data.sheet.src, columns: data.sheet.columns } }
-    : {};
-  const up = {
+// The page's sheet and the recipe book's: the browser fetches the second only
+// when a thing drawn from it shows, in an item's window.
+export function sheetsOf(data: RecipeData): Record<string, Sheet> {
+  return {
+    ...(data.sheet
+      ? { [PAGE]: { src: data.sheet.src, columns: data.sheet.columns } }
+      : {}),
     [UP]: { src: data.upSheet.src, columns: data.upSheet.columns },
   };
-  return { page, card: { ...page, ...up }, up };
 }
 
-// Which recipe makes an item in a tree: the first the game lists, a meal's
-// single cooking before its bulk one.
-export const choose: Choose = (_item, recipes) => recipes[0];
+// A thing's anchor on its home page, its def name.
+export function anchorOf(item: string) {
+  return item.slice("thing:".length);
+}
