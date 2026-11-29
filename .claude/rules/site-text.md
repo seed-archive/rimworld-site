@@ -16,8 +16,8 @@ What a visitor reads on any section of seedarchive.gg. Titles, headings, links a
   page's voice. The mechanism (seeds, counters, who rolls what from what) and the data stay in the generator's docs.
   Do not spell out the obvious (2026-11-07).
 - **How a guide is written** (the owner, 2026-11-21): Valheim, a game played in one order, by
-  `.claude/guides/guide-method.md` (a ledger a chapter that the owner reads before any page); No Man's Sky, a game
-  without an order, by `.claude/guides/guide-method-open.md` (a page is a decision, assumes nothing read before it,
+  the `guide-method` skill (a ledger a chapter that the owner reads before any page); No Man's Sky, a game
+  without an order, by the `guide-method-open` skill (a page is a decision, assumes nothing read before it,
   each fact has one home page, the owner reads a group's page map first). Both: one baseline reader and his
   question, the game written down first, one author a page (agents bring facts, never sentences), a conclusion under
   the data, a fixed check before the owner sees it. **Any other game** reads both as examples of how it was done,
