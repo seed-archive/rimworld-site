@@ -9,7 +9,7 @@ Context ends; project knowledge must not. Anything whose loss would force someon
 | What | Where | Committed |
 |---|---|---|
 | What the project is, architecture, infrastructure, commands, gotchas, where the docs are | `AGENTS.md` (written by hand) | yes |
-| Lasting knowledge about the system | `docs/<topic>.md`, index in `docs/README.md` | yes |
+| Lasting knowledge about the system; how every feature works, one feature per file | `docs/<topic>.md`, `docs/<feature>.md`, index in `docs/README.md` | yes |
 | Decisions a reader could take for a mistake | `docs/adr/NNNN-<title>.md` | yes |
 | Package usage for consumers | the package's `README.md` | yes |
 | Where the work stands, findings outside the task's scope, follow-ups, questions for the user, input only an outside party can supply | a game's four session files in its generator — `docs/now.md`, `docs/plan.md`, `docs/questions.md`, `docs/missing.md`; they cover the game's site too | yes, in the private generator; a public repository holds none |
@@ -51,6 +51,24 @@ The site's base URL is https://seedarchive.gg.
 A dish's tree opens whole when the generator marks it full.
 The site's base URL comes from `NEXT_PUBLIC_BASE_URL`.
 ```
+
+## Feature documentation (after every turn)
+
+Every repository documents, in its `docs/`, how each of its features works: the exports of a package, the pages, tools and data of a site, the commands and outputs of a generator. **One feature per file** (`docs/<feature>.md`, kebab-case, listed in `docs/README.md`); a feature too large for one file gets a folder `docs/<feature>/` with one file per part. A public repository describes its features without naming a generator's internals.
+
+- **After every turn that changes the repository** (code, tests, config, a commit), before the turn ends, bring the feature notes of what changed up to date. If the feature has no note yet, write it now, for the whole feature, not only the changed part. This is not left for a later docs PR.
+- **Exhaustive, for the current state.** A note says what the feature is for, who calls what (entry points, pages, commands), the state and its transitions, where the data goes, the invariants and limits (by constant or config name), the errors and when they happen, and the edge cases a change must respect. Someone who has not read the code can use and change the feature from the note.
+- A turn that only reads or answers changes nothing and needs no note. A change with no effect on any feature (formatting, a typo) says so in the report instead.
+- The same rules as knowledge notes apply: no history, configuration by name, no secrets.
+
+## Every question to the user is written down before it is asked
+
+A question asked only in chat is lost when the context ends. Hard rules:
+
+1. **Write first, then ask.** Before asking the user anything (chat text, a wrap-up question, AskUserQuestion), write it in the same turn as its own item in `docs/questions.md` of the game's generator (for the portal, the packages and the kit: agent-kit `docs/questions.md`): date, the question in one sentence, the options, what waits on it. The work it concerns gets its own item in the plan file and the question links to it.
+2. **No weight filter.** Every unanswered question goes there: speed, refactoring, design, tooling, dependencies, a choice between two next steps, a request from another session that needs the user's yes.
+3. **Its own item, never a clause.** Not a sentence inside another plan item, not the `Checked` line, not the reply text only.
+4. **Self-check before ending the turn.** Every question to the user in the reply has its item in `questions.md`; a question asked earlier and still unanswered is asked again and stays in the file until answered. Missing one is a mistake to admit in the reply.
 
 ## Architecture decision records (`docs/adr/`)
 
@@ -106,4 +124,4 @@ A published package's `README.md` describes its current public API for a consume
 
 ## Before finishing a task
 
-Check whether the task changed something a note, an ADR, `AGENTS.md` or a README states. Update them in the same change, and add follow-ups to the plan file instead of fixing unrelated things.
+Check whether the task changed something a note, an ADR, `AGENTS.md` or a README states, and write the feature notes the task touched ("Feature documentation" above). Update them in the same change, and add follow-ups to the plan file instead of fixing unrelated things.
