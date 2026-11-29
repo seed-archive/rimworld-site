@@ -1,10 +1,11 @@
 "use client";
 
+import { Suspense } from "react";
 import Container from "@mui/material/Container";
 import Typography from "@mui/material/Typography";
-import { useParams } from "next/navigation";
+import { useParams, useSearchParams } from "next/navigation";
 import { FormattedMessage } from "react-intl";
-import { RecipeFinder } from "@seed-archive/ui/crafting";
+import { type FinderValues, RecipeFinder } from "@seed-archive/ui/crafting";
 import { PageTrail } from "@seed-archive/ui/page-trail";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
@@ -20,7 +21,7 @@ const SLOTS = 3;
 
 // The archive's shared recipe search over every recipe of the game: by what you
 // have, what you want, and the bench; every thing opens its window.
-function Finder() {
+function Finder(props: { values?: Partial<FinderValues> }) {
   const { book, sheets } = useCrafting();
   const stations = [...new Set(book.recipes.flatMap((r) => r.at))].sort(
     (a, b) =>
@@ -36,6 +37,27 @@ function Finder() {
       stations={stations}
       choose={choose}
       depth={FULL_DEPTH}
+      values={props.values}
+    />
+  );
+}
+
+// The search started from the address: `?product=<id>` what you want,
+// `?ingredient=<id>` what you have (an item window's two buttons on another
+// page lead here).
+function AddressFinder() {
+  const { book } = useCrafting();
+  const params = useSearchParams();
+  const known = (id: string | null) => (id && book.items[id] ? id : null);
+  const want = known(params.get("product"));
+  const have = known(params.get("ingredient"));
+  return (
+    <Finder
+      key={`${want}-${have}`}
+      values={{
+        ...(want ? { want } : {}),
+        ...(have ? { have: [have] } : {}),
+      }}
     />
   );
 }
@@ -65,7 +87,9 @@ export function RecipeBook({ data }: { data: RecipeData }) {
           <FormattedMessage id="pages.database.recipes.lead" />
         </Typography>
         <CraftingScope data={data}>
-          <Finder />
+          <Suspense fallback={<Finder />}>
+            <AddressFinder />
+          </Suspense>
         </CraftingScope>
       </Container>
       <ArchiveFooter />
