@@ -5,7 +5,7 @@ description: How RimWorld's guides and quest pages are written, from the page ma
 # Writing RimWorld's guides
 
 RimWorld's own method (the owner, 2026-11-21: a game builds its method from its game and reads Valheim's and No Man's
-Sky's only as examples, the archive's guide methods named in `site-text.md`). Written 2026-11-24 for the
+Sky's only as examples, the skills `guide-method` and `guide-method-open`). Written 2026-11-24 for the
 first group, storytellers and colony wealth; **a plan until the owner has read a page made by it**. What the first
 pages teach goes into this file.
 
