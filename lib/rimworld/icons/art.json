@@ -23,6 +23,8 @@
     "ScrapCubeSculpture": 19,
     "WoodLog": 20,
     "Steel": 21,
-    "Bioferrite": 22
+    "Bioferrite": 22,
+    "ChunkSlagSteel": 23,
+    "ChunkMechanoidSlag": 24
   }
 }

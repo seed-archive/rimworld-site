@@ -15,7 +15,8 @@ import recipes from "@/lib/rimworld/recipes.json";
 // The database's crafting pages (the owner, 2026-11-27: one page a group, as
 // Valheim's gear pages, each in sections by DLC, as Valheim's by biome). The
 // RimWorld generator writes the recipes (`recipes.json`, docs/database.md);
-// this file groups them.
+// this file groups them, on the server, and hands a page the compact arrays
+// that `lib/crafting.ts` turns into the shared recipe book in the browser.
 
 // `[product, count, ingredients, work, benches, research, skill, nutrition, pack]`;
 // an ingredient is one id or several joined by `|` (any of them), its count in
@@ -32,20 +33,42 @@ export type RecipeRow = [
   string,
 ];
 export type RecipeItem = { label: string; pack: string; category: string };
+
+// What a page sends the browser: its own rows for its table, every recipe for
+// the trees and for what a thing goes into, and the names and pictures they
+// need.
 export type RecipeData = {
+  // The page's recipes, the rows of its table.
   rows: RecipeRow[];
   // The page's things that no recipe makes.
   loose?: string[];
+  // Every recipe of the game.
+  every: RecipeRow[];
   items: Record<string, RecipeItem>;
+  // Each "one of" group (`cat:`, `stuff:`) and its members.
+  groups: Record<string, string[]>;
   research: Record<string, string>;
-  // Each item's tile in the icon sprite, for the items that have one.
-  icons?: Record<string, number>;
-  sprite?: { src: string; columns: number };
+  // Each item's database page, its home.
+  homes: Record<string, string>;
+  // The page's sheet and each item's tile in it, and the recipe book's sheet,
+  // which holds what the page's things go into, for the item window.
+  sheet?: { src: string; columns: number; tiles: Record<string, number> };
+  upSheet: { src: string; columns: number; tiles: Record<string, number> };
 };
 
-// The things' icons, one sprite a page that the RimWorld generator draws from
+type Stored = {
+  rows: RecipeRow[];
+  items: Record<string, RecipeItem>;
+  groups: Record<string, string[]>;
+  research: Record<string, string>;
+};
+
+export const RECIPES = recipes as unknown as Stored;
+
+// The things' icons, one sheet a page that the RimWorld generator draws from
 // the game's own textures (`public/icons/<page>.webp`, its tiles by the
-// thing's def in `icons/<page>.json`), as No Man's Sky's pages have them.
+// thing's def in `icons/<page>.json`): the page's things and everything below
+// them; the recipe book's holds every recipe's product and ingredients.
 const ICON_PAGES: Record<
   string,
   { columns: number; tiles: Record<string, number> }
@@ -64,12 +87,15 @@ const ICON_PAGES: Record<
   weapons,
 };
 
-export const RECIPES = recipes as unknown as RecipeData;
-
 // Each page's things by their first thing category (`ThingCategoryDef`); a mech
 // has none and is found by its key.
 export const GROUPS: Record<string, string[]> = {
-  weapons: ["WeaponsRanged", "WeaponsMelee"],
+  weapons: [
+    "WeaponsRanged",
+    "WeaponsMelee",
+    "WeaponsMeleeBladelink",
+    "WeaponsUnique",
+  ],
   ammo: ["Grenades", "MortarShells"],
   armour: ["ApparelArmor", "ArmorHeadgear"],
   apparel: [
@@ -123,6 +149,11 @@ function inGroup(group: string, id: string): boolean {
   return !isMech(id) && cats.includes(RECIPES.items[id]?.category ?? "");
 }
 
+// The page a thing lives on, none for a thing no page lists.
+function homeOf(id: string): string | undefined {
+  return [...Object.keys(GROUPS), "mechanoids"].find((g) => inGroup(g, id));
+}
+
 // The recipes of a group.
 export function groupRows(group: string): RecipeRow[] {
   return RECIPES.rows.filter((r) => inGroup(group, r[0]));
@@ -140,57 +171,77 @@ export function groupLoose(group: string): string[] {
     );
 }
 
-// Only what these rows and things name, so a page sends no more than it
-// shows; on a page with a sprite, each item's tile in it.
+// A sheet's tiles by item id, for the items named.
+function tilesOf(page: string, ids: string[]) {
+  const sheet = ICON_PAGES[page];
+  const tiles: Record<string, number> = {};
+  for (const id of ids) {
+    const tile = sheet.tiles[id.slice("thing:".length)];
+    if (tile !== undefined) {
+      tiles[id] = tile;
+    }
+  }
+  return { src: `/icons/${page}.webp`, columns: sheet.columns, tiles };
+}
+
+// A page's book: its rows and things, every recipe, and only the names,
+// groups and pictures those recipes and things use.
 export function bookOf(
   rows: RecipeRow[],
   page?: string,
   loose: string[] = [],
 ): RecipeData {
-  const items: Record<string, RecipeItem> = {};
+  const named = new Set<string>(loose);
   const research: Record<string, string> = {};
-  for (const id of loose) {
-    items[id] = RECIPES.items[id];
-  }
-  for (const r of rows) {
-    const ids = [
-      r[0],
-      ...r[2].flatMap(([id]) => String(id).split("|")),
-      ...r[4].map((b) => `thing:${b}`),
-    ];
-    for (const id of ids) {
-      if (RECIPES.items[id]) {
-        items[id] = RECIPES.items[id];
+  for (const r of RECIPES.rows) {
+    named.add(r[0]);
+    for (const [id] of r[2]) {
+      for (const one of String(id).split("|")) {
+        named.add(one);
+        for (const member of RECIPES.groups[one] ?? []) {
+          named.add(member);
+        }
       }
+    }
+    for (const b of r[4]) {
+      named.add(`thing:${b}`);
     }
     if (r[5]) {
       research[r[5]] = RECIPES.research[r[5]] ?? r[5];
     }
   }
-  const sheet = page ? ICON_PAGES[page] : undefined;
-  if (!sheet) {
-    return { rows, loose, items, research };
-  }
-  const icons: Record<string, number> = {};
-  for (const id of Object.keys(items)) {
-    const tile = sheet.tiles[id.slice("thing:".length)];
-    if (tile !== undefined) {
-      icons[id] = tile;
+  const items: Record<string, RecipeItem> = {};
+  const homes: Record<string, string> = {};
+  const groups: Record<string, string[]> = {};
+  for (const id of named) {
+    if (RECIPES.items[id]) {
+      items[id] = RECIPES.items[id];
+    }
+    const home = homeOf(id);
+    if (home) {
+      homes[id] = home;
+    }
+    if (RECIPES.groups[id]) {
+      groups[id] = RECIPES.groups[id];
     }
   }
+  const ids = [...named];
   return {
     rows,
     loose,
+    every: RECIPES.rows,
     items,
+    groups,
     research,
-    icons,
-    sprite: { src: `/icons/${page}.webp`, columns: sheet.columns },
+    homes,
+    ...(page && ICON_PAGES[page] ? { sheet: tilesOf(page, ids) } : {}),
+    upSheet: tilesOf("recipes", ids),
   };
 }
 
-// The recipes of these things, by def, as one book; with a page's sprite, the
-// things themselves have their icons too.
-export function bookOfThings(defs: string[], page?: string): RecipeData {
+// The book of a page that lists these things itself (weapons, armour): their
+// recipes, and their pictures in the page's sheet.
+export function bookOfThings(defs: string[], page: string): RecipeData {
   const wanted = new Set(defs.map((d) => `thing:${d}`));
   const rows = RECIPES.rows.filter((r) => wanted.has(r[0]));
   const made = new Set(rows.map((r) => r[0]));
@@ -199,6 +250,5 @@ export function bookOfThings(defs: string[], page?: string): RecipeData {
     page,
     [...wanted].filter((id) => !made.has(id) && RECIPES.items[id]),
   );
-  // The page lists these things itself; the book only names them.
   return { ...book, loose: undefined };
 }

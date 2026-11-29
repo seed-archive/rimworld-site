@@ -34,6 +34,9 @@
     "SubcoreBasic": 30,
     "ComponentSpacer": 31,
     "PowerfocusChip": 32,
-    "NanostructuringChip": 33
+    "NanostructuringChip": 33,
+    "ChunkSlagSteel": 34,
+    "ChunkMechanoidSlag": 35,
+    "Gold": 36
   }
 }

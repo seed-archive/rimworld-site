@@ -1,24 +1,37 @@
 "use client";
 
-import type { ReactNode } from "react";
+import {
+  createContext,
+  Suspense,
+  type ReactNode,
+  useContext,
+  useMemo,
+  useState,
+} from "react";
+import { useParams, useSearchParams } from "next/navigation";
 import Table from "@mui/material/Table";
 import TableBody from "@mui/material/TableBody";
 import TableCell from "@mui/material/TableCell";
 import TableContainer from "@mui/material/TableContainer";
 import TableHead from "@mui/material/TableHead";
 import TableRow from "@mui/material/TableRow";
-import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import { FormattedMessage, useIntl } from "react-intl";
-import { SlotTile } from "@seed-archive/ui/slot-tile";
+import {
+  type Book,
+  ItemCard,
+  ItemSlot,
+  RecipeLine,
+} from "@seed-archive/ui/crafting";
 
+import { choose, FULL_DEPTH, recipeOf, sheetsOf, toBook } from "@/lib/crafting";
 import type { RecipeData, RecipeRow } from "@/lib/rimworld/craft";
 import { BASE_PATH } from "@/lib/site";
 
-// The parts of a crafting page shared by every group: the recipe's cells, the
-// sections by DLC, and the table of what quality does.
-
-export const RECIPE_HEADS = ["from", "bench", "research", "work"];
+// The parts of a crafting page shared by every group: the recipe book of the
+// page and its item window, the recipe's cell, the sections by DLC, and the
+// table of what quality does. The recipe is drawn by the archive's shared
+// crafting components (`@seed-archive/ui/crafting`).
 
 // The packs in the order they came out.
 const PACK_ORDER = [
@@ -30,90 +43,162 @@ const PACK_ORDER = [
   "Odyssey",
 ];
 
-// A thing's name after its icon, framed as an inventory slot, when the book
-// has icons; the name alone when it has none.
-export function Thing({
-  id,
-  book,
-  children,
-}: {
-  id: string;
-  book: RecipeData;
-  children: ReactNode;
-}) {
-  if (!book.icons || !book.sprite) {
-    return <>{children}</>;
+type Scope = {
+  book: Book;
+  sheets: ReturnType<typeof sheetsOf>;
+  open: (item: string) => void;
+};
+
+const CraftingContext = createContext<Scope | null>(null);
+
+// The page's book and sheets, for a component of the shared package placed
+// inside a `CraftingScope`.
+export function useCrafting(): Scope {
+  return useScope();
+}
+
+function useScope(): Scope {
+  const scope = useContext(CraftingContext);
+  if (!scope) {
+    throw new Error("A crafting table outside its CraftingScope");
   }
+  return scope;
+}
+
+// What the game files say of a thing beside its recipes: the DLC it comes from.
+function ItemFacts(props: { data: RecipeData; id: string }) {
+  const pack = props.data.items[props.id]?.pack;
+  return pack ? (
+    <Typography variant="body2" color="text.secondary">
+      <FormattedMessage id={`pages.database.craft.pack.${pack}`} />
+    </Typography>
+  ) : null;
+}
+
+// An item's window, with the game's facts in it; a click on a thing inside
+// moves the window to that thing.
+function Window(props: {
+  data: RecipeData;
+  book: Book;
+  sheets: ReturnType<typeof sheetsOf>;
+  item: string;
+  onOpen: (item: string) => void;
+  onClose: () => void;
+}) {
   return (
-    <Stack direction="row" spacing={1.5} sx={{ alignItems: "center", my: 0.5 }}>
-      <SlotTile
-        tile={book.icons[id]}
-        sprite={book.sprite}
-        basePath={BASE_PATH}
-      />
-      <span>{children}</span>
-    </Stack>
+    <ItemCard
+      book={props.book}
+      sheets={props.sheets.card}
+      upSheets={props.sheets.up}
+      basePath={BASE_PATH}
+      item={props.item}
+      choose={choose}
+      depth={FULL_DEPTH}
+      onOpen={props.onOpen}
+      onClose={props.onClose}
+    >
+      <ItemFacts data={props.data} id={props.item} />
+    </ItemCard>
   );
 }
 
-// A thing's recipe as four cells: what it takes, where, what research and skill, how much work.
-export function RecipeCells({
-  row,
-  book,
-}: {
-  row: RecipeRow | null;
-  book: RecipeData;
+// The window of the item the address asks for (`?item=<id>`, the link from
+// another page's window), open with the page.
+function AddressWindow(props: {
+  data: RecipeData;
+  book: Book;
+  sheets: ReturnType<typeof sheetsOf>;
 }) {
-  const intl = useIntl();
-  if (!row) {
-    return (
-      <TableCell colSpan={4}>
-        <FormattedMessage id="pages.database.craft.notMade" />
-      </TableCell>
-    );
-  }
-  const label = (id: string) => book.items[id]?.label ?? id;
+  const asked = useSearchParams().get("item");
+  const [item, setItem] = useState(
+    asked && props.book.items[asked] ? asked : null,
+  );
+  return item ? (
+    <Window
+      {...props}
+      item={item}
+      onOpen={setItem}
+      onClose={() => setItem(null)}
+    />
+  ) : null;
+}
+
+// A page's recipe book, built in the browser from what the page sent, and the
+// window a click on any of its things opens.
+export function CraftingScope(props: {
+  data: RecipeData;
+  children: ReactNode;
+}) {
+  const { lang } = useParams<{ lang: string }>();
+  const { data } = props;
+  const book = useMemo(
+    () =>
+      toBook(
+        data,
+        (page, item) =>
+          `${BASE_PATH}/${lang}/database/${page}?item=${encodeURIComponent(item)}`,
+      ),
+    [data, lang],
+  );
+  const sheets = useMemo(() => sheetsOf(data), [data]);
+  const [open, setOpen] = useState<string | null>(null);
+  const scope = useMemo(
+    () => ({ book, sheets, open: setOpen }),
+    [book, sheets],
+  );
   return (
-    <>
-      <TableCell>
-        {row[2].map(([id, count], k) => (
-          <Thing key={k} id={String(id).split("|")[0]} book={book}>
-            {row[7]
-              ? intl.formatMessage(
-                  { id: "pages.database.craft.nutrition" },
-                  { count: Number(count) },
-                )
-              : `${count} × `}
-            {intl.formatList(String(id).split("|").map(label), {
-              type: "disjunction",
-            })}
-          </Thing>
-        ))}
-      </TableCell>
-      <TableCell>
-        {intl.formatList(
-          row[4].map((b) => label(`thing:${b}`)),
-          { type: "disjunction" },
-        )}
-      </TableCell>
-      <TableCell>
-        {intl.formatList(
-          [
-            ...(row[5] ? [book.research[row[5]] ?? row[5]] : []),
-            ...(row[6]
-              ? [
-                  intl.formatMessage(
-                    { id: "pages.database.craft.skill" },
-                    { skill: String(row[6][0]), level: Number(row[6][1]) },
-                  ),
-                ]
-              : []),
-          ],
-          { type: "unit" },
-        ) || "—"}
-      </TableCell>
-      <TableCell>{intl.formatNumber(row[3])}</TableCell>
-    </>
+    <CraftingContext.Provider value={scope}>
+      {props.children}
+      <Suspense>
+        <AddressWindow data={data} book={book} sheets={sheets} />
+      </Suspense>
+      {open ? (
+        <Window
+          data={data}
+          book={book}
+          sheets={sheets}
+          item={open}
+          onOpen={setOpen}
+          onClose={() => setOpen(null)}
+        />
+      ) : null}
+    </CraftingContext.Provider>
+  );
+}
+
+// A thing in its slot, its window a click away.
+export function Thing(props: { id: string; count?: number }) {
+  const { book, sheets, open } = useScope();
+  return (
+    <ItemSlot
+      book={book}
+      sheets={sheets.page}
+      basePath={BASE_PATH}
+      item={props.id}
+      amount={props.count && props.count !== 1 ? { n: props.count } : undefined}
+      onOpen={open}
+    />
+  );
+}
+
+// A thing's recipe in one cell (the archive's shared recipe line), or that
+// nothing makes it.
+export function RecipeCell(props: { row: RecipeRow | null }) {
+  const { book, sheets, open } = useScope();
+  return (
+    <TableCell>
+      {props.row ? (
+        <RecipeLine
+          book={book}
+          sheets={sheets.page}
+          basePath={BASE_PATH}
+          recipe={recipeOf(props.row)}
+          onOpen={open}
+        />
+      ) : (
+        <FormattedMessage id="pages.database.craft.notMade" />
+      )}
+    </TableCell>
   );
 }
 
@@ -127,11 +212,9 @@ export function Head({ ids, prefix }: { ids: string[]; prefix: string }) {
             <FormattedMessage id={`${prefix}.${id}`} />
           </TableCell>
         ))}
-        {RECIPE_HEADS.map((id) => (
-          <TableCell key={id}>
-            <FormattedMessage id={`pages.database.craft.head.${id}`} />
-          </TableCell>
-        ))}
+        <TableCell>
+          <FormattedMessage id="pages.database.craft.head.recipe" />
+        </TableCell>
       </TableRow>
     </TableHead>
   );
@@ -227,35 +310,33 @@ export function QualityTable(props: {
 // A generic crafting group by DLC: what each recipe makes, then its recipe;
 // after them, the things no recipe makes.
 export function GroupTable({ book }: { book: RecipeData }) {
-  const label = (id: string) => book.items[id]?.label ?? id;
   const entries: { id: string; row: RecipeRow | null }[] = [
     ...book.rows.map((row) => ({ id: row[0], row })),
     ...(book.loose ?? []).map((id) => ({ id, row: null })),
   ];
   return (
-    <PackSections
-      items={entries}
-      packOf={(e) => e.row?.[8] ?? book.items[e.id]?.pack ?? "Core"}
-      render={(mine) => (
-        <TableContainer>
-          <Table size="small">
-            <Head ids={["product"]} prefix="pages.database.craft.head" />
-            <TableBody>
-              {mine.map(({ id, row }, i) => (
-                <TableRow key={`${id}-${i}`}>
-                  <TableCell>
-                    <Thing id={id} book={book}>
-                      {row && row[1] !== 1 ? `${row[1]} × ` : null}
-                      {label(id)}
-                    </Thing>
-                  </TableCell>
-                  <RecipeCells row={row} book={book} />
-                </TableRow>
-              ))}
-            </TableBody>
-          </Table>
-        </TableContainer>
-      )}
-    />
+    <CraftingScope data={book}>
+      <PackSections
+        items={entries}
+        packOf={(e) => e.row?.[8] ?? book.items[e.id]?.pack ?? "Core"}
+        render={(mine) => (
+          <TableContainer>
+            <Table size="small">
+              <Head ids={["product"]} prefix="pages.database.craft.head" />
+              <TableBody>
+                {mine.map(({ id, row }, i) => (
+                  <TableRow key={`${id}-${i}`}>
+                    <TableCell>
+                      <Thing id={id} count={row?.[1]} />
+                    </TableCell>
+                    <RecipeCell row={row} />
+                  </TableRow>
+                ))}
+              </TableBody>
+            </Table>
+          </TableContainer>
+        )}
+      />
+    </CraftingScope>
   );
 }

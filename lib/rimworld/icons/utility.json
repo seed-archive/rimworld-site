@@ -31,6 +31,9 @@
     "SignalChip": 27,
     "Bioferrite": 28,
     "Shard": 29,
-    "Meat_Twisted": 30
+    "Meat_Twisted": 30,
+    "ChunkSlagSteel": 31,
+    "ChunkMechanoidSlag": 32,
+    "WoodLog": 33
   }
 }

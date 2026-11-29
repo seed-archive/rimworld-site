@@ -12,7 +12,8 @@ import {
   Head,
   PackSections,
   QualityTable,
-  RecipeCells,
+  CraftingScope,
+  RecipeCell,
   Thing,
 } from "@/components/database/Craft";
 import { DatabasePage } from "@/components/database/DatabasePage";
@@ -76,9 +77,7 @@ function ArmourTable({ rows, book }: { rows: Armour[]; book: RecipeData }) {
           {rows.map((a) => (
             <TableRow key={a.def}>
               <TableCell>
-                <Thing id={`thing:${a.def}`} book={book}>
-                  {a.label}
-                </Thing>
+                <Thing id={`thing:${a.def}`} />
               </TableCell>
               <TableCell>
                 {intl.formatList(a.covers, { type: "conjunction" })}
@@ -88,7 +87,7 @@ function ArmourTable({ rows, book }: { rows: Armour[]; book: RecipeData }) {
                   {percent(a.armour[i], a.armourMax[i])}
                 </TableCell>
               ))}
-              <RecipeCells row={recipe(book, a.def)} book={book} />
+              <RecipeCell row={recipe(book, a.def)} />
             </TableRow>
           ))}
         </TableBody>
@@ -107,33 +106,35 @@ export function ArmourPage(props: {
   return (
     <DatabasePage page="armour" crumb="archive.armour">
       <QualityTable quality={props.quality} stats={ARMOUR_QUALITY} />
-      <PackSections
-        items={[...props.armour].sort(byTechThenSharp)}
-        packOf={(a) => a.pack}
-        render={(pieces) => (
-          <>
-            {[false, true].map((head) => {
-              const rows = pieces.filter(
-                (a) => a.layers.includes(HEAD_LAYER) === head,
-              );
-              return rows.length ? (
-                <div key={String(head)}>
-                  <Typography variant="h6" component="h3" gutterBottom>
-                    <FormattedMessage
-                      id={
-                        head
-                          ? "pages.database.armour.headgear"
-                          : "pages.database.armour.body"
-                      }
-                    />
-                  </Typography>
-                  <ArmourTable rows={rows} book={props.book} />
-                </div>
-              ) : null;
-            })}
-          </>
-        )}
-      />
+      <CraftingScope data={props.book}>
+        <PackSections
+          items={[...props.armour].sort(byTechThenSharp)}
+          packOf={(a) => a.pack}
+          render={(pieces) => (
+            <>
+              {[false, true].map((head) => {
+                const rows = pieces.filter(
+                  (a) => a.layers.includes(HEAD_LAYER) === head,
+                );
+                return rows.length ? (
+                  <div key={String(head)}>
+                    <Typography variant="h6" component="h3" gutterBottom>
+                      <FormattedMessage
+                        id={
+                          head
+                            ? "pages.database.armour.headgear"
+                            : "pages.database.armour.body"
+                        }
+                      />
+                    </Typography>
+                    <ArmourTable rows={rows} book={props.book} />
+                  </div>
+                ) : null;
+              })}
+            </>
+          )}
+        />
+      </CraftingScope>
     </DatabasePage>
   );
 }
