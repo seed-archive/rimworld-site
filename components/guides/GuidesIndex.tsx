@@ -11,12 +11,11 @@ import { ArchiveFooter } from "@/components/archive/ArchiveFooter";
 import Link from "@/components/LocaleLink";
 import { MENU } from "@/lib/menu";
 
-const GUIDES = MENU.find((m) => m.href === "/guides")?.pages ?? [];
-
-// The Guides menu item's index: every guide of the section, each in a
-// sentence.
-export function GuidesIndex() {
+// A menu item's index of Markdown pages (Guides, Quests): every page of the
+// section, each in a sentence.
+export function GuidesIndex({ href = "/guides" }: { href?: string }) {
   const { lang } = useParams<{ lang: string }>();
+  const item = MENU.find((m) => m.href === href);
   return (
     <>
       <ArchiveBar />
@@ -25,13 +24,13 @@ export function GuidesIndex() {
           lang={lang}
           steps={[
             { name: <FormattedMessage id="archive.home" />, href: "/" },
-            { name: <FormattedMessage id="archive.guides" /> },
+            { name: <FormattedMessage id={item?.id ?? "archive.guides"} /> },
           ]}
         />
         <Typography variant="h3" component="h1" gutterBottom>
-          <FormattedMessage id="pages.guides.title" />
+          <FormattedMessage id={`pages${href.replace("/", ".")}.title`} />
         </Typography>
-        {GUIDES.map((page) => (
+        {item?.pages.map((page) => (
           <Typography key={page.href} gutterBottom>
             <FormattedMessage
               id={page.line}

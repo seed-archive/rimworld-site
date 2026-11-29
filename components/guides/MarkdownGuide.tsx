@@ -8,15 +8,18 @@ import { ArchiveFooter } from "@/components/archive/ArchiveFooter";
 import type { Guide } from "@/lib/content";
 import { serverFormat } from "@/lib/i18n/server";
 
-// A guide written in Markdown (`lib/content.ts`): the header, Home › Guides ›
-// the page, its h1 and its body, styled as the other sites' guides: h2 as
-// section headings, links in the theme's colour, tables framed.
+// A guide written in Markdown (`lib/content.ts`): the header, Home › its
+// section (Guides unless said) › the page, its h1 and its body, styled as the
+// other sites' guides: h2 as section headings, links in the theme's colour,
+// tables framed.
 export function MarkdownGuide(props: {
   guide: Guide;
   crumb: string;
   lang: string;
+  section?: { id: string; href: string };
 }) {
   const { lang } = props;
+  const section = props.section ?? { id: "archive.guides", href: "/guides" };
   return (
     <>
       <ArchiveBar />
@@ -29,7 +32,7 @@ export function MarkdownGuide(props: {
           lang={lang}
           steps={[
             { name: serverFormat(lang, "archive.home"), href: "/" },
-            { name: serverFormat(lang, "archive.guides"), href: "/guides" },
+            { name: serverFormat(lang, section.id), href: section.href },
             { name: serverFormat(lang, props.crumb) },
           ]}
         />

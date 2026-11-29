@@ -21,6 +21,27 @@ build defences), and its numbers are placed on the days–wealth axis.
 | Numbers given as | distances from home | the game's card | colony wealth and day, as the History tab and the date show them |
 | What the owner reads first | the ledgers | a group's page map | a group's page map |
 
+## Quest pages (the owner, 2026-11-29)
+
+The Quests section (`content/<lang>/quests/<slug>.md`, its facts in the generator's `docs/quests.md`) takes every
+quest apart **exhaustively**, the rest of this method applying. Each page answers, in this order:
+
+1. **The card**: the DLC it belongs to; whether it recurs and how often at most (`minRefireDays`), and whether it
+   can come at all on your difficulty and in your colony (its conditions, told as days and wealth, never points);
+   how long the offer stands.
+2. **Declining or ignoring it**: what happens, including nothing.
+3. **Taking it**: what comes, when, in game hours and days.
+4. **Every branch**: a quest that forks (a random event, a choice, betraying the giver) has each branch told, with
+   its chance when the game draws it.
+5. **Completing it**: every reward, each with the condition that gives it (a choice offered only when…, a skill
+   that sets the odds), and its size by the colony.
+6. **Failing it**: what fails it, and what failure costs (goodwill, a raid, nothing).
+7. **What you need**: the colonists, skills, buildings, items, caravan or defences the quest asks for.
+8. **The conclusion**: take it or not, and how, with the deciding numbers.
+
+A part with nothing to say gets one sentence ("Declining costs nothing"), never silence. A quest with an ending
+keeps its home in the Endings guide; the Quests index links it there.
+
 ## The method
 
 1. **One reader, one question a group.** The storytellers-and-wealth group: a player who has started a few colonies

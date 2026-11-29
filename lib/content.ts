@@ -63,14 +63,19 @@ function anchorHeadings(html: string) {
   );
 }
 
-// A guide: its title (the h1), its body as HTML, and its fact, the meta
-// description (the answer after the bold question, without the markup).
-export async function readGuide(name: string, locale = "en"): Promise<Guide> {
+// A guide (or a quest, `folder` "quests"): its title (the h1), its body as
+// HTML, and its fact, the meta description (the answer after the bold
+// question, without the markup).
+export async function readGuide(
+  name: string,
+  locale = "en",
+  folder = "guides",
+): Promise<Guide> {
   const file = path.join(
     process.cwd(),
     "content",
     locale,
-    "guides",
+    folder,
     `${name}.md`,
   );
   const text = await readFile(file, "utf8");
