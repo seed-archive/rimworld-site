@@ -8,7 +8,7 @@
 |---|---|
 | DLC | Biotech |
 | Recurs | yes, at most once in 200 days |
-| First possible | when your raids reach the size of a siege: about 89,800 wealth for five colonists on Strive to survive, 47,800 for eight on Blood and dust ([what opens at which wealth](/guides/colony-wealth#what-opens-at-which-wealth)); never while it is too cold or hot outside for them to travel |
+| First possible | when your raids reach the size of a siege: about 89,800 wealth for five colonists on Strive to survive, 47,800 for eight on Blood and dust ([what opens at which wealth](/guides/raids/colony-wealth#what-opens-at-which-wealth)); never while it is too cold or hot outside for them to travel |
 | The offer stands | 2 days |
 
 ## If you decline
@@ -24,7 +24,7 @@ Nothing happens: the offer lapses after 2 days.
 Two to three hours after you accept, one of three things happens, each as likely as the others:
 
 - **Nothing.** The meeting runs its course.
-- **A sanguophage offers to join.** One still on his feet asks to become your colonist, and you have 3 hours to answer. Say yes, and the meeting ends there. He brings his ability to reimplant: he can turn one colonist every 100 to 140 days, no prison needed.
+- **A sanguophage offers to join.** One still on his feet asks to become your colonist, and you have 3 hours to answer. Say yes, and the meeting ends there. He brings his ability to reimplant: he can turn one colonist every 100 to 140 days, no prison needed, so say yes.
 - **Hunters attack.** A raid from a faction that is always hostile comes after the sanguophages and you. It is stronger than your usual raid, and the more sanguophages at the meeting, the stronger: each adds the strength of a whole raid on a colony of five worth about 38,800 on Strive to survive. The meeting ends when the hunters are dead or gone.
 
 On a difficulty without violent quests, or when no always-hostile faction is in sight, the hunters cannot come, and each of the other two branches comes in half the meetings.
@@ -37,10 +37,10 @@ When the meeting ends, or the joiner says yes, you pick one reward. The items ar
 
 Attacking the sanguophages, arresting one, operating on one or taking a xenogerm from one by force turns them all hostile and fails the quest and its reward. So does every sanguophage leaving or dying before the end, or abandoning the map. A failure costs no goodwill with any faction you know, since the sanguophages are a faction made for this quest.
 
-**Betraying them** is that failure chosen on purpose: you lose the reward, fight two to eight sanguophages at once, and in return can force every one you down to turn a colonist of yours, as after the [sanguophage ship](/quests/sanguophage-ship), and keep them as prisoners.
+**Betraying them** is that failure chosen on purpose: you lose the reward, fight two to eight sanguophages at once, and in return can force every one you down to turn a colonist of yours, as after the [sanguophage ship](/quests/visitors/sanguophage-ship), and keep them as prisoners.
 
 ## What you need
 
-A large, beautiful room that is not a bedroom; defenders for a raid stronger than usual; and, for the turning, the colonist you choose. Being a sanguophage has its price, in the [Genes guide](/guides/genes#hunting-the-genes-players-want).
+A large, beautiful room that is not a bedroom; defenders for a raid stronger than usual; and, for the turning, the colonist you choose. Being a sanguophage has its price, in the [Genes guide](/guides/colonists/genes#hunting-the-genes-players-want).
 
-So host it whenever you can defend the colony, take the turning as the reward if you want one sanguophage, and say yes to the one who offers to join, because he can turn more. Betray the meeting only if you want several sanguophages and can down them.
+So host it whenever you can defend the colony, and take the turning as the reward if you want one sanguophage. Betray the meeting only if you want several sanguophages and can down them. The other way to a sanguophage of your own is the [sanguophage ship](/quests/visitors/sanguophage-ship).

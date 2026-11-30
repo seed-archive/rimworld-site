@@ -17,11 +17,11 @@ The map is cut into blocks of 45 cells, and the ruins fill 30 to 50 % of it, blo
 | A shelf room with loot | 0.8 % |
 | An orbital uplink | 0.4 % |
 
-So a casket is in about 3.8 % of the rooms, half of them behind 100–150 points of sleeping mechanoids.
+So a casket is in about 3.8 % of the rooms, half of them behind 100–150 points of sleeping mechanoids. Clear the map room by room and wake the mechanoids on your terms.
 
 ## The caskets
 
-Each casket room holds one casket. Its sleeper is one of five, a fifth each: a friendly ancient, one who is incapacitated, a half-eaten body with scarabs, a hostile ancient, or a slave. Spacer crates lie around it. Unlike an [Ancient Danger](/guides/ancient-danger), each casket here stands alone: opening one does not open the rest.
+Each casket room holds one casket. Its sleeper is one of five, a fifth each: a friendly ancient, one who is incapacitated, a half-eaten body with scarabs, a hostile ancient, or a slave. Spacer crates lie around it. Unlike an [Ancient Danger](/quests/loot/ancient-danger), each casket here stands alone: opening one does not open the rest.
 
 ## The ancient safe
 
@@ -52,8 +52,4 @@ The Scarlands' hermetic crate holds one of:
 | 2.5 % | a pack-hunter apparel |
 | 2 % | one top item: power armor, a charge weapon, an archotech part, a bionic, a serum… |
 
-The spacer crates scattered through all these ruins are empty. The frozen terraformer in the ice is not a biome ruin but a gravcore site; see the [gravcores guide](/guides/gravcores).
-
-## The conclusion
-
-Ruins are a place to search, not a place to rush: the caskets are few and scattered, and every other one sits next to sleeping mechanoids. Clear the map room by room, wake the mechanoids on your terms, and count on a casket or two and an ancient safe rather than a vault. A Scarlands or glacial map gives the same in smaller measure, the Scarlands with more ruins and fewer prizes, the glacier with few ruins locked in ice.
+The spacer crates scattered through all these ruins are empty. The frozen terraformer in the ice is not a biome ruin but a gravcore site; see the [gravcores page](/quests/endings/gravcores). The ancient ruins a quest sends you to, with their threats and their clock, are the [ancient complex](/quests/loot/ancient-complex).

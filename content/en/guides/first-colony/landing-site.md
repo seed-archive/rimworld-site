@@ -19,7 +19,7 @@ These are ceilings: lumps sit only in natural rock, so a map with little rock ho
 
 Steel and compacted machinery make up 42 % of the lumps each; the rest are the rare ores, uranium, silver, gold, jade and plasteel. A steel lump gives about 1 400 steel on Medium difficulty, from 20 % less on Extreme to 20 % more on Easy. A mountainous 250 map can hold about 39 steel lumps, some 55 000 steel; a flat one about 10. Odyssey's **mineral rich** tiles carry about three times the usual amount of the ore they name.
 
-**Insects that burrow out of the ground come from overhead mountain.** A random infestation needs a cell under thick rock roof within 30 cells of one of your buildings, at −17 °C or warmer (full chance from −7 °C). It favours cells deep under the rock, far from open sky; light cuts a cell's chance to under a fifth, and cold below −17 °C stops it. A flat tile has practically no overhead mountain, so random infestations practically never come there; a deep drill or Biotech's wastepacks can still wake insects on any tile ([insects](/guides/mechanoids-insects)). Caves, which a quarter of large-hill tiles and half of mountainous ones get, can hold hives from the start, with insects already on them (not on Peaceful).
+**Insects that burrow out of the ground come from overhead mountain.** A random infestation needs a cell under thick rock roof within 30 cells of one of your buildings, at −17 °C or warmer (full chance from −7 °C). It favours cells deep under the rock, far from open sky; light cuts a cell's chance to under a fifth, and cold below −17 °C stops it. A flat tile has practically no overhead mountain, so random infestations practically never come there; a deep drill or Biotech's wastepacks can still wake insects on any tile ([insects](/guides/raids/infestations)). Caves, which a quarter of large-hill tiles and half of mountainous ones get, can hold hives from the start, with insects already on them (not on Peaceful).
 
 **A mountain base is a shelter from drop pods.** Pods never land under thick roof; they come down in the base's open cells instead. Only factions of industrial tech or higher drop at all: tribes always walk. Walking raiders and traders never enter from a map edge under the mountain (except on Odyssey's cavern tiles), so a mountainous map funnels them to its open edges.
 
@@ -59,20 +59,4 @@ The panel's growing period counts only the twelfths of the year whose average te
 - **Roads.** A friendly or neutral group that walks in starts at a road's end three times in four, a hostile one once in five; raids are not more frequent for it. Roads lay bridges over the water they cross; with Ideology an ancient asphalt road brings rusted vehicles.
 - **Steam geysers**: about 4–6 on a 250 map with open ground, more on a bigger one, whatever the hills; none in grasslands or glacial plains, half again as many in a lava field.
 
-## Myths
-
-| Belief | Verdict |
-|---|---|
-| "Mountain bases mean infestations" | True: random infestations come from overhead mountain near your buildings, warmer than −17 °C |
-| "Infestations come only in the dark" | Partly: light cuts the chance to under a fifth but does not stop it; cold below −17 °C does |
-| "A mountain base is immune to drop pods" | True under thick roof: the pods land in the open cells instead |
-| "Large hills is the best all-round start" | Partly: it can hold 69 ore lumps on a 250 map against 25 on flat land, with some overhead mountain and so some infestations |
-| "Rivers give rich soil" | True on the bank in most biomes: fertility 1.4 |
-| "Roads bring more raids" | False: roads change where groups enter, not how often raids come |
-| "Coasts are weak because the map is not enlarged" | Partly: the map is not enlarged, and up to a fifth of its width is water |
-| "Arid shrubland is the easiest biome" | Partly: no malaria, but little wood, sandy poor ground and alphabeavers |
-| "Ice sheet and extreme desert are secretly easy" | False: no soil to grow on, almost no wood, and the extreme biomes lose the special trees and Royalty's first quests |
-
-## The conclusion
-
-For a first colony, land in a temperate or boreal forest on small or large hills with a river or creek. You get wood and soil for the first years, a ceiling of 50 to 69 ore lumps on a 250 map against 25 on flat ground, and a watermill on the river. Infestations stay away while you build away from overhead mountain. Grasslands are fertile but nearly treeless, and their droughts cut harvests; the tropics give the most wood and the most malaria and sleeping sickness. A flat tile practically never sees a random infestation; a mountain hides you from drop pods. The extreme biomes, the scarlands and the glowforest each take away something the others give for free: soil, clean water and healthy animals, or daylight. Find such a tile for a seed on the [planet tool](/tools/globe), then read what will threaten it as it grows in the [threats guide](/guides/threats).
+So for a first colony, a temperate or boreal forest on small or large hills with a river or creek gives you wood and soil for the first years, a ceiling of 50 to 69 ore lumps on a 250 map against 25 on flat ground, and a watermill on the river; infestations stay away while you build away from overhead mountain. Grasslands are fertile but nearly treeless, and their droughts cut harvests; the tropics give the most wood and the most malaria and sleeping sickness. The extreme biomes, the scarlands and the glowforest each take away something the others give for free: soil, clean water and healthy animals, or daylight. Find such a tile for a seed on the [planet tool](/tools/globe), then choose who will tell your colony's story and how hard: [storyteller and difficulty](/guides/first-colony/storyteller-and-difficulty).

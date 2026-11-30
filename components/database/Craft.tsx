@@ -1,6 +1,12 @@
 "use client";
 
-import { type ReactNode, useCallback, useMemo } from "react";
+import {
+  createContext,
+  type ReactNode,
+  useCallback,
+  useContext,
+  useMemo,
+} from "react";
 import { useParams } from "next/navigation";
 import Table from "@mui/material/Table";
 import TableBody from "@mui/material/TableBody";
@@ -17,8 +23,11 @@ import {
 } from "@seed-archive/ui/crafting";
 
 import { anchorOf, recipeOf, sheetsOf, toBook } from "@/lib/crafting";
+import { databaseHref } from "@/lib/menu";
 import type { RecipeData, RecipeRow } from "@/lib/rimworld/craft";
 import { BASE_PATH } from "@/lib/site";
+
+import { StyledGroupTable } from "./styled";
 
 // The parts of a crafting page shared by every group: the recipe book of the
 // page and its item window, the recipe's cell, the sections by DLC, and the
@@ -46,6 +55,82 @@ function ItemFacts(props: { data: RecipeData; id: string }) {
   ) : null;
 }
 
+// The page's data, for the cells that say where an uncrafted thing comes from.
+const PageData = createContext<RecipeData | null>(null);
+
+// The kinds of source, in the order a cell lists them (`sources.json`).
+const SOURCE_KINDS = [
+  "trade",
+  "pawn",
+  "code",
+  "loot",
+  "boss",
+  "hack",
+  "kill",
+  "butcher",
+  "harvest",
+  "milk",
+  "wool",
+  "egg",
+  "mine",
+  "deep",
+  "spawn",
+];
+// The kinds whose names are places and sets the site names itself; the rest
+// are the game's names of traders, factions and things.
+const NAMED_BY_SITE = ["code", "loot"];
+
+// Where the things of a row come from (they share their places): a line a
+// kind of source; that nothing makes them only when no source is known
+// (the owner, 2026-11-30: a raw material needs no "not crafted").
+function Sources({ ids }: { ids: string[] }) {
+  const data = useContext(PageData);
+  const intl = useIntl();
+  const of = ids.flatMap((id) => data?.sources[id] ?? []);
+  if (!of.length) {
+    return (
+      <Typography variant="body2" color="text.secondary">
+        <FormattedMessage id="pages.database.craft.notMade" />
+      </Typography>
+    );
+  }
+  return (
+    <>
+      {SOURCE_KINDS.filter((k) => of.some(([kind]) => kind === k)).map(
+        (kind) => {
+          // A deep deposit names no source.
+          const names = of
+            .filter(([k, name]) => k === kind && name)
+            .map(
+              ([, name]) =>
+                (NAMED_BY_SITE.includes(kind)
+                  ? undefined
+                  : data?.sourceLabels[`${kind}:${name}`]) ??
+                // A place, a set, or a town's trader, which the game leaves
+                // unnamed: the site's own name for it.
+                intl.formatMessage({
+                  id: `pages.database.sources.${kind === "trade" ? "town" : "place"}.${name}`,
+                }),
+            );
+          return (
+            <Typography key={kind} variant="body2" component="div">
+              <FormattedMessage
+                id={`pages.database.sources.kind.${kind}`}
+                values={{
+                  b: (chunks) => <b>{chunks}</b>,
+                  list: intl.formatList([...new Set(names)], {
+                    type: "conjunction",
+                  }),
+                }}
+              />
+            </Typography>
+          );
+        },
+      )}
+    </>
+  );
+}
+
 // A page's recipe book, built in the browser from what the page sent, for
 // the shared crafting components under it; the package holds the window a
 // click on any thing opens.
@@ -60,7 +145,7 @@ export function CraftingScope(props: {
       toBook(
         data,
         (page, item) =>
-          `${BASE_PATH}/${lang}/database/${page}#${anchorOf(item)}`,
+          `${BASE_PATH}/${lang}${databaseHref(page)}#${anchorOf(item)}`,
       ),
     [data, lang],
   );
@@ -76,7 +161,7 @@ export function CraftingScope(props: {
       basePath={BASE_PATH}
       facts={facts}
     >
-      {props.children}
+      <PageData.Provider value={data}>{props.children}</PageData.Provider>
     </CraftingProvider>
   );
 }
@@ -92,14 +177,19 @@ export function Thing(props: { id: string; count?: number }) {
 }
 
 // A thing's recipe in one cell (the archive's shared recipe line), or that
-// nothing makes it.
-export function RecipeCell(props: { row: RecipeRow | null }) {
+// nothing makes it and where it comes from. A table that names the stations
+// above its recipes leaves them out of the line.
+export function RecipeCell(props: {
+  id: string;
+  row: RecipeRow | null;
+  station?: boolean;
+}) {
   return (
     <TableCell>
       {props.row ? (
-        <RecipeLine recipe={recipeOf(props.row)} />
+        <RecipeLine recipe={recipeOf(props.row)} station={props.station} />
       ) : (
-        <FormattedMessage id="pages.database.craft.notMade" />
+        <Sources ids={[props.id]} />
       )}
     </TableCell>
   );
@@ -210,41 +300,86 @@ export function QualityTable(props: {
   );
 }
 
-// A generic crafting group by DLC: what each recipe makes, then its recipe;
-// after them, the things no recipe makes.
+// A row of a generic group: one recipe, or things no recipe makes.
+type Entry = { ids: string[]; row: RecipeRow | null };
+
+// The stations of a recipe, by which a section's recipes are grouped (the
+// owner, 2026-11-30: recipes grouped by where they are made, not each line
+// naming its stations); none for the things no recipe makes.
+const stationsOf = (e: Entry) => e.row?.[4].join("|") ?? "";
+
+// A generic crafting group by DLC: in each, the recipes grouped by their
+// stations, each group under a line naming them, then the things no recipe
+// makes, things that come from the same places sharing a row.
 export function GroupTable({ book }: { book: RecipeData }) {
-  const entries: { id: string; row: RecipeRow | null }[] = [
-    ...book.rows.map((row) => ({ id: row[0], row })),
-    ...(book.loose ?? []).map((id) => ({ id, row: null })),
+  const intl = useIntl();
+  const entries: Entry[] = [
+    ...book.rows.map((row) => ({ ids: [row[0]], row })),
+    ...book.looseRows.map((ids) => ({ ids, row: null })),
   ];
+  // A thing's anchor on its first row, its window's link home.
+  const anchored = new Map<Entry, string>();
+  for (const e of entries) {
+    if (![...anchored.values()].includes(e.ids[0])) {
+      anchored.set(e, e.ids[0]);
+    }
+  }
+  const stationsLine = (key: string) =>
+    intl.formatList(
+      key.split("|").map((b) => book.items[`thing:${b}`]?.label ?? b),
+      { type: "unit" },
+    );
   return (
     <CraftingScope data={book}>
       <PackSections
         items={entries}
-        packOf={(e) => e.row?.[8] ?? book.items[e.id]?.pack ?? "Core"}
+        packOf={(e) => e.row?.[8] ?? book.items[e.ids[0]]?.pack ?? "Core"}
         render={(mine) => (
           <TableContainer>
-            <Table size="small">
+            <StyledGroupTable size="small">
               <Head ids={["product"]} prefix="pages.database.craft.head" />
               <TableBody>
-                {mine.map(({ id, row }, i) => (
-                  <TableRow
-                    key={`${id}-${i}`}
-                    // A thing's anchor on its first row, its window's link home.
-                    id={
-                      mine.findIndex((e) => e.id === id) === i
-                        ? anchorOf(id)
-                        : undefined
-                    }
-                  >
-                    <TableCell>
-                      <Thing id={id} count={row?.[1]} />
-                    </TableCell>
-                    <RecipeCell row={row} />
-                  </TableRow>
-                ))}
+                {[...new Set(mine.map(stationsOf))].map((key) => [
+                  key ? (
+                    <TableRow key={`stations-${key}`}>
+                      <TableCell colSpan={2}>
+                        <Typography variant="subtitle2" component="h3">
+                          {stationsLine(key)}
+                        </Typography>
+                      </TableCell>
+                    </TableRow>
+                  ) : null,
+                  ...mine
+                    .filter((e) => stationsOf(e) === key)
+                    .map((e) => {
+                      const anchor = anchored.get(e);
+                      return (
+                        <TableRow
+                          key={entries.indexOf(e)}
+                          id={anchor ? anchorOf(anchor) : undefined}
+                        >
+                          <TableCell>
+                            {e.ids.map((id) => (
+                              <Thing key={id} id={id} count={e.row?.[1]} />
+                            ))}
+                          </TableCell>
+                          {e.row ? (
+                            <RecipeCell
+                              id={e.ids[0]}
+                              row={e.row}
+                              station={false}
+                            />
+                          ) : (
+                            <TableCell>
+                              <Sources ids={e.ids} />
+                            </TableCell>
+                          )}
+                        </TableRow>
+                      );
+                    }),
+                ])}
               </TableBody>
-            </Table>
+            </StyledGroupTable>
           </TableContainer>
         )}
       />

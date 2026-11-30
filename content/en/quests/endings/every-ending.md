@@ -15,6 +15,8 @@ The base game's endings and the Royal Ascent are offered by Cassandra, Phoebe an
 | [Scavenge technology](#the-mechhive) | Odyssey | reach the mechhive in orbit, break its three stabilizers | goes on | the cerebrex node, a wearable that calls mechanoids |
 | [Destroy the core](#the-mechhive) | Odyssey | the same | goes on | no more mechanoids anywhere on the planet |
 
+If you want to keep playing your colony, any ending but the Archonexus lets you. The cheapest is Ship to the Stars, if the offer comes on day 20; otherwise build your own ship, which only asks for an AI persona core and two weeks of raids. With Royalty, the Royal Ascent asks for a title instead of a ship. With Anomaly or Odyssey, choose by what you want afterwards: disrupt the link or destroy the core for a quieter world, embrace the void or scavenge the core for a stronger colony in the same dangers. The Archonexus is the one to choose to end a game for good.
+
 ## Launch your own ship
 
 The slow ending that needs no luck. Research starflight basics after advanced fabrication, then the five ship projects (casket, reactor, drive, computer core, sensors), 25 800 research in all. Build one structural beam, one cryptosleep casket, one computer core, one reactor, three engines and one sensor cluster, all touching. The smallest ship takes about 1 740 steel, 740 plasteel, 294 uranium, 40 advanced components, 12 components, 74 gold and an **AI persona core** for the computer. If you have researched two ship projects and own no persona core, a friendly faction's leader may write once to say where one lies.
@@ -55,14 +57,4 @@ Odyssey's ending lies in orbit. With a grav engine you are offered gravcore miss
 
 **Destroy the core**: every mechanoid on the planet shuts down. No more mechanoid raids, and no boss groups can be called. You keep no item.
 
-## Myths
-
-- **"Launching the ship ends the game."** False: the credits roll and you keep playing with everyone who stayed behind.
-- **"The reactor brings 15 days of raids."** A day off: the startup takes 14.
-- **"The base game's endings and the Royal Ascent give nothing."** True: you keep nothing but the colonists who stayed.
-- **"A failed Royal Ascent comes back."** True, 22 days after it failed.
-- **"Destroying the mechhive's core ends mechanoid raids."** True, for good; scavenging the core instead leaves them.
-
-## Which ending to choose
-
-If you want to keep playing your colony, any ending but the Archonexus lets you: the credits roll and the colony goes on. The cheapest is Ship to the Stars, if the offer comes on day 20; otherwise build your own ship, which only asks for an AI persona core and two weeks of raids. With Royalty, the Royal Ascent asks for a title instead of a ship. With Anomaly or Odyssey, choose by what you want afterwards: disrupt the link or destroy the core for a quieter world, embrace the void or scavenge the core for a stronger colony in the same dangers. The Archonexus is the one to choose to end a game for good.
+The gravcore sites that open the road to the mechhive, and what each holds besides its core, are on the [gravcores page](/quests/endings/gravcores).

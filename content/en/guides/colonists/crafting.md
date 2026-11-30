@@ -23,7 +23,7 @@ The chances, by skill and boost:
 | 17 | 42.7 % | 4.8 % | 4.8 % | 42.7 % | 93.0 % |
 | 20 | 60.1 % | 9.5 % | 9.5 % | 60.1 % | 97.5 % |
 
-The middle result, as often beaten as not: normal from level 4 to 9, good from 10 to 17, excellent from 18. Half of the masterwork rolls are rolled again, and most fail, which is why masterwork stays rare even at 20. How quality changes an item's numbers is in the [weapons](/database/weapons) and [armour](/database/armour) pages.
+The middle result, as often beaten as not: normal from level 4 to 9, good from 10 to 17, excellent from 18. Half of the masterwork rolls are rolled again, and most fail, which is why masterwork stays rare even at 20. How quality changes an item's numbers is in the [weapons](/database/gear/weapons) and [armour](/database/gear/armour) pages.
 
 ## Getting the skill to 20 and keeping it
 
@@ -48,6 +48,8 @@ A great-crafting gene is the shortcut: the colonist's own level only needs to st
 
 Sculptures follow the same rules with the Artistic skill; furniture, beds and buildings with Construction. Anomaly's golden-cube sculptures ignore inspiration but take the specialist's level.
 
+So for legendary gear, build one crafter: two flames in Crafting and an Artistic passion, ideally a great-crafting gene, kept at 20 and doing nothing but bills. Keep his mood high so inspirations come; an Artistic passion makes creativity the likely kind ([below](#inspirations-what-good-mood-buys)). When one comes, give him only the bill you want legendary.
+
 ## The production specialist (Ideology)
 
 The role adds one quality level to all he makes and +50 % construction and labour speed. It needs the Human primacy meme in your ideoligion and a colonist with Crafting or Construction at 6 or more, and the role bars him from cooking, plants, mining, animals and dumb labour, which suits a crafter who only crafts. On its own, +1 turns a masterwork into a legendary (9.5 % at skill 20); with an inspiration it is the surest way in the game (97.5 %).
@@ -64,24 +66,26 @@ Each inspiration is drawn from the kinds the colonist can use; **inspired creati
 
 Other ways to an inspiration:
 
-- **The tortured artist**: −8 mood for good, but each mental break that low mood caused ends with a 50 % chance of inspired creativity. How to use it is in the [mood guide](/guides/mood).
+- **The tortured artist**: −8 mood for good, but each mental break that low mood caused ends with a 50 % chance of inspired creativity ([below](#breaking-a-tortured-artist-on-purpose)).
 - Royalty's **word of inspiration** psycast gives a random inspiration.
 - Ideology's **speech** rituals can inspire the listeners (5 % each).
 - Odyssey's **psilocap**: each dose has a 2 % chance of inspired creativity, and a 1 % chance of a catatonic breakdown.
 
 Otherwise food raises quality only through mood: a fine or lavish meal, a good room and recreation lift mood, and mood brings inspirations. None of them adds a level.
 
-## Myths
+### Breaking a tortured artist on purpose
 
-| Belief | Verdict |
-|---|---|
-| "Inspiration guarantees a legendary" | False: 60 % at skill 20, 30 % at 14 |
-| "A level-20 crafter makes legendaries on his own" | False: without a boost the best is masterwork, 9.5 % at 20 |
-| "Skill, manipulation and light are the big three for quality" | Only skill: light and manipulation change speed; working hands are needed only to be inspired at all |
-| "Mood or cleanliness raises quality" | No level is added by either; mood only brings inspirations |
-| "A Crafting passion makes creativity come more often" | False: the Artistic passion does |
-| "An inspired production specialist at 20 is almost sure of a legendary" | True: 97.5 % |
+A tortured artist carries −8 mood for good. In return, **each break that his low mood causes ends with a 50 % chance of inspired creativity**: +2 quality levels on his next item. The roll comes when the break ends, together with the catharsis ([how breaks come](/guides/colonists/mood#when-a-colonist-breaks)). It does not come from a catatonic breakdown or from running wild, and never from a break forced by a psycast, the insanity lance or a drug; confusion from anaesthetic or dementia is not a mood break and gives nothing. A gourmand's random food binge, which comes at any mood, does not count either. A colonist holds one inspiration at a time: while an unused one waits, a break gives him none.
 
-## The conclusion
+The safe way is to keep his mood just under his minor threshold (35 %) and above the major one (20 %), so that he only takes the mild breaks: binging on food, wandering, hiding in his room, insulting people. On average one comes about 4 days after he sinks; the catharsis lifts him back up, and when it wears off 3 days later he sinks again. That is one break every week or so, and an inspiration every other break. A random inspiration at 90 % mood comes once in 50 days, so the artist is far faster, at the price of a colonist who spends his days near breaking.
 
-For legendary gear, build one crafter: two flames in Crafting and an Artistic passion, ideally a great-crafting gene, kept at 20 and doing nothing but bills. Keep his mood high so inspirations come (at 90 % mood one of some kind every 50 days, and an Artistic passion makes creativity the likely kind), and when one comes give him only the bill you want legendary. With Ideology, make him your production specialist: inspired, he is almost sure of a legendary; without inspiration, the role still gives one in ten at skill 20. A tortured artist trades mood for inspirations; whether that pays is in the [mood guide](/guides/mood).
+How to hold him there without hurting the others:
+
+- Take away what lifts him and only him: his own good bedroom (a dull or awful room counts against him), fine meals, a table to eat at, the rec room.
+- Do not let him dip under 20 %: below it come tantrums, sadistic rage and drug binges.
+- Keep valuable bills ready for him: the inspiration is spent on the next item with a quality he makes, even a bed he builds, and an unused one blocks the next.
+- Insulting sprees cost the others −5 mood each for 2 days; give him work away from the crowd.
+
+A nervous or volatile tortured artist holds the same band higher: between 24.6 and 43 %, or 28.6 and 50 %.
+
+With your colonists set, the world around them comes next: who will trade with you and who will raid you, in [the factions](/guides/world/factions).

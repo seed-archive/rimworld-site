@@ -29,10 +29,10 @@ Send a caravan to the camp. When it arrives, its best negotiator talks, and one 
 | Backfire | −10 to −20 goodwill | 10 % |
 | Disaster | −40 to −50 goodwill and at least enough to make the faction hostile, and its fighters ambush your caravan at full raid strength | 5 % |
 
-Below Social 8 the backfire and the disaster grow more likely and the success and the triumph less, by up to 2.8 times at Social 0. Above it they shift the other way, up to 2.5 times at Social 15; a higher skill adds nothing more. With Ideology, the odds improve a little when your colony's leader is in the caravan and worsen a little when he is not. A success or a triumph with the Empire also gives the negotiator 1 to 4 royal favour. Whatever the outcome, the negotiator comes back with a great deal of Social experience, and the quest counts as done.
+Below Social 8 the backfire and the disaster grow more likely and the success and the triumph less, by up to 2.8 times at Social 0. Above it they shift the other way, up to 2.5 times at Social 15; a higher skill adds nothing more. With Ideology, the odds improve a little when your colony's leader is in the caravan and worsen a little when he is not. A success or a triumph with the Empire also gives the negotiator 1 to 4 royal favour. Whatever the outcome, the negotiator comes back with a great deal of Social experience, and the quest counts as done. Do not send someone with almost no Social: at Social 0 a backfire or a disaster comes more often than a success or a triumph.
 
 ## What you need
 
 A caravan with your best talker, food for 5 to 13 tiles there and back, and fighters in case of a disaster.
 
-So send your best talker, Social 15 if you have one, and take the leader along with Ideology. Do not send someone with almost no Social: at Social 0 a backfire or a disaster comes more often than a success or a triumph, and letting the offer lapse costs nothing. What goodwill does for you, and what else raises it, is on the [relations page](/guides/relations).
+So send your best talker, Social 15 if you have one, and take the leader along with Ideology; if you have no talker, let the offer lapse, which costs nothing. What goodwill does for you, and what else raises it, is on the [relations page](/guides/world/relations). Other quests bring the visitors to you, as the [sanguophage meeting](/quests/visitors/sanguophage-meeting).

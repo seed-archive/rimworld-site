@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { GroupPage } from "@/components/database/DatabasePage";
 import { alternates } from "@/lib/alternates";
 import { serverFormat } from "@/lib/i18n/server";
+import { itemOf } from "@/lib/menu";
 import {
   bookOf,
   GENERIC_GROUPS,
@@ -11,36 +12,42 @@ import {
   groupRows,
 } from "@/lib/rimworld/craft";
 
-// The crafting groups without a page of their own (weapons and armour have
-// theirs): apparel, utility, implants and the rest.
+// The crafting groups without a page of their own (weapons, armour, recipes,
+// genes and traits have theirs): apparel, utility, implants and the rest, each
+// under its menu group (`lib/menu.ts`).
+const PAGES = itemOf("/database")
+  .pages.map((p) => p.href.split("/"))
+  .filter(([, , , slug]) => GENERIC_GROUPS.includes(slug))
+  .map(([, , group, slug]) => ({ group, slug }));
+
 export function generateStaticParams() {
-  return GENERIC_GROUPS.map((group) => ({ group }));
+  return PAGES;
 }
 
 export const dynamicParams = false;
 
 export async function generateMetadata(
-  props: PageProps<"/[lang]/database/[group]">,
+  props: PageProps<"/[lang]/database/[group]/[slug]">,
 ): Promise<Metadata> {
-  const { lang, group } = await props.params;
+  const { lang, group, slug } = await props.params;
   return {
-    title: serverFormat(lang, `pages.database.${group}.meta`),
-    description: serverFormat(lang, `pages.database.${group}.lead`),
-    alternates: alternates(lang, `/database/${group}`),
+    title: serverFormat(lang, `pages.database.${slug}.meta`),
+    description: serverFormat(lang, `pages.database.${slug}.lead`),
+    alternates: alternates(lang, `/database/${group}/${slug}`),
   };
 }
 
 export default async function GroupDatabasePage(
-  props: PageProps<"/[lang]/database/[group]">,
+  props: PageProps<"/[lang]/database/[group]/[slug]">,
 ) {
-  const { group } = await props.params;
-  if (!GENERIC_GROUPS.includes(group)) {
+  const { group, slug } = await props.params;
+  if (!PAGES.some((p) => p.group === group && p.slug === slug)) {
     notFound();
   }
   return (
     <GroupPage
-      group={group}
-      book={bookOf(groupRows(group), group, groupLoose(group))}
+      group={slug}
+      book={bookOf(groupRows(slug), slug, groupLoose(slug))}
     />
   );
 }

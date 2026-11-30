@@ -94,7 +94,9 @@ export function WeaponsPage(props: {
         <FormattedMessage
           id="pages.database.weapons.uniqueLink"
           values={{
-            link: (text) => <Link href="/database/unique-weapons">{text}</Link>,
+            link: (text) => (
+              <Link href="/database/gear/unique-weapons">{text}</Link>
+            ),
           }}
         />
       </Typography>
@@ -143,7 +145,10 @@ export function WeaponsPage(props: {
                                   .ranged!.accuracy.map((a) => pct(a))
                                   .join(" / ")}
                               </TableCell>
-                              <RecipeCell row={recipe(props.book, w.def)} />
+                              <RecipeCell
+                                id={`thing:${w.def}`}
+                                row={recipe(props.book, w.def)}
+                              />
                             </TableRow>
                           ))}
                       </TableBody>
@@ -183,7 +188,10 @@ export function WeaponsPage(props: {
                                   ? n(w.melee!.dps)
                                   : `${n(w.melee!.dps)}–${n(w.melee!.dpsMax)}`}
                               </TableCell>
-                              <RecipeCell row={recipe(props.book, w.def)} />
+                              <RecipeCell
+                                id={`thing:${w.def}`}
+                                row={recipe(props.book, w.def)}
+                              />
                             </TableRow>
                           ))}
                       </TableBody>

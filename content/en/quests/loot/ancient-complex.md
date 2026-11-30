@@ -1,4 +1,4 @@
-# RimWorld ancient complex: threats, crates and the mechanitor complex
+# The ancient complex: threats, crates and the mechanitor complex
 
 **An ancient complex was found nearby: what is inside, and is it worth the raids?** An ancient complex (Ideology) is a walled block of 30 to 50 cells whose rooms hide threats bought with your colony's threat points: sleeping mechanoids or insects, ambushes, cryptosleep pods, infestations, fuel nodes that blow up and security crates that wake something when opened. Up to one room in two holds a hermetic crate. Once you are inside, the clock runs: after about 4 days a raid comes every 18 to 24 hours until you leave.
 
@@ -8,7 +8,7 @@
 - **The terminal complexes** come only from Royalty's relic hunt: hack every terminal (a quick or a slow hack, half and half); with all hacked, a raid follows half the time. The mission version flies a fixed number of colonists in by shuttle and gives you 2 to 5 days.
 - **The mechanitor complex** (Biotech) comes from the storyteller on its own: on average every 60 days, never closer than 60, and only every 240 days once you have a mechanitor or a mechlink.
 
-No offer runs out before you take it.
+No offer runs out before you take it. Once you are there, plan to leave before the daily raids start, about four days after you arrive.
 
 ## What waits inside
 
@@ -20,7 +20,7 @@ The threats are spent in portions of a quarter to a third of the total, each in 
 | 3 of 13 | a fuel node that explodes (radius 2 to 12) |
 | 1 of 13 each | sleeping mechanoids, sleeping insects, an ambush, cryptosleep pods, an infestation, a raid terminal (half the complexes; hacking it calls a raid) |
 
-A quarter of the complexes belong to one hostile faction; the rest to insects or mechanoids, half and half.
+A quarter of the complexes belong to one hostile faction; the rest to insects or mechanoids, half and half. So take a loot complex early, while your threat points keep its threats small, and trigger every trap on your own schedule.
 
 ## What you carry out
 
@@ -50,12 +50,14 @@ The relic hunt's complexes pay relic information instead of the loot table above
 
 ## The mechanitor complex
 
-Built for mechanoids only: recharge, gestator, generator and band node rooms, sleeping mechanoids, drop-pod ambushes, fuel nodes. It has no reward crates. In the room nearest its centre lies one cryptosleep pod with a dead mechanitor carrying a **mechlink**: install it and a colonist becomes a mechanitor without waiting for a crashed mechanitor.
+Built for mechanoids only: recharge, gestator, generator and band node rooms, sleeping mechanoids, drop-pod ambushes, fuel nodes. It has no reward crates. In the room nearest its centre lies one cryptosleep pod with a dead mechanitor carrying a **mechlink**: install it and a colonist becomes a mechanitor without waiting for a crashed mechanitor. Take it whenever it comes if you have no mechanitor yet: the mechlink is the whole point.
 
 ## Against the Ancient Danger
 
-The [Ancient Danger](/guides/ancient-danger) on your own map needs no trip and no clock, and its guards do not grow with your wealth; an ancient complex is a trip, its threats grow with you, and it sends raids once you have stayed too long.
+| | [Ancient Danger](/quests/loot/ancient-danger) | Ancient complex |
+|---|---|---|
+| Where | on your own map | a trip |
+| Its guards | rolled with the map, not grown with your wealth | bought with your threat points |
+| The clock | none | raids every 18 to 24 hours after about 4 days |
 
-## The conclusion
-
-Take a loot complex early, while your threat points keep its threats small: one crate a pair of rooms, the best of them in security crates, and every trap you trigger on your own schedule. Leave before the daily raids start, about four days after you arrive. Take the mechanitor complex whenever it comes if you have no mechanitor yet: the mechlink inside is the whole point.
+The other sites quests send you to, and which of them are worth farming, are on the [site quests page](/quests/loot/site-quests).

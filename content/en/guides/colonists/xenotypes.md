@@ -2,7 +2,7 @@
 
 **Which xenotype should I recruit, and for what?** Each xenotype is a human with a fixed set of genes: hussars for fighting, genies for research and crafting, dirtmoles for mining, yttakin for animals, starjacks for building, highmates for talking and happiness, sanguophages for living forever. Every one pays for its strengths with weaknesses, and some with hunger. Xenotypes come with Biotech; starjacks with Odyssey.
 
-A **baseliner** is the plain human of the base game: no genes, eats at the normal rate. Every other xenotype is measured against him. Its genes are listed one by one in the [genes database](/database/genes), which you can filter by xenotype.
+A **baseliner** is the plain human of the base game: no genes, eats at the normal rate. Every other xenotype is measured against him. Its genes are listed one by one in the [genes database](/database/people/genes), which you can filter by xenotype.
 
 ## The xenotypes at a glance
 
@@ -20,7 +20,9 @@ A **baseliner** is the plain human of the base game: no genes, eats at the norma
 | Starjack (Odyssey) | great construction, vacuum resistant, cold super-tolerant, faster in space | awful melee and mining, slow and weaker on the ground, awful animals | ×1 | no | Odyssey's traders' guild (25 %) and salvagers (10 %); others at 2.5 % |
 | Sanguophage | deathless, ageless, scarless, perfect immunity, superfast healing, low sleep, longjump, psy-sensitive | **drinks human blood**, deathrests, burns easily, fears fire, dislikes sunlight, aggressive | ×1 | no | only by [two quests](/quests) |
 
-Hunger is set by the genes' total metabolism ([how](/guides/genes#what-a-gene-costs)): below ×1 a colonist eats less, above it more. "Children inherit it" means the xenotype is germline: a child of two such parents is born one. Hussars, genies, highmates, starjacks and sanguophages are xenogenes, lost for the next generation.
+Hunger is set by the genes' total metabolism ([how](/guides/colonists/genes#what-a-gene-costs)): below ×1 a colonist eats less, above it more. "Children inherit it" means the xenotype is germline: a child of two such parents is born one. Hussars, genies, highmates, starjacks and sanguophages are xenogenes, lost for the next generation.
+
+Recruit by the job you lack. Hussars are the best fighters a colony can get, as long as you keep go-juice; genies carry research and crafting; a dirtmole mines a mountain base, a yttakin tames and trains, a starjack builds, at his best in space; a highmate keeps a colony calm and recruits prisoners. To catch the one you want, raid or capture from the faction that brings them most, per the table. Prefer the germline xenotypes (dirtmoles, yttakin, Neanderthals, pigskins, impids, wasters) if you want their genes in your children.
 
 ## What the weaknesses cost
 
@@ -33,6 +35,4 @@ Hunger is set by the genes' total metabolism ([how](/guides/genes#what-a-gene-co
 - **Fire** (sanguophages): flames hurt them four times as much, and they may break down near a fire.
 - **Delicate** (genies, highmates): they take 15 % more damage from every blow; keep them out of fights.
 
-## The conclusion
-
-Recruit by the job you lack. Hussars are the best fighters a colony can get, as long as you keep go-juice; genies carry research and crafting; a dirtmole mines a mountain base, a yttakin tames and trains, a starjack builds, at his best in space; a highmate keeps a colony calm and recruits prisoners. Prefer the germline xenotypes (dirtmoles, yttakin, Neanderthals, pigskins, impids, wasters) if you want their genes in your children; for hussars and genies the [Genes guide](/guides/genes) shows how to give their genes to a whole line by xenogerm. To catch the one you want, raid or capture from the faction that brings them most, per the table.
+A xenotype is only the set of genes a person is born or implanted with. To give a hussar's or a genie's genes to your own colonists by xenogerm, read the [genes guide](/guides/colonists/genes).

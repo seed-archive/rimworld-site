@@ -2,17 +2,18 @@ import type { MetadataRoute } from "next";
 
 import { pageUrl } from "@/lib/alternates";
 import { DEFAULT_LOCALE, PUBLISHED } from "@/lib/i18n/locales";
-import { MENU } from "@/lib/menu";
+import { groupsOf, MENU } from "@/lib/menu";
 
 // Every page in every language it is translated into, each with its
-// alternates (D20). The pages are the header's menu: each item's index and
-// its pages; an index with no pages yet is left out (noindex, the owner,
-// 2026-11-24).
+// alternates (D20). The pages are the header's menu: each item's index, its
+// groups' pages where it has them, and its pages; an index with no pages yet
+// is left out (noindex, the owner, 2026-11-24).
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "/",
     ...MENU.filter((item) => item.pages.length > 0).flatMap((item) => [
       item.href,
+      ...groupsOf(item.href).map((g) => g.href),
       ...item.pages.map((p) => p.href),
     ]),
   ];

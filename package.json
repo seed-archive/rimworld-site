@@ -14,7 +14,7 @@
     "@seed-archive/globe-atmosphere": "0.9.1",
     "@seed-archive/globe-cells": "1.9.1",
     "@seed-archive/map": "1.6.0",
-    "@seed-archive/ui": "2.0.1",
+    "@seed-archive/ui": "2.2.0",
     "@supabase/supabase-js": "2.118.0",
     "@vercel/analytics": "2.0.1",
     "leaflet": "1.9.4",

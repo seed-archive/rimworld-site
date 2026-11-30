@@ -10,10 +10,12 @@ import { PageTrail } from "@seed-archive/ui/page-trail";
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { ArchiveFooter } from "@/components/archive/ArchiveFooter";
 import { GroupTable } from "@/components/database/Craft";
+import { itemOf } from "@/lib/menu";
 import type { RecipeData } from "@/lib/rimworld/craft";
 
-// A database page's frame: the bar, the trail Home › Database › the page, its
-// title and lead (`pages.database.<page>.title`, `.lead`), and the footer.
+// A database page's frame: the bar, the trail Home › Database › its group ›
+// the page, its title and lead (`pages.database.<page>.title`, `.lead`), and
+// the footer.
 export function DatabasePage(props: {
   page: string;
   crumb: string;
@@ -24,17 +26,7 @@ export function DatabasePage(props: {
     <>
       <ArchiveBar />
       <Container component="main" sx={{ py: 6, minHeight: "70vh" }}>
-        <PageTrail
-          lang={lang}
-          steps={[
-            { name: <FormattedMessage id="archive.home" />, href: "/" },
-            {
-              name: <FormattedMessage id="archive.database" />,
-              href: "/database",
-            },
-            { name: <FormattedMessage id={props.crumb} /> },
-          ]}
-        />
+        <DatabaseTrail lang={lang} crumb={props.crumb} />
         <Typography variant="h3" component="h1" gutterBottom>
           <FormattedMessage id={`pages.database.${props.page}.title`} />
         </Typography>
@@ -45,6 +37,31 @@ export function DatabasePage(props: {
       </Container>
       <ArchiveFooter />
     </>
+  );
+}
+
+// The way back from a database page: Home › Database › its group › the page.
+export function DatabaseTrail(props: { lang: string; crumb: string }) {
+  // The page's group, by its menu label (`lib/menu.ts`).
+  const { group } = itemOf("/database").pages.find(
+    (p) => p.id === props.crumb,
+  )!;
+  return (
+    <PageTrail
+      lang={props.lang}
+      steps={[
+        { name: <FormattedMessage id="archive.home" />, href: "/" },
+        {
+          name: <FormattedMessage id="archive.database" />,
+          href: "/database",
+        },
+        {
+          name: <FormattedMessage id={`archive.group.${group}`} />,
+          href: `/database/${group}`,
+        },
+        { name: <FormattedMessage id={props.crumb} /> },
+      ]}
+    />
   );
 }
 

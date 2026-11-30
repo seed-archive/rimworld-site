@@ -9,13 +9,13 @@ import { bookOfThings } from "@/lib/rimworld/craft";
 import quality from "@/lib/rimworld/quality.json";
 
 export async function generateMetadata(
-  props: PageProps<"/[lang]/database/armour">,
+  props: PageProps<"/[lang]/database/gear/armour">,
 ): Promise<Metadata> {
   const { lang } = await props.params;
   return {
     title: serverFormat(lang, "pages.database.armour.meta"),
     description: serverFormat(lang, "pages.database.armour.lead"),
-    alternates: alternates(lang, "/database/armour"),
+    alternates: alternates(lang, "/database/gear/armour"),
   };
 }
 

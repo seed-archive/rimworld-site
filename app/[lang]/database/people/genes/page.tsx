@@ -6,13 +6,13 @@ import { serverFormat } from "@/lib/i18n/server";
 import genes from "@/lib/rimworld/genes.json";
 
 export async function generateMetadata(
-  props: PageProps<"/[lang]/database/genes">,
+  props: PageProps<"/[lang]/database/people/genes">,
 ): Promise<Metadata> {
   const { lang } = await props.params;
   return {
     title: serverFormat(lang, "pages.database.genes.meta"),
     description: serverFormat(lang, "pages.database.genes.lead"),
-    alternates: alternates(lang, "/database/genes"),
+    alternates: alternates(lang, "/database/people/genes"),
   };
 }
 

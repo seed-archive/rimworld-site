@@ -15,6 +15,8 @@ Plants grow only from 6:00 to 19:00, so a crop's growing days stretch to almost 
 | Potatoes | 10.5 | 0.052 | loses only 40 % as much |
 | Strawberries | 8.4 | 0.048 | loses fully; can be eaten raw without the raw-food penalty, but needs Plants 5 to sow |
 
+Corn ties with rice and potatoes per tile; what it saves is sowings, since it needs the fewest.
+
 What you cook decides how many tiles a colonist needs, at full growth all year:
 
 | Eaten as | Raw food a colonist a day | Rice tiles a colonist |
@@ -71,19 +73,4 @@ At full rotting speed meals last 4 days and nutrient paste less than one, which 
 
 Chocolate has no recipe: colonists eat it for recreation, not as food, and it gives only 0.1 nutrition. Insect jelly comes only from insect hives, hemogen packs only from Biotech's sanguophages, and anything else only from traders and ruins. They are welcome when you find them; no food plan rests on them.
 
-## What players believe
-
-- **"Paste never gives food poisoning."** True when it is made: the dispenser never rolls for it.
-- **"A cook of 8 never poisons."** False: 0.15 % at 8, 0.1 % from 9, never zero.
-- **"Sterile tiles barely help."** True: a kitchen of cleanliness −2 already adds nothing, and cleaner floors cannot lower the cook's own chance.
-- **"A butchering table in the kitchen causes poisoning."** Only through the filth it leaves on the floor.
-- **"One bad meal spreads to the whole stack."** True, as a share averaged over the stack.
-- **"Eating raw food wastes it."** True: a simple meal gives 0.9 for 0.5 of raw food.
-- **"Lavish meals waste food."** True for food: they give back no more than they take.
-- **"Kibble never spoils."** True; hay rots in 60 days.
-- **"Corn is the best crop."** Per tile it ties with rice and potatoes; it only needs the fewest sowings.
-- **"A freezer needs to be very cold."** Below 0 °C is enough.
-
-## The conclusion
-
-Plant about 16 tiles of rice or potatoes a colonist for each season your crops do not grow, cook fine meals once you have meat or eggs, since they cost no more food than simple ones and give +5, and keep lavish meals for when mood is breaking your colony. Cook in a room of cleanliness −2 or better with your best cook; past Cooking 9 nothing lowers the chance. Keep a freezer just under zero. Where the season is short, check it before you land: the [landing site guide](/guides/landing-site) shows what the site panel leaves out.
+Once the colony eats, the storyteller starts to test it: what comes, when, and what each threat needs from you is in the [threats guide](/guides/raids/threats).

@@ -87,7 +87,7 @@ function ArmourTable({ rows, book }: { rows: Armour[]; book: RecipeData }) {
                   {percent(a.armour[i], a.armourMax[i])}
                 </TableCell>
               ))}
-              <RecipeCell row={recipe(book, a.def)} />
+              <RecipeCell id={`thing:${a.def}`} row={recipe(book, a.def)} />
             </TableRow>
           ))}
         </TableBody>

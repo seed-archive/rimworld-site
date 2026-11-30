@@ -6,13 +6,13 @@ import { serverFormat } from "@/lib/i18n/server";
 import { traitLabels, uniqueRows, uniqueTraits } from "@/lib/rimworld/unique";
 
 export async function generateMetadata(
-  props: PageProps<"/[lang]/database/unique-weapons">,
+  props: PageProps<"/[lang]/database/gear/unique-weapons">,
 ): Promise<Metadata> {
   const { lang } = await props.params;
   return {
     title: serverFormat(lang, "pages.database.uniqueWeapons.meta"),
     description: serverFormat(lang, "pages.database.uniqueWeapons.lead"),
-    alternates: alternates(lang, "/database/unique-weapons"),
+    alternates: alternates(lang, "/database/gear/unique-weapons"),
   };
 }
 

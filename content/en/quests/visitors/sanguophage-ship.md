@@ -8,7 +8,7 @@
 |---|---|
 | DLC | Biotech |
 | Recurs | yes, at most once in 200 days |
-| First possible | when your raids reach the size where raiders can come in drop pods: about 55,800 wealth for five colonists on Strive to survive, 28,200 for eight on Blood and dust ([what opens at which wealth](/guides/colony-wealth#what-opens-at-which-wealth)) |
+| First possible | when your raids reach the size where raiders can come in drop pods: about 55,800 wealth for five colonists on Strive to survive, 28,200 for eight on Blood and dust ([what opens at which wealth](/guides/raids/colony-wealth#what-opens-at-which-wealth)) |
 | The offer stands | 2 days |
 
 ## If you decline
@@ -23,10 +23,10 @@ A moment later the shuttle crashes on open ground near your colony. The master a
 
 The quest succeeds on its own about 2 hours after the crash, or 4 with reinforcements, whatever became of the fight; it fails only if the map is abandoned. Neither outcome brings a letter of reward or costs goodwill: the sanguophages belong to a faction made for this quest alone.
 
-What you gain is the master. Down him, not kill him, and keep fire off him, since sanguophages burn easily. A downed sanguophage can be forced at once to give his xenogerm to one of your colonists, who becomes a sanguophage with every archite gene; or carry him to a prison bed first. Kept as a prisoner, he can turn one colonist every 100 to 140 days. The [Genes guide](/guides/genes#hunting-the-genes-players-want) says what being a sanguophage costs and why half of them arrive with their genes still regrowing.
+What you gain is the master. Down him, not kill him, and keep fire off him, since sanguophages burn easily. A downed sanguophage can be forced at once to give his xenogerm to one of your colonists, who becomes a sanguophage with every archite gene; or carry him to a prison bed first. Kept as a prisoner, he can turn one colonist every 100 to 140 days. The [Genes guide](/guides/colonists/genes#hunting-the-genes-players-want) says what being a sanguophage costs and why half of them arrive with their genes still regrowing.
 
 ## What you need
 
 Enough guns to beat a small raid of 3 to 6, or 5 to 11 with reinforcements; a doctor and medicine to keep the master alive once he is down; a prison bed; and the colonist you mean to turn.
 
-So accept it whenever you want archite genes: it is the one way to a sanguophage you can keep, and declining costs nothing.
+The quests that end a colony's story, and what each asks of you, are compared on the [endings page](/quests/endings/every-ending).

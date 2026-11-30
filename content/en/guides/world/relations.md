@@ -4,7 +4,7 @@
 
 ## The scale
 
-Goodwill runs from −100 to 100. A faction turns hostile at −75 and an ally at 75, but it changes back only at 0: a hostile faction you have won up to −20 is still hostile, and an ally that has slipped to 30 is still your ally. Pirates, savage tribes, cannibals, the mechanoids and the Horax cult are enemies for good and never change. The rough outlanders and rough tribes start at −80 and drift back toward it on their own, about 10 points every 50 days, so with them you have to keep giving.
+Goodwill runs from −100 to 100. A faction turns hostile at −75 and an ally at 75, but it changes back only at 0: a hostile faction you have won up to −20 is still hostile, and an ally that has slipped to 30 is still your ally. Pirates, savage tribes, cannibals, the mechanoids and the Horax cult are enemies for good and never change. The rough outlanders and rough tribes start at −80 and drift back toward it on their own, about 10 points every 50 days, so with them you have to keep giving. How the factions feel about each other is another matter: that never changes, whatever you do ([who fights whom](/guides/world/factions#do-factions-fight-each-other)).
 
 With Ideology, ideoligions pull factions together or apart: sharing a primary ideoligion adds 10 to a faction's natural level, shared beliefs such as transhumanism or cannibalism 10 each, and clashing ones take 10 to 50; any faction dislikes a supremacist or raider ideoligion by 50.
 
@@ -14,12 +14,14 @@ With Ideology, ideoligions pull factions together or apart: sharing a primary id
 |---|---|
 | A gift of silver or goods, by caravan, transport pod or on the trade screen | 1 for every 40 of value, less the higher goodwill already is (a quarter as much at 75), at most 200 a gift; goods are valued at what the faction would pay for them |
 | A prisoner of their own faction given as a gift | counted at twice his value |
-| Releasing a prisoner healthy | 12, plus 1 for each time you tended him (up to 10); 40 more if he is the faction's leader |
+| Releasing a prisoner healthy | 12, plus 1 for each time you tended him (up to 10); 40 more if he is the faction's leader; paid only when he walks off your map healthy and calm |
 | A friendly visitor you tended who leaves healthy | 12 plus the tends |
 | Trade | 1 for every 600 of value you sell them |
-| [Peace talks](/quests/peace-talks) (a quest) | up to 100–110 on a triumph, by your negotiator's Social |
+| [Peace talks](/quests/visitors/peace-talks) (a quest) | up to 100–110 on a triumph, by your negotiator's Social |
 | A quest that rewards goodwill | 10 to 50 by the reward's size |
 | Destroying a town of a faction's enemy | 20 with every faction hostile to it |
+
+Silver gifts are the fastest way up while goodwill is low, and every prisoner you heal and release is worth 12. A triumph in peace talks lifts even −100 to 0, where a hostile faction turns neutral.
 
 ## What lowers goodwill
 
@@ -38,6 +40,8 @@ With Ideology, ideoligions pull factions together or apart: sharing a primary id
 
 Killing raiders of a faction that is already hostile costs nothing, and neither does killing someone's relative: the faction keeps no grudge for family, though your colonists do ([below](#your-relatives-among-the-raiders)). Enslaving a prisoner costs nothing either, outside the guest quests.
 
+Once a faction is your ally, every call for help costs goodwill, so top it up with gifts; the spare weapons from a raid ([what to do after one](/guides/raids/colony-wealth#after-a-raid)) make a good one. Keep your colony at least 5 tiles from its towns, never operate on its people, and keep its visitors out of your crossfire.
+
 ## Toxic waste
 
 With Biotech, a wastepack left anywhere but your home map dissolves in about 8 days outdoors (16 indoors, 4 in the rain) and pollutes, and the nearest town of another faction blames you. The same goes for wastepacks lost from a caravan or a pod, and for a map you leave dirtier than you found it: every 6 polluted cells count as one wastepack. On your own home map they cost no goodwill.
@@ -52,12 +56,6 @@ With Biotech, a wastepack left anywhere but your home map dissolves in about 8 d
 | Farther | 0.05 |
 
 The loss is summed over the wastepacks of one tile and rounded, at least 1: ten wastepacks four tiles from a town cost 2, a hundred on its tile cost 100. In orbit (Odyssey) the nearest Traders Guild station takes the loss. A faction that is hostile afterwards may strike back, with a chance of one percent per goodwill lost: within one to three days it drops 40 to 500 wastepacks on your colony by pods, more the richer you are, or raids you at one and a half times your usual raid strength. So dump far from every town, or keep the waste at home.
-
-## The factions among themselves
-
-How the other factions feel about each other is set when the world is made and **never changes**: nothing you do moves it. The civil outlanders, the gentle tribes, the Empire and, with Odyssey, the Traders Guild are at peace with each other; the rough outlanders and rough tribes are hostile to everyone, even others of their own kind; pirates, savage and cannibal tribes, the mechanoids and the Horax cult are hostile to everyone; insects and Anomaly's entities are hostile to everyone but each other. No two factions start as allies.
-
-There is no war on the world map: no faction ever takes another's town. Hostile factions fight only when they meet on a map, yours included, so raiders and insects, or pirates and mechanoids, will turn on each other. An ally may send soldiers when you are attacked, but only against a raid strong enough and only if the attackers are its enemies too ([mechanoids, insects and entities](/guides/mechanoids-insects)).
 
 ## Your relatives among the raiders
 
@@ -76,15 +74,4 @@ You are warned: the raid's letter names every raider related to a colonist. What
 
 The mood comes however he dies, even of the cold after the fight; being a psychopath does not spare it. Being downed costs nothing. So when the letter names a relative, **down him and capture him**: then release him for goodwill, recruit him or keep him. If he must die, let a turret or a trap kill him: the mood stays, but no colonist is blamed, since the grudge falls only on a person who kills.
 
-## Myths
-
-- **"Rescue goodwill is broken."** It is not: the goodwill for a rescued or released pawn comes only when he walks off your map healthy and calm.
-- **"A prisoner sent home by pod is worth more than a release."** True: sent as a gift to his own faction, he counts at twice his value.
-- **"Even a triumph in peace talks can leave a faction hostile."** False: a triumph gives 100 to 110, enough to lift even −100 to 0, where a hostile faction turns neutral.
-- **"Five tiles from a town is safe, four is not."** True: at four tiles you lose 10 goodwill every 15 days, at five nothing.
-- **"Harvesting a prisoner's organs angers his faction."** True: 70 goodwill.
-- **"You cannot make two factions stop fighting."** True: their relations never change, whatever you do.
-
-## The conclusion
-
-To win a faction over, give: silver gifts are the fastest way while goodwill is low, and every prisoner you heal and release is worth 12. Keep your colony at least 5 tiles from its towns, never operate on its people, and keep its visitors out of your crossfire. Once it is an ally, every call for help costs goodwill, so top it up with gifts; the spare weapons from a raid ([what to do after one](/guides/combat)) make a good one. What each faction trades is on the [trade page](/guides/trade).
+A friendly faction is also a market: what each of them sells and buys, and what a trader charges, is on the [trade page](/guides/world/trade).

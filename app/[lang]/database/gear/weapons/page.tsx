@@ -12,13 +12,13 @@ import quality from "@/lib/rimworld/quality.json";
 import weapons from "@/lib/rimworld/weapons.json";
 
 export async function generateMetadata(
-  props: PageProps<"/[lang]/database/weapons">,
+  props: PageProps<"/[lang]/database/gear/weapons">,
 ): Promise<Metadata> {
   const { lang } = await props.params;
   return {
     title: serverFormat(lang, "pages.database.weapons.meta"),
     description: serverFormat(lang, "pages.database.weapons.lead"),
-    alternates: alternates(lang, "/database/weapons"),
+    alternates: alternates(lang, "/database/gear/weapons"),
   };
 }
 

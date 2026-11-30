@@ -15,7 +15,7 @@ The game tries to place them when it makes a colony's map, by the map's size:
 | 300 × 300 | — | 35.9 % | 64.1 % | — |
 | 350 × 350 | — | 1.9 % | 62.8 % | 35.3 % |
 
-An attempt needs a spot of 15 to 20 cells right against natural rock, inside the map. On a map without rock there is no Ancient Danger, even at the start. On any map that is not your first, the game skips the whole step three times out of four, so your later colonies see them a quarter as often. The [landing site guide](/guides/landing-site) covers which tiles have rock.
+An attempt needs a spot of 15 to 20 cells right against natural rock, inside the map. On a map without rock there is no Ancient Danger, even at the start. On any map that is not your first, the game skips the whole step three times out of four, so your later colonies see them a quarter as often. The [landing site guide](/guides/first-colony/landing-site) covers which tiles have rock.
 
 ## Who guards it
 
@@ -43,6 +43,8 @@ A casket that rolls its own holds, a fifth each: a friendly ancient, one who is 
 
 The sleepers carry something: 65 % of them 10–50 gold, the rest 10–50 plasteel, and often a few components. Beside each casket there is a 3.3 % chance of a techprint, and with Royalty 2 % each of a bladelink weapon and a psychic item.
 
+Open the caskets only when your colony can fight a group of hostile ancients, which is what you get three times in ten; kill the guards in the doorway first, with your fighters ready outside.
+
 ## The loot
 
 Each line is rolled on its own, so a room can hold several:
@@ -56,8 +58,4 @@ Each line is rolled on its own, so a room can hold several:
 | 35 % | 1–4 advanced components |
 | 35 % | 2–8 glitterworld medicine |
 
-With Ideology the most valuable item is sealed in a hermetic crate.
-
-## The conclusion
-
-Open it when your colony can fight what sleeps there, not before: break in with your fighters ready outside, kill the guards in the doorway, and open the caskets only when you can take a group of hostile ancients, which happens three times in ten. The loot pays: in most rooms artifacts, and in half of them top gear or a techprint.
+With Ideology the most valuable item is sealed in a hermetic crate. The loot pays for the fight: artifacts in most rooms, and top gear or a techprint in half of them. Where the ancients left whole maps of rooms instead of one, the [ancient ruins](/quests/loot/ruins) take over.

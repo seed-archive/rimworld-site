@@ -1,4 +1,4 @@
-# RimWorld orbital scanner sites: asteroids, platforms, wrecks and satellites
+# Orbital scanner sites: asteroids, platforms, wrecks and satellites
 
 **My orbital scanner found a signal: what will it be, and is it worth flying up?** A powered scanner picks up a signal in about a day, tracks it for 8 to 10 days, and then the planet waits 18 days before the next one. A quarter of the signals are asteroids with precious ore; the rest are an item stash, an abandoned platform, a wreck or a satellite, one in six each, and one in twelve a mechanoid platform. Each waits 45 to 60 days for you, 1 to 3 tiles out in orbit, and pays only with what lies on it.
 
@@ -15,12 +15,12 @@
 
 The shares drop for a kind you were given recently, so a scanner rarely repeats itself twice in a row.
 
-The sealed crates of the abandoned platform and the wreck are the high-value crates of the [site quests page](/guides/site-quests): a top item one time in four.
+The sealed crates of the abandoned platform and the wreck are the high-value crates of the [site quests page](/quests/loot/site-quests#the-high-value-crate): a top item one time in four.
+
+So fly to every asteroid and satellite: the asteroid is free ore with no fight, and the satellite's container is a coin toss between an orbital targeter and a super-quality unique weapon. The abandoned platform is worth it for its sealed crates once you can handle sentries and turrets; the wreck always costs a fight with salvagers at full strength, so take it only for the steel and components. Leave the mechanoid platform until your fighters can take a cluster that grows with your wealth. Gravcores come from a separate chain; see the [gravcores page](/quests/endings/gravcores).
 
 ## The orbital settlement
 
 A platform with gauss cannons at its corners is a faction's settlement in orbit, not a scanner site; you trade with it or raid it as any settlement.
 
-## The conclusion
-
-Fly to every asteroid and satellite: the asteroid is free ore with no fight, and the satellite's container is a coin toss between an orbital targeter and a super-quality unique weapon. The abandoned platform is worth it for its sealed crates once you can handle sentries and turrets; the wreck always costs a fight with salvagers at full strength, so take it only for the steel and components. Leave the mechanoid platform until your fighters can take a cluster that grows with your wealth. Gravcores come from a separate chain; see the [gravcores guide](/guides/gravcores).
+Not every quest is a site to loot: some are a meeting with people, and the one that mends a faction's goodwill is the [peace talks](/quests/visitors/peace-talks).

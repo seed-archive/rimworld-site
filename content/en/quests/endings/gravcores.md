@@ -1,4 +1,4 @@
-# RimWorld gravcores: every site that holds one, and the ancient structures
+# Gravcores: every site that holds one, and the ancient structures
 
 **Where do I get gravcores for my gravship, and which site is the easiest?** Build a grav engine and the game starts sending you gravcore sites: the first within 5 to 8 days, then one every 15 to 30 days, at most three open at once. Nine kinds unlock in a fixed order of difficulty, from a shielded mechanoid relay and an underground stockpile to orbital platforms and, last, the mechhive, which ends the game instead of giving a core.
 
@@ -20,6 +20,8 @@ The sites come only while you own a grav engine. Each new one is drawn evenly fr
 
 Every site is built at your colony's threat points on the day it appears, so a richer colony meets more sentries and larger mechanoid clusters. Forty-five days after your engine starts the chain, a letter warns that the mechhive is watching.
 
+Take the ancient stockpile first when it comes: no point-scaled guards, a core and the most gravlite. The relay is the cheapest core if you hack every stabilizer and are ready for the raid that follows the crash. The reactor and the terraformer cost a fight with sentry drones that grows with your wealth, so go before the colony gets rich; the mechanoid platforms are the hardest surface and orbital fights, and the mechhive is the end of the road, not a source of cores.
+
 ## What each site asks of you
 
 - **Ancient stockpile.** Three hatches, at least 20 cells apart; only one leads to the gravcore, the other two to empty fakes with a few loot shelves. The real one holds the core and 150–200 gravlite panels, the most gravlite of any site. Its guards are the ancients' traps and, now and then, an insect hive.
@@ -27,10 +29,10 @@ Every site is built at your colony's threat points on the day it appears, so a r
 - **Ancient reactor.** Ruins over most of a Scarlands map, sentry drones everywhere (2 at 100 threat points, 10 at 1,000, 20 at 5,000) and, in the first ruin, a fortified reactor complex with four armored turrets around the reactor. Hack it (Intellectual 6) or destroy it: either gives the core, destroying it also leaves 50 gravlite but may set off a 10-cell blast. Its store room holds up to four sealed crates of 40–60 gravlite each and, one time in three, a gravship upgrade container.
 - **Frozen terraformer.** A frozen complex in an ice field with sentry drones (2 at 100 points, 8 at 1,000, 16 at 5,000) and drone traps in its corridors. The terraformer itself holds the core: destroy it (450 hit points) and it drops, with steel and components; the store room holds sealed gravlite crates.
 - **Crashed mechanoid platform.** One to three wrecks full of dormant mechanoids. The engine room's cluster is the largest: 300 points at 100 colony points, 600 at 1,000, 1,200 at 2,000, 2,400 at 8,000. Destroy the ancient grav engine there for the core and 25 gravlite; the gravlite room beside it holds sealed crates and the upgrade container.
-- **Insect lair.** The cave below the surface, with the hive queen's chamber at its far end; the core lies there, by the queen. The cave and its crates are on the [site quests page](/guides/site-quests).
+- **Insect lair.** The cave below the surface, with the hive queen's chamber at its far end; the core lies there, by the queen. The cave and its crates are on the [site quests page](/quests/loot/site-quests#the-insect-lair-below).
 - **Orbital ancient platform.** A hostile ancients' platform in orbit, with sentries, barricade turrets outside and hostile cryptosleep rooms inside; the engine room (two or three armored turrets) holds the grav engine with the core, a storeroom the upgrade container and gravlite. You need an airtight gravship and vacsuits.
 - **Orbital mechanoid platform.** The crashed platform's rooms in orbit: the engine room with its large cluster, a gravlite room, a charging room.
-- **Mechhive.** The cerebrex core behind three stabilizers, sending its mechanoids at you about every two days while you are there. Once the stabilizers fall a colonist can destroy the core, which deactivates every mechanoid on the planet, or scavenge it for a cerebrex node; either rolls the credits. The [endings guide](/guides/endings) compares them.
+- **Mechhive.** The cerebrex core behind three stabilizers, sending its mechanoids at you about every two days while you are there. Once the stabilizers fall a colonist can destroy the core, which deactivates every mechanoid on the planet, or scavenge it for a cerebrex node; either rolls the credits. The [endings page](/quests/endings/every-ending#the-mechhive) compares them.
 
 ## The gravship upgrade container
 
@@ -50,12 +52,8 @@ Four more Odyssey sites hold no gravcore: the garrison, the warehouse, the chemf
 | Structure | Worth the trip for |
 |---|---|
 | Garrison | 6–12 guns on shelves at random quality (industrial, simple and heavy weapons, no unique ones), up to two sealed crates of 2–5 mortar shells each, military crates |
-| Warehouse | a sealed high-value crate (a top item one time in four, [the table](/guides/site-quests)), survival meal and medicine pallets |
+| Warehouse | a sealed high-value crate (a top item one time in four, [the table](/quests/loot/site-quests#the-high-value-crate)), survival meal and medicine pallets |
 | Chemfuel refinery | 300–500 chemfuel, biofuel refineries, mining charges |
 | Launch site | 300–500 chemfuel, launch pads to land on |
 
-The structure stays on its tile, so you can also found a colony on it.
-
-## The conclusion
-
-Take the ancient stockpile first when it comes: no point-scaled guards, a core and the most gravlite. The relay is the cheapest core if you hack every stabilizer and are ready for the raid that follows the crash. The reactor and the terraformer cost a fight with sentry drones that grows with your wealth, so go before the colony gets rich; the mechanoid platforms are the hardest surface and orbital fights, and the mechhive is the end of the road, not a source of cores. A core beyond one a site comes only from an upgrade container, one time in five.
+The structure stays on its tile, so you can also found a colony on it. Where the gravcore road ends, at the mechhive, and how it compares with every other way to finish a colony, is on the [endings page](/quests/endings/every-ending).

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { GuidesIndex } from "@/components/guides/GuidesIndex";
+import { IndexPage } from "@/components/archive/IndexPage";
 import { alternates } from "@/lib/alternates";
 
 export async function generateMetadata(
@@ -10,11 +10,11 @@ export async function generateMetadata(
   return {
     title: "RimWorld quests — Seed Archive",
     description:
-      "RimWorld quests from the game's own code: the sanguophage ship, the sanguophage meeting and peace talks.",
+      "RimWorld quests and places from the game's own code: what to loot, who comes to visit, and every ending.",
     alternates: alternates(lang, "/quests"),
   };
 }
 
 export default function QuestsPage() {
-  return <GuidesIndex href="/quests" />;
+  return <IndexPage href="/quests" />;
 }

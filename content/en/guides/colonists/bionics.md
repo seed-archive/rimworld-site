@@ -12,6 +12,10 @@ Try any set on the [colonist calculator](/tools/colonist): it puts the parts on 
 - **What a capacity above 100 % buys.** Sight counts up to 200 % for shooting, each 25 % worth three Shooting levels. Manipulation above 100 % speeds up construction, mining, plant work, crafting and tending, but never shooting. Melee hit chance counts both up to 150 %, and dodge counts moving without a limit.
 - **Value.** A bionic adds about its item's price to the colonist's market value, 785 to 1 030; an archotech part 2 800.
 
+## What to install first
+
+For a fighter, bionic legs and eyes first: two legs give 125 % moving, so a quarter more speed and four and a half levels of dodge; two eyes give three levels of shooting, archotech eyes six. For a worker, bionic arms: construction, mining, plant work, crafting and tending a quarter faster, and a drill arm or field hand for one job at more than twice the speed. A heart, lungs or stomach pay only for what they add besides efficiency: the detoxifier parts in a polluted world, a nuclear stomach to feed a colonist on a quarter of the food. A skin gland trades speed for armour on every part, the hands and feet included, which no clothing covers. Put a set together on the [colonist calculator](/tools/colonist) and compare.
+
 ## The parts
 
 ### Eyes, ears, nose and jaw
@@ -128,6 +132,4 @@ Two examples, at normal quality:
 
 So a melee implant pays even on a shooter: when raiders reach him, three blows in four are the implant's. The game's own figure on a weapon's info card averages only the weapon's attacks, weighted another way, so it is not what a colonist deals; the [colonist calculator](/tools/colonist) counts the whole pool.
 
-## The conclusion
-
-For a fighter, bionic legs and eyes first: two legs give 125 % moving, so a quarter more speed and four and a half levels of dodge; two eyes give three levels of shooting, archotech eyes six. For a worker, bionic arms: construction, mining, plant work, crafting and tending a quarter faster, and a drill arm or field hand for one job at more than twice the speed. A heart, lungs or stomach pay only for what they add besides efficiency: the detoxifier parts in a polluted world, a nuclear stomach to feed a colonist on a quarter of the food. A skin gland trades speed for armour on every part, the hands and feet included, which no clothing covers. Every bionic also raises the colonist's market value by about its price. Put a set together on the [colonist calculator](/tools/colonist) and compare.
+A bionic arm makes a crafter faster, never better: the quality of what he makes depends on other things, and the [crafting guide](/guides/colonists/crafting) shows how to reach legendary.

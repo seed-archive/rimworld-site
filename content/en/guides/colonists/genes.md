@@ -1,6 +1,6 @@
 # RimWorld genes: what they cost, how they combine and how to pass them on
 
-**How do I give my colonists the genes I want, and what will it cost me?** Every gene costs complexity, which the gene assembler limits, and metabolism, which is paid in food: a useful gene takes metabolism away, a harmful one gives it back. You get genes as genepacks, from traders or by extracting them from people, assemble them into a xenogerm and implant it; a sanguophage can pass his own by reimplanting, and children inherit only germline genes. Every gene with its numbers is in the [genes database](/database/genes). All of this is Biotech.
+**How do I give my colonists the genes I want, and what will it cost me?** Every gene costs complexity, which the gene assembler limits, and metabolism, which is paid in food: a useful gene takes metabolism away, a harmful one gives it back. You get genes as genepacks, from traders or by extracting them from people, assemble them into a xenogerm and implant it; a sanguophage can pass his own by reimplanting, and children inherit only germline genes. Every gene with its numbers is in the [genes database](/database/people/genes). All of this is Biotech.
 
 ## What a gene costs
 
@@ -22,7 +22,7 @@ Some genes need another: every hemogen ability needs hemogenic, and the assemble
 
 ## Germline genes and xenogenes
 
-A person has two sets. **Germline** genes (endogenes) are the ones he was born with and pass to his children. **Xenogenes** come from an implanted xenogerm, are never inherited, and give way to the next xenogerm. Every xenotype is one or the other: the [database](/database/genes) says which.
+A person has two sets. **Germline** genes (endogenes) are the ones he was born with and pass to his children. **Xenogenes** come from an implanted xenogerm, are never inherited, and give way to the next xenogerm. Every xenotype is one or the other: the [database](/database/people/genes) says which.
 
 ## Where genes come from
 
@@ -44,6 +44,8 @@ A genepack decays unless it sits in a **gene bank with power**, where it recover
 
 **Reimplanting**, a sanguophage's ability, copies his xenotype and every xenogene to another person, replacing the recipient's xenogenes; the recipient sleeps for 2 days. The sanguophage keeps his genes, but they regrow for **100 to 140 days**, and reimplanting again before then kills him. The bloodfeeder's bite only drinks hemogen and passes no genes.
 
+Plan a xenogerm by its metabolism first, because hunger is the price you pay every day, then by its complexity, because that is what your assembler and processors can hold.
+
 ## Children
 
 A child inherits only **germline** genes: each of a parent's with a chance of one in two, and for certain a gene both parents carry. Archite genes and xenogenes are never passed on, and the game redraws until the child's metabolism is within −5 and +5. Skin colour comes from the parents' skin. Two parents of the same germline xenotype, or one known parent of a germline xenotype, give the child that xenotype; mixed parents give a hybrid. An embryo grown outside the body draws its genes from the father and mother the same way; the woman who carries it adds nothing.
@@ -54,10 +56,8 @@ A child inherits only **germline** genes: each of a parent's with a chance of on
 
 **Buy and wait.** One random genepack in fourteen holds an archite gene, always with one or two others, and the particular one you want is in fewer than one pack in a hundred. Every genepack you buy, win as a reward or find in an ancient complex is drawn this way. The orbital exotic trader brings the most, 3 to 5 at a time, and the outlander exotic caravan 3 to 4. The assembler also asks for archite capsules for each archite gene.
 
-**Take a sanguophage.** Sanguophages come only with two quests, each at most once in 200 days: the [sanguophage ship](/quests/sanguophage-ship), a crashed shuttle carrying a hostile master and his thralls, and the [sanguophage meeting](/quests/sanguophage-meeting) your colony hosts, where one sanguophage in three meetings offers to join you. If none of your colonists is a sanguophage, one of the meeting's rewards is a sanguophage turning one of them. Betray the meeting, or down the shuttle's master, and you can force a downed sanguophage, or a prisoner you have downed, to give his xenogerm to a colonist. The colonist gets the whole xenotype: the six archite genes, and the price, which is hemogen from human blood, deathrest, and weakness to fire and sunlight. A sanguophage kept as a prisoner gives one colonist every 100 to 140 days, and the game warns that doing it sooner kills him. Half of all sanguophages arrive with their genes already regrowing, for up to 140 days, so a fresh captive may make you wait.
+**Take a sanguophage.** Sanguophages come only with two quests, each at most once in 200 days: the [sanguophage ship](/quests/visitors/sanguophage-ship), a crashed shuttle carrying a hostile master and his thralls, and the [sanguophage meeting](/quests/visitors/sanguophage-meeting) your colony hosts, where one sanguophage in three meetings offers to join you. If none of your colonists is a sanguophage, one of the meeting's rewards is a sanguophage turning one of them. Betray the meeting, or down the shuttle's master, and you can force a downed sanguophage, or a prisoner you have downed, to give his xenogerm to a colonist. The colonist gets the whole xenotype: the six archite genes, and the price, which is hemogen from human blood, deathrest, and weakness to fire and sunlight. A sanguophage kept as a prisoner gives one colonist every 100 to 140 days, and the game warns that doing it sooner kills him. Half of all sanguophages arrive with their genes already regrowing, for up to 140 days, so a fresh captive may make you wait.
 
 **Ordinary genes** come from the extractor, taken from people who carry them. The captured sanguophage is worth extracting too: besides his archite genes he carries robust, superfast wound healing, coagulate, low sleep and longjump legs, and the extractor can take those. Hussars carry superfast wound healing and unstoppable, and genies carry elongated fingers. Neanderthals and yttakin carry robust as well. The Empire (Royalty) brings the most hussars and genies, 15 % and 10 % of its people. Never sleep, quick study and superclotting belong to no xenotype, so only random genepacks bring them. The extractor takes genes at random, so the more genes a donor carries, the more extractions a chosen one takes, 12 to 20 days apart.
 
-**What players get wrong.** The extractor cannot take archite genes. The bloodfeeder's bite makes no sanguophage. Archite genes are never inherited. A donor keeps his genes after an extraction. Reimplanting again does kill a sanguophage, but only while his genes regrow.
-
-So for the archite genes, a sanguophage is the only sure way and genepacks are a lottery: take the shuttle's master alive and keep him. For ordinary genes, capture raiders of the xenotype that carries the gene. A gene you want in every generation goes in as germline, because a xenogerm lasts only one life. Plan a xenogerm by its metabolism first, because hunger is the price you pay every day, then by its complexity, because that is what your assembler and processors can hold.
+So for the archite genes, a sanguophage is the only sure way and genepacks are a lottery: take the shuttle's master alive and keep him. For ordinary genes, capture raiders of the xenotype that carries the gene. A gene you want in every generation goes in as germline, because a xenogerm lasts only one life. What genes cannot change, a surgeon can replace: the [bionics guide](/guides/colonists/bionics) shows every part and what it is worth.
