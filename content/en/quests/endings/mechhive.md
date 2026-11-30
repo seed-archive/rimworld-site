@@ -1,0 +1,58 @@
+# RimWorld mechhive: reaching it and destroying or scavenging the core
+
+**How do I beat the mechhive without losing my crew?** Fly there with a signal jammer, a crew that can hold the gravship for days, and nothing you do not need: the stabilizer raids are sized by what you bring, not by the colony you left at home. Break the three stabilizers one at a time, rest between them, and stay until the core is done, because leaving fails the quest.
+
+## When does the mechhive come, and does it wait for you?
+
+The mechhive is Odyssey's last gravcore site. It comes only while you own a grav engine, only after seven gravcore quests are open or won (failed ones do not count), and never if your world has no mechanoid faction. The first site comes 5 to 8 days after your engine and each later one 15 to 30 days after the one before, and the mechhive can only be the eighth, so it comes at least 110 days after your engine; [gravcores](/quests/endings/gravcores) lists the seven sites before it and what each holds.
+
+It is accepted for you and has no deadline: the hive waits in orbit, 3 to 15 tiles from your colony, for as long as you like. Ignoring it costs nothing, and while it stays open the other gravcore sites keep coming, so you can farm cores and gravlite before you go. Once the core falls, the gravcore chain ends for good.
+
+Its strength is fixed on the day it appears, at your colony's raid strength that day. For a colony of five on Strive to survive after day 40, worth 200 000, that is the raid a colony of that wealth gets; at 400 000, about twice as strong. A colony that keeps its wealth down until the hive shows up meets a weaker hive for the rest of the quest ([what wealth does to raids](/guides/raids/colony-wealth)).
+
+## What does it take to get there?
+
+Only a gravship carrying a **signal jammer** can make the first flight; transport pods and shuttles are refused until your people stand on the hive. The jammer needs advanced gravtech research, a builder with Construction 8, 30 000 work, and a gravcore, 200 steel, 80 gravlite panels and 4 advanced components. That gravcore comes out of your ship's growth, so build it from a spare core, such as the second core an upgrade container sometimes holds.
+
+The four anti-ship beams at the corners of the platform are why you need the jammer; they never shoot at your people and cannot be destroyed, so ignore them. Once you have landed, shuttles and pods from home can reach the hive and bring reinforcements.
+
+## What waits on the hive?
+
+Your gravship sets down on a mechanoid platform at least 250 cells wide, and the core sits in a fortified square at its centre: you walk to it past guard outposts, and you must break three stabilizer rooms elsewhere on the platform before it opens.
+
+| What | How many | How strong |
+|---|---|---|
+| Guard outposts | 10 to 12 | one or two scythers' worth each, whatever your wealth; they hold their spot |
+| Stabilizer rooms | 3 | a sleeping mech cluster, turrets and barricades, scaled by the hive's strength |
+| Birthers around the core | 4 | each makes a mech every 6 to 14 hours, the richer the hive the faster |
+| Turrets around the core | 4 | two charge blasters, two infernos |
+
+The guard outposts stay put, so path around the ones you do not need. Each stabilizer room's cluster is worth about six scythers for a colony of five worth 200 000 (Strive, after day 40), and about nine at 400 000.
+
+The birthers are the clock. They build a garrison up to a cap, about eight scythers' worth at 200 000 wealth and thirteen at 400 000 for the same colony, and roughly every two days, never sooner than one day after the last, the whole garrison marches on your people. A weaker hive births only light mechs; centipedes come into the mix only when the hive was made at about 300 000 wealth or more for that colony, and the diabolus (Biotech) a little above that. Every day you spend on the hive is another wave, so a slow, careful siege costs more than a fast one.
+
+## How do you break the stabilizers?
+
+The stabilizers cannot be hacked; you must destroy them, 750 hit points each. Each one destroyed drops a mechanoid raid at the map's edge that attacks at once, and the third raid is half again as strong.
+
+Those raids are sized by the hive map itself while your gravship stands on it: the wealth of the ship and what it carries, and the colonists you brought, not your home colony. A ship and crew worth 200 000 with five colonists draws raids like a home colony of that wealth would (Strive, after day 40), and the third half again as large. Leave trophies, spare stock and art at home; every 100 000 of wealth on board makes all three raids bigger.
+
+So clear one stabilizer's room, fall back to the ship, beat the raid, heal, and only then go for the next. The [mechanoids page](/guides/raids/mechanoids) has what each mech does and what to answer it with.
+
+## Destroy the core or scavenge it?
+
+With all three stabilizers down, any of your people can inspect the core, which takes about 20 game minutes, and choose. Either choice rolls the credits and the game goes on, and either ends the mechanoids pursuing you in the Odyssey scenario. You can also postpone and come back later.
+
+**Destroy the core.** Every mechanoid on the planet shuts down: no more mechanoid raids or clusters and no boss groups (Biotech). Every visible human faction that is not a permanent enemy gives you 50 goodwill, the colonist who chose gets +14 mood for 60 days, and everyone else +8 for 30 days. What is left of the core is a wreck of 500 hit points; break it and it drops an **AI persona core**, 5 advanced components and 300 plasteel. That persona core is the one part of your own ship you cannot make ([launch your own ship](/quests/endings/every-ending#launch-your-own-ship)).
+
+**Scavenge it.** You get the cerebrex node, a belt that never wears out, and the mechanoids stay on the planet. The birthers keep working and the garrison keeps marching as long as you stay, so carry the node to the ship and leave. What the node does is on the [endings page](/quests/endings/every-ending#the-mechhive).
+
+## What fails it?
+
+Leaving. When the last of your people and your ship leave the hive before the core is done, the map is gone and the quest fails, with every stabilizer you broke. Nothing else fails it: no timer, no goodwill. A failed hive can be offered again later as a fresh site, once seven gravcore quests are again open or won, but you start over from three stabilizers.
+
+## What do you bring?
+
+A gravship with the jammer, and fuel for the round trip ([what the orbital sites ask](/quests/endings/gravcores#what-each-site-asks-of-you)). A crew that can hold the ship against three raids and several garrison waves: shooters behind cover, a doctor, medicine and food for a stay of a week or more. Shuttles or pods at home let you send fresh people once you have landed. Leave behind anything that only adds wealth.
+
+Go when the hive's numbers suit you: early, while your colony is poor and the hive is weak, if your crew can take a stabilizer room of about six scythers; later, with a stronger crew, if it cannot. Destroy the core if you want a quieter world and a persona core for a ship ending, or scavenge it if mechanoid raids are no threat to you and you want the node. Either way, the road to the hive runs through the seven sites on [gravcores](/quests/endings/gravcores).

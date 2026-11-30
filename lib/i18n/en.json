@@ -19,7 +19,9 @@
       "food": "Food",
       "materials": "Materials",
       "mechanoids": "Mechanoids",
-      "art": "Art and recreation"
+      "art": "Art and recreation",
+      "animals": "Animals",
+      "research": "Research"
     },
     "group": {
       "gear": "Gear",
@@ -82,6 +84,19 @@
     "genesGuide": "Genes",
     "speedrun": "Speedrun",
     "taming": "Taming animals",
+    "firstDays": "The first days",
+    "combat": "Combat and defence",
+    "weaponsGuide": "Weapons and armour",
+    "recruiting": "Recruiting",
+    "caravans": "Caravans",
+    "empire": "The Empire",
+    "gravship": "The gravship",
+    "ownShip": "Your own ship",
+    "shipToTheStars": "Ship to the Stars",
+    "royalAscent": "Royal Ascent",
+    "archonexus": "Archonexus",
+    "voidMonolith": "The void monolith",
+    "mechhive": "The mechhive",
     "captives": "Prisoners, slaves and entities",
     "speedrunnersStart": "A speedrunner's start",
     "hardcore": "Hardcore and Commitment mode",
@@ -180,6 +195,19 @@
     "speedrunnersStart": "RimWorld fast start: the speedrunner's opening — Seed Archive",
     "taming": "RimWorld taming: which animals are worth it — Seed Archive",
     "captives": "RimWorld prison breaks, slave rebellions and entity escapes — Seed Archive",
+    "firstDays": "RimWorld first days: from landing to the first raid — Seed Archive",
+    "combat": "RimWorld combat and defence: holding a raid — Seed Archive",
+    "weaponsGuide": "RimWorld weapons and armour: what to arm colonists with — Seed Archive",
+    "recruiting": "RimWorld recruiting: every way to get more colonists — Seed Archive",
+    "caravans": "RimWorld caravans: speed, food and the road — Seed Archive",
+    "empire": "RimWorld Empire: titles, honour and permits — Seed Archive",
+    "gravship": "RimWorld gravship: building and flying it — Seed Archive",
+    "ownShip": "RimWorld ship launch: research, parts and the reactor — Seed Archive",
+    "shipToTheStars": "RimWorld Ship to the Stars: the journey offer — Seed Archive",
+    "royalAscent": "RimWorld Royal Ascent: hosting the High Stellarch — Seed Archive",
+    "archonexus": "RimWorld Archonexus ending: the three moves — Seed Archive",
+    "voidMonolith": "RimWorld void monolith ending: awaken, embrace or disrupt — Seed Archive",
+    "mechhive": "RimWorld mechhive ending: reaching and taking the core — Seed Archive",
     "hardcore": "RimWorld hardcore: Losing is fun, Commitment mode, Naked Brutality — Seed Archive",
     "extremeBiomes": "RimWorld sea ice, ice sheet and extreme desert — Seed Archive",
     "weaponRules": "RimWorld melee only, no guns and pacifist runs — Seed Archive",
@@ -201,8 +229,8 @@
       "group": {
         "gear": "What a colonist carries and wears.",
         "body": "What goes into a colonist's body: implants, drugs and medicine.",
-        "colony": "What the colony makes and eats, and every recipe.",
-        "people": "Who lives in the colony: genes, traits and mechanoids."
+        "colony": "What the colony makes and eats, every recipe and every research project.",
+        "people": "Who lives in the colony: genes, traits, animals and mechanoids."
       },
       "armourLine": "<b>Armour.</b> <link>Every piece of body armour and headgear</link>: its protection, what it covers and how it is made.",
       "weaponsLine": "<b>Weapons.</b> <link>Every gun and melee weapon</link>: damage, armour piercing, range, damage a second and how it is made.",
@@ -330,6 +358,87 @@
           "socialFight": "Social fight chance {value}",
           "disease": "Falls ill with a random disease every {days, plural, one {# day} other {# days}} on average",
           "value": "Market value {value}"
+        }
+      },
+      "animalsLine": "<b>Animals.</b> <link>Every animal you can tame</link>: what it carries, hauls and yields, how hard it is to handle, and what it eats.",
+      "animals": {
+        "title": "Animals",
+        "meta": "RimWorld animals: pack animals, haulers, milk, wool and eggs, wildness and handling — Seed Archive",
+        "lead": "Every animal in RimWorld and its DLCs that a colony can tame, grouped by what it is kept for: carrying a caravan or a rider, hauling, milk, wool and eggs, or fighting. With its body size, speed, value, wildness, the handling skill it needs, what it can learn, what it yields and what it eats.",
+        "filter": {
+          "text": "Name",
+          "pack": "DLC",
+          "any": "Any"
+        },
+        "use": {
+          "pack": "Pack and riding animals",
+          "haul": "Haulers",
+          "production": "Milk, wool and eggs",
+          "combat": "Fighters",
+          "other": "Pets and the rest"
+        },
+        "head": {
+          "animal": "Animal",
+          "pack": "DLC",
+          "body": "Body size",
+          "speed": "Move speed",
+          "value": "Market value",
+          "wildness": "Wildness",
+          "handling": "Minimum handling",
+          "trainability": "Trainability",
+          "trainables": "Can learn",
+          "caravan": "Caravan",
+          "products": "Yields",
+          "diet": "Eats",
+          "filth": "Filth rate"
+        },
+        "speed": "{speed} c/s",
+        "capacity": "Carries {mass}",
+        "riding": "Rider speed {factor}",
+        "range": "{low}–{high}",
+        "product": "{amount} {label} every {days, plural, one {# day} other {# days}}",
+        "productFemale": "{amount} {label} every {days, plural, one {# day} other {# days}}, females only",
+        "diet": {
+          "VegetableOrFruit": "vegetables and fruit",
+          "Meat": "meat",
+          "Corpse": "corpses",
+          "AnimalProduct": "eggs and milk",
+          "Plant": "grass and plants",
+          "Tree": "trees"
+        }
+      },
+      "researchLine": "<b>Research.</b> <link>Every research project</link>: its cost for a colony and for a tribe, the bench it needs and what comes before it.",
+      "research": {
+        "title": "Research",
+        "meta": "RimWorld research: every project's cost, bench and prerequisites — Seed Archive",
+        "lead": "Every research project in RimWorld and its DLCs, by tech level and from the cheapest up, with what it costs a colony and what it costs a tribal start, the bench and the multi-analyzer it needs, the projects that come first, and the techprints Royalty asks for. Anomaly's projects are studied from entities, not at a bench.",
+        "filter": {
+          "text": "Name",
+          "pack": "DLC",
+          "any": "Any"
+        },
+        "group": {
+          "Neolithic": "Neolithic",
+          "Medieval": "Medieval",
+          "Industrial": "Industrial",
+          "Spacer": "Spacer",
+          "Ultra": "Ultra",
+          "Anomaly": "Anomaly"
+        },
+        "head": {
+          "project": "Project",
+          "pack": "DLC",
+          "cost": "Cost",
+          "tribeCost": "Cost for a tribe",
+          "bench": "Bench",
+          "facilities": "Also needs",
+          "prerequisites": "After",
+          "techprints": "Techprints"
+        },
+        "anyBench": "Any research bench",
+        "knowledge": {
+          "Basic": "Basic knowledge from study",
+          "Advanced": "Advanced knowledge from study"
         }
       },
       "uniqueWeapons": {
@@ -729,6 +838,13 @@
         "challenges": "Other ways to play: the fastest ending, and the rules you set yourself."
       },
       "speedrun": "<b>Speedrun.</b> <link>Which ending comes first</link>: every ending's fixed waits in days, the day-20 ship and the day-35 ascent.",
+      "firstDays": "<b>The first days.</b> <link>From landing to the first raid</link>: shelter, food, power and the research that pays first.",
+      "combat": "<b>Combat and defence.</b> <link>How to hold a raid</link>: cover, hit chance, the killbox, and the raids that ignore it.",
+      "weaponsGuide": "<b>Weapons and armour.</b> <link>What to arm your colonists with</link> at each stage, and the cheapest real upgrade.",
+      "recruiting": "<b>Recruiting.</b> <link>Every way to get more colonists</link>, what each costs and how fast.",
+      "caravans": "<b>Caravans.</b> <link>Crossing the planet</link>: speed, mass, food and what meets you on the road.",
+      "empire": "<b>The Empire.</b> <link>Titles, honour and permits</link>, and what siding with or against the Empire costs.",
+      "gravship": "<b>The gravship.</b> <link>Building and flying a gravship</link>, and what a moving colony gains and loses.",
       "captives": "<b>Prisoners, slaves and entities.</b> <link>How to keep them from breaking out</link>: one captive or five in a room, the doors, and how far apart two prisons must stand.",
       "taming": "<b>Taming.</b> <link>Which animals are worth taming</link>, when a try is safe, what an animal costs to keep, and Odyssey's hive queen.",
       "speedrunnersStart": "<b>A speedrunner's start.</b> <link>The start, world and tile for a fast run</link>: leave the map at once, arm two colonists from the loot round a town.",
@@ -763,6 +879,12 @@
       "ancientDanger": "<b>Ancient Danger.</b> <link>What is inside and who guards it</link>: how likely your map has one, the guards, who sleeps in the caskets, and the loot's odds.",
       "ruins": "<b>Ancient ruins.</b> <link>Where the cryptosleep caskets are</link> on a ruins tile, room by room, what the ancient safes hold, and the Scarlands' and glaciers' own ruins.",
       "endings": "<b>Every ending.</b> <link>Every way to win</link>: what each ending asks, whether your colony plays on, and what you keep.",
+      "ownShip": "<b>Your own ship.</b> <link>Research, parts, the persona core</link> and the reactor's 14 days.",
+      "shipToTheStars": "<b>Ship to the Stars.</b> <link>The day-20 journey offer</link>: the walk, the reactor and the launch.",
+      "royalAscent": "<b>Royal Ascent.</b> <link>Hosting the High Stellarch</link> for 12 days and leaving on his shuttle.",
+      "archonexus": "<b>Archonexus.</b> <link>Three moves to the end of the game</link>, each at 350 000 wealth.",
+      "voidMonolith": "<b>The void monolith.</b> <link>Awakening it</link>, and embracing the void or disrupting the link.",
+      "mechhive": "<b>The mechhive.</b> <link>Reaching it and taking the core</link>: destroy it or scavenge it.",
       "sanguophageShip": "<b>Sanguophage ship.</b> <link>A crashed shuttle with a sanguophage master</link>: how many thralls come with him and how to take him alive.",
       "sanguophageMeeting": "<b>Sanguophage meeting.</b> <link>Sanguophages meet in your colony</link>: who attacks them, who may join you, and the reward that turns a colonist.",
       "peaceTalks": "<b>Peace talks.</b> <link>A faction offers to talk</link>: the chances of each outcome by your negotiator's Social skill, and the goodwill each gives.",
