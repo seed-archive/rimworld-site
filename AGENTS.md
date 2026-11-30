@@ -23,5 +23,6 @@ translation adds `lib/i18n/<lang>.json`, `content/<lang>/`, and the language to 
 npm install      # @seed-archive/ui comes from GitHub Packages: the token in ~/.npmrc
 npm run dev      # the site on localhost:5040/rimworld
 npm run lint
+npm test         # Vitest, test/*.test.ts: every menu page has its labels and text, every guide and quest link its page and heading
 npm run build
 ```
