@@ -12,23 +12,23 @@ Entities never trade, never talk and never make peace, and they fight every fact
 
 ## Which ones, and when
 
-The wealth below is for a colony of five on Strive to survive at day 60, its wealth split as most colonies hold it; a richer, larger or older colony reaches each line sooner ([what opens at which wealth](/guides/raids/colony-wealth#what-opens-at-which-wealth)). The monolith comes first: an entity whose stage you have not reached never comes, whatever your wealth.
+The wealth below is for a colony of five on Strive to survive at day 60, its wealth split 40 % items, 50 % buildings and 10 % creatures; a richer, larger or older colony reaches each line sooner ([what opens at which wealth](/guides/raids/colony-wealth#what-opens-at-which-wealth)). The monolith comes first: an entity whose stage you have not reached never comes, whatever your wealth.
 
-| Entity | Comes from | What kills you | What stops it |
-| --- | --- | --- | --- |
-| Shamblers | the fallen monolith, from day 0; their assault from day 20 and 47 300 wealth | numbers, in melee | walls and closed doors: they cannot open doors, and every swarm dies on its own within hours or days |
-| Sightstealers | the day you attune the monolith | claws from nowhere | light: in a lit room a colonist sees one at 14 cells, in the dark at under 5 |
-| Fleshbeasts | attuned, from day 15 | a horde out of burrows on open ground | fire: they burn more readily than any entity but the metalhorror |
-| Gorehulks | attuned, from day 15 | spines thrown from range | close in: up close it hits for very little |
-| Chimeras | attuned, at 55 800 wealth | the heaviest claws and bite of the early entities | turrets and a killbox, as against any strong melee raider |
-| Devourers | attuned, between 55 800 and 72 800 wealth | swallowing a colonist whole | killing or downing it within 30 seconds of the swallow |
-| Revenant | attuned, from day 30, 55 800 wealth and 5 colonists | hypnosis that leaves its victims useless | fire, explosives, EMP, firefoam or disruptor flares reveal it; killing it frees every victim |
-| Metalhorrors | attuned, from day 30, 55 800 wealth and 4 colonists | a horror hidden in a colonist, spreading to others | gray flesh analysed, then surgery; then fire: it burns more readily than any other entity |
-| Pit gate | the day the monolith wakes, then at 89 800 wealth | fleshbeasts sized by your raid strength, again and again | killing the dreadmeld in the caves below |
-| Nociosphere | waking, from day 45 | pain, heat and fleshmelter bolts when its activity fills | never hitting it; capture it while it sleeps |
-| Noctols | waking, from day 45, in a week of unnatural darkness | fast claws in the dark | light, and breaking the noctoliths |
+| Entity        | Comes from                                                                   | What kills you                                           | What stops it                                                                                        |
+| ------------- | ---------------------------------------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| Shamblers     | the fallen monolith, from day 0; their assault from day 20 and 47,300 wealth | numbers, in melee                                        | walls and closed doors: they cannot open doors, and every swarm dies on its own within hours or days |
+| Sightstealers | the day you attune the monolith                                              | claws from nowhere                                       | light: in a lit room a colonist sees one at 14 cells, in the dark at under 5                         |
+| Fleshbeasts   | attuned, from day 15                                                         | a horde out of burrows on open ground                    | fire: they burn more readily than any entity but the metalhorror                                     |
+| Gorehulks     | attuned, from day 15                                                         | spines thrown from range                                 | close in: up close it hits for very little                                                           |
+| Chimeras      | attuned, at 55,800 wealth                                                    | the heaviest claws and bite of the early entities        | turrets and a killbox, as against any strong melee raider                                            |
+| Devourers     | attuned, at 64,300 wealth                                                    | swallowing a colonist whole                              | killing or downing it within 30 seconds of the swallow                                               |
+| Revenant      | attuned, from day 30, 55,800 wealth and 5 colonists                          | hypnosis that leaves its victims useless                 | fire, explosives, EMP, firefoam or disruptor flares reveal it; killing it frees every victim         |
+| Metalhorrors  | attuned, from day 30, 55,800 wealth and 4 colonists                          | a horror hidden in a colonist, spreading to others       | gray flesh analysed, then surgery; then fire: it burns more readily than any other entity            |
+| Pit gate      | the day the monolith wakes, then at 89,800 wealth                            | fleshbeasts sized by your raid strength, again and again | killing the dreadmeld in the caves below                                                             |
+| Nociosphere   | waking, from day 45                                                          | pain, heat and fleshmelter bolts when its activity fills | never hitting it; capture it while it sleeps                                                         |
+| Noctols       | waking, from day 45, in a week of unnatural darkness                         | fast claws in the dark                                   | light, and breaking the noctoliths                                                                   |
 
-Shamblers and sightstealers are the only ones a young colony meets: build doors and lights before you touch the monolith, and keep a chimera-proof killbox ready before you pass about 55 000 wealth with it attuned.
+Shamblers come to every colony. Attune the monolith and sightstealers come at once, and fleshbeasts and gorehulks from day 15 whatever your wealth: build doors, lights and a fire line before you attune it, and keep a chimera-proof killbox ready before you pass about 55,000 wealth with it attuned.
 
 ## Shamblers
 
@@ -70,7 +70,7 @@ The darkness lasts six to eight days and brings noctols, fast clawed things that
 
 ## The quiet ones: the golden cube, the unnatural corpse, harbinger trees and the creep joiner
 
-From day 10 with the monolith attuned, at 38 800 wealth, mysterious cargo can bring a golden cube or an unnatural corpse.
+From day 10 with the monolith attuned, at 38,800 wealth, mysterious cargo can bring a golden cube or an unnatural corpse.
 
 The **golden cube** wins over everyone who handles it, and separation hurts them. Long study shows how to destroy it with one shard, and destroying it sends every colonist under its spell berserk for a while: disarm them first.
 
@@ -80,26 +80,28 @@ The **unnatural corpse** is the twin of one colonist. About 12 days after it arr
 
 A **creep joiner** asks to join from day 10. Each brings a gift and a hidden cost. The commonest cost is that he leaves 9 to 30 days later; another is that he turns on you after the same wait. Refused, half of them leave and half turn hostile, so turn him away only with your guns ready.
 
+From day 50, with the monolith attuned, three warped obelisks can fall on your map: one copies colonists, one mutates them, one sends them into a labyrinth ([the obelisks](/guides/anomaly/obelisks)).
+
 ## Holding them: containment and escape
 
-A downed entity carried to a holding platform stays there, studied and harvested, as long as its room's containment strength stays above the entity's minimum, from 30 for a sightstealer to 110 for a metalhorror. Build one entity a room, lit and roofed, behind the strongest door you can make: the door gives most of the strength, every extra platform in a room weakens them all, and an escape pulls out the others in the same room. What each wall, door and light adds, and how often an entity escapes by its margin, is on [holding captives](/guides/colonists/captives#how-many-entities-can-share-a-room-anomaly).
+A downed entity carried to a holding platform stays there, studied and harvested, as long as its room's containment strength stays above the entity's minimum, from 30 for a sightstealer to 110 for a metalhorror. Build one entity a room, lit and roofed, behind the strongest door you can make: the walls and the door give most of the strength, a security door more than any wall, every extra platform in a room weakens them all, and an escape can pull out the others in the same room. What each wall, door and light adds, and how often an entity escapes by its margin, is on [holding captives](/guides/colonists/captives#how-many-entities-can-share-a-room-anomaly).
 
 ## What they give: bioferrite and shards
 
 Every held entity grows bioferrite each day, by its size:
 
-| Entity | Bioferrite a day |
-| --- | --- |
-| Shambler | 1 |
-| Sightstealer | 1.6 |
-| Gorehulk, noctol | 3 |
-| Chimera | 3.2 |
-| Devourer, revenant | 4 |
-| Metalhorror | 4.4 |
-| Nociosphere | 7.2 |
+| Entity             | Bioferrite a day |
+| ------------------ | ---------------- |
+| Shambler           | 1                |
+| Sightstealer       | 1.6              |
+| Gorehulk, noctol   | 3                |
+| Chimera            | 3.2              |
+| Devourer, revenant | 4                |
+| Metalhorror        | 4.4              |
+| Nociosphere        | 7.2              |
 
-A bioferrite harvester beside the platforms collects it, up to 60 at a time, for a cost of 15 containment. Cutting it out by surgery instead gives four days' worth at once and then nothing for eight, a third of what the harvester gives.
+A bioferrite harvester beside the platforms collects it, up to 60 at a time, for a cost of 15 containment. Extracting it by hand at the platform instead gives four days' worth at once and then nothing for eight, a third of what the harvester gives.
 
-Entity attacks also carry shards: one of the attackers drops one when it dies, about one attack in five at 38 800 wealth and one in three at 100 000, for the colony of five above. Fleshbeasts carry none.
+Entity attacks also carry shards: one of the attackers drops one when it dies, about one attack in five at 38,800 wealth and one in three at 100,000, for the colony of five above. Fleshbeasts carry none.
 
 The void reaches minds as well as bodies: as the monolith wakes, more of your colonists' mental breaks become its own, and every break of a creep joiner does. How breaks come, and how to keep a colonist clear of them, is in the [mood guide](/guides/colonists/mood).

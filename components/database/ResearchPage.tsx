@@ -22,6 +22,16 @@ import { DatabasePage } from "@/components/database/DatabasePage";
 // `tribeCost` what a tribal start pays; an Anomaly project's cost is
 // knowledge of its `knowledge` category.
 type Named = { def: string; label: string };
+// What a finished project opens, as the generator names it: a building or
+// floor to build, a thing to make, a bill, a plant to sow, a psychic ritual.
+enum UnlockKind {
+  build = "build",
+  make = "make",
+  recipe = "recipe",
+  sow = "sow",
+  ritual = "ritual",
+}
+type Unlock = Named & { kind: UnlockKind };
 export type Research = Named & {
   pack: string;
   tab: string;
@@ -33,6 +43,7 @@ export type Research = Named & {
   facilities: Named[];
   prerequisites: string[];
   techprints: number;
+  unlocks: Unlock[];
 };
 export type ResearchData = { research: Research[] };
 
@@ -64,6 +75,7 @@ const HEADS = [
   "facilities",
   "prerequisites",
   "techprints",
+  "unlocks",
 ] as const;
 
 // The database's research: every project, by tech level and then by cost;
@@ -76,11 +88,15 @@ export function ResearchPage({ data }: { data: ResearchData }) {
   const filter = useWatch({ control }) as Filter;
   const labels = new Map(data.research.map((r) => [r.def, r.label]));
   const text = filter.text.trim().toLowerCase();
+  // The name filter finds a project by its own name or by anything it opens,
+  // so "wind turbine" finds Electricity.
+  const matches = (r: Research) =>
+    [r, ...r.unlocks].some((n) => n.label.toLowerCase().includes(text));
   const shown = data.research
     .filter(
       (r) =>
         (filter.pack === ANY || r.pack === filter.pack) &&
-        (text === "" || r.label.toLowerCase().includes(text)),
+        (text === "" || matches(r)),
     )
     .sort((a, b) => a.cost - b.cost || a.label.localeCompare(b.label));
   const packs = [...new Set(data.research.map((r) => r.pack))];
@@ -195,6 +211,26 @@ export function ResearchPage({ data }: { data: ResearchData }) {
                         {r.techprints > 0
                           ? intl.formatNumber(r.techprints)
                           : ""}
+                      </TableCell>
+                      <TableCell>
+                        {Object.values(UnlockKind).map((kind) => {
+                          const opened = r.unlocks.filter(
+                            (u) => u.kind === kind,
+                          );
+                          return opened.length === 0 ? null : (
+                            <div key={kind}>
+                              <FormattedMessage
+                                id={`pages.database.research.unlock.${kind}`}
+                                values={{
+                                  list: intl.formatList(
+                                    opened.map((u) => u.label),
+                                  ),
+                                  b: (chunks) => <b>{chunks}</b>,
+                                }}
+                              />
+                            </div>
+                          );
+                        })}
                       </TableCell>
                     </TableRow>
                   ))}

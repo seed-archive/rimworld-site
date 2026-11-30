@@ -2,7 +2,7 @@
 
 **What can the storyteller throw at me?** Raids first, in mixes from all-melee to all-snipers, walking in or dropping in from the sky; then manhunters, infestations, mechanoid ship parts and, with the DLCs, mech clusters and Anomaly's horrors; then disasters such as cold snaps, heat waves, toxic fallout and, with Odyssey, floods and drought. Which of them you can meet depends on your tile and its seasons, your colony's wealth and day, your difficulty and your DLCs.
 
-The storyteller decides when a big or small threat comes ([how each one schedules them](/guides/first-colony/storyteller-and-difficulty)); your colony's wealth decides which big threats are strong enough to be chosen ([at which wealth](/guides/raids/colony-wealth)); and your tile decides several of the disasters. The [planet tool](/tools/globe) shows a tile's biome and the temperature of each season.
+The storyteller decides when a big or small threat comes ([how each one schedules them](/guides/first-colony/storytellers)); your colony's wealth decides which big threats are strong enough to be chosen ([at which wealth](/guides/raids/colony-wealth)); and your tile decides several of the disasters. The [planet tool](/tools/globe) shows a tile's biome and the temperature of each season.
 
 ## Raids
 
@@ -13,9 +13,9 @@ The raid is the storyteller's most likely big threat. Who comes is a hostile fac
 | Pirates    | ranged with some melee, over half; melee only, about a sixth; ranged only, about a tenth; explosives with ranged, and snipers only, rarer; a band of drifters, very rare |
 | Tribes     | ranged with some melee, under half; ranged only and melee only, about a quarter each; wall-breachers, rare                                                               |
 | Outlanders | one standard mix                                                                                                                                                         |
-| Mechanoids | every kind of mechanoid together, about a third; ranged only, about a quarter; melee only, about a fifth; centipedes only or militors only, a tenth each                 |
+| Mechanoids | every kind of mechanoid together, about a third; ranged only, about a quarter; melee only, about a fifth; centipedes only, and with Biotech militors only, a tenth each  |
 
-Mechanoids never raid before day 45, unless no other faction is able to raid you. A raid also chooses how it arrives and what it does: walking in from the edge, by drop pod at the edge, scattered across the map or straight into the middle of your base; attacking at once, waiting first, laying siege, sapping through your walls or breaching them. The [colony wealth guide](/guides/raids/colony-wealth) gives the wealth at which each becomes possible. Biotech and Royalty add factions with their own mixes, and Anomaly a cult with its own rituals and sieges.
+Mechanoids never raid before day 45, unless no other faction is able to raid you. A raid also chooses how it arrives and what it does: walking in from the edge, by drop pod at the edge, scattered across the map or straight into the middle of your base; attacking at once, waiting first, laying siege, sapping through your walls or breaching them. The [colony wealth guide](/guides/raids/colony-wealth) gives the wealth at which each becomes possible. Biotech and Royalty add [factions](/guides/world/factions#the-factions-at-a-glance) with their own mixes, and Anomaly a cult with its own rituals and sieges.
 
 ## Natural disasters
 
@@ -34,7 +34,7 @@ Most disasters are drawn by the storyteller as ordinary events, in the same pool
 | Lava (Odyssey)                                        | on a lava field                                                                              |
 | Acidic smog (Biotech), 1–2 days                       | from day 15, the more often the more polluted the tiles around you                           |
 
-A difficulty option for extreme weather turns off toxic fallout, volcanic winter, flashstorms, acidic smog and Anomaly's death pall. RimWorld has no tornado event: a tornado only comes from a tornado generator.
+Community builder and Peaceful turn off the extreme weather among these ([which events](/guides/first-colony/difficulty#your-colonists)).
 
 Your tile settles most of these before you place a wall, so read it on the [planet tool](/tools/globe) first. Toxic fallout and volcanic winter can come anywhere from day 60 and last longest, so keep food stored ahead of them.
 
@@ -42,14 +42,14 @@ Your tile settles most of these before you place a wall, so read it on the [plan
 
 **Big threats besides raids:**
 
-| Threat                                              | What it needs                                                                                                                                                                                                                      |
-| --------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Manhunter pack                                      | an animal that can come manhunting: from your biome, from your coast, or with Odyssey from the tile's animal habitat                                                                                                               |
-| Mass animal insanity                                | three or more wild animals of one kind on your map                                                                                                                                                                                 |
+| Threat                                              | What it needs                                                                                                                                                                                                                            |
+| --------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Manhunter pack                                      | an animal that can come manhunting: from your biome, from your coast, or with Odyssey from the tile's animal habitat                                                                                                                     |
+| Mass animal insanity                                | three or more wild animals of one kind on your map                                                                                                                                                                                       |
 | Infestation                                         | mountainous ground near your base: a spot under overhead mountain within 30 cells' walk of your buildings, no colder than −17 °C; fewer than 30 hives already; and a raid strong enough ([at which wealth](/guides/raids/colony-wealth)) |
-| Crashed mechanoid ship part (defoliator or psychic) | none of the same kind already on the map, and a raid strong enough                                                                                                                                                                 |
-| Mech cluster (Royalty)                              | mechanoids in the world, and a raid strong enough                                                                                                                                                                                  |
-| Anomaly's horrors (Anomaly)                         | the monolith awakened far enough: shamblers at once (their assault from day 20), then hate chanters, revenants, sightstealers, fleshbeasts and other entities, then pit gates, the nociosphere, blood rain and the fleshmass heart |
+| Crashed mechanoid ship part (defoliator or psychic) | none of the same kind already on the map, and a raid strong enough                                                                                                                                                                       |
+| Mech cluster (Royalty)                              | mechanoids in the world, and a raid strong enough                                                                                                                                                                                        |
+| Anomaly's horrors (Anomaly)                         | the monolith awakened far enough: shamblers at once (their assault from day 20), then hate chanters, revenants, sightstealers, fleshbeasts and other entities, then pit gates, the nociosphere, blood rain and the fleshmass heart       |
 
 **Small threats:** a single mad animal (a wild animal within the threat's strength), and with Anomaly a ghoul or a few shamblers.
 

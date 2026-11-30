@@ -18,98 +18,100 @@ For a fighter, bionic legs and eyes first: two legs give 125 % moving, so a quar
 
 ## The parts
 
+Anomaly's twisted obelisk grows four more, of flesh, that no surgery installs: a flesh tentacle, a flesh whip, a fleshmass lung and a fleshmass stomach ([the twisted obelisk](/guides/anomaly/obelisks#the-twisted-obelisk-a-new-body-part)).
+
 ### Eyes, ears, nose and jaw
 
-| Part | DLC | Efficiency | What else | How to get it |
-|---|---|---|---|---|
-| Bionic eye | Core | 125 % | — | fabrication bench, Bionics research |
-| Archotech eye | Core | 150 % | — | quest rewards and exotic traders only |
-| Bionic ear | Core | 125 % | — | fabrication bench, Bionics |
-| Cochlear implant | Core | 65 % | — | machining table, Prosthetics |
-| Aesthetic nose | Royalty | 100 % | beauty +1 | fabrication bench, Flesh shaping |
-| Gastro-analyzer (implant) | Royalty | — | cooking speed, as five Cooking levels | fabrication bench, Molecular analysis |
-| Bionic jaw | Core | 125 % | talking and eating 125 % | fabrication bench, Bionics |
-| Denture | Core | 80 % | — | made in the surgery |
-| Bionic tongue | Core | 100 % | restores a lost tongue | fabrication bench, Bionics |
-| Venom fangs (implant) | Royalty | — | a toxic bite, 15 damage | machining table, Venom synthesis |
+| Part                      | DLC     | Efficiency | What else                             | How to get it                                                                        |
+| ------------------------- | ------- | ---------- | ------------------------------------- | ------------------------------------------------------------------------------------ |
+| Bionic eye                | Core    | 125 %      | —                                     | fabrication bench, [Bionics](/database/colony/research#Bionics) research             |
+| Archotech eye             | Core    | 150 %      | —                                     | quest rewards and exotic traders only                                                |
+| Bionic ear                | Core    | 125 %      | —                                     | fabrication bench, Bionics                                                           |
+| Cochlear implant          | Core    | 65 %       | —                                     | machining table, [Prosthetics](/database/colony/research#Prosthetics)                |
+| Aesthetic nose            | Royalty | 100 %      | beauty +1                             | fabrication bench, [Flesh shaping](/database/colony/research#FleshShaping)           |
+| Gastro-analyzer (implant) | Royalty | —          | cooking speed, as five Cooking levels | fabrication bench, [Molecular analysis](/database/colony/research#MolecularAnalysis) |
+| Bionic jaw                | Core    | 125 %      | talking and eating 125 %              | fabrication bench, Bionics                                                           |
+| Denture                   | Core    | 80 %       | —                                     | made in the surgery                                                                  |
+| Bionic tongue             | Core    | 100 %      | restores a lost tongue                | fabrication bench, Bionics                                                           |
+| Venom fangs (implant)     | Royalty | —          | a toxic bite, 15 damage               | machining table, [Venom synthesis](/database/colony/research#VenomSynthesis)         |
 
 ### Arms and hands
 
-| Part | DLC | Efficiency | Attack | What else | How to get it |
-|---|---|---|---|---|---|
-| Bionic arm | Core | 125 % | punch, 12 | — | fabrication bench, Bionics |
-| Archotech arm | Core | 150 % | punch, 14 | — | quest rewards and exotic traders only |
-| Prosthetic arm | Core | 50 % | punch, 8.2 | — | machining table, Prosthetics |
-| Drill arm | Royalty | 100 % | stab, 13 | mining speed +160 %, moving −8 % | machining table, Specialized limbs |
-| Elbow blade (implant) | Royalty | — | cut, 18 | needs a natural arm | machining table, Compact weaponry |
-| Power claw | Core | 100 % | scratch, 22, piercing 33 % | moving −8 % | quest rewards and traders only |
-| Field hand | Royalty | 100 % | punch, 9 | plant work speed +160 %, moving −8 % | machining table, Specialized limbs |
-| Wooden hand | Core | 60 % | — | — | made in the surgery |
-| Hand talon (implant) | Royalty | — | scratch, 15, every 1.5 s | needs a natural hand | machining table, Compact weaponry |
-| Venom talon (implant) | Royalty | — | toxic scratch, 11, every 1.5 s | on the middle finger | machining table, Venom synthesis |
+| Part                  | DLC     | Efficiency | Attack                         | What else                            | How to get it                                                                    |
+| --------------------- | ------- | ---------- | ------------------------------ | ------------------------------------ | -------------------------------------------------------------------------------- |
+| Bionic arm            | Core    | 125 %      | punch, 12                      | —                                    | fabrication bench, Bionics                                                       |
+| Archotech arm         | Core    | 150 %      | punch, 14                      | —                                    | quest rewards and exotic traders only                                            |
+| Prosthetic arm        | Core    | 50 %       | punch, 8.2                     | —                                    | machining table, Prosthetics                                                     |
+| Drill arm             | Royalty | 100 %      | stab, 13                       | mining speed +160 %, moving −8 %     | machining table, [Specialized limbs](/database/colony/research#SpecializedLimbs) |
+| Elbow blade (implant) | Royalty | —          | cut, 18                        | needs a natural arm                  | machining table, [Compact weaponry](/database/colony/research#CompactWeaponry)   |
+| Power claw            | Core    | 100 %      | scratch, 22, piercing 33 %     | moving −8 %                          | quest rewards and traders only                                                   |
+| Field hand            | Royalty | 100 %      | punch, 9                       | plant work speed +160 %, moving −8 % | machining table, Specialized limbs                                               |
+| Wooden hand           | Core    | 60 %       | —                              | —                                    | made in the surgery                                                              |
+| Hand talon (implant)  | Royalty | —          | scratch, 15, every 1.5 s       | needs a natural hand                 | machining table, Compact weaponry                                                |
+| Venom talon (implant) | Royalty | —          | toxic scratch, 11, every 1.5 s | on the middle finger                 | machining table, Venom synthesis                                                 |
 
 A colonist with a replaced arm loses that hand's fist and fights with the part's own attack instead.
 
 ### Legs, feet and spine
 
-| Part | DLC | Efficiency | What else | How to get it |
-|---|---|---|---|---|
-| Bionic leg | Core | 125 % | — | fabrication bench, Bionics |
-| Archotech leg | Core | 150 % | — | quest rewards and exotic traders only |
-| Prosthetic leg | Core | 85 % | — | machining table, Prosthetics |
-| Peg leg | Core | 60 % | — | made in the surgery |
-| Knee spike (implant) | Royalty | — | stab, 22, piercing 38 %; needs a natural leg | machining table, Compact weaponry |
-| Wooden foot | Core | 80 % | — | made in the surgery |
-| Bionic spine | Core | 100 % | restores a damaged spine | fabrication bench, Bionics |
-| Revenant vertebrae | Anomaly | — | psychic invisibility for 15 s once a day | bioferrite shaper, from a revenant's spine |
+| Part                 | DLC     | Efficiency | What else                                    | How to get it                              |
+| -------------------- | ------- | ---------- | -------------------------------------------- | ------------------------------------------ |
+| Bionic leg           | Core    | 125 %      | —                                            | fabrication bench, Bionics                 |
+| Archotech leg        | Core    | 150 %      | —                                            | quest rewards and exotic traders only      |
+| Prosthetic leg       | Core    | 85 %       | —                                            | machining table, Prosthetics               |
+| Peg leg              | Core    | 60 %       | —                                            | made in the surgery                        |
+| Knee spike (implant) | Royalty | —          | stab, 22, piercing 38 %; needs a natural leg | machining table, Compact weaponry          |
+| Wooden foot          | Core    | 80 %       | —                                            | made in the surgery                        |
+| Bionic spine         | Core    | 100 %      | restores a damaged spine                     | fabrication bench, Bionics                 |
+| Revenant vertebrae   | Anomaly | —          | psychic invisibility for 15 s once a day     | bioferrite shaper, from a revenant's spine |
 
 ### Organs
 
-| Part | DLC | Efficiency | What else | How to get it |
-|---|---|---|---|---|
-| Bionic heart | Core | 125 % | moving +5 %; consciousness gains nothing above 100 % | fabrication bench, Bionics |
-| Prosthetic heart | Core | 80 % | — | machining table, Prosthetics |
-| Detoxifier lung | Biotech | 110 % | toxic environment resistance +60 %, no lung rot | fabrication bench, Tox filtration |
-| Detoxifier kidney | Biotech | 110 % | toxic resistance +50 % | fabrication bench, Tox filtration |
-| Immunoenhancer (implant, kidney) | Royalty | — | immunity gain +8 % | fabrication bench, Molecular analysis |
-| Bionic stomach | Core | 125 % | no gut worms, half the food poisoning | fabrication bench, Bionics |
-| Sterilizing stomach | Royalty | 125 % | no gut worms, no food poisoning | fabrication bench, Artificial metabolism |
-| Nuclear stomach | Royalty | 125 % | eats a quarter as much, no food poisoning; a cancer once in 120 days on average | fabrication bench, Artificial metabolism |
-| Reprocessor stomach | Royalty | 125 % | eats three quarters as much | fabrication bench, Artificial metabolism |
+| Part                             | DLC     | Efficiency | What else                                                                       | How to get it                                                                              |
+| -------------------------------- | ------- | ---------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| Bionic heart                     | Core    | 125 %      | moving +5 %; consciousness gains nothing above 100 %                            | fabrication bench, Bionics                                                                 |
+| Prosthetic heart                 | Core    | 80 %       | —                                                                               | machining table, Prosthetics                                                               |
+| Detoxifier lung                  | Biotech | 110 %      | toxic environment resistance +60 %, no lung rot                                 | fabrication bench, [Tox filtration](/database/colony/research#ToxFiltration)               |
+| Detoxifier kidney                | Biotech | 110 %      | toxic resistance +50 %                                                          | fabrication bench, Tox filtration                                                          |
+| Immunoenhancer (implant, kidney) | Royalty | —          | immunity gain +8 %                                                              | fabrication bench, Molecular analysis                                                      |
+| Bionic stomach                   | Core    | 125 %      | no gut worms, half the food poisoning                                           | fabrication bench, Bionics                                                                 |
+| Sterilizing stomach              | Royalty | 125 %      | no gut worms, no food poisoning                                                 | fabrication bench, [Artificial metabolism](/database/colony/research#ArtificialMetabolism) |
+| Nuclear stomach                  | Royalty | 125 %      | eats a quarter as much, no food poisoning; a cancer once in 120 days on average | fabrication bench, Artificial metabolism                                                   |
+| Reprocessor stomach              | Royalty | 125 %      | eats three quarters as much                                                     | fabrication bench, Artificial metabolism                                                   |
 
 No artificial liver exists. Anomaly's ghouls take their own hearts and plates, and its obelisk can grow flesh organs and limbs on anyone.
 
 ### Brain implants
 
-| Implant | DLC | What it does | How to get it |
-|---|---|---|---|
-| Joywire | Core | +30 mood, but consciousness 80 % | quest rewards and traders only |
-| Painstopper | Core | no pain at all | quest rewards and traders only |
-| Circadian assistant | Royalty | tires 20 % slower | fabrication bench, Circadian influence |
-| Circadian half-cycler | Royalty | never sleeps, consciousness −15 % | fabrication bench, Circadian influence |
-| Learning assistant | Royalty | learns 20 % faster | fabrication bench, Neural computation |
-| Neurocalculator | Royalty | research +20 % | fabrication bench, Neural computation |
-| Psychic reader | Royalty | negotiation +50 %, trade prices +10 %, by psychic sensitivity | the Empire and exotic traders |
-| Psychic sensitizer | Royalty | psychic sensitivity +25 % | the Empire and exotic traders |
-| Psychic harmonizer | Royalty | his mood lifts or lowers everyone within 30 cells | the Empire and exotic traders |
-| Mindscrew | Royalty | pain +20 % and lowers his value: a prisoner tool | machining table, Brain wiring |
-| Pilot assistant | Odyssey | piloting +45 % | fabrication bench, Advanced gravtech |
+| Implant               | DLC     | What it does                                                  | How to get it                                                                          |
+| --------------------- | ------- | ------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| Joywire               | Core    | +30 mood, but consciousness 80 %                              | quest rewards and traders only                                                         |
+| Painstopper           | Core    | no pain at all                                                | quest rewards and traders only                                                         |
+| Circadian assistant   | Royalty | tires 20 % slower                                             | fabrication bench, [Circadian influence](/database/colony/research#CircadianInfluence) |
+| Circadian half-cycler | Royalty | never sleeps, consciousness −15 %                             | fabrication bench, Circadian influence                                                 |
+| Learning assistant    | Royalty | learns 20 % faster                                            | fabrication bench, [Neural computation](/database/colony/research#NeuralComputation)   |
+| Neurocalculator       | Royalty | research +20 %                                                | fabrication bench, Neural computation                                                  |
+| Psychic reader        | Royalty | negotiation +50 %, trade prices +10 %, by psychic sensitivity | the Empire and exotic traders                                                          |
+| Psychic sensitizer    | Royalty | psychic sensitivity +25 %                                     | the Empire and exotic traders                                                          |
+| Psychic harmonizer    | Royalty | his mood lifts or lowers everyone within 30 cells             | the Empire and exotic traders                                                          |
+| Mindscrew             | Royalty | pain +20 % and lowers his value: a prisoner tool              | machining table, [Brain wiring](/database/colony/research#BrainWiring)                 |
+| Pilot assistant       | Odyssey | piloting +45 %                                                | fabrication bench, [Advanced gravtech](/database/colony/research#AdvancedGravtech)     |
 
 The psylink (Royalty) and the mechanitor's mechlink and its implants (Biotech) are items a colonist uses rather than surgeries.
 
 ### Torso implants
 
-| Implant | DLC | What it does | How to get it |
-|---|---|---|---|
-| Toughskin gland | Royalty | natural armour: sharp +35 %, blunt +10 %, heat +30 %; moving −5 % | fabrication bench, Skin hardening |
-| Armorskin gland | Royalty | sharp +52 %, blunt +20 %, heat +40 %; beauty −1, moving −10 % | fabrication bench, Skin hardening |
-| Stoneskin gland | Royalty | sharp +70 %, blunt +30 %, heat +50 %; beauty −2, moving −15 % | fabrication bench, Skin hardening |
-| Vacskin gland | Odyssey | vacuum resistance +85 %, comfortable 10 °C colder; moving −10 % | fabrication bench, Skin hardening |
-| Coagulator | Royalty | bleeds half as fast | fabrication bench, Healing factors |
-| Healing enhancer | Royalty | heals 50 % faster | fabrication bench, Healing factors |
-| Aesthetic shaper | Royalty | beauty +1 | fabrication bench, Flesh shaping |
-| Love enhancer | Royalty | lovin' lifts both partners' mood half again | fabrication bench, Flesh shaping |
-| Death acidifier | Core | dissolves his gear when he dies | found on enemies only |
+| Implant          | DLC     | What it does                                                      | How to get it                                                                  |
+| ---------------- | ------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| Toughskin gland  | Royalty | natural armour: sharp +35 %, blunt +10 %, heat +30 %; moving −5 % | fabrication bench, [Skin hardening](/database/colony/research#SkinHardening)   |
+| Armorskin gland  | Royalty | sharp +52 %, blunt +20 %, heat +40 %; beauty −1, moving −10 %     | fabrication bench, Skin hardening                                              |
+| Stoneskin gland  | Royalty | sharp +70 %, blunt +30 %, heat +50 %; beauty −2, moving −15 %     | fabrication bench, Skin hardening                                              |
+| Vacskin gland    | Odyssey | vacuum resistance +85 %, comfortable 10 °C colder; moving −10 %   | fabrication bench, Skin hardening                                              |
+| Coagulator       | Royalty | bleeds half as fast                                               | fabrication bench, [Healing factors](/database/colony/research#HealingFactors) |
+| Healing enhancer | Royalty | heals 50 % faster                                                 | fabrication bench, Healing factors                                             |
+| Aesthetic shaper | Royalty | beauty +1                                                         | fabrication bench, Flesh shaping                                               |
+| Love enhancer    | Royalty | lovin' lifts both partners' mood half again                       | fabrication bench, Flesh shaping                                               |
+| Death acidifier  | Core    | dissolves his gear when he dies                                   | found on enemies only                                                          |
 
 A colonist takes one skin gland at most. The glands' armour is the only armour that covers the hands and feet, which no clothing covers.
 

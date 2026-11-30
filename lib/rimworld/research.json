@@ -12,7 +12,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "PsychiteTea", "label": "psychite tea" }
+      ]
     },
     {
       "def": "TreeSowing",
@@ -26,7 +29,46 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "PlantPot_Bonsai", "label": "bonsai pot" },
+        { "kind": "sow", "def": "Plant_Timbershroom", "label": "timbershroom" },
+        {
+          "kind": "sow",
+          "def": "Plant_SaguaroCactus",
+          "label": "saguaro cactus"
+        },
+        { "kind": "sow", "def": "Plant_TreeDrago", "label": "drago tree" },
+        { "kind": "sow", "def": "Plant_TreeWillow", "label": "willow tree" },
+        { "kind": "sow", "def": "Plant_TreeCypress", "label": "cypress tree" },
+        { "kind": "sow", "def": "Plant_TreeMaple", "label": "maple tree" },
+        { "kind": "sow", "def": "Plant_TreeOak", "label": "oak tree" },
+        { "kind": "sow", "def": "Plant_TreePoplar", "label": "poplar tree" },
+        { "kind": "sow", "def": "Plant_TreePine", "label": "pine tree" },
+        { "kind": "sow", "def": "Plant_TreeBirch", "label": "birch tree" },
+        { "kind": "sow", "def": "Plant_TreeTeak", "label": "teak tree" },
+        {
+          "kind": "sow",
+          "def": "Plant_TreeCecropia",
+          "label": "cecropia tree"
+        },
+        { "kind": "sow", "def": "Plant_TreePalm", "label": "palm tree" },
+        { "kind": "sow", "def": "Plant_TreeBamboo", "label": "bamboo tree" },
+        { "kind": "sow", "def": "Plant_TreeBonsai", "label": "bonsai tree" },
+        {
+          "kind": "sow",
+          "def": "Plant_PebbleCactus",
+          "label": "pebble cactus"
+        },
+        {
+          "kind": "sow",
+          "def": "Plant_TreeGrayPine",
+          "label": "gray pine tree"
+        },
+        { "kind": "sow", "def": "Plant_Witchwood", "label": "witchwood tree" },
+        { "kind": "sow", "def": "Plant_RatPalm", "label": "rat palm tree" },
+        { "kind": "sow", "def": "Plant_TreeSnagroot", "label": "snagroot tree" }
+      ]
     },
     {
       "def": "Brewing",
@@ -40,7 +82,15 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "Brewery", "label": "brewery" },
+        {
+          "kind": "build",
+          "def": "FermentingBarrel",
+          "label": "fermenting barrel"
+        }
+      ]
     },
     {
       "def": "ComplexFurniture",
@@ -54,7 +104,73 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "Bed", "label": "bed" },
+        { "kind": "build", "def": "DoubleBed", "label": "double bed" },
+        { "kind": "build", "def": "RoyalBed", "label": "royal bed" },
+        { "kind": "build", "def": "DiningChair", "label": "dining chair" },
+        { "kind": "build", "def": "Armchair", "label": "armchair" },
+        { "kind": "build", "def": "Couch", "label": "couch" },
+        { "kind": "build", "def": "EndTable", "label": "end table" },
+        { "kind": "build", "def": "Shelf", "label": "shelf" },
+        { "kind": "build", "def": "ShelfSmall", "label": "small shelf" },
+        { "kind": "build", "def": "Bookcase", "label": "bookcase" },
+        { "kind": "build", "def": "BookcaseSmall", "label": "small bookcase" },
+        { "kind": "build", "def": "Dresser", "label": "dresser" },
+        { "kind": "build", "def": "ChessTable", "label": "chess table" },
+        { "kind": "build", "def": "PokerTable", "label": "poker table" },
+        {
+          "kind": "build",
+          "def": "BilliardsTable",
+          "label": "billiards table"
+        },
+        { "kind": "build", "def": "ToolCabinet", "label": "tool cabinet" },
+        { "kind": "build", "def": "Sarcophagus", "label": "sarcophagus" },
+        { "kind": "build", "def": "SteleLarge", "label": "large stele" },
+        { "kind": "build", "def": "SteleGrand", "label": "grand stele" },
+        { "kind": "build", "def": "OrnateDoor", "label": "ornate door" },
+        { "kind": "build", "def": "Vent", "label": "vent" },
+        { "kind": "build", "def": "Drape", "label": "drape" },
+        { "kind": "build", "def": "Brazier", "label": "brazier" },
+        {
+          "kind": "build",
+          "def": "DarklightBrazier",
+          "label": "darklight brazier"
+        },
+        { "kind": "build", "def": "Throne", "label": "meditation throne" },
+        {
+          "kind": "build",
+          "def": "GrandThrone",
+          "label": "grand meditation throne"
+        },
+        { "kind": "build", "def": "Reliquary", "label": "reliquary" },
+        {
+          "kind": "build",
+          "def": "StylingStation",
+          "label": "styling station"
+        },
+        { "kind": "build", "def": "SlabBed", "label": "slab bed" },
+        { "kind": "build", "def": "SlabDoubleBed", "label": "slab double bed" },
+        { "kind": "build", "def": "ToyBox", "label": "toy box" },
+        { "kind": "build", "def": "SchoolDesk", "label": "school desk" },
+        {
+          "kind": "build",
+          "def": "BabyDecoration",
+          "label": "baby decoration"
+        },
+        { "kind": "build", "def": "Blackboard", "label": "blackboard" },
+        {
+          "kind": "build",
+          "def": "Building_OutfitStand",
+          "label": "outfit stand"
+        },
+        {
+          "kind": "build",
+          "def": "Building_KidOutfitStand",
+          "label": "kid outfit stand"
+        }
+      ]
     },
     {
       "def": "PassiveCooler",
@@ -68,7 +184,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "PassiveCooler", "label": "passive cooler" }
+      ]
     },
     {
       "def": "Stonecutting",
@@ -82,7 +201,148 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "TableStonecutter",
+          "label": "stonecutter's table"
+        },
+        {
+          "kind": "build",
+          "def": "MorbidSlab_Medium",
+          "label": "morbid slab (medium)"
+        },
+        {
+          "kind": "build",
+          "def": "MorbidSlab_Broad",
+          "label": "morbid slab (broad)"
+        },
+        { "kind": "build", "def": "Concrete", "label": "concrete" },
+        { "kind": "build", "def": "PavedTile", "label": "paved tile" },
+        { "kind": "build", "def": "TileSandstone", "label": "sandstone tile" },
+        { "kind": "build", "def": "TileGranite", "label": "granite tile" },
+        { "kind": "build", "def": "TileLimestone", "label": "limestone tile" },
+        { "kind": "build", "def": "TileSlate", "label": "slate tile" },
+        { "kind": "build", "def": "TileMarble", "label": "marble tile" },
+        {
+          "kind": "build",
+          "def": "FineTileSandstone",
+          "label": "fine sandstone tile"
+        },
+        {
+          "kind": "build",
+          "def": "FineTileGranite",
+          "label": "fine granite tile"
+        },
+        {
+          "kind": "build",
+          "def": "FineTileLimestone",
+          "label": "fine limestone tile"
+        },
+        { "kind": "build", "def": "FineTileSlate", "label": "fine slate tile" },
+        {
+          "kind": "build",
+          "def": "FineTileMarble",
+          "label": "fine marble tile"
+        },
+        {
+          "kind": "build",
+          "def": "FineTileVacstone",
+          "label": "fine vacstone tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_MorbidSandstone",
+          "label": "morbid sandstone tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_MorbidGranite",
+          "label": "morbid granite tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_MorbidLimestone",
+          "label": "morbid limestone tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_MorbidSlate",
+          "label": "morbid slate tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_MorbidMarble",
+          "label": "morbid marble tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_MorbidVacstone",
+          "label": "morbid vacstone tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_SpikecoreSandstone",
+          "label": "sandstone spikecore tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_SpikecoreGranite",
+          "label": "granite spikecore tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_SpikecoreLimestone",
+          "label": "limestone spikecore tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_SpikecoreSlate",
+          "label": "slate spikecore tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_SpikecoreMarble",
+          "label": "marble spikecore tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_SpikecoreVacstone",
+          "label": "vacstone spikecore tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_TotemicSandstone",
+          "label": "totemic sandstone tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_TotemicGranite",
+          "label": "totemic granite tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_TotemicLimestone",
+          "label": "totemic limestone tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_TotemicSlate",
+          "label": "totemic slate tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_TotemicMarble",
+          "label": "totemic marble tile"
+        },
+        {
+          "kind": "build",
+          "def": "Tile_TotemicVacstone",
+          "label": "totemic vacstone tile"
+        },
+        { "kind": "build", "def": "TileVacstone", "label": "vacstone tile" }
+      ]
     },
     {
       "def": "ComplexClothing",
@@ -96,7 +356,45 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "HandTailoringBench",
+          "label": "hand tailor bench"
+        },
+        {
+          "kind": "build",
+          "def": "ElectricTailoringBench",
+          "label": "electric tailor bench"
+        },
+        { "kind": "make", "def": "Apparel_CowboyHat", "label": "cowboy hat" },
+        { "kind": "make", "def": "Apparel_BowlerHat", "label": "bowler hat" },
+        { "kind": "make", "def": "Apparel_Tuque", "label": "tuque" },
+        { "kind": "make", "def": "Apparel_ClothMask", "label": "face mask" },
+        { "kind": "make", "def": "Apparel_Pants", "label": "pants" },
+        { "kind": "make", "def": "Apparel_BasicShirt", "label": "T-shirt" },
+        {
+          "kind": "make",
+          "def": "Apparel_CollarShirt",
+          "label": "button-down shirt"
+        },
+        { "kind": "make", "def": "Apparel_Duster", "label": "duster" },
+        { "kind": "make", "def": "Apparel_Jacket", "label": "jacket" },
+        { "kind": "make", "def": "Apparel_Tailcap", "label": "tailcap" },
+        { "kind": "make", "def": "Apparel_Shadecone", "label": "shadecone" },
+        { "kind": "make", "def": "Apparel_Flophat", "label": "flophat" },
+        { "kind": "make", "def": "Apparel_KidRomper", "label": "kid romper" },
+        { "kind": "make", "def": "Apparel_KidShirt", "label": "kid shirt" },
+        { "kind": "make", "def": "Apparel_KidPants", "label": "kid pants" },
+        {
+          "kind": "make",
+          "def": "Apparel_Bandolier",
+          "label": "heavy bandolier"
+        },
+        { "kind": "make", "def": "Apparel_Sash", "label": "sash" },
+        { "kind": "make", "def": "Apparel_LabCoat", "label": "lab coat" }
+      ]
     },
     {
       "def": "DrugProduction",
@@ -110,7 +408,8 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [{ "kind": "build", "def": "DrugLab", "label": "drug lab" }]
     },
     {
       "def": "Cocoa",
@@ -124,7 +423,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["TreeSowing"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "sow", "def": "Plant_TreeCocoa", "label": "cocoa tree" }
+      ]
     },
     {
       "def": "Devilstrand",
@@ -138,7 +440,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "sow", "def": "Plant_Devilstrand", "label": "devilstrand" }
+      ]
     },
     {
       "def": "CarpetMaking",
@@ -152,7 +457,34 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "Carpet_MindbendA",
+          "label": "diamond mindbend carpet"
+        },
+        {
+          "kind": "build",
+          "def": "Carpet_MindbendB",
+          "label": "purple mindbend carpet"
+        },
+        {
+          "kind": "build",
+          "def": "Carpet_MindbendC",
+          "label": "green mindbend carpet"
+        },
+        {
+          "kind": "build",
+          "def": "Carpet_MindbendD",
+          "label": "blue mindbend carpet"
+        },
+        {
+          "kind": "build",
+          "def": "Carpet_MindbendE",
+          "label": "yellow mindbend carpet"
+        }
+      ]
     },
     {
       "def": "Pemmican",
@@ -166,7 +498,15 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "recipe", "def": "Make_Pemmican", "label": "make pemmican" },
+        {
+          "kind": "recipe",
+          "def": "Make_PemmicanBulk",
+          "label": "make pemmican x4"
+        }
+      ]
     },
     {
       "def": "Smithing",
@@ -180,7 +520,33 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "FueledSmithy", "label": "fueled smithy" },
+        {
+          "kind": "build",
+          "def": "ElectricSmithy",
+          "label": "electric smithy"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_SimpleHelmet",
+          "label": "simple helmet"
+        },
+        {
+          "kind": "make",
+          "def": "MeleeWeapon_BreachAxe",
+          "label": "breach axe"
+        },
+        { "kind": "make", "def": "MeleeWeapon_Mace", "label": "mace" },
+        { "kind": "make", "def": "MeleeWeapon_Gladius", "label": "gladius" },
+        { "kind": "make", "def": "MeleeWeapon_Ikwa", "label": "ikwa" },
+        { "kind": "make", "def": "MeleeWeapon_Axe", "label": "axe" },
+        { "kind": "make", "def": "Apparel_KidHelmet", "label": "kid helmet" },
+        { "kind": "build", "def": "MetalTile", "label": "steel tile" },
+        { "kind": "build", "def": "SilverTile", "label": "silver tile" },
+        { "kind": "build", "def": "GoldTile", "label": "gold tile" }
+      ]
     },
     {
       "def": "RecurveBow",
@@ -194,7 +560,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "Bow_Recurve", "label": "recurve bow" }
+      ]
     },
     {
       "def": "PsychiteRefining",
@@ -208,7 +577,11 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["DrugProduction"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "Flake", "label": "flake" },
+        { "kind": "make", "def": "Yayo", "label": "yayo" }
+      ]
     },
     {
       "def": "WakeUpProduction",
@@ -222,7 +595,8 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["DrugProduction"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [{ "kind": "make", "def": "WakeUp", "label": "wake-up" }]
     },
     {
       "def": "GoJuiceProduction",
@@ -236,7 +610,8 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["DrugProduction"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [{ "kind": "make", "def": "GoJuice", "label": "go-juice" }]
     },
     {
       "def": "PenoxycylineProduction",
@@ -250,7 +625,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["DrugProduction"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "Penoxycyline", "label": "penoxycyline" }
+      ]
     },
     {
       "def": "LongBlades",
@@ -264,7 +642,16 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Smithing"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "MeleeWeapon_LongSword",
+          "label": "longsword"
+        },
+        { "kind": "make", "def": "MeleeWeapon_Spear", "label": "spear" },
+        { "kind": "make", "def": "MeleeWeapon_Warhammer", "label": "warhammer" }
+      ]
     },
     {
       "def": "PlateArmor",
@@ -278,7 +665,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Smithing", "ComplexClothing"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "Apparel_PlateArmor", "label": "plate armor" }
+      ]
     },
     {
       "def": "Greatbow",
@@ -292,7 +682,8 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["RecurveBow"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [{ "kind": "make", "def": "Bow_Great", "label": "greatbow" }]
     },
     {
       "def": "Electricity",
@@ -306,7 +697,62 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "StandingLamp", "label": "standing lamp" },
+        { "kind": "build", "def": "SunLamp", "label": "sun lamp" },
+        { "kind": "build", "def": "WallLamp", "label": "wall lamp" },
+        { "kind": "build", "def": "FloodLight", "label": "flood light" },
+        { "kind": "build", "def": "PowerConduit", "label": "power conduit" },
+        { "kind": "build", "def": "HiddenConduit", "label": "hidden conduit" },
+        {
+          "kind": "build",
+          "def": "WaterproofConduit",
+          "label": "waterproof conduit"
+        },
+        { "kind": "build", "def": "PowerSwitch", "label": "power switch" },
+        {
+          "kind": "build",
+          "def": "WoodFiredGenerator",
+          "label": "wood-fired generator"
+        },
+        {
+          "kind": "build",
+          "def": "ChemfuelPoweredGenerator",
+          "label": "chemfuel powered generator"
+        },
+        { "kind": "build", "def": "WindTurbine", "label": "wind turbine" },
+        {
+          "kind": "build",
+          "def": "ElectricTailoringBench",
+          "label": "electric tailor bench"
+        },
+        {
+          "kind": "build",
+          "def": "ElectricSmithy",
+          "label": "electric smithy"
+        },
+        { "kind": "build", "def": "ElectricStove", "label": "electric stove" },
+        {
+          "kind": "build",
+          "def": "ElectricSmelter",
+          "label": "electric smelter"
+        },
+        {
+          "kind": "build",
+          "def": "ElectricCrematorium",
+          "label": "electric crematorium"
+        },
+        { "kind": "build", "def": "Heater", "label": "heater" },
+        {
+          "kind": "build",
+          "def": "ShipLandingBeacon",
+          "label": "ship landing beacon"
+        },
+        { "kind": "build", "def": "LightBall", "label": "lightball" },
+        { "kind": "build", "def": "Loudspeaker", "label": "loudspeaker" },
+        { "kind": "build", "def": "PollutionPump", "label": "pollution pump" }
+      ]
     },
     {
       "def": "Batteries",
@@ -320,7 +766,8 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [{ "kind": "build", "def": "Battery", "label": "battery" }]
     },
     {
       "def": "BiofuelRefining",
@@ -334,7 +781,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "BiofuelRefinery",
+          "label": "biofuel refinery"
+        }
+      ]
     },
     {
       "def": "WatermillGenerator",
@@ -348,7 +802,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "WatermillGenerator",
+          "label": "watermill generator"
+        }
+      ]
     },
     {
       "def": "NutrientPaste",
@@ -362,7 +823,15 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "NutrientPasteDispenser",
+          "label": "nutrient paste dispenser"
+        },
+        { "kind": "build", "def": "Hopper", "label": "hopper" }
+      ]
     },
     {
       "def": "SolarPanels",
@@ -376,7 +845,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "SolarGenerator", "label": "solar generator" }
+      ]
     },
     {
       "def": "AirConditioning",
@@ -390,7 +862,8 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [{ "kind": "build", "def": "Cooler", "label": "cooler" }]
     },
     {
       "def": "Autodoors",
@@ -404,7 +877,8 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [{ "kind": "build", "def": "Autodoor", "label": "autodoor" }]
     },
     {
       "def": "Hydroponics",
@@ -418,7 +892,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "HydroponicsBasin",
+          "label": "hydroponics basin"
+        }
+      ]
     },
     {
       "def": "TubeTelevision",
@@ -432,7 +913,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity", "ComplexFurniture"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "TubeTelevision", "label": "tube television" }
+      ]
     },
     {
       "def": "PackagedSurvivalMeal",
@@ -446,7 +930,19 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["NutrientPaste"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "recipe",
+          "def": "CookMealSurvival",
+          "label": "cook packaged survival meal"
+        },
+        {
+          "kind": "recipe",
+          "def": "CookMealSurvivalBulk",
+          "label": "cook packaged survival meal x4"
+        }
+      ]
     },
     {
       "def": "Firefoam",
@@ -460,7 +956,20 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "FirefoamPopper",
+          "label": "firefoam popper"
+        },
+        { "kind": "make", "def": "Shell_Firefoam", "label": "firefoam shell" },
+        {
+          "kind": "make",
+          "def": "Apparel_FirefoampopPack",
+          "label": "firefoam pop pack"
+        }
+      ]
     },
     {
       "def": "IEDs",
@@ -474,7 +983,37 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "TrapIED_HighExplosive",
+          "label": "IED trap"
+        },
+        {
+          "kind": "build",
+          "def": "TrapIED_Incendiary",
+          "label": "IED incendiary trap"
+        },
+        { "kind": "build", "def": "TrapIED_EMP", "label": "IED EMP trap" },
+        { "kind": "build", "def": "TrapIED_Smoke", "label": "IED smoke trap" },
+        {
+          "kind": "build",
+          "def": "TrapIED_Firefoam",
+          "label": "IED firefoam trap"
+        },
+        {
+          "kind": "build",
+          "def": "TrapIED_AntigrainWarhead",
+          "label": "IED antigrain warhead trap"
+        },
+        { "kind": "build", "def": "TrapIED_ToxGas", "label": "IED tox trap" },
+        {
+          "kind": "build",
+          "def": "TrapIED_Deadlife",
+          "label": "IED deadlife trap"
+        }
+      ]
     },
     {
       "def": "GeothermalPower",
@@ -488,7 +1027,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "GeothermalGenerator",
+          "label": "geothermal generator"
+        }
+      ]
     },
     {
       "def": "SterileMaterials",
@@ -502,7 +1048,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "SterileTile", "label": "sterile tile" }
+      ]
     },
     {
       "def": "ColoredLights",
@@ -516,7 +1065,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "FloodLight", "label": "flood light" }
+      ]
     },
     {
       "def": "Machining",
@@ -530,7 +1082,25 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity", "Smithing"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "TableMachining",
+          "label": "machining table"
+        },
+        {
+          "kind": "make",
+          "def": "Weapon_GrenadeFrag",
+          "label": "frag grenades"
+        },
+        {
+          "kind": "make",
+          "def": "Weapon_GrenadeMolotov",
+          "label": "molotov cocktails"
+        },
+        { "kind": "make", "def": "Apparel_GasMask", "label": "gas mask" }
+      ]
     },
     {
       "def": "SmokepopBelt",
@@ -544,7 +1114,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Machining", "ComplexClothing"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "Apparel_SmokepopBelt",
+          "label": "smokepop pack"
+        }
+      ]
     },
     {
       "def": "Prosthetics",
@@ -558,7 +1135,29 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Machining"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "SimpleProstheticLeg",
+          "label": "prosthetic leg"
+        },
+        {
+          "kind": "make",
+          "def": "SimpleProstheticArm",
+          "label": "prosthetic arm"
+        },
+        {
+          "kind": "make",
+          "def": "SimpleProstheticHeart",
+          "label": "prosthetic heart"
+        },
+        {
+          "kind": "make",
+          "def": "CochlearImplant",
+          "label": "cochlear implant"
+        }
+      ]
     },
     {
       "def": "Gunsmithing",
@@ -572,7 +1171,26 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Machining"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "Gun_Revolver", "label": "revolver" },
+        {
+          "kind": "make",
+          "def": "Gun_IncendiaryLauncher",
+          "label": "incendiary launcher"
+        },
+        {
+          "kind": "make",
+          "def": "Gun_SmokeLauncher",
+          "label": "smoke launcher"
+        },
+        {
+          "kind": "make",
+          "def": "Gun_BoltActionRifle",
+          "label": "bolt-action rifle"
+        },
+        { "kind": "make", "def": "Gun_PumpShotgun", "label": "pump shotgun" }
+      ]
     },
     {
       "def": "FlakArmor",
@@ -586,7 +1204,17 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Machining", "PlateArmor"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "Apparel_AdvancedHelmet",
+          "label": "flak helmet"
+        },
+        { "kind": "make", "def": "Apparel_FlakVest", "label": "flak vest" },
+        { "kind": "make", "def": "Apparel_FlakPants", "label": "flak pants" },
+        { "kind": "make", "def": "Apparel_FlakJacket", "label": "flak jacket" }
+      ]
     },
     {
       "def": "Mortars",
@@ -600,7 +1228,21 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Gunsmithing"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "Turret_Mortar", "label": "mortar" },
+        {
+          "kind": "make",
+          "def": "Shell_HighExplosive",
+          "label": "high-explosive shell"
+        },
+        {
+          "kind": "make",
+          "def": "Shell_Incendiary",
+          "label": "incendiary shell"
+        },
+        { "kind": "make", "def": "Shell_Smoke", "label": "smoke shell" }
+      ]
     },
     {
       "def": "BlowbackOperation",
@@ -614,7 +1256,15 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Gunsmithing"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "Gun_Autopistol", "label": "autopistol" },
+        {
+          "kind": "make",
+          "def": "Gun_MachinePistol",
+          "label": "machine pistol"
+        }
+      ]
     },
     {
       "def": "GasOperation",
@@ -628,7 +1278,12 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BlowbackOperation"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "Gun_ChainShotgun", "label": "chain shotgun" },
+        { "kind": "make", "def": "Gun_HeavySMG", "label": "heavy SMG" },
+        { "kind": "make", "def": "Gun_LMG", "label": "LMG" }
+      ]
     },
     {
       "def": "GunTurrets",
@@ -642,7 +1297,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BlowbackOperation"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "Turret_MiniTurret", "label": "mini-turret" }
+      ]
     },
     {
       "def": "FoamTurret",
@@ -656,7 +1314,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["GunTurrets", "Firefoam"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "Turret_FoamTurret", "label": "foam turret" }
+      ]
     },
     {
       "def": "MicroelectronicsBasics",
@@ -670,7 +1331,29 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "OrbitalTradeBeacon",
+          "label": "orbital trade beacon"
+        },
+        { "kind": "build", "def": "CommsConsole", "label": "comms console" },
+        {
+          "kind": "build",
+          "def": "HiTechResearchBench",
+          "label": "hi-tech research bench"
+        },
+        {
+          "kind": "build",
+          "def": "SleepAccelerator",
+          "label": "sleep accelerator"
+        },
+        { "kind": "build", "def": "Autobong", "label": "autobong" },
+        { "kind": "make", "def": "Shell_EMP", "label": "EMP shell" },
+        { "kind": "make", "def": "Gun_EmpLauncher", "label": "EMP launcher" },
+        { "kind": "make", "def": "Weapon_GrenadeEMP", "label": "EMP grenades" }
+      ]
     },
     {
       "def": "FlatscreenTelevision",
@@ -687,7 +1370,14 @@
       },
       "facilities": [],
       "prerequisites": ["TubeTelevision", "MicroelectronicsBasics"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "FlatscreenTelevision",
+          "label": "flatscreen television"
+        }
+      ]
     },
     {
       "def": "MoisturePump",
@@ -704,7 +1394,10 @@
       },
       "facilities": [],
       "prerequisites": ["MicroelectronicsBasics", "Machining"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "MoisturePump", "label": "moisture pump" }
+      ]
     },
     {
       "def": "HospitalBed",
@@ -725,7 +1418,10 @@
         "SterileMaterials",
         "ComplexFurniture"
       ],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "HospitalBed", "label": "hospital bed" }
+      ]
     },
     {
       "def": "DeepDrilling",
@@ -742,7 +1438,10 @@
       },
       "facilities": [],
       "prerequisites": ["MicroelectronicsBasics"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "DeepDrill", "label": "deep drill" }
+      ]
     },
     {
       "def": "GroundPenetratingScanner",
@@ -759,7 +1458,14 @@
       },
       "facilities": [],
       "prerequisites": ["DeepDrilling"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "GroundPenetratingScanner",
+          "label": "ground-penetrating scanner"
+        }
+      ]
     },
     {
       "def": "TransportPod",
@@ -780,7 +1486,11 @@
         "BiofuelRefining",
         "Machining"
       ],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "PodLauncher", "label": "pod launcher" },
+        { "kind": "build", "def": "TransportPod", "label": "transport pod" }
+      ]
     },
     {
       "def": "MedicineProduction",
@@ -797,7 +1507,10 @@
       },
       "facilities": [],
       "prerequisites": ["DrugProduction", "MicroelectronicsBasics"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "MedicineIndustrial", "label": "medicine" }
+      ]
     },
     {
       "def": "LongRangeMineralScanner",
@@ -814,7 +1527,14 @@
       },
       "facilities": [],
       "prerequisites": ["MicroelectronicsBasics", "Machining"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "LongRangeMineralScanner",
+          "label": "long-range mineral scanner"
+        }
+      ]
     },
     {
       "def": "ShieldBelt",
@@ -831,7 +1551,15 @@
       },
       "facilities": [],
       "prerequisites": ["MicroelectronicsBasics", "ComplexClothing"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "Apparel_ShieldBelt", "label": "shield belt" },
+        {
+          "kind": "make",
+          "def": "Apparel_PackBroadshield",
+          "label": "low-shield pack"
+        }
+      ]
     },
     {
       "def": "PrecisionRifling",
@@ -848,7 +1576,11 @@
       },
       "facilities": [],
       "prerequisites": ["GasOperation", "MicroelectronicsBasics"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "Gun_AssaultRifle", "label": "assault rifle" },
+        { "kind": "make", "def": "Gun_SniperRifle", "label": "sniper rifle" }
+      ]
     },
     {
       "def": "HeavyTurrets",
@@ -865,7 +1597,14 @@
       },
       "facilities": [],
       "prerequisites": ["MicroelectronicsBasics", "GunTurrets", "GasOperation"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "Turret_Autocannon",
+          "label": "autocannon turret"
+        }
+      ]
     },
     {
       "def": "MultibarrelWeapons",
@@ -882,7 +1621,8 @@
       },
       "facilities": [],
       "prerequisites": ["MicroelectronicsBasics", "GasOperation"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [{ "kind": "make", "def": "Gun_Minigun", "label": "minigun" }]
     },
     {
       "def": "MultiAnalyzer",
@@ -899,7 +1639,10 @@
       },
       "facilities": [],
       "prerequisites": ["MicroelectronicsBasics", "Machining"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "MultiAnalyzer", "label": "multi-analyzer" }
+      ]
     },
     {
       "def": "VitalsMonitor",
@@ -916,7 +1659,10 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["MultiAnalyzer", "HospitalBed"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "VitalsMonitor", "label": "vitals monitor" }
+      ]
     },
     {
       "def": "Fabrication",
@@ -933,7 +1679,14 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["MultiAnalyzer"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "FabricationBench",
+          "label": "fabrication bench"
+        }
+      ]
     },
     {
       "def": "AdvancedFabrication",
@@ -950,7 +1703,14 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["Fabrication"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "recipe",
+          "def": "Make_ComponentSpacer",
+          "label": "make advanced component"
+        }
+      ]
     },
     {
       "def": "Cryptosleep",
@@ -967,7 +1727,14 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["MultiAnalyzer"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "CryptosleepCasket",
+          "label": "cryptosleep casket"
+        }
+      ]
     },
     {
       "def": "ReconArmor",
@@ -984,7 +1751,35 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["Fabrication", "ComplexClothing"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "Apparel_ArmorHelmetRecon",
+          "label": "recon helmet"
+        },
+        { "kind": "make", "def": "Apparel_ArmorRecon", "label": "recon armor" },
+        {
+          "kind": "make",
+          "def": "Apparel_ArmorReconPrestige",
+          "label": "prestige recon armor"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_ArmorHelmetReconPrestige",
+          "label": "prestige recon helmet"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_ArmorLocust",
+          "label": "locust armor"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_ArmorLocust",
+          "label": "locust armor"
+        }
+      ]
     },
     {
       "def": "PoweredArmor",
@@ -1001,7 +1796,34 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["ReconArmor", "ComplexClothing"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "Apparel_PowerArmorHelmet",
+          "label": "marine helmet"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_PowerArmor",
+          "label": "marine armor"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_ArmorMarinePrestige",
+          "label": "prestige marine armor"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_ArmorMarineHelmetPrestige",
+          "label": "prestige marine helmet"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_ArmorMarineGrenadier",
+          "label": "grenadier armor"
+        }
+      ]
     },
     {
       "def": "ChargedShot",
@@ -1018,7 +1840,11 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["Fabrication", "PrecisionRifling"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "Gun_ChargeRifle", "label": "charge rifle" },
+        { "kind": "make", "def": "Gun_ChargeLance", "label": "charge lance" }
+      ]
     },
     {
       "def": "Bionics",
@@ -1035,7 +1861,18 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["Fabrication", "Prosthetics"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "BionicEye", "label": "bionic eye" },
+        { "kind": "make", "def": "BionicArm", "label": "bionic arm" },
+        { "kind": "make", "def": "BionicLeg", "label": "bionic leg" },
+        { "kind": "make", "def": "BionicSpine", "label": "bionic spine" },
+        { "kind": "make", "def": "BionicHeart", "label": "bionic heart" },
+        { "kind": "make", "def": "BionicStomach", "label": "bionic stomach" },
+        { "kind": "make", "def": "BionicEar", "label": "bionic ear" },
+        { "kind": "make", "def": "BionicTongue", "label": "bionic tongue" },
+        { "kind": "make", "def": "BionicJaw", "label": "bionic jaw" }
+      ]
     },
     {
       "def": "SniperTurret",
@@ -1052,7 +1889,14 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["MultiAnalyzer", "HeavyTurrets", "PrecisionRifling"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "Turret_Sniper",
+          "label": "uranium slug turret"
+        }
+      ]
     },
     {
       "def": "RocketswarmLauncher",
@@ -1069,7 +1913,14 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["MultiAnalyzer", "HeavyTurrets"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "Turret_RocketswarmLauncher",
+          "label": "rocketswarm launcher"
+        }
+      ]
     },
     {
       "def": "ShipBasics",
@@ -1086,7 +1937,10 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["AdvancedFabrication"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "Ship_Beam", "label": "ship structural beam" }
+      ]
     },
     {
       "def": "ShipCryptosleep",
@@ -1103,7 +1957,14 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["ShipBasics", "Cryptosleep"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "Ship_CryptosleepCasket",
+          "label": "ship cryptosleep casket"
+        }
+      ]
     },
     {
       "def": "ShipReactor",
@@ -1120,7 +1981,10 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["ShipBasics"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "Ship_Reactor", "label": "ship reactor" }
+      ]
     },
     {
       "def": "ShipEngine",
@@ -1137,7 +2001,10 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["ShipBasics"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "Ship_Engine", "label": "ship engine" }
+      ]
     },
     {
       "def": "ShipComputerCore",
@@ -1154,7 +2021,14 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["ShipBasics"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "Ship_ComputerCore",
+          "label": "ship computer core"
+        }
+      ]
     },
     {
       "def": "ShipSensorCluster",
@@ -1171,7 +2045,14 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["ShipBasics", "LongRangeMineralScanner"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "Ship_SensorCluster",
+          "label": "sensor cluster"
+        }
+      ]
     },
     {
       "def": "NobleApparel",
@@ -1185,7 +2066,19 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["ComplexClothing"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "Apparel_ShirtRuffle",
+          "label": "formal shirt"
+        },
+        { "kind": "make", "def": "Apparel_Corset", "label": "corset" },
+        { "kind": "make", "def": "Apparel_VestRoyal", "label": "formal vest" },
+        { "kind": "make", "def": "Apparel_HatLadies", "label": "ladies hat" },
+        { "kind": "make", "def": "Apparel_HatTop", "label": "top hat" },
+        { "kind": "make", "def": "Apparel_Beret", "label": "beret" }
+      ]
     },
     {
       "def": "RoyalApparel",
@@ -1199,7 +2092,16 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["NobleApparel", "Smithing"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "Apparel_RobeRoyal",
+          "label": "prestige robe"
+        },
+        { "kind": "make", "def": "Apparel_Coronet", "label": "coronet" },
+        { "kind": "make", "def": "Apparel_Crown", "label": "crown" }
+      ]
     },
     {
       "def": "CataphractArmor",
@@ -1216,7 +2118,34 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["PoweredArmor"],
-      "techprints": 2
+      "techprints": 2,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "Apparel_ArmorCataphract",
+          "label": "cataphract armor"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_ArmorHelmetCataphract",
+          "label": "cataphract helmet"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_ArmorCataphractPrestige",
+          "label": "prestige cataphract armor"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_ArmorHelmetCataphractPrestige",
+          "label": "prestige cataphract helmet"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_ArmorCataphractPhoenix",
+          "label": "phoenix armor"
+        }
+      ]
     },
     {
       "def": "JumpPack",
@@ -1233,7 +2162,15 @@
       },
       "facilities": [],
       "prerequisites": ["MicroelectronicsBasics", "Machining"],
-      "techprints": 1
+      "techprints": 1,
+      "unlocks": [
+        { "kind": "make", "def": "Apparel_PackJump", "label": "jump pack" },
+        {
+          "kind": "make",
+          "def": "Apparel_ArmorLocust",
+          "label": "locust armor"
+        }
+      ]
     },
     {
       "def": "Gunlink",
@@ -1250,7 +2187,10 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["Fabrication"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "Apparel_Gunlink", "label": "gunlink" }
+      ]
     },
     {
       "def": "BrainWiring",
@@ -1267,7 +2207,8 @@
       },
       "facilities": [],
       "prerequisites": ["MicroelectronicsBasics", "Prosthetics"],
-      "techprints": 1
+      "techprints": 1,
+      "unlocks": [{ "kind": "make", "def": "Mindscrew", "label": "mindscrew" }]
     },
     {
       "def": "SpecializedLimbs",
@@ -1284,7 +2225,11 @@
       },
       "facilities": [],
       "prerequisites": ["MicroelectronicsBasics", "Prosthetics"],
-      "techprints": 1
+      "techprints": 1,
+      "unlocks": [
+        { "kind": "make", "def": "DrillArm", "label": "drill arm" },
+        { "kind": "make", "def": "FieldHand", "label": "field hand" }
+      ]
     },
     {
       "def": "CompactWeaponry",
@@ -1301,7 +2246,12 @@
       },
       "facilities": [],
       "prerequisites": ["MicroelectronicsBasics", "Prosthetics"],
-      "techprints": 1
+      "techprints": 1,
+      "unlocks": [
+        { "kind": "make", "def": "HandTalon", "label": "hand talon" },
+        { "kind": "make", "def": "ElbowBlade", "label": "elbow blade" },
+        { "kind": "make", "def": "KneeSpike", "label": "knee spike" }
+      ]
     },
     {
       "def": "VenomSynthesis",
@@ -1318,7 +2268,11 @@
       },
       "facilities": [],
       "prerequisites": ["CompactWeaponry"],
-      "techprints": 1
+      "techprints": 1,
+      "unlocks": [
+        { "kind": "make", "def": "VenomFangs", "label": "venom fangs" },
+        { "kind": "make", "def": "VenomTalon", "label": "venom talon" }
+      ]
     },
     {
       "def": "ArtificialMetabolism",
@@ -1335,7 +2289,20 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["Fabrication", "Prosthetics"],
-      "techprints": 1
+      "techprints": 1,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "DetoxifierStomach",
+          "label": "sterilizing stomach"
+        },
+        {
+          "kind": "make",
+          "def": "ReprocessorStomach",
+          "label": "reprocessor stomach"
+        },
+        { "kind": "make", "def": "NuclearStomach", "label": "nuclear stomach" }
+      ]
     },
     {
       "def": "NeuralComputation",
@@ -1352,7 +2319,19 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["Fabrication", "Prosthetics"],
-      "techprints": 1
+      "techprints": 1,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "Neurocalculator",
+          "label": "neurocalculator"
+        },
+        {
+          "kind": "make",
+          "def": "LearningAssistant",
+          "label": "learning assistant"
+        }
+      ]
     },
     {
       "def": "SkinHardening",
@@ -1369,7 +2348,13 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["Fabrication", "Prosthetics"],
-      "techprints": 1
+      "techprints": 1,
+      "unlocks": [
+        { "kind": "make", "def": "ToughskinGland", "label": "toughskin gland" },
+        { "kind": "make", "def": "ArmorskinGland", "label": "armorskin gland" },
+        { "kind": "make", "def": "StoneskinGland", "label": "stoneskin gland" },
+        { "kind": "make", "def": "VacskinGland", "label": "vacskin gland" }
+      ]
     },
     {
       "def": "HealingFactors",
@@ -1386,7 +2371,15 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["Fabrication", "Prosthetics"],
-      "techprints": 1
+      "techprints": 1,
+      "unlocks": [
+        { "kind": "make", "def": "Coagulator", "label": "coagulator" },
+        {
+          "kind": "make",
+          "def": "HealingEnhancer",
+          "label": "healing enhancer"
+        }
+      ]
     },
     {
       "def": "FleshShaping",
@@ -1403,7 +2396,16 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["Fabrication", "Prosthetics"],
-      "techprints": 1
+      "techprints": 1,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "AestheticShaper",
+          "label": "aesthetic shaper"
+        },
+        { "kind": "make", "def": "AestheticNose", "label": "aesthetic nose" },
+        { "kind": "make", "def": "LoveEnhancer", "label": "love enhancer" }
+      ]
     },
     {
       "def": "MolecularAnalysis",
@@ -1420,7 +2422,11 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["Fabrication", "Prosthetics"],
-      "techprints": 1
+      "techprints": 1,
+      "unlocks": [
+        { "kind": "make", "def": "GastroAnalyzer", "label": "gastro-analyzer" },
+        { "kind": "make", "def": "Immunoenhancer", "label": "immunoenhancer" }
+      ]
     },
     {
       "def": "CircadianInfluence",
@@ -1437,7 +2443,19 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["Fabrication", "Prosthetics"],
-      "techprints": 1
+      "techprints": 1,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "CircadianAssistant",
+          "label": "circadian assistant"
+        },
+        {
+          "kind": "make",
+          "def": "CircadianHalfCycler",
+          "label": "circadian half-cycler"
+        }
+      ]
     },
     {
       "def": "Harp",
@@ -1451,7 +2469,11 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["ComplexFurniture"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "Harp", "label": "harp" },
+        { "kind": "make", "def": "Harp", "label": "harp" }
+      ]
     },
     {
       "def": "Harpsichord",
@@ -1465,7 +2487,11 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Harp", "Smithing"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "Harpsichord", "label": "harpsichord" },
+        { "kind": "make", "def": "Harpsichord", "label": "harpsichord" }
+      ]
     },
     {
       "def": "Piano",
@@ -1479,7 +2505,11 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Harpsichord"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "Piano", "label": "piano" },
+        { "kind": "make", "def": "Piano", "label": "piano" }
+      ]
     },
     {
       "def": "Biosculpting",
@@ -1496,7 +2526,10 @@
       },
       "facilities": [],
       "prerequisites": ["MicroelectronicsBasics"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "BiosculpterPod", "label": "biosculpter pod" }
+      ]
     },
     {
       "def": "Bioregeneration",
@@ -1513,7 +2546,8 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["Biosculpting", "MultiAnalyzer"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": []
     },
     {
       "def": "NeuralSupercharger",
@@ -1530,7 +2564,14 @@
       },
       "facilities": [],
       "prerequisites": ["MicroelectronicsBasics"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "NeuralSupercharger",
+          "label": "neural supercharger"
+        }
+      ]
     },
     {
       "def": "BasicMechtech",
@@ -1544,7 +2585,41 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "BandNode", "label": "band node" },
+        { "kind": "build", "def": "MechGestator", "label": "mech gestator" },
+        {
+          "kind": "build",
+          "def": "SubcoreEncoder",
+          "label": "subcore encoder"
+        },
+        { "kind": "build", "def": "BasicRecharger", "label": "mech recharger" },
+        { "kind": "make", "def": "SubcoreBasic", "label": "basic subcore" },
+        {
+          "kind": "make",
+          "def": "Apparel_AirwireHeadset",
+          "label": "airwire headset"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_PackControl",
+          "label": "control pack"
+        },
+        { "kind": "recipe", "def": "Militor", "label": "gestate militor" },
+        { "kind": "recipe", "def": "Lifter", "label": "gestate lifter" },
+        {
+          "kind": "recipe",
+          "def": "Constructoid",
+          "label": "gestate constructoid"
+        },
+        { "kind": "recipe", "def": "Agrihand", "label": "gestate agrihand" },
+        {
+          "kind": "recipe",
+          "def": "Cleansweeper",
+          "label": "gestate cleansweeper"
+        }
+      ]
     },
     {
       "def": "StandardMechtech",
@@ -1558,7 +2633,59 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BasicMechtech"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "BurnoutMechlinkBooster",
+          "label": "mechband antenna"
+        },
+        {
+          "kind": "build",
+          "def": "LargeMechGestator",
+          "label": "large mech gestator"
+        },
+        {
+          "kind": "build",
+          "def": "SubcoreSoftscanner",
+          "label": "subcore softscanner"
+        },
+        {
+          "kind": "build",
+          "def": "StandardRecharger",
+          "label": "large mech recharger"
+        },
+        {
+          "kind": "make",
+          "def": "ControlSublink",
+          "label": "control sublink (standard)"
+        },
+        {
+          "kind": "make",
+          "def": "MechFormfeeder",
+          "label": "mech gestation processor"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_ArrayHeadset",
+          "label": "array headset"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_ArmorHelmetMechCommander",
+          "label": "mechcommander helmet"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_PackBandwidth",
+          "label": "bandwidth pack"
+        },
+        { "kind": "recipe", "def": "Tunneler", "label": "gestate tunneler" },
+        { "kind": "recipe", "def": "Scyther", "label": "gestate scyther" },
+        { "kind": "recipe", "def": "Pikeman", "label": "gestate pikeman" },
+        { "kind": "recipe", "def": "Scorcher", "label": "gestate scorcher" },
+        { "kind": "recipe", "def": "Cyclops", "label": "gestate cyclops" }
+      ]
     },
     {
       "def": "HighMechtech",
@@ -1575,7 +2702,42 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["StandardMechtech", "MultiAnalyzer"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "MechbandDish", "label": "mechband dish" },
+        { "kind": "build", "def": "MechBooster", "label": "mech booster" },
+        {
+          "kind": "build",
+          "def": "SubcoreRipscanner",
+          "label": "subcore ripscanner"
+        },
+        {
+          "kind": "make",
+          "def": "ControlSublinkHigh",
+          "label": "control sublink (high)"
+        },
+        { "kind": "make", "def": "RemoteRepairer", "label": "remote repairer" },
+        { "kind": "make", "def": "RemoteShielder", "label": "remote shielder" },
+        {
+          "kind": "make",
+          "def": "Apparel_IntegratorHeadset",
+          "label": "integrator headset"
+        },
+        {
+          "kind": "recipe",
+          "def": "CentipedeGunner",
+          "label": "gestate centipede gunner"
+        },
+        {
+          "kind": "recipe",
+          "def": "CentipedeBurner",
+          "label": "gestate centipede burner"
+        },
+        { "kind": "recipe", "def": "Diabolus", "label": "gestate diabolus" },
+        { "kind": "recipe", "def": "Fabricor", "label": "gestate fabricor" },
+        { "kind": "recipe", "def": "Paramedic", "label": "gestate paramedic" },
+        { "kind": "recipe", "def": "Lancer", "label": "gestate lancer" }
+      ]
     },
     {
       "def": "UltraMechtech",
@@ -1589,7 +2751,29 @@
       "bench": null,
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["Fabrication", "HighMechtech"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "RepairProbe", "label": "repair probe" },
+        {
+          "kind": "make",
+          "def": "Apparel_ArmorHelmetMechlordHelmet",
+          "label": "mechlord helmet"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_MechlordSuit",
+          "label": "mechlord suit"
+        },
+        {
+          "kind": "recipe",
+          "def": "CentipedeBlaster",
+          "label": "gestate centipede blaster"
+        },
+        { "kind": "recipe", "def": "Legionary", "label": "gestate legionary" },
+        { "kind": "recipe", "def": "Tesseron", "label": "gestate tesseron" },
+        { "kind": "recipe", "def": "Centurion", "label": "gestate centurion" },
+        { "kind": "recipe", "def": "Warqueen", "label": "gestate war queen" }
+      ]
     },
     {
       "def": "WastepackAtomizer",
@@ -1606,7 +2790,14 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["AdvancedFabrication"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "WastepackAtomizer",
+          "label": "wastepack atomizer"
+        }
+      ]
     },
     {
       "def": "ToxifierGenerator",
@@ -1620,7 +2811,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "ToxifierGenerator",
+          "label": "toxifier generator"
+        }
+      ]
     },
     {
       "def": "Xenogermination",
@@ -1634,7 +2832,12 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "GeneAssembler", "label": "gene assembler" },
+        { "kind": "build", "def": "GeneBank", "label": "gene bank" },
+        { "kind": "build", "def": "GeneExtractor", "label": "gene extractor" }
+      ]
     },
     {
       "def": "GeneProcessor",
@@ -1651,7 +2854,10 @@
       },
       "facilities": [],
       "prerequisites": ["Xenogermination", "MicroelectronicsBasics"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "GeneProcessor", "label": "gene processor" }
+      ]
     },
     {
       "def": "Archogenetics",
@@ -1668,7 +2874,8 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["Fabrication", "GeneProcessor"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": []
     },
     {
       "def": "Deathrest",
@@ -1682,7 +2889,31 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "DeathrestCasket",
+          "label": "deathrest casket"
+        },
+        { "kind": "build", "def": "Hemopump", "label": "hemopump" },
+        {
+          "kind": "build",
+          "def": "HemogenAmplifier",
+          "label": "hemogen amplifier"
+        },
+        { "kind": "build", "def": "GlucosoidPump", "label": "glucosoid pump" },
+        {
+          "kind": "build",
+          "def": "PsychofluidPump",
+          "label": "psychofluid pump"
+        },
+        {
+          "kind": "build",
+          "def": "DeathrestAccelerator",
+          "label": "deathrest accelerator"
+        }
+      ]
     },
     {
       "def": "FertilityProcedures",
@@ -1696,7 +2927,28 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "recipe",
+          "def": "ExtractOvum",
+          "label": "extract ovum for IVF"
+        },
+        { "kind": "recipe", "def": "ImplantEmbryo", "label": "implant embryo" },
+        {
+          "kind": "recipe",
+          "def": "TubalLigation",
+          "label": "perform tubal ligation"
+        },
+        { "kind": "recipe", "def": "Vasectomy", "label": "perform vasectomy" },
+        {
+          "kind": "recipe",
+          "def": "ReverseVasectomy",
+          "label": "reverse vasectomy"
+        },
+        { "kind": "recipe", "def": "ImplantIUD", "label": "implant IUD" },
+        { "kind": "recipe", "def": "RemoveIUD", "label": "remove IUD" }
+      ]
     },
     {
       "def": "ToxGas",
@@ -1710,7 +2962,17 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Machining"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "Shell_Toxic", "label": "tox shell" },
+        { "kind": "make", "def": "Apparel_PackTox", "label": "tox pack" },
+        {
+          "kind": "make",
+          "def": "Gun_ToxbombLauncher",
+          "label": "toxbomb launcher"
+        },
+        { "kind": "make", "def": "Weapon_GrenadeTox", "label": "tox grenades" }
+      ]
     },
     {
       "def": "ToxFiltration",
@@ -1727,7 +2989,15 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["Fabrication", "Prosthetics"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "DetoxifierLung", "label": "detoxifier lung" },
+        {
+          "kind": "make",
+          "def": "DetoxifierKidney",
+          "label": "detoxifier kidney"
+        }
+      ]
     },
     {
       "def": "GrowthVats",
@@ -1744,7 +3014,10 @@
       },
       "facilities": [],
       "prerequisites": ["MicroelectronicsBasics"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "GrowthVat", "label": "growth vat" }
+      ]
     },
     {
       "def": "BioferriteExtraction",
@@ -1758,7 +3031,20 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "Apparel_CultistMask",
+          "label": "ritual mask"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_CeremonialCultistMask",
+          "label": "ceremonial hood"
+        },
+        { "kind": "make", "def": "NerveSpiker", "label": "nerve spiker" }
+      ]
     },
     {
       "def": "BioferriteHarvesting",
@@ -1772,7 +3058,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["EntityContainment", "BioferriteExtraction"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "BioferriteHarvester",
+          "label": "bioferrite harvester"
+        }
+      ]
     },
     {
       "def": "BioferriteShaping",
@@ -1786,7 +3079,19 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BioferriteExtraction", "Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "BioferriteShaper",
+          "label": "bioferrite shaper"
+        },
+        {
+          "kind": "build",
+          "def": "BioferritePlate",
+          "label": "bioferrite plate"
+        }
+      ]
     },
     {
       "def": "BioferriteIgnition",
@@ -1800,7 +3105,11 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BioferriteShaping", "PrecisionRifling"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "Gun_HellcatRifle", "label": "hellcat rifle" },
+        { "kind": "make", "def": "Gun_Incinerator", "label": "incinerator" }
+      ]
     },
     {
       "def": "BioferriteGenerator",
@@ -1814,7 +3123,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electroharvester"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "BioferriteGenerator",
+          "label": "bioferrite generator"
+        }
+      ]
     },
     {
       "def": "VoidSculptures",
@@ -1828,7 +3144,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BioferriteExtraction", "BasicPsychicRituals"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "VoidSculpture", "label": "void sculpture" }
+      ]
     },
     {
       "def": "InsanityWeaponry",
@@ -1842,7 +3161,24 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BioferriteShaping"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "ShardAnimalPulser",
+          "label": "shard animal pulser"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_ShardPsychicShockLance",
+          "label": "shard shock lance"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_ShardPsychicInsanityLance",
+          "label": "shard insanity lance"
+        }
+      ]
     },
     {
       "def": "MutationWeaponry",
@@ -1856,7 +3192,19 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BioferriteShaping"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "BiomutationPulser",
+          "label": "biomutation pulser"
+        },
+        {
+          "kind": "make",
+          "def": "Apparel_BiomutationLance",
+          "label": "biomutation lance"
+        }
+      ]
     },
     {
       "def": "AtmosphericHeater",
@@ -1870,7 +3218,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BioferriteGenerator"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "AtmosphericHeater",
+          "label": "atmospheric heater"
+        }
+      ]
     },
     {
       "def": "FrenzyInducer",
@@ -1884,7 +3239,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["SleepSuppressor"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "FrenzyInducer", "label": "frenzy inducer" }
+      ]
     },
     {
       "def": "SleepSuppressor",
@@ -1898,7 +3256,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BioferriteExtraction", "EntityContainment"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "SleepSuppressor",
+          "label": "sleep suppressor"
+        }
+      ]
     },
     {
       "def": "EntityContainment",
@@ -1912,7 +3277,20 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "HoldingPlatform",
+          "label": "holding platform"
+        },
+        {
+          "kind": "build",
+          "def": "ElectricInhibitor",
+          "label": "electric inhibitor"
+        },
+        { "kind": "build", "def": "ShardInhibitor", "label": "shard inhibitor" }
+      ]
     },
     {
       "def": "Electroharvester",
@@ -1926,7 +3304,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["EntityContainment"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "Electroharvester",
+          "label": "electroharvester"
+        }
+      ]
     },
     {
       "def": "DisruptorFlares",
@@ -1940,7 +3325,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["EntityContainment", "BioferriteShaping"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "Apparel_DisruptorFlarePack",
+          "label": "disruptor flare pack"
+        }
+      ]
     },
     {
       "def": "ProximityDetector",
@@ -1954,7 +3346,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["EntityContainment"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "ProximityDetector",
+          "label": "proximity detector"
+        }
+      ]
     },
     {
       "def": "BasicPsychicRituals",
@@ -1968,7 +3367,19 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "PsychicRitualSpot",
+          "label": "psychic ritual spot"
+        },
+        {
+          "kind": "ritual",
+          "def": "VoidProvocation",
+          "label": "void provocation"
+        }
+      ]
     },
     {
       "def": "SummonAnimals",
@@ -1982,7 +3393,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BasicPsychicRituals"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "ritual", "def": "SummonAnimals", "label": "draw animals" }
+      ]
     },
     {
       "def": "SummonShamblers",
@@ -1996,7 +3410,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["SummonAnimals"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "ritual",
+          "def": "SummonShamblers",
+          "label": "draw shamblers"
+        }
+      ]
     },
     {
       "def": "Chronophagy",
@@ -2010,7 +3431,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Psychophagy"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "ritual", "def": "Chronophagy", "label": "chronophagy" }
+      ]
     },
     {
       "def": "Psychophagy",
@@ -2024,7 +3448,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BasicPsychicRituals"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "ritual", "def": "Psychophagy", "label": "psychophagy" }
+      ]
     },
     {
       "def": "SkipAbductionPlayer",
@@ -2038,7 +3465,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BasicPsychicRituals"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "ritual",
+          "def": "SkipAbductionPlayer",
+          "label": "skip abduction"
+        }
+      ]
     },
     {
       "def": "SummonFleshbeastsPlayer",
@@ -2052,7 +3486,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["SummonAnimals"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "ritual",
+          "def": "SummonFleshbeastsPlayer",
+          "label": "draw fleshbeasts"
+        }
+      ]
     },
     {
       "def": "AdvancedPsychicRituals",
@@ -2066,7 +3507,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BasicPsychicRituals"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "ShardBeacon", "label": "shard beacon" }
+      ]
     },
     {
       "def": "SummonPitGate",
@@ -2080,7 +3524,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["AdvancedPsychicRituals"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "ritual",
+          "def": "SummonPitGate",
+          "label": "provoke pit gate"
+        }
+      ]
     },
     {
       "def": "DeathRefusal",
@@ -2094,7 +3545,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["AdvancedPsychicRituals"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "ritual",
+          "def": "ImbueDeathRefusal",
+          "label": "imbue death refusal"
+        }
+      ]
     },
     {
       "def": "Philophagy",
@@ -2108,7 +3566,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Chronophagy", "AdvancedPsychicRituals"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "ritual", "def": "Philophagy", "label": "philophagy" }
+      ]
     },
     {
       "def": "PleasurePulse",
@@ -2122,7 +3583,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["AdvancedPsychicRituals"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "ritual", "def": "PleasurePulse", "label": "pleasure pulse" }
+      ]
     },
     {
       "def": "NeurosisPulse",
@@ -2136,7 +3600,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["AdvancedPsychicRituals"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "ritual", "def": "NeurosisPulse", "label": "neurosis pulse" }
+      ]
     },
     {
       "def": "BloodRain",
@@ -2150,7 +3617,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["AdvancedPsychicRituals"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "ritual", "def": "BloodRain", "label": "blood rain" }
+      ]
     },
     {
       "def": "Brainwipe",
@@ -2164,7 +3634,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Philophagy"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "ritual", "def": "Brainwipe", "label": "brainwipe" }
+      ]
     },
     {
       "def": "SerumSynthesis",
@@ -2178,7 +3651,11 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BioferriteShaping"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "SerumCentrifuge", "label": "serum lab" },
+        { "kind": "make", "def": "VoidsightSerum", "label": "voidsight serum" }
+      ]
     },
     {
       "def": "MetalbloodSerum",
@@ -2192,7 +3669,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["SerumSynthesis"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "MetalbloodSerum",
+          "label": "metalblood serum"
+        }
+      ]
     },
     {
       "def": "MindNumbSerum",
@@ -2206,7 +3690,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["SerumSynthesis"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "MindNumbSerum", "label": "mind-numb serum" }
+      ]
     },
     {
       "def": "JuggernautSerum",
@@ -2220,7 +3707,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["SerumSynthesis"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "JuggernautSerum",
+          "label": "juggernaut serum"
+        }
+      ]
     },
     {
       "def": "BlissLobotomy",
@@ -2234,7 +3728,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BioferriteExtraction"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "recipe", "def": "BlissLobotomy", "label": "bliss lobotomy" }
+      ]
     },
     {
       "def": "GhoulInfusion",
@@ -2248,7 +3745,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BioferriteExtraction"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "recipe", "def": "GhoulInfusion", "label": "ghoul infusion" }
+      ]
     },
     {
       "def": "GhoulEnhancements",
@@ -2262,7 +3762,19 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["GhoulInfusion"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "GhoulPlating", "label": "ghoul plating" },
+        { "kind": "make", "def": "GhoulBarbs", "label": "ghoul barbs" },
+        { "kind": "make", "def": "AdrenalHeart", "label": "adrenal heart" },
+        { "kind": "make", "def": "CorrosiveHeart", "label": "corrosive heart" },
+        {
+          "kind": "make",
+          "def": "MetalbloodHeart",
+          "label": "metalblood heart"
+        },
+        { "kind": "make", "def": "BloodWarmer", "label": "blood warmer" }
+      ]
     },
     {
       "def": "GhoulResurrection",
@@ -2276,7 +3788,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["SerumSynthesis", "GhoulEnhancements"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "GhoulResurrectionSerum",
+          "label": "ghoul resurrection serum"
+        }
+      ]
     },
     {
       "def": "DeadlifeDust",
@@ -2290,7 +3809,15 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["BioferriteShaping"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "Shell_Deadlife", "label": "deadlife shell" },
+        {
+          "kind": "make",
+          "def": "Apparel_DeadlifePack",
+          "label": "deadlife pack"
+        }
+      ]
     },
     {
       "def": "RevenantInvisibility",
@@ -2304,7 +3831,14 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["DisruptorFlares"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "make",
+          "def": "RevenantVertebrae",
+          "label": "revenant vertebrae"
+        }
+      ]
     },
     {
       "def": "TurretPack",
@@ -2321,7 +3855,10 @@
       },
       "facilities": [],
       "prerequisites": ["MicroelectronicsBasics", "Batteries", "GunTurrets"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "Apparel_PackTurret", "label": "turret pack" }
+      ]
     },
     {
       "def": "SecurityDoor",
@@ -2335,7 +3872,10 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Autodoors"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "SecurityDoor", "label": "security door" }
+      ]
     },
     {
       "def": "Fishing",
@@ -2349,7 +3889,8 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": []
     },
     {
       "def": "BasicGravtech",
@@ -2363,7 +3904,23 @@
       "bench": null,
       "facilities": [],
       "prerequisites": ["Electricity"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "GravshipHull", "label": "gravship hull" },
+        {
+          "kind": "build",
+          "def": "GravFieldExtender",
+          "label": "grav field extender"
+        },
+        { "kind": "build", "def": "PilotConsole", "label": "pilot console" },
+        {
+          "kind": "build",
+          "def": "ChemfuelTank",
+          "label": "small chemfuel tank"
+        },
+        { "kind": "build", "def": "SmallThruster", "label": "small thruster" },
+        { "kind": "build", "def": "GravAnchor", "label": "grav anchor" }
+      ]
     },
     {
       "def": "StandardGravtech",
@@ -2380,7 +3937,15 @@
       },
       "facilities": [],
       "prerequisites": ["BasicGravtech", "MicroelectronicsBasics"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "LargeChemfuelTank",
+          "label": "large chemfuel tank"
+        },
+        { "kind": "build", "def": "LargeThruster", "label": "large thruster" }
+      ]
     },
     {
       "def": "AdvancedGravtech",
@@ -2397,7 +3962,17 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["StandardGravtech", "Fabrication"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "SignalJammer", "label": "signal jammer" },
+        {
+          "kind": "build",
+          "def": "GravcorePowerCell",
+          "label": "gravcore power cell"
+        },
+        { "kind": "make", "def": "PilotAssistant", "label": "pilot assistant" },
+        { "kind": "make", "def": "GravlitePanel", "label": "gravlite panel" }
+      ]
     },
     {
       "def": "OrbitalTech",
@@ -2414,7 +3989,27 @@
       },
       "facilities": [],
       "prerequisites": ["MicroelectronicsBasics"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "OrbitalScanner",
+          "label": "orbital scanner"
+        },
+        { "kind": "build", "def": "OxygenPump", "label": "oxygen pump" },
+        { "kind": "build", "def": "VacBarrier", "label": "vac barrier" },
+        {
+          "kind": "make",
+          "def": "Apparel_VacsuitHelmet",
+          "label": "vacsuit helmet"
+        },
+        { "kind": "make", "def": "Apparel_Vacsuit", "label": "vacsuit" },
+        {
+          "kind": "make",
+          "def": "Apparel_VacsuitChildren",
+          "label": "kid vacsuit"
+        }
+      ]
     },
     {
       "def": "HeavyBridges",
@@ -2428,7 +4023,15 @@
       "bench": null,
       "facilities": [],
       "prerequisites": [],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "HeavyBridge", "label": "heavy bridge" },
+        {
+          "kind": "build",
+          "def": "AncientHeavyBridge",
+          "label": "ancient heavy bridge"
+        }
+      ]
     },
     {
       "def": "BeamWeapons",
@@ -2445,7 +4048,15 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["AdvancedFabrication", "ChargedShot"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "make", "def": "Gun_BeamRepeater", "label": "beam repeater" },
+        {
+          "kind": "recipe",
+          "def": "Make_BeamGraser",
+          "label": "make beam graser"
+        }
+      ]
     },
     {
       "def": "Shuttles",
@@ -2462,7 +4073,14 @@
       },
       "facilities": [{ "def": "MultiAnalyzer", "label": "multi-analyzer" }],
       "prerequisites": ["MultiAnalyzer", "TransportPod"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        {
+          "kind": "build",
+          "def": "PassengerShuttle",
+          "label": "passenger shuttle"
+        }
+      ]
     },
     {
       "def": "HunterDrones",
@@ -2479,7 +4097,11 @@
       },
       "facilities": [],
       "prerequisites": ["MicroelectronicsBasics"],
-      "techprints": 0
+      "techprints": 0,
+      "unlocks": [
+        { "kind": "build", "def": "HunterDroneTrap", "label": "hunter trap" },
+        { "kind": "make", "def": "Apparel_PackHunter", "label": "hunter pack" }
+      ]
     }
   ]
 }

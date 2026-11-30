@@ -2,17 +2,17 @@
 
 **How does wealth make raids bigger?** A raid's strength comes from your wealth, with buildings counted at half, plus a share for each colonist, scaled by the difficulty; a typical colony of five on Strive to survive can first meet drop pods at about 56,000 wealth, infestations at about 73,000, sieges at about 90,000 and sappers and breachers at about 124,000.
 
-The game counts a raid's strength in raid points, and each kind of threat can only be chosen once a raid is worth enough of them. The storyteller picks the moment ([how the three differ](/guides/first-colony/storyteller-and-difficulty)); the points come from your colony the same way for all three, with Randy rolling each threat's share on top. Your wealth is in the History tab, in three lines: items, buildings and creatures. The [raid size calculator](/tools/raid-size) takes those three numbers and gives your colony's points and every line below.
+The game counts a raid's strength in raid points, and each kind of threat can only be chosen once a raid is worth enough of them. The storyteller picks the moment ([how the three differ](/guides/first-colony/storytellers)); the points come from your colony the same way for all three, with Randy multiplying each threat's points by a random 0.5 to 1.5 on top. Your wealth is in the History tab, in three lines: items, buildings and creatures. The [raid size calculator](/tools/raid-size) takes those three numbers and gives your colony's points and every line below.
 
 ## What counts
 
-The game counts what your colony holds now, recounting it every couple of hours of game time, not your peak: spend or lose wealth and the next raid is smaller. Only what is on your colony's map counts toward raids on it; a caravan's goods count only when the caravan itself is attacked.
+The game counts what your colony holds now, recounting it every couple of hours of game time, not your peak: spend or lose wealth and the next raid is smaller. Only what is on your colony's map counts toward raids on it; a caravan's goods count only when the caravan itself is attacked. The one exception is Custom difficulty's fixed-wealth setting ([Custom](/guides/first-colony/difficulty#custom)): there the game ignores what you hold and counts your wealth from the colony's age, 10,000 at day 0, 180,000 at day 180 and a million at day 720, and nothing below applies.
 
 - **Items and creatures count in full.** Everything in your stockpiles, on your colonists and in your pens.
 - **Buildings count at half.** Walls, furniture, turrets and the rest. The same 100,000 of wealth gives a colony of five on Strive to survive 756 points on day 60 when it is all items and 364 when it is all buildings.
 - **Nothing below 14,000.** Wealth adds no points until it passes 14,000; from there it adds steadily up to 400,000 and more slowly after.
-- **Colonists count on their own.** Each healthy adult adds 15 points to the base count while the colony is worth under 10,000, 140 at 400,000 and 200 at a million; children, slaves and the wounded add less. At 100,000 wealth on Strive to survive, day 60, three colonists bring a raid of 488 points, five of 560, eight of 668, twelve of 812.
-- **The difficulty multiplies the whole**, from Community builder's 0.3 to Losing is fun's 2.2 ([what difficulty changes](/guides/first-colony/storyteller-and-difficulty#what-difficulty-changes)).
+- **Colonists count on their own.** Each healthy adult adds 15 points to the base count while the colony is worth under 10,000, 140 at 400,000 and 200 at a million; children, slaves and the wounded add less. At 100,000 wealth on Strive to survive, day 60, three colonists bring a raid of 488 points, five of 560, eight of 668, twelve of 812. Fighting animals and mechs count the same way, on top of their value as creatures: each tame animal that can learn to attack on command adds 8 % of its combat power, and each colony mech (Biotech) 20 % of its own, rising to 40 % at a million wealth.
+- **The difficulty multiplies the whole**, from Community builder's 0.3 to Losing is fun's 2.2 ([what difficulty changes](/guides/first-colony/difficulty)).
 
 ## What raises each line
 
@@ -36,14 +36,14 @@ A carpet tile is 13, a fine carpet 67 (Royalty), sterile tile 23, concrete 2. A 
 
 - **skills**, the biggest lever: the average of all skills at 5.5 keeps 1,750, at 8 it is about 2,355, and a colony of masters is worth up to three times as much; passion changes nothing;
 - **implants**: each bionic arm, leg or eye adds 1,030, each archotech one 2,800, so four bionic limbs make a colonist worth 5,870; a psylink or a peg leg adds nothing;
-- **traits**: beautiful +40 %, pretty +20 %; ugly −20 %, staggeringly ugly −40 %; pyromaniac and annoying voice −20 %, abrasive and wimp −15 %; no trait raises the price otherwise;
+- **traits**: [beautiful](/database/people/traits#Beauty_2) +40 %, [pretty](/database/people/traits#Beauty_1) +20 %; [ugly](/database/people/traits#Beauty_-1) −20 %, [staggeringly ugly](/database/people/traits#Beauty_-2) −40 %; [pyromaniac](/database/people/traits#Pyromaniac) and [annoying voice](/database/people/traits#AnnoyingVoice) −20 %, [abrasive](/database/people/traits#Abrasive), [wimp](/database/people/traits#Wimp) and [chemical fascination](/database/people/traits#DrugDesire_2) −15 %, [creepy breathing](/database/people/traits#CreepyBreathing) and [chemical interest](/database/people/traits#DrugDesire_1) −10 %; no trait raises the price otherwise;
 - **health**: fresh wounds and lost abilities lower it; a downed colonist is worth less until he stands.
 
-Animals are worth their kind's price, less for the young: a thrumbo 4,000, a horse 550, a muffalo or cow 300, a dog 250, a chicken 50. Mechanoids 800 to 1,600.
+Animals are worth their kind's price, less for the young: a [thrumbo](/database/people/animals#Thrumbo) 4,000, a [horse](/database/people/animals#Horse) 550, a [muffalo](/database/people/animals#Muffalo) or [cow](/database/people/animals#Cow) 300, a [husky](/database/people/animals#Husky) or [Labrador](/database/people/animals#LabradorRetriever) 250, a [chicken](/database/people/animals#Chicken) 50. Mechanoids 800 to 1,600.
 
 ## How to keep wealth in hand
 
-Selling only swaps one kind of wealth for another, and at a loss: a trader pays 60 % of an item's value in silver, and silver counts in full. So sell what you do not need for what you will **use up or wear**, and choose what to keep by its weight:
+Selling only swaps one kind of wealth for another, and at a loss: a trader pays as little as 60 % of an item's value in silver ([what a trade costs you](/guides/world/trade#what-a-trade-costs-you)), and silver counts in full. So sell what you do not need for what you will **use up or wear**, and choose what to keep by its weight:
 
 - **Turn stores into buildings.** The same value counts half as a building. A stockpile of steel is twice the threat of the same steel in walls and turrets.
 - **Spend on what is not wealth.** Research, royal favour and goodwill count for nothing. Gifts to a faction buy goodwill ([relations](/guides/world/relations)); with Royalty the Empire's tribute collector takes gold for honour and techprints turn into research; fuel, medicine, drugs and food vanish when used; with Anomaly, psychic rituals eat bioferrite and shards.
@@ -52,7 +52,7 @@ Selling only swaps one kind of wealth for another, and at a loss: a trader pays 
 - **Clean up after a raid.** Burn the bodies before they rot, at once in winter, and burn or give away the guns you will not use ([after a raid](#after-a-raid)).
 - **Send loot as gifts.** Spare weapons sent to a faction turn into goodwill instead of raid points ([relations](/guides/world/relations)).
 - **Turn bulk into something that is not wealth.** A stockpile you will never use, such as gold, is better turned into favour, goodwill or buildings.
-- **Count your colonists as wealth.** Training skills and installing bionics make each colonist dearer and raises dearer; that is usually worth it, since it is the strength you fight with.
+- **Count your colonists as wealth.** Training skills and installing bionics make each colonist dearer and raids bigger; that is usually worth it, since it is the strength you fight with.
 
 ## What opens at which wealth
 
@@ -65,7 +65,7 @@ Here is the total wealth at which each kind of threat can first be chosen, for t
 | Siege                                                                                   | 89,800                         | 47,800                      |
 | Sappers and breachers                                                                   | 123,800                        | 67,300                      |
 
-Read the second column against the first: three more colonists and the harder difficulty bring every line down to about half the wealth, most of it the difficulty's 1.55. On any difficulty the order is the same: raiders who can drop into your base and mechanoids, then infestations and mech clusters, then sieges, and last sappers and breachers. With Anomaly its horrors open below all of these; at which wealth each comes is on the [Anomaly page](/guides/raids/anomaly). With Randy each threat's points are rolled again, so a single raid can cross a line at less wealth than the table says, or wait for more.
+Read the second column against the first: three more colonists and the harder difficulty bring every line down to about half the wealth, most of it the difficulty's 1.55. On any difficulty the order is the same: raiders who can drop into your base and mechanoids, then infestations and mech clusters, then sieges, and last sappers and breachers. With Anomaly its horrors open below all of these; at which wealth each comes is on the [Anomaly page](/guides/anomaly/entities). With Randy each threat's points are multiplied by a random 0.5 to 1.5, so a single raid can cross a line at less wealth than the table says, or wait for more.
 
 > Mechanoid raids wait until day 45 with every storyteller, unless no other faction is able to raid you; after that they start to be chosen at the drop-pod line above and take a full share from a little over twice its points.
 
@@ -90,7 +90,7 @@ Everything a raid leaves on your map counts toward your colony's wealth, and wea
 | His body, rotten               | nothing                                                           | —                                                                         |
 | A biocoded weapon              | nothing                                                           | only the raider it was coded to could use it                              |
 
-Bows, clubs and damaged weapons are worth next to nothing: an item at 60 % of its hit points counts for half, at 50 % for a tenth. The guns, grenades and molotovs you do not use every day are what weigh. A trader pays 60 % of a good gun's value, so it is still worth selling; better still, send the spare guns to a friendly faction as a gift, which raises your [relations](/guides/world/relations) instead of your next raid.
+Bows, clubs and damaged weapons are worth next to nothing: an item at 60 % of its hit points counts for half, at 50 % for a tenth. The guns, grenades and molotovs you do not use every day are what weigh. A trader pays at least 60 % of a good gun's value, so it is still worth selling; better still, send the spare guns to a friendly faction as a gift, which raises your [relations](/guides/world/relations) instead of your next raid.
 
 ### Corpses and the cold
 

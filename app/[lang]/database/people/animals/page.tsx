@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 
-import { AnimalsPage } from "@/components/database/AnimalsPage";
+import {
+  AnimalsPage,
+  type AnimalsData,
+} from "@/components/database/AnimalsPage";
 import { alternates } from "@/lib/alternates";
 import { serverFormat } from "@/lib/i18n/server";
 import animals from "@/lib/rimworld/animals.json";
@@ -17,5 +20,6 @@ export async function generateMetadata(
 }
 
 export default function AnimalsDatabasePage() {
-  return <AnimalsPage data={animals} />;
+  // The generator writes `litter` and `comfy` as pairs.
+  return <AnimalsPage data={animals as AnimalsData} />;
 }

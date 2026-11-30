@@ -11,6 +11,7 @@ import Typography from "@mui/material/Typography";
 import { FormattedMessage, useIntl } from "react-intl";
 
 import { DatabasePage } from "@/components/database/DatabasePage";
+import { Picture } from "@/components/database/Picture";
 import type { UniqueRow, UniqueTrait } from "@/lib/rimworld/unique";
 
 const PREFIX = "pages.database.uniqueWeapons";
@@ -115,7 +116,11 @@ export const UniqueWeaponsPage: FC<IUniqueWeaponsPageProps> = ({
           <TableBody>
             {rows.map((r) => (
               <TableRow key={r.def} id={r.def}>
-                <TableCell>{r.label}</TableCell>
+                <TableCell>
+                  <Picture sheet="weapons" def={r.def}>
+                    {r.label}
+                  </Picture>
+                </TableCell>
                 <TableCell>
                   {r.burst > 1
                     ? `${n(r.damage, 0)} × ${r.burst}`

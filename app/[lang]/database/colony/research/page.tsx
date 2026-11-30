@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 
-import { ResearchPage } from "@/components/database/ResearchPage";
+import {
+  ResearchPage,
+  type ResearchData,
+} from "@/components/database/ResearchPage";
 import { alternates } from "@/lib/alternates";
 import { serverFormat } from "@/lib/i18n/server";
 import research from "@/lib/rimworld/research.json";
@@ -17,5 +20,6 @@ export async function generateMetadata(
 }
 
 export default function ResearchDatabasePage() {
-  return <ResearchPage data={research} />;
+  // The generator writes each unlock's `kind` from the page's `UnlockKind`.
+  return <ResearchPage data={research as ResearchData} />;
 }

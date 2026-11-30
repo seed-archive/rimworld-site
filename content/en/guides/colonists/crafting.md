@@ -6,7 +6,7 @@
 
 The game decides an item's quality at the moment it is finished, from three things, and nothing else:
 
-- **The skill of the colonist who finishes it**: Crafting for weapons and apparel, Artistic for sculptures, Construction for furniture and buildings. The level counts as the colonist's sheet shows it, with gene aptitudes: Biotech's "great crafting" adds 8 levels, "strong" 4, "poor" takes 4, "awful" 8, up to 20. A level-12 crafter with great crafting makes things as a level-20 one.
+- **The skill of the colonist who finishes it**: Crafting for weapons and apparel, Artistic for sculptures, Construction for furniture and buildings. The level counts as the colonist's sheet shows it, with gene aptitudes: Biotech's ["great crafting"](/database/people/genes#AptitudeRemarkable_Crafting) adds 8 levels, "strong" 4, "poor" takes 4, "awful" 8, up to 20. A level-12 crafter with great crafting makes things as a level-20 one.
 - **Inspired creativity**: +2 quality levels on the next item, up to legendary; it also rules out awful and poor.
 - **The production specialist** (Ideology): +1 level on everything he makes, sculptures and furniture included.
 
@@ -15,34 +15,34 @@ Light, the workbench and its room, power, temperature and the colonist's sight a
 The chances, by skill and boost:
 
 | Skill | No boost: excellent or better | No boost: masterwork | Legendary, specialist (+1) | Legendary, inspired (+2) | Legendary, both (+3) |
-|---|---|---|---|---|---|
-| 6 | 2.3 % | 0.03 % | 0.03 % | 2.3 % | 22.6 % |
-| 10 | 12.7 % | 0.45 % | 0.45 % | 12.7 % | 56.4 % |
-| 12 | 21.8 % | 1.2 % | 1.2 % | 21.8 % | 74.5 % |
-| 14 | 29.5 % | 2.1 % | 2.1 % | 29.5 % | 83.8 % |
-| 17 | 42.7 % | 4.8 % | 4.8 % | 42.7 % | 93.0 % |
-| 20 | 60.1 % | 9.5 % | 9.5 % | 60.1 % | 97.5 % |
+| ----- | ----------------------------- | -------------------- | -------------------------- | ------------------------ | -------------------- |
+| 6     | 2.3 %                         | 0.03 %               | 0.03 %                     | 2.3 %                    | 22.6 %               |
+| 10    | 12.7 %                        | 0.45 %               | 0.45 %                     | 12.7 %                   | 56.4 %               |
+| 12    | 21.8 %                        | 1.2 %                | 1.2 %                      | 21.8 %                   | 74.5 %               |
+| 14    | 29.5 %                        | 2.1 %                | 2.1 %                      | 29.5 %                   | 83.8 %               |
+| 17    | 42.7 %                        | 4.8 %                | 4.8 %                      | 42.7 %                   | 93.0 %               |
+| 20    | 60.1 %                        | 9.5 %                | 9.5 %                      | 60.1 %                   | 97.5 %               |
 
 The middle result, as often beaten as not: normal from level 4 to 9, good from 10 to 17, excellent from 18. Half of the masterwork rolls are rolled again, and most fail, which is why masterwork stays rare even at 20. How quality changes an item's numbers is in the [weapons](/database/gear/weapons) and [armour](/database/gear/armour) pages.
 
 ## Getting the skill to 20 and keeping it
 
-A colonist learns **250 experience an hour** of crafting, however fast or slow he works: a slow bench does not slow learning. Passion multiplies it: none ×0.35, one flame ×1, two flames ×1.5. Fast learner and too smart add +75 %, Biotech's fast-learning gene +50 %, Royalty's learning assistant +20 %, Ideology's neural supercharge +25 %. After 4 000 experience in one day the rest of that day counts at a fifth, so long shifts stop paying after about ten hours with two flames.
+A colonist learns **250 experience an hour** of crafting, however fast or slow he works: a slow bench does not slow learning. Passion multiplies it: none ×0.35, one flame ×1, two flames ×1.5. [Fast learner](/database/people/traits#FastLearner) and [too smart](/database/people/traits#TooSmart) add +75 %, Biotech's [fast-learning gene](/database/people/genes#Learning_Fast) +50 %, Royalty's [learning assistant](/guides/colonists/bionics#brain-implants) +20 %, Ideology's neural supercharge +25 %. After 4 000 experience in one day the rest of that day counts at a fifth, so long shifts stop paying after about ten hours with two flames.
 
 Above level 9 a skill fades every day, by the colonist's own level, not counting gene aptitudes:
 
-| Level | 10 | 12 | 14 | 16 | 17 | 18 | 19 | 20 |
-|---|---|---|---|---|---|---|---|---|
-| Lost a day | 30 | 120 | 300 | 840 | 1 200 | 1 800 | 2 400 | 3 600 |
+| Level      | 10  | 12  | 14  | 16  | 17    | 18    | 19    | 20    |
+| ---------- | --- | --- | --- | --- | ----- | ----- | ----- | ----- |
+| Lost a day | 30  | 120 | 300 | 840 | 1 200 | 1 800 | 2 400 | 3 600 |
 
-Great memory halves the loss; Anomaly's perfect memory removes it. The last level, 19 to 20, costs 30 000 experience. Working 16 hours a day, two flames reach 20 in about 15 days from 19 and hold it; one flame just holds it; no passion stalls at about 17, or 19 with fast learner or too smart. A neurotrainer gives 50 000 experience at once, times the passion.
+[Great memory](/database/people/traits#GreatMemory) halves the loss; Anomaly's perfect memory removes it. The last level, 19 to 20, costs 30 000 experience. Working 16 hours a day, two flames reach 20 in about 15 days from 19 and hold it; one flame just holds it; no passion stalls at about 17, or 19 with fast learner or too smart. A neurotrainer gives 50 000 experience at once, times the passion.
 
 A great-crafting gene is the shortcut: the colonist's own level only needs to stay at 12, where the daily loss is 120, and he crafts as a 20.
 
 ## A crafter who only crafts
 
 - **The one who finishes rolls the quality.** Only the colonist who started an unfinished item can finish it, so a bill begun by a novice stays his. Set the bill's skill range so that only your best crafter takes valuable bills.
-- **An inspiration is spent on his next item that has a quality**, whatever it is: a bed he builds, a sculpture, a pair of pants. When your crafter is inspired, give him nothing else until he has finished the valuable bill: take him off construction and art, and suspend his cheap bills.
+- **An inspiration is spent on his next item that has a quality**, whatever it is: a bed he builds, a sculpture, a pair of pants. It lasts 8 days: if he has not finished a quality item by then, it is gone. When your crafter is inspired, give him nothing else until he has finished the valuable bill: take him off construction and art, and suspend his cheap bills.
 - **It counts at the finish, not at the start**: a crafter inspired halfway through a long bill still gets the boost on it.
 - Mechanoid crafters always make things as level 10, with no boost.
 
@@ -58,15 +58,15 @@ The role adds one quality level to all he makes and +50 % construction and labou
 
 A colonist can be inspired only while his mood is at 50 % or more, and the happier, the more often:
 
-| Mood | 50 % | 60 % | 70 % | 80 % | 90 % | 100 % |
-|---|---|---|---|---|---|---|
+| Mood                             | 50 %     | 60 %     | 70 %     | 80 %    | 90 %    | 100 %   |
+| -------------------------------- | -------- | -------- | -------- | ------- | ------- | ------- |
 | One inspiration on average every | 210 days | 170 days | 130 days | 90 days | 50 days | 10 days |
 
 Each inspiration is drawn from the kinds the colonist can use; **inspired creativity is weighted by his Artistic passion**, not Crafting: one flame ×2.5, two ×5. A crafter with an Artistic passion gets creativity far more often than one without. He needs Crafting, Artistic or Construction at 3 or more and working hands.
 
 Other ways to an inspiration:
 
-- **The tortured artist**: −8 mood for good, but each mental break that low mood caused ends with a 50 % chance of inspired creativity ([below](#breaking-a-tortured-artist-on-purpose)).
+- **The [tortured artist](/database/people/traits#TorturedArtist)**: −8 mood for good, but each mental break that low mood caused ends with a 50 % chance of inspired creativity ([below](#breaking-a-tortured-artist-on-purpose)).
 - Royalty's **word of inspiration** psycast gives a random inspiration.
 - Ideology's **speech** rituals can inspire the listeners (5 % each).
 - Odyssey's **psilocap**: each dose has a 2 % chance of inspired creativity, and a 1 % chance of a catatonic breakdown.

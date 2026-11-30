@@ -16,6 +16,7 @@ import { Controller, useForm, useWatch } from "react-hook-form";
 import { FormattedMessage, type IntlShape, useIntl } from "react-intl";
 
 import { DatabasePage } from "@/components/database/DatabasePage";
+import { Picture } from "@/components/database/Picture";
 import { signed, value } from "@/lib/rimworld/format";
 
 // The genes as the RimWorld generator writes them (`lib/rimworld/genes.json`),
@@ -210,7 +211,7 @@ export function GenesPage({ data }: { data: GenesData }) {
           id="pages.database.genes.guide"
           values={{
             link: (chunks: ReactNode[]) => (
-              <Link href="/guides/colonists/genes">{chunks}</Link>
+              <Link href="/guides/biotech/genes">{chunks}</Link>
             ),
           }}
         />
@@ -265,7 +266,11 @@ export function GenesPage({ data }: { data: GenesData }) {
           <TableBody>
             {shown.map((g) => (
               <TableRow key={g[0]} id={g[0]}>
-                <TableCell>{g[1]}</TableCell>
+                <TableCell>
+                  <Picture sheet="genes" def={g[0]}>
+                    {g[1]}
+                  </Picture>
+                </TableCell>
                 <TableCell>{categoryLabel.get(g[2]) ?? g[2]}</TableCell>
                 <TableCell>{g[6]}</TableCell>
                 <TableCell align="right">{g[3]}</TableCell>
@@ -307,7 +312,11 @@ export function GenesPage({ data }: { data: GenesData }) {
               const sum = (i: 3 | 4 | 5) => own.reduce((s, g) => s + g[i], 0);
               return (
                 <TableRow key={name}>
-                  <TableCell>{xenotype}</TableCell>
+                  <TableCell>
+                    <Picture sheet="genes" def={name}>
+                      {xenotype}
+                    </Picture>
+                  </TableCell>
                   <TableCell>{pack}</TableCell>
                   <TableCell>
                     <FormattedMessage
