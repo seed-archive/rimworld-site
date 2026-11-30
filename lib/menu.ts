@@ -151,6 +151,21 @@ export const MENU: MenuItem[] = [
         line: "pages.guides.food",
       },
       {
+        href: "/guides/ancient-danger",
+        id: "archive.ancientDanger",
+        line: "pages.guides.ancientDanger",
+      },
+      {
+        href: "/guides/ruins",
+        id: "archive.ruins",
+        line: "pages.guides.ruins",
+      },
+      {
+        href: "/guides/site-quests",
+        id: "archive.siteQuests",
+        line: "pages.guides.siteQuests",
+      },
+      {
         href: "/guides/mechanoids-insects",
         id: "archive.mechanoidsInsects",
         line: "pages.guides.mechanoidsInsects",
