@@ -21,7 +21,7 @@ The way down leads to a cave of burrows:
 - **2–3 dangers**, each a third: insect hives, insect cocoons, or an ambush.
 - **3–5 other finds**, each a fifth: egg sacs, boomshrooms, psilocaps and agarilux, corpses, or another high-value crate guarded by egg sacs.
 
-The queen can be tamed, against the longest odds in the game: about 1.3 % a try for a tamer of Animals 20, one try each half day, and every failure turns her on him; a taming inspiration makes it certain.
+The queen can be tamed, against the longest odds in the game: about 1.3 % a try for a tamer of Animals 20, one try each half day; a taming inspiration makes it certain. A failed try does not enrage her: only an animal of no faction turns on its tamer, and she belongs to the insects.
 
 ## The high-value crate
 
