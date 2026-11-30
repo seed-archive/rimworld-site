@@ -77,4 +77,4 @@ Gorehulks (minimum 60) in a lit granite-block room with a steel door, 93 strengt
 
 The number of doors does not matter for entities: the doors count by their average hit points, so a second door only hurts when it is weaker than the first. One entity a room, its own door, and walls between rooms are all the distance you need.
 
-Captives fed and held pay you back in work and goods; [crafting](/guides/colonists/crafting) is where a recruited prisoner's hands turn into legendary items.
+A recruited prisoner brings his genes with him, and they decide what he will be good and bad at: the [xenotypes guide](/guides/colonists/xenotypes) shows each kind of human.

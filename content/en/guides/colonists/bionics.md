@@ -132,4 +132,4 @@ Two examples, at normal quality:
 
 So a melee implant pays even on a shooter: when raiders reach him, three blows in four are the implant's. The game's own figure on a weapon's info card averages only the weapon's attacks, weighted another way, so it is not what a colonist deals; the [colonist calculator](/tools/colonist) counts the whole pool.
 
-A bionic arm makes a crafter faster, never better: the quality of what he makes depends on other things, and the [crafting guide](/guides/colonists/crafting) shows how to reach legendary.
+Not every fighter or hauler in your colony has to be a colonist: the [taming guide](/guides/colonists/taming) shows which animals are worth it and how not to lose a tamer.

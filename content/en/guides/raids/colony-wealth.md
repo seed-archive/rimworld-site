@@ -98,4 +98,4 @@ Bows, clubs and damaged weapons are worth next to nothing: an item at 60 % of it
 
 A corpse stays fresh for 2.5 days at 10 °C or warmer, longer when it is cooler (5 days at 5 °C), and **never rots below freezing**. In winter, or in a cold store, the bodies of a whole raid keep counting until you burn them. A buried body is counted too. In winter, burn them the same day.
 
-The richer your colony grows, the sooner the machines come for it: [mechanoids](/guides/raids/mechanoids).
+The richer your colony grows, the bigger the raids it must hold, and holding one without losing anyone is a matter of open ground, cover and range: [combat and defence](/guides/raids/combat).

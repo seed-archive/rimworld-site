@@ -117,4 +117,4 @@ The relatives' grief is the one no trait escapes. Each repeat of the same though
 
 Ideology rewrites many of these through precepts: a cannibal ideoligion turns human meat into +2 to +6 and makes its absence hurt, vegetarian precepts punish any meat by −4 to −24, a required execution gives +10, a "rough living" precept removes the table, rain and sleeping-outside thoughts.
 
-The cheapest boosts are the ones only some colonists need: an ascetic wants none of them, a greedy one wants his room. A colonist's genes shift his mood and his breaks too, and they come with who he is: the [xenotypes guide](/guides/colonists/xenotypes) shows what each kind of human is good and bad at.
+The cheapest boosts are the ones only some colonists need: an ascetic wants none of them, a greedy one wants his room. A colony that keeps its people happy can take in more of them, and the [recruiting guide](/guides/colonists/recruiting) shows the fastest way to get them.

@@ -47,4 +47,4 @@ Secure prisoners, slaves and tame animals can be sold; heal a prisoner first, si
 
 A prisoner given as a gift to his own faction counts at **twice** his value toward goodwill, which usually beats selling him; releasing him healthy is free and worth 12 goodwill. Both are on the [relations page](/guides/world/relations), with gifts by caravan and transport pod. Prisoners of a faction you want as a friend are better given back than sold.
 
-Friendly factions also send you work: what each quest asks and pays is in the [quests](/quests).
+The towns that buy what you make lie tiles away, and the [caravans guide](/guides/world/caravans) shows how to get your goods there fast and come back alive.
