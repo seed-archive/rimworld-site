@@ -22,7 +22,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"],
+      "meat": 301,
+      "leather": 86,
+      "leatherLabel": "bearskin",
+      "gestation": 10,
+      "litter": [1, 1],
+      "adultDays": 30,
+      "life": 22,
+      "comfy": [-40, 40]
     },
     {
       "def": "Bear_Polar",
@@ -46,7 +54,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"],
+      "meat": 301,
+      "leather": 86,
+      "leatherLabel": "bearskin",
+      "gestation": 10,
+      "litter": [1, 1],
+      "adultDays": 30,
+      "life": 22,
+      "comfy": [-55, 40]
     },
     {
       "def": "Ostrich",
@@ -74,7 +90,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 140,
+      "leather": 40,
+      "leatherLabel": "birdskin",
+      "gestation": null,
+      "litter": null,
+      "adultDays": 13.332,
+      "life": 45,
+      "comfy": [-8, 50]
     },
     {
       "def": "Emu",
@@ -102,7 +126,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 84,
+      "leather": 28,
+      "leatherLabel": "birdskin",
+      "gestation": null,
+      "litter": null,
+      "adultDays": 13.332,
+      "life": 45,
+      "comfy": [-8, 50]
     },
     {
       "def": "Cassowary",
@@ -130,7 +162,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 84,
+      "leather": 28,
+      "leatherLabel": "birdskin",
+      "gestation": null,
+      "litter": null,
+      "adultDays": 13.332,
+      "life": 45,
+      "comfy": [-8, 50]
     },
     {
       "def": "Cougar",
@@ -154,7 +194,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["Meat", "Corpse", "AnimalProduct"]
+      "diet": ["Meat", "Corpse", "AnimalProduct"],
+      "meat": 140,
+      "leather": 40,
+      "leatherLabel": "panthera fur",
+      "gestation": 10,
+      "litter": [1, 1],
+      "adultDays": 30,
+      "life": 13,
+      "comfy": [-25, 40]
     },
     {
       "def": "Panther",
@@ -178,7 +226,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["Meat", "Corpse", "AnimalProduct"]
+      "diet": ["Meat", "Corpse", "AnimalProduct"],
+      "meat": 140,
+      "leather": 40,
+      "leatherLabel": "panthera fur",
+      "gestation": 10,
+      "litter": [1, 1],
+      "adultDays": 30,
+      "life": 13,
+      "comfy": [-8, 50]
     },
     {
       "def": "Lynx",
@@ -199,7 +255,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["Meat", "Corpse", "AnimalProduct"]
+      "diet": ["Meat", "Corpse", "AnimalProduct"],
+      "meat": 84,
+      "leather": 28,
+      "leatherLabel": "panthera fur",
+      "gestation": 10,
+      "litter": [1, 1],
+      "adultDays": 30,
+      "life": 9,
+      "comfy": [-50, 40]
     },
     {
       "def": "Cat",
@@ -217,7 +281,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["Meat", "Corpse", "AnimalProduct"]
+      "diet": ["Meat", "Corpse", "AnimalProduct"],
+      "meat": 45,
+      "leather": 20,
+      "leatherLabel": "lightleather",
+      "gestation": 10,
+      "litter": [1, 4],
+      "adultDays": 24,
+      "life": 10,
+      "comfy": [-25, 40]
     },
     {
       "def": "YorkshireTerrier",
@@ -239,7 +311,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"],
+      "meat": 45,
+      "leather": 20,
+      "leatherLabel": "dog leather",
+      "gestation": 10,
+      "litter": [1, 4],
+      "adultDays": 18,
+      "life": 15,
+      "comfy": [-15, 40]
     },
     {
       "def": "GuineaPig",
@@ -257,7 +337,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 31,
+      "leather": 16,
+      "leatherLabel": "guinea pig fur",
+      "gestation": 6.66,
+      "litter": [1, 3],
+      "adultDays": 12,
+      "life": 4,
+      "comfy": [-15, 55]
     },
     {
       "def": "LabradorRetriever",
@@ -281,7 +369,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"],
+      "meat": 105,
+      "leather": 33,
+      "leatherLabel": "dog leather",
+      "gestation": 10,
+      "litter": [1, 4],
+      "adultDays": 30,
+      "life": 12,
+      "comfy": [-30, 40]
     },
     {
       "def": "Husky",
@@ -305,7 +401,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"],
+      "meat": 120,
+      "leather": 36,
+      "leatherLabel": "dog leather",
+      "gestation": 10,
+      "litter": [1, 3],
+      "adultDays": 30,
+      "life": 12,
+      "comfy": [-50, 40]
     },
     {
       "def": "Monkey",
@@ -327,7 +431,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 49,
+      "leather": 21,
+      "leatherLabel": "lightleather",
+      "gestation": 6.66,
+      "litter": [1, 1],
+      "adultDays": 15.96,
+      "life": 30,
+      "comfy": [-5, 50]
     },
     {
       "def": "Chicken",
@@ -355,7 +467,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 42,
+      "leather": 0,
+      "leatherLabel": null,
+      "gestation": null,
+      "litter": null,
+      "adultDays": 12,
+      "life": 6,
+      "comfy": [-10, 40]
     },
     {
       "def": "Duck",
@@ -383,7 +503,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 42,
+      "leather": 0,
+      "leatherLabel": null,
+      "gestation": null,
+      "litter": null,
+      "adultDays": 12,
+      "life": 6,
+      "comfy": [-10, 40]
     },
     {
       "def": "Turkey",
@@ -411,7 +539,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 84,
+      "leather": 28,
+      "leatherLabel": "birdskin",
+      "gestation": null,
+      "litter": null,
+      "adultDays": 12,
+      "life": 9,
+      "comfy": [-8, 40]
     },
     {
       "def": "Goose",
@@ -439,7 +575,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 84,
+      "leather": 26,
+      "leatherLabel": "birdskin",
+      "gestation": null,
+      "litter": null,
+      "adultDays": 12,
+      "life": 8,
+      "comfy": [-10, 40]
     },
     {
       "def": "Cow",
@@ -467,7 +611,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 336,
+      "leather": 96,
+      "leatherLabel": "plainleather",
+      "gestation": 6.66,
+      "litter": [1, 1],
+      "adultDays": 19.997999999999998,
+      "life": 22,
+      "comfy": [-10, 40]
     },
     {
       "def": "Boomalope",
@@ -495,7 +647,15 @@
           "femaleOnly": false
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 280,
+      "leather": 80,
+      "leatherLabel": "plainleather",
+      "gestation": 6.66,
+      "litter": [1, 1],
+      "adultDays": 19.997999999999998,
+      "life": 15,
+      "comfy": [-15, 40]
     },
     {
       "def": "Muffalo",
@@ -523,7 +683,15 @@
           "femaleOnly": false
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 336,
+      "leather": 96,
+      "leatherLabel": "bluefur",
+      "gestation": 6.66,
+      "litter": [1, 1],
+      "adultDays": 19.997999999999998,
+      "life": 15,
+      "comfy": [-55, 45]
     },
     {
       "def": "Bison",
@@ -551,7 +719,15 @@
           "femaleOnly": false
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 336,
+      "leather": 96,
+      "leatherLabel": "plainleather",
+      "gestation": 6.66,
+      "litter": [1, 1],
+      "adultDays": 19.997999999999998,
+      "life": 15,
+      "comfy": [-55, 45]
     },
     {
       "def": "Dromedary",
@@ -579,7 +755,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 294,
+      "leather": 84,
+      "leatherLabel": "camelhide",
+      "gestation": 6.66,
+      "litter": [1, 1],
+      "adultDays": 19.997999999999998,
+      "life": 45,
+      "comfy": [-22, 60]
     },
     {
       "def": "Goat",
@@ -607,7 +791,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 105,
+      "leather": 33,
+      "leatherLabel": "plainleather",
+      "gestation": 5.61,
+      "litter": [1, 1],
+      "adultDays": 15.96,
+      "life": 12,
+      "comfy": [-20, 40]
     },
     {
       "def": "Elk",
@@ -635,7 +827,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 294,
+      "leather": 84,
+      "leatherLabel": "plainleather",
+      "gestation": 6.66,
+      "litter": [1, 1],
+      "adultDays": 19.997999999999998,
+      "life": 18,
+      "comfy": [-50, 40]
     },
     {
       "def": "Yak",
@@ -663,7 +863,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 294,
+      "leather": 84,
+      "leatherLabel": "plainleather",
+      "gestation": 6.66,
+      "litter": [1, 1],
+      "adultDays": 19.997999999999998,
+      "life": 22,
+      "comfy": [-45, 40]
     },
     {
       "def": "Caribou",
@@ -691,7 +899,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 140,
+      "leather": 40,
+      "leatherLabel": "plainleather",
+      "gestation": 6.66,
+      "litter": [1, 1],
+      "adultDays": 18,
+      "life": 18,
+      "comfy": [-50, 40]
     },
     {
       "def": "Horse",
@@ -709,7 +925,15 @@
       "capacity": 84,
       "riding": 1.6,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 336,
+      "leather": 96,
+      "leatherLabel": "plainleather",
+      "gestation": 6.66,
+      "litter": [1, 1],
+      "adultDays": 19.997999999999998,
+      "life": 30,
+      "comfy": [-35, 45]
     },
     {
       "def": "Donkey",
@@ -727,7 +951,15 @@
       "capacity": 49,
       "riding": 1.3,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 196,
+      "leather": 56,
+      "leatherLabel": "plainleather",
+      "gestation": 6.66,
+      "litter": [1, 1],
+      "adultDays": 19.997999999999998,
+      "life": 24,
+      "comfy": [-25, 45]
     },
     {
       "def": "Elephant",
@@ -751,7 +983,15 @@
       "capacity": 140,
       "riding": 1.3,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 560,
+      "leather": 160,
+      "leatherLabel": "elephant leather",
+      "gestation": 13.32,
+      "litter": [1, 1],
+      "adultDays": 39.96,
+      "life": 50,
+      "comfy": [-12, 50]
     },
     {
       "def": "Rhinoceros",
@@ -772,7 +1012,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 420,
+      "leather": 120,
+      "leatherLabel": "rhinoceros leather",
+      "gestation": 13.32,
+      "litter": [1, 1],
+      "adultDays": 33,
+      "life": 45,
+      "comfy": [-8, 40]
     },
     {
       "def": "Hare",
@@ -790,7 +1038,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 31,
+      "leather": 16,
+      "leatherLabel": "lightleather",
+      "gestation": 5.661,
+      "litter": [1, 3],
+      "adultDays": 13.332,
+      "life": 8,
+      "comfy": [-30, 40]
     },
     {
       "def": "Snowhare",
@@ -808,7 +1064,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 31,
+      "leather": 16,
+      "leatherLabel": "lightleather",
+      "gestation": 5.661,
+      "litter": [1, 3],
+      "adultDays": 13.332,
+      "life": 8,
+      "comfy": [-55, 40]
     },
     {
       "def": "Megascarab",
@@ -829,7 +1093,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"],
+      "meat": 31,
+      "leather": 0,
+      "leatherLabel": null,
+      "gestation": null,
+      "litter": [1, 1],
+      "adultDays": 24,
+      "life": 10,
+      "comfy": [0, 60]
     },
     {
       "def": "Spelopede",
@@ -853,7 +1125,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"],
+      "meat": 112,
+      "leather": 0,
+      "leatherLabel": null,
+      "gestation": null,
+      "litter": [1, 1],
+      "adultDays": 12,
+      "life": 6,
+      "comfy": [-25, 60]
     },
     {
       "def": "Megaspider",
@@ -877,7 +1157,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"],
+      "meat": 168,
+      "leather": 0,
+      "leatherLabel": null,
+      "gestation": null,
+      "litter": [1, 1],
+      "adultDays": 12,
+      "life": 6,
+      "comfy": [-40, 60]
     },
     {
       "def": "Thrumbo",
@@ -901,7 +1189,15 @@
       "capacity": null,
       "riding": 1.6,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant", "Tree"]
+      "diet": ["VegetableOrFruit", "Plant", "Tree"],
+      "meat": 560,
+      "leather": 160,
+      "leatherLabel": "thrumbofur",
+      "gestation": 20,
+      "litter": [1, 1],
+      "adultDays": 79.92,
+      "life": 220,
+      "comfy": [-65, 50]
     },
     {
       "def": "Cobra",
@@ -929,7 +1225,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["Meat", "Corpse", "AnimalProduct"]
+      "diet": ["Meat", "Corpse", "AnimalProduct"],
+      "meat": 36,
+      "leather": 18,
+      "leatherLabel": "lizardskin",
+      "gestation": null,
+      "litter": null,
+      "adultDays": 30,
+      "life": 20,
+      "comfy": [0, 60]
     },
     {
       "def": "Tortoise",
@@ -957,7 +1261,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 70,
+      "leather": 25,
+      "leatherLabel": "lizardskin",
+      "gestation": null,
+      "litter": null,
+      "adultDays": 13.332,
+      "life": 180,
+      "comfy": [0, 50]
     },
     {
       "def": "Alphabeaver",
@@ -975,7 +1287,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Tree"]
+      "diet": ["VegetableOrFruit", "Tree"],
+      "meat": 63,
+      "leather": 24,
+      "leatherLabel": "lightleather",
+      "gestation": 8.5,
+      "litter": [1, 4],
+      "adultDays": 19.997999999999998,
+      "life": 12,
+      "comfy": [-40, 40]
     },
     {
       "def": "Pig",
@@ -993,7 +1313,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 238,
+      "leather": 68,
+      "leatherLabel": "pigskin",
+      "gestation": 5.661,
+      "litter": [1, 2],
+      "adultDays": 19.997999999999998,
+      "life": 12,
+      "comfy": [-5, 40]
     },
     {
       "def": "WildBoar",
@@ -1011,7 +1339,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 119,
+      "leather": 36,
+      "leatherLabel": "pigskin",
+      "gestation": 5.661,
+      "litter": [1, 2],
+      "adultDays": 19.997999999999998,
+      "life": 12,
+      "comfy": [-23, 40]
     },
     {
       "def": "Ibex",
@@ -1029,7 +1365,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 140,
+      "leather": 40,
+      "leatherLabel": "plainleather",
+      "gestation": 5.661,
+      "litter": [1, 1],
+      "adultDays": 13.332,
+      "life": 15,
+      "comfy": [-30, 40]
     },
     {
       "def": "Deer",
@@ -1047,7 +1391,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 168,
+      "leather": 48,
+      "leatherLabel": "plainleather",
+      "gestation": 5.661,
+      "litter": [1, 1],
+      "adultDays": 19.997999999999998,
+      "life": 15,
+      "comfy": [-30, 40]
     },
     {
       "def": "Gazelle",
@@ -1065,7 +1417,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 98,
+      "leather": 31,
+      "leatherLabel": "plainleather",
+      "gestation": 5.661,
+      "litter": [1, 1],
+      "adultDays": 13.332,
+      "life": 12,
+      "comfy": [-10, 40]
     },
     {
       "def": "Chinchilla",
@@ -1083,7 +1443,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 49,
+      "leather": 21,
+      "leatherLabel": "chinchilla fur",
+      "gestation": 5.661,
+      "litter": [1, 3],
+      "adultDays": 13.332,
+      "life": 9,
+      "comfy": [-15, 55]
     },
     {
       "def": "Sheep",
@@ -1111,7 +1479,15 @@
           "femaleOnly": false
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 105,
+      "leather": 33,
+      "leatherLabel": "plainleather",
+      "gestation": 5.661,
+      "litter": [1, 2],
+      "adultDays": 19.997999999999998,
+      "life": 12,
+      "comfy": [-20, 45]
     },
     {
       "def": "Alpaca",
@@ -1139,7 +1515,15 @@
           "femaleOnly": false
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 140,
+      "leather": 40,
+      "leatherLabel": "camelhide",
+      "gestation": 6.66,
+      "litter": [1, 1],
+      "adultDays": 19.997999999999998,
+      "life": 15,
+      "comfy": [-20, 45]
     },
     {
       "def": "Megasloth",
@@ -1173,7 +1557,15 @@
           "femaleOnly": false
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 560,
+      "leather": 160,
+      "leatherLabel": "heavy fur",
+      "gestation": 13.32,
+      "litter": [1, 1],
+      "adultDays": 39.995999999999995,
+      "life": 20,
+      "comfy": [-55, 40]
     },
     {
       "def": "Capybara",
@@ -1191,7 +1583,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 105,
+      "leather": 33,
+      "leatherLabel": "lightleather",
+      "gestation": 5.661,
+      "litter": [1, 2],
+      "adultDays": 19.997999999999998,
+      "life": 12,
+      "comfy": [-10, 50]
     },
     {
       "def": "Squirrel",
@@ -1209,7 +1609,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 31,
+      "leather": 16,
+      "leatherLabel": "lightleather",
+      "gestation": 5.661,
+      "litter": [1, 2],
+      "adultDays": 13.332,
+      "life": 8,
+      "comfy": [-35, 40]
     },
     {
       "def": "Rat",
@@ -1227,7 +1635,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 31,
+      "leather": 16,
+      "leatherLabel": "lightleather",
+      "gestation": 5.661,
+      "litter": [1, 3],
+      "adultDays": 13.332,
+      "life": 8,
+      "comfy": [-30, 40]
     },
     {
       "def": "Boomrat",
@@ -1245,7 +1661,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 31,
+      "leather": 16,
+      "leatherLabel": "lightleather",
+      "gestation": 5.661,
+      "litter": [1, 3],
+      "adultDays": 13.332,
+      "life": 8,
+      "comfy": [-15, 40]
     },
     {
       "def": "Raccoon",
@@ -1263,7 +1687,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 56,
+      "leather": 22,
+      "leatherLabel": "lightleather",
+      "gestation": 5.661,
+      "litter": [1, 3],
+      "adultDays": 13.332,
+      "life": 8,
+      "comfy": [-30, 40]
     },
     {
       "def": "Iguana",
@@ -1291,7 +1723,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 56,
+      "leather": 22,
+      "leatherLabel": "lizardskin",
+      "gestation": null,
+      "litter": null,
+      "adultDays": 13.332,
+      "life": 12,
+      "comfy": [0, 60]
     },
     {
       "def": "Warg",
@@ -1313,7 +1753,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["Meat", "Corpse"]
+      "diet": ["Meat", "Corpse"],
+      "meat": 196,
+      "leather": 56,
+      "leatherLabel": "wolfskin",
+      "gestation": 10,
+      "litter": [1, 3],
+      "adultDays": 30,
+      "life": 15,
+      "comfy": [-40, 40]
     },
     {
       "def": "Wolf_Timber",
@@ -1337,7 +1785,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["Meat", "Corpse"]
+      "diet": ["Meat", "Corpse"],
+      "meat": 119,
+      "leather": 36,
+      "leatherLabel": "wolfskin",
+      "gestation": 10,
+      "litter": [1, 3],
+      "adultDays": 30,
+      "life": 12,
+      "comfy": [-40, 40]
     },
     {
       "def": "Wolf_Arctic",
@@ -1361,7 +1817,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["Meat", "Corpse"]
+      "diet": ["Meat", "Corpse"],
+      "meat": 119,
+      "leather": 36,
+      "leatherLabel": "wolfskin",
+      "gestation": 10,
+      "litter": [1, 3],
+      "adultDays": 30,
+      "life": 12,
+      "comfy": [-55, 40]
     },
     {
       "def": "Fox_Fennec",
@@ -1382,7 +1846,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["Meat", "Corpse"]
+      "diet": ["Meat", "Corpse"],
+      "meat": 77,
+      "leather": 27,
+      "leatherLabel": "foxfur",
+      "gestation": 10,
+      "litter": [1, 3],
+      "adultDays": 19.997999999999998,
+      "life": 9,
+      "comfy": [-30, 40]
     },
     {
       "def": "Fox_Red",
@@ -1403,7 +1875,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["Meat", "Corpse"]
+      "diet": ["Meat", "Corpse"],
+      "meat": 77,
+      "leather": 27,
+      "leatherLabel": "foxfur",
+      "gestation": 10,
+      "litter": [1, 3],
+      "adultDays": 19.997999999999998,
+      "life": 9,
+      "comfy": [-35, 40]
     },
     {
       "def": "Fox_Arctic",
@@ -1424,7 +1904,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["Meat", "Corpse"]
+      "diet": ["Meat", "Corpse"],
+      "meat": 77,
+      "leather": 27,
+      "leatherLabel": "foxfur",
+      "gestation": 10,
+      "litter": [1, 3],
+      "adultDays": 19.997999999999998,
+      "life": 9,
+      "comfy": [-50, 40]
     },
     {
       "def": "WasteRat",
@@ -1445,7 +1933,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 42,
+      "leather": 19,
+      "leatherLabel": "lightleather",
+      "gestation": 5.661,
+      "litter": [1, 3],
+      "adultDays": 13.332,
+      "life": 6,
+      "comfy": [-40, 40]
     },
     {
       "def": "Toxalope",
@@ -1463,7 +1959,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 196,
+      "leather": 56,
+      "leatherLabel": "plainleather",
+      "gestation": 6.66,
+      "litter": [1, 1],
+      "adultDays": 19.997999999999998,
+      "life": 10,
+      "comfy": [-15, 40]
     },
     {
       "def": "BogHound",
@@ -1485,7 +1989,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"],
+      "meat": 119,
+      "leather": 36,
+      "leatherLabel": "dog leather",
+      "gestation": 10,
+      "litter": [1, 4],
+      "adultDays": 30,
+      "life": 12,
+      "comfy": [-30, 40]
     },
     {
       "def": "MonitorLizard",
@@ -1513,7 +2025,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["Meat", "Corpse"]
+      "diet": ["Meat", "Corpse"],
+      "meat": 84,
+      "leather": 28,
+      "leatherLabel": "lizardskin",
+      "gestation": null,
+      "litter": null,
+      "adultDays": 13.332,
+      "life": 12,
+      "comfy": [0, 60]
     },
     {
       "def": "PrairieDog",
@@ -1531,7 +2051,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 31,
+      "leather": 16,
+      "leatherLabel": "lightleather",
+      "gestation": 5.661,
+      "litter": [1, 3],
+      "adultDays": 13.332,
+      "life": 8,
+      "comfy": [-30, 40]
     },
     {
       "def": "Porcupine",
@@ -1549,7 +2077,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 49,
+      "leather": 21,
+      "leatherLabel": "lightleather",
+      "gestation": 5.661,
+      "litter": [1, 3],
+      "adultDays": 13.332,
+      "life": 8,
+      "comfy": [-30, 40]
     },
     {
       "def": "Mastodon",
@@ -1583,7 +2119,15 @@
           "femaleOnly": false
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 630,
+      "leather": 180,
+      "leatherLabel": "mastodon leather",
+      "gestation": 14,
+      "litter": [1, 1],
+      "adultDays": 39.96,
+      "life": 50,
+      "comfy": [-55, 40]
     },
     {
       "def": "Cat_Scimitar",
@@ -1607,7 +2151,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["Meat", "Corpse", "AnimalProduct"]
+      "diet": ["Meat", "Corpse", "AnimalProduct"],
+      "meat": 182,
+      "leather": 52,
+      "leatherLabel": "panthera fur",
+      "gestation": 10,
+      "litter": [1, 1],
+      "adultDays": 30,
+      "life": 13,
+      "comfy": [-40, 40]
     },
     {
       "def": "Wolverine",
@@ -1625,7 +2177,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["Meat", "Corpse"]
+      "diet": ["Meat", "Corpse"],
+      "meat": 98,
+      "leather": 31,
+      "leatherLabel": "lightleather",
+      "gestation": 8,
+      "litter": [1, 3],
+      "adultDays": 13.332,
+      "life": 6,
+      "comfy": [-50, 40]
     },
     {
       "def": "Wolf_Great",
@@ -1649,7 +2209,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["Meat", "Corpse"]
+      "diet": ["Meat", "Corpse"],
+      "meat": 210,
+      "leather": 60,
+      "leatherLabel": "wolfskin",
+      "gestation": 10,
+      "litter": [1, 3],
+      "adultDays": 30,
+      "life": 18,
+      "comfy": [-50, 40]
     },
     {
       "def": "Moose",
@@ -1667,7 +2235,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 350,
+      "leather": 100,
+      "leatherLabel": "plainleather",
+      "gestation": 6.66,
+      "litter": [1, 1],
+      "adultDays": 19.997999999999998,
+      "life": 18,
+      "comfy": [-65, 40]
     },
     {
       "def": "AlphaThrumbo",
@@ -1691,7 +2267,15 @@
       "capacity": null,
       "riding": 2,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant", "Tree"]
+      "diet": ["VegetableOrFruit", "Plant", "Tree"],
+      "meat": 700,
+      "leather": 200,
+      "leatherLabel": "thrumbomane",
+      "gestation": 20,
+      "litter": [1, 1],
+      "adultDays": 79.92,
+      "life": 500,
+      "comfy": [-65, 50]
     },
     {
       "def": "Muskox",
@@ -1719,7 +2303,15 @@
           "femaleOnly": false
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 350,
+      "leather": 100,
+      "leatherLabel": "plainleather",
+      "gestation": 6.66,
+      "litter": [1, 1],
+      "adultDays": 19.997999999999998,
+      "life": 18,
+      "comfy": [-65, 40]
     },
     {
       "def": "Tiger",
@@ -1743,7 +2335,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["Meat", "Corpse", "AnimalProduct"]
+      "diet": ["Meat", "Corpse", "AnimalProduct"],
+      "meat": 196,
+      "leather": 56,
+      "leatherLabel": "panthera fur",
+      "gestation": 10,
+      "litter": [1, 1],
+      "adultDays": 30,
+      "life": 13,
+      "comfy": [-8, 50]
     },
     {
       "def": "Mink",
@@ -1761,7 +2361,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"],
+      "meat": 49,
+      "leather": 21,
+      "leatherLabel": "mink fur",
+      "gestation": 5.661,
+      "litter": [1, 2],
+      "adultDays": 13.332,
+      "life": 10,
+      "comfy": [-45, 40]
     },
     {
       "def": "Gorilla",
@@ -1785,7 +2393,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 280,
+      "leather": 80,
+      "leatherLabel": "lightleather",
+      "gestation": 6.66,
+      "litter": [1, 1],
+      "adultDays": 15.96,
+      "life": 40,
+      "comfy": [-10, 50]
     },
     {
       "def": "Badger",
@@ -1803,7 +2419,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 84,
+      "leather": 28,
+      "leatherLabel": "lightleather",
+      "gestation": 5.661,
+      "litter": [1, 3],
+      "adultDays": 13.332,
+      "life": 20,
+      "comfy": [-35, 40]
     },
     {
       "def": "Panda",
@@ -1825,7 +2449,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 210,
+      "leather": 60,
+      "leatherLabel": "bearskin",
+      "gestation": 10,
+      "litter": [1, 1],
+      "adultDays": 30,
+      "life": 22,
+      "comfy": [-10, 50]
     },
     {
       "def": "Hippo",
@@ -1843,7 +2475,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 392,
+      "leather": 112,
+      "leatherLabel": "hippo leather",
+      "gestation": 13.32,
+      "litter": [1, 1],
+      "adultDays": 33,
+      "life": 50,
+      "comfy": [-8, 40]
     },
     {
       "def": "Megavole",
@@ -1865,7 +2505,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 112,
+      "leather": 34,
+      "leatherLabel": "lightleather",
+      "gestation": 5.661,
+      "litter": [1, 3],
+      "adultDays": 13.332,
+      "life": 8,
+      "comfy": [-15, 40]
     },
     {
       "def": "Armadillo",
@@ -1883,7 +2531,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 56,
+      "leather": 22,
+      "leatherLabel": "armadillo leather",
+      "gestation": 5.661,
+      "litter": [1, 3],
+      "adultDays": 13.332,
+      "life": 14,
+      "comfy": [-10, 55]
     },
     {
       "def": "Alligator",
@@ -1911,7 +2567,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["Meat", "Corpse"]
+      "diet": ["Meat", "Corpse"],
+      "meat": 210,
+      "leather": 60,
+      "leatherLabel": "lizardskin",
+      "gestation": null,
+      "litter": null,
+      "adultDays": 13.332,
+      "life": 40,
+      "comfy": [-10, 60]
     },
     {
       "def": "Bullfrog",
@@ -1929,7 +2593,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 31,
+      "leather": 16,
+      "leatherLabel": "lightleather",
+      "gestation": 5.661,
+      "litter": [1, 1],
+      "adultDays": 13.332,
+      "life": 8,
+      "comfy": [-10, 40]
     },
     {
       "def": "ColossusToad",
@@ -1950,7 +2622,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 112,
+      "leather": 34,
+      "leatherLabel": "lightleather",
+      "gestation": 5.661,
+      "litter": [1, 1],
+      "adultDays": 13.332,
+      "life": 8,
+      "comfy": [-10, 50]
     },
     {
       "def": "LavaSnail",
@@ -1968,7 +2648,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 126,
+      "leather": 0,
+      "leatherLabel": null,
+      "gestation": 6.66,
+      "litter": [1, 3],
+      "adultDays": 13.332,
+      "life": 22,
+      "comfy": [0, 70]
     },
     {
       "def": "Sparrow",
@@ -1996,7 +2684,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 23,
+      "leather": 0,
+      "leatherLabel": null,
+      "gestation": null,
+      "litter": null,
+      "adultDays": 12,
+      "life": 4,
+      "comfy": [-15, 40]
     },
     {
       "def": "Crow",
@@ -2028,7 +2724,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"],
+      "meat": 26,
+      "leather": 0,
+      "leatherLabel": null,
+      "gestation": null,
+      "litter": null,
+      "adultDays": 12,
+      "life": 4,
+      "comfy": [-10, 40]
     },
     {
       "def": "Bluebird",
@@ -2056,7 +2760,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 26,
+      "leather": 0,
+      "leatherLabel": null,
+      "gestation": null,
+      "litter": null,
+      "adultDays": 12,
+      "life": 4,
+      "comfy": [-10, 40]
     },
     {
       "def": "Quail",
@@ -2084,7 +2796,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 36,
+      "leather": 0,
+      "leatherLabel": null,
+      "gestation": null,
+      "litter": null,
+      "adultDays": 12,
+      "life": 4,
+      "comfy": [-10, 40]
     },
     {
       "def": "Macaw",
@@ -2115,7 +2835,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 49,
+      "leather": 0,
+      "leatherLabel": null,
+      "gestation": null,
+      "litter": null,
+      "adultDays": 30,
+      "life": 50,
+      "comfy": [-10, 50]
     },
     {
       "def": "Flamingo",
@@ -2143,7 +2871,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 84,
+      "leather": 28,
+      "leatherLabel": "birdskin",
+      "gestation": null,
+      "litter": null,
+      "adultDays": 12,
+      "life": 9,
+      "comfy": [0, 40]
     },
     {
       "def": "Heron",
@@ -2171,7 +2907,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 84,
+      "leather": 28,
+      "leatherLabel": "birdskin",
+      "gestation": null,
+      "litter": null,
+      "adultDays": 12,
+      "life": 9,
+      "comfy": [0, 40]
     },
     {
       "def": "Swan",
@@ -2199,7 +2943,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 84,
+      "leather": 28,
+      "leatherLabel": "birdskin",
+      "gestation": null,
+      "litter": null,
+      "adultDays": 12,
+      "life": 9,
+      "comfy": [0, 40]
     },
     {
       "def": "Peacock",
@@ -2227,7 +2979,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Plant"]
+      "diet": ["VegetableOrFruit", "Plant"],
+      "meat": 84,
+      "leather": 28,
+      "leatherLabel": "birdskin",
+      "gestation": null,
+      "litter": null,
+      "adultDays": 12,
+      "life": 9,
+      "comfy": [0, 40]
     },
     {
       "def": "Vulture",
@@ -2258,7 +3018,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["Meat", "Corpse"]
+      "diet": ["Meat", "Corpse"],
+      "meat": 84,
+      "leather": 28,
+      "leatherLabel": "birdskin",
+      "gestation": null,
+      "litter": null,
+      "adultDays": 12,
+      "life": 9,
+      "comfy": [0, 40]
     },
     {
       "def": "Penguin",
@@ -2286,7 +3054,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["Meat", "Corpse"]
+      "diet": ["Meat", "Corpse"],
+      "meat": 84,
+      "leather": 28,
+      "leatherLabel": "birdskin",
+      "gestation": null,
+      "litter": null,
+      "adultDays": 12,
+      "life": 12,
+      "comfy": [-70, 30]
     },
     {
       "def": "Walrus",
@@ -2304,7 +3080,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["Meat", "Corpse"]
+      "diet": ["Meat", "Corpse"],
+      "meat": 280,
+      "leather": 80,
+      "leatherLabel": "sealskin",
+      "gestation": 6.66,
+      "litter": [1, 2],
+      "adultDays": 19.997999999999998,
+      "life": 12,
+      "comfy": [-55, 40]
     },
     {
       "def": "SeaLion",
@@ -2327,7 +3111,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["Meat", "Corpse"]
+      "diet": ["Meat", "Corpse"],
+      "meat": 168,
+      "leather": 48,
+      "leatherLabel": "sealskin",
+      "gestation": 5.661,
+      "litter": [1, 2],
+      "adultDays": 19.997999999999998,
+      "life": 12,
+      "comfy": [-40, 40]
     },
     {
       "def": "Seal",
@@ -2351,7 +3143,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["Meat", "Corpse"]
+      "diet": ["Meat", "Corpse"],
+      "meat": 112,
+      "leather": 34,
+      "leatherLabel": "sealskin",
+      "gestation": 5.661,
+      "litter": [1, 2],
+      "adultDays": 19.997999999999998,
+      "life": 12,
+      "comfy": [-20, 40]
     },
     {
       "def": "HermitCrab",
@@ -2369,7 +3169,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 31,
+      "leather": 0,
+      "leatherLabel": null,
+      "gestation": 5.661,
+      "litter": [1, 3],
+      "adultDays": 13.332,
+      "life": 60,
+      "comfy": [0, 60]
     },
     {
       "def": "StoneCrab",
@@ -2387,7 +3195,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 42,
+      "leather": 0,
+      "leatherLabel": null,
+      "gestation": 5.661,
+      "litter": [1, 3],
+      "adultDays": 13.332,
+      "life": 8,
+      "comfy": [0, 60]
     },
     {
       "def": "SeaTurtle",
@@ -2415,7 +3231,15 @@
           "femaleOnly": true
         }
       ],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 70,
+      "leather": 25,
+      "leatherLabel": "lizardskin",
+      "gestation": null,
+      "litter": null,
+      "adultDays": 13.332,
+      "life": 80,
+      "comfy": [0, 50]
     },
     {
       "def": "Otter",
@@ -2436,7 +3260,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "Plant"],
+      "meat": 56,
+      "leather": 22,
+      "leatherLabel": "lightleather",
+      "gestation": 5.661,
+      "litter": [1, 3],
+      "adultDays": 13.332,
+      "life": 8,
+      "comfy": [-30, 40]
     },
     {
       "def": "Larva",
@@ -2458,7 +3290,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"],
+      "meat": 31,
+      "leather": 0,
+      "leatherLabel": null,
+      "gestation": null,
+      "litter": [1, 1],
+      "adultDays": 0,
+      "life": 4,
+      "comfy": [0, 60]
     },
     {
       "def": "HiveQueen",
@@ -2482,7 +3322,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"],
+      "meat": 630,
+      "leather": 0,
+      "leatherLabel": null,
+      "gestation": null,
+      "litter": [1, 1],
+      "adultDays": 0,
+      "life": 75,
+      "comfy": [-40, 60]
     },
     {
       "def": "Locust",
@@ -2504,7 +3352,15 @@
       "capacity": null,
       "riding": null,
       "products": [],
-      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"]
+      "diet": ["VegetableOrFruit", "Meat", "Corpse", "AnimalProduct"],
+      "meat": 84,
+      "leather": 0,
+      "leatherLabel": null,
+      "gestation": null,
+      "litter": [1, 1],
+      "adultDays": 24,
+      "life": 10,
+      "comfy": [-10, 60]
     }
   ]
 }

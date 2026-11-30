@@ -8,9 +8,9 @@
 
 A colonist's genes add up. Two genes of +1 make +2; a gene of +1 and one of −1 make 0, so a weakness pays for a strength. The total sets how fast he gets hungry:
 
-| Metabolism | −5 | −4 | −3 | −2 | −1 | 0 | +1 | +2 | +3 | +4 | +5 |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Hunger | ×2.25 | ×2 | ×1.75 | ×1.5 | ×1.25 | ×1 | ×0.9 | ×0.8 | ×0.7 | ×0.6 | ×0.5 |
+| Metabolism | −5    | −4  | −3    | −2   | −1    | 0   | +1   | +2   | +3   | +4   | +5   |
+| ---------- | ----- | --- | ----- | ---- | ----- | --- | ---- | ---- | ---- | ---- | ---- |
+| Hunger     | ×2.25 | ×2  | ×1.75 | ×1.5 | ×1.25 | ×1  | ×0.9 | ×0.8 | ×0.7 | ×0.6 | ×0.5 |
 
 A xenogerm cannot be assembled below −5. Beyond −5 and +5 the hunger stays at the end values, so a total of +7 eats no less than +5: the extra weaknesses buy nothing.
 
@@ -36,9 +36,9 @@ A genepack decays unless it sits in a **gene bank with power**, where it recover
 
 **Assemble a xenogerm.** The gene assembler takes genepacks from gene banks linked to it and combines them. On its own it holds a xenogerm of complexity 6; each powered gene processor linked to it adds 2. Assembly takes longer as the complexity grows:
 
-| Complexity | 0 | 4 | 8 | 12 | 16 | 20 |
-|---|---|---|---|---|---|---|
-| Hours | 3 | 5 | 8 | 12 | 17 | 23 |
+| Complexity | 0   | 4   | 8   | 12  | 16  | 20  |
+| ---------- | --- | --- | --- | --- | --- | --- |
+| Hours      | 3   | 5   | 8   | 12  | 17  | 23  |
 
 **Implant it.** The surgery costs 4 medicine and always succeeds. The patient falls into a coma for 1 to 3 days: shorter with a good doctor, a good bed and room and better medicine, longer with a complex xenogerm and an old patient. The new xenogerm **replaces the xenogenes** he had; his germline genes stay. Implanting someone of another faction is a violation and costs 70 goodwill with it.
 
@@ -52,12 +52,12 @@ A child inherits only **germline** genes: each of a parent's with a chance of on
 
 ## Hunting the genes players want
 
-**The archite genes** are the ones players want first: deathless (he dies only if his brain is destroyed), perfect immunity, ageless, non-senescent, scarless and archite metabolism. Together they make a colonist who never falls ill, never grows old and outlives the colony. All six live in one xenotype, the sanguophage, and otherwise only in random genepacks; Odyssey adds a seventh, breathless, which only genepacks hold. The gene extractor never takes an archite gene, so there are two ways to them.
+**The archite genes** are the ones players want first: [deathless](/database/people/genes#Deathless) (he dies only if his brain is destroyed), [perfect immunity](/database/people/genes#PerfectImmunity), [ageless](/database/people/genes#Ageless), [non-senescent](/database/people/genes#DiseaseFree), [scarless](/database/people/genes#TotalHealing) and [archite metabolism](/database/people/genes#ArchiteMetabolism). Together they make a colonist who never falls ill, never grows old and outlives the colony. All six live in one xenotype, the sanguophage, and otherwise only in random genepacks; Odyssey adds a seventh, breathless, which only genepacks hold. The gene extractor never takes an archite gene, so there are two ways to them.
 
-**Buy and wait.** One random genepack in fourteen holds an archite gene, always with one or two others, and the particular one you want is in fewer than one pack in a hundred. Every genepack you buy, win as a reward or find in an ancient complex is drawn this way. The orbital exotic trader brings the most, 3 to 5 at a time, and the outlander exotic caravan 3 to 4. The assembler also asks for archite capsules for each archite gene.
+**Buy and wait.** One random genepack in fourteen holds an archite gene, always with one or two others, and the particular one you want is in fewer than one pack in a hundred. Every genepack you [buy](/guides/world/trade#who-sells-and-buys-what), win as a reward or find in an [ancient complex](/quests/loot/ancient-complex) is drawn this way. The orbital exotic trader brings the most, 3 to 5 at a time, and the outlander exotic caravan 3 to 4. The assembler also asks for archite capsules for each archite gene.
 
-**Take a sanguophage.** Sanguophages come only with two quests, each at most once in 200 days: the [sanguophage ship](/quests/visitors/sanguophage-ship), a crashed shuttle carrying a hostile master and his thralls, and the [sanguophage meeting](/quests/visitors/sanguophage-meeting) your colony hosts, where one sanguophage in three meetings offers to join you. If none of your colonists is a sanguophage, one of the meeting's rewards is a sanguophage turning one of them. Betray the meeting, or down the shuttle's master, and you can force a downed sanguophage, or a prisoner you have downed, to give his xenogerm to a colonist. The colonist gets the whole xenotype: the six archite genes, and the price, which is hemogen from human blood, deathrest, and weakness to fire and sunlight. A sanguophage kept as a prisoner gives one colonist every 100 to 140 days, and the game warns that doing it sooner kills him. Half of all sanguophages arrive with their genes already regrowing, for up to 140 days, so a fresh captive may make you wait.
+**Take a sanguophage.** Sanguophages come only with two quests, each at most once in 200 days: the [sanguophage ship](/quests/visitors/sanguophage-ship), a crashed shuttle carrying a hostile master and his thralls, and the [sanguophage meeting](/quests/visitors/sanguophage-meeting) your colony hosts, which can give a colonist the xenotype. Betray the meeting, or down the shuttle's master, and you can force a downed sanguophage, or a prisoner you have downed, to give his xenogerm to a colonist. The colonist gets the whole xenotype: the six archite genes, and the price, which is hemogen from human blood, deathrest, and weakness to fire and sunlight. A sanguophage kept as a prisoner gives one colonist every 100 to 140 days, and the game warns that doing it sooner kills him. Half of all sanguophages arrive with their genes already regrowing, for up to 140 days, so a fresh captive may make you wait.
 
-**Ordinary genes** come from the extractor, taken from people who carry them. The captured sanguophage is worth extracting too: besides his archite genes he carries robust, superfast wound healing, coagulate, low sleep and longjump legs, and the extractor can take those. Hussars carry superfast wound healing and unstoppable, and genies carry elongated fingers. Neanderthals and yttakin carry robust as well. The Empire (Royalty) brings the most hussars and genies, 15 % and 10 % of its people. Never sleep, quick study and superclotting belong to no xenotype, so only random genepacks bring them. The extractor takes genes at random, so the more genes a donor carries, the more extractions a chosen one takes, 12 to 20 days apart.
+**Ordinary genes** come from the extractor, taken from people who carry them. The captured sanguophage is worth extracting too: besides his archite genes he carries [robust](/database/people/genes#Robust), [superfast wound healing](/database/people/genes#WoundHealing_SuperFast), coagulate, low sleep and longjump legs, and the extractor can take those. [Hussars](/guides/biotech/xenotypes#the-xenotypes-at-a-glance) carry superfast wound healing and unstoppable, and genies carry elongated fingers. Neanderthals and yttakin carry robust as well. The Empire (Royalty) brings the most hussars and genies, 15 % and 10 % of its people. Never sleep, quick study and superclotting belong to no xenotype, so only random genepacks bring them. The extractor takes genes at random, so the more genes a donor carries, the more extractions a chosen one takes, 12 to 20 days apart.
 
 So for the archite genes, a sanguophage is the only sure way and genepacks are a lottery: take the shuttle's master alive and keep him. For ordinary genes, capture raiders of the xenotype that carries the gene. A gene you want in every generation goes in as germline, because a xenogerm lasts only one life. What genes cannot change, a surgeon can replace: the [bionics guide](/guides/colonists/bionics) shows every part and what it is worth.

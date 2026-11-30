@@ -15,28 +15,28 @@ So keep your settlement and at least one free colonist on day 20, and the ship i
 
 ## How far is the ship, and how long is the walk?
 
-The ship lies 180 to 800 tiles from one of your settlements. A loaded caravan on easy ground needs about 20 to 90 days and an empty one about half that, for the reasons the [speedrun page](/guides/challenges/speedrun#ship-to-the-stars-the-day-20-offer) gives. Nobody waits for you there: the map is an ordinary one of its tile with the ship near the middle and no enemy camp.
+The ship lies 180 to 800 tiles from one of your settlements. A [loaded caravan](/guides/world/caravans#what-sets-a-caravans-speed) on easy ground needs about 20 to 90 days and an empty one about half that, for the reasons the [speedrun page](/guides/challenges/speedrun#ship-to-the-stars-the-day-20-offer) gives. Nobody waits for you there: the map is an ordinary one of its tile with the ship near the middle and no enemy camp.
 
 When your first caravan arrives, the ship's map becomes a second colony of yours, and the ship is already your building. From then on you run two maps, and the home one keeps its own storyteller and its own raids.
 
 ## What happens when I start the reactor?
 
-The reactor starts in 14 days, though the game's letters say about 15. For those 14 days the ship's map is a beacon: one or two raids every day and a half, about 9 to 19 in all on Strive to survive.
+The reactor starts in 14 days, though the game's letters say about 15. For those 14 days the ship's map is a beacon: one or two raids every day and a half, about 9 to 19 in all on Strive to survive and 14 on average.
 
 Each raid is sized by the ship's map alone: the colonists, gear and goods you brought, and the ship itself. Your home colony's wealth plays no part. Whatever that map holds, no raid is smaller than what a colony of five on Strive to survive gets at about 68 000 wealth after day 40, and that floor holds on every difficulty. An easier difficulty sends fewer of them instead:
 
-| Difficulty | Raids while the reactor starts, against Strive to survive |
-|---|---|
-| Peaceful | none |
-| Community builder | half |
-| Adventure story | 0.8 times |
-| Strive to survive | about 9 to 19 |
-| Blood and dust | 1.1 times |
-| Losing is fun | 1.2 times |
+| Difficulty        | Raids while the reactor starts, against Strive to survive |
+| ----------------- | --------------------------------------------------------- |
+| Peaceful          | none                                                      |
+| Community builder | half                                                      |
+| Adventure story   | 0.8 times                                                 |
+| Strive to survive | about 9 to 19                                             |
+| Blood and dust    | 1.1 times                                                 |
+| Losing is fun     | 1.2 times                                                 |
 
 Your storyteller's own big raids leave the ship's map alone while the reactor starts; they keep coming at home, and their smaller threats can still reach the ship. So the defence that matters is at the ship, and the home colony needs only what it already holds.
 
-Start the reactor the day the caravan arrives only if your fighters came armed for it; otherwise build walls and turrets around the reactor first, since the beacon's raids wait for you to press the button. Until then the ship's map is a home of yours like any other, and your storyteller's ordinary raids can find it there too.
+Start the reactor the day the caravan arrives only if your fighters came armed for it; otherwise build walls and turrets around the reactor first, since the beacon's raids wait for you to press the button. Until then the ship's map is a home of yours like any other, and your storyteller's ordinary raids can find it there too. The ship is yours to take apart, but the reactor is the ending: deconstruct it and the quest fails for good, leaving you about 175 steel, 140 plasteel, 35 uranium and 4 advanced components.
 
 ## How do I win, and how do I lose?
 
@@ -47,7 +47,7 @@ You lose it in two ways: the reactor is destroyed, or you abandon the ship's map
 ## What do I need to bring?
 
 - Colonists who can fight: they hold the map alone for 14 days, with no help from home.
-- Food for the walk and for 14 days of siege.
+- [Food for the walk](/guides/world/caravans#what-to-feed-the-people) and for 14 days of siege.
 - Steel and components for walls and turrets, since no defences wait for you there.
 - Medicine, beds and a place to treat the wounded between raids.
 - Little else: everything you carry slows the walk, and once the ship's map grows rich enough it raises the raids above their floor.

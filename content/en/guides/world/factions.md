@@ -4,24 +4,35 @@
 
 ## The factions at a glance
 
-| Faction | DLC | Starts | Peace possible | Trades with you | Raids you | What is special |
-|---|---|---|---|---|---|---|
-| Civil outlanders | base game | neutral | yes | towns, caravans, visitors | when hostile; sieges | the usual ally; hussars, genies and others among them with Biotech |
-| Rough outlanders (rough pig union with Biotech) | base game | hostile | yes, but they drift back to hostile | as civil, once at peace | yes; sieges | the pig union is all pigskins |
-| Gentle tribe | base game | neutral | yes | towns, caravans, visitors | when hostile; no sieges | slavers and shamans among their caravans |
-| Fierce tribe (Neanderthal tribe with Biotech) | base game | hostile | yes, drifting back | as gentle, once at peace | yes | the Biotech tribe is all Neanderthals |
-| Savage tribe (impid tribe with Biotech) | base game | hostile | never | never | yes | the impids raid only from day 20 |
-| Pirates (waster pirates with Biotech; yttakin pirates beside them) | base game | hostile | never | never | yes; sieges | yttakin never send sappers or breachers |
-| Cannibal tribe, cannibal pirates | Ideology | hostile | never | never | yes | not in the default list: you add them |
-| Nudist tribe | Ideology | neutral | yes | as gentle | when hostile | not in the default list: you add it |
-| Empire | Royalty | neutral | yes | towns, caravans, its own orbital ship | when hostile; sieges | titles and favor; its leader, the High Stellarch, never comes to a map except for the [Royal Ascent](/quests/endings/every-ending#royal-ascent) |
-| Traders Guild | Odyssey | neutral | yes, not by gifts | only by orbital ship | when hostile, by drop pods only | lives in orbit; every orbital trader that is not the Empire's is the Guild's |
-| Mechanoids | base game | hostile | never | never | from day 45 | [their own page](/guides/raids/mechanoids) |
-| Insects | base game | hostile | never | never | never raid; they come as infestations | [their own page](/guides/raids/infestations) |
+| Faction                                                            | DLC       | Starts  | Peace possible                      | Trades with you                       | Raids you                             | What is special                                                                                                                     |
+| ------------------------------------------------------------------ | --------- | ------- | ----------------------------------- | ------------------------------------- | ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Civil outlanders                                                   | base game | neutral | yes                                 | towns, caravans, visitors             | when hostile; sieges                  | the usual ally; hussars, genies and others among them with Biotech                                                                  |
+| Rough outlanders (rough pig union with Biotech)                    | base game | hostile | yes, but they drift back to hostile | as civil, once at peace               | yes; sieges                           | the pig union is all pigskins                                                                                                       |
+| Gentle tribe                                                       | base game | neutral | yes                                 | towns, caravans, visitors             | when hostile; no sieges               | slavers and shamans among their caravans                                                                                            |
+| Fierce tribe (Neanderthal tribe with Biotech)                      | base game | hostile | yes, drifting back                  | as gentle, once at peace              | yes                                   | the Biotech tribe is all Neanderthals                                                                                               |
+| Savage tribe (impid tribe with Biotech)                            | base game | hostile | never                               | never                                 | yes                                   | the impids raid only from day 20                                                                                                    |
+| Pirates (waster pirates with Biotech; yttakin pirates beside them) | base game | hostile | never                               | never                                 | yes; sieges                           | yttakin never send sappers or breachers                                                                                             |
+| Cannibal tribe, cannibal pirates                                   | Ideology  | hostile | never                               | never                                 | yes                                   | not in the default list: you add them                                                                                               |
+| Nudist tribe                                                       | Ideology  | neutral | yes                                 | as gentle                             | when hostile                          | not in the default list: you add it                                                                                                 |
+| Empire                                                             | Royalty   | neutral | yes                                 | towns, caravans, its own orbital ship | when hostile; sieges                  | titles and honour; its leader, the High Stellarch, never comes to a map except for the [Royal Ascent](/quests/endings/royal-ascent) |
+| Traders Guild                                                      | Odyssey   | neutral | yes, not by gifts                   | only by orbital ship                  | when hostile, by drop pods only       | lives in orbit; every orbital trader that is not the Empire's is the Guild's                                                        |
+| Mechanoids                                                         | base game | hostile | never                               | never                                 | from day 45                           | [their own page](/guides/raids/mechanoids)                                                                                          |
+| Insects                                                            | base game | hostile | never                               | never                                 | never raid; they come as infestations | [their own page](/guides/raids/infestations)                                                                                        |
 
 A few factions you never pick: the ancients in their complexes, Anomaly's Horax cult and entities, Odyssey's salvagers, and the groups quests make for one visit (refugees, beggars, pilgrims, [sanguophages](/quests/visitors/sanguophage-meeting)).
 
-Which of them your world holds is set on the world page when you create it ([what adding or removing factions changes](/guides/first-colony/storyteller-and-difficulty#adding-or-removing-factions-on-the-world-page)). What raises and lowers a faction's goodwill, and what an ally does for you, is on the [relations page](/guides/world/relations); who sells what is on the [trade page](/guides/world/trade).
+What raises and lowers a faction's goodwill, and what an ally does for you, is on the [relations page](/guides/world/relations); who sells what is on the [trade page](/guides/world/trade).
+
+## Adding or removing factions on the world page
+
+The world page lets you add factions until 12 visible ones are on the list, each kind up to its own limit: as many outlanders, tribes and pirates as you like, one Empire, one Traders Guild. You can remove any of them, the mechanoids and insects included. What changes:
+
+- **No more settlements.** The world's settlement count is fixed by its size and the population setting; each faction gets one town and a share of the rest. More factions only split the same towns among more owners.
+- **No more raids, but different raiders.** How often you are raided is the [storyteller's](/guides/first-colony/storytellers) choice. Who comes is a weighted pick among the hostile factions, each faction its own entry, and the one that raided you last counts at 0.4. So a second pirate faction raises the pirates' share of raids, from about a quarter to about two fifths in a world with one savage tribe and the mechanoids, and the two take turns.
+- **Fewer traders if you add enemies who could be friends.** The yearly number of trade caravans and visitors shrinks with the share of factions that could be at peace with you but are not. Pirates and savage tribes do not count, since they never can be. A hostile rough outlander or a hostile Traders Guild does, and lowers the rate for everyone.
+- **The Traders Guild comes back.** With Odyssey on, the game recreates the Traders Guild and the salvagers when the save is loaded, if you removed them.
+
+Keep the default list unless you want a different mix of enemies: an extra pirate faction means more pirates, not more raids, and an extra rough faction that stays hostile means fewer traders.
 
 ## Their leaders
 
@@ -29,7 +40,7 @@ Every faction with a town has a leader, and he matters in four ways. The comms c
 
 ## Do factions fight each other?
 
-Not on the world map. How the factions feel about each other is set when the world is made and **never changes**: nothing you do moves it, and no faction takes, destroys or founds a town in play. The civil outlanders, the gentle tribes, the Empire and, with Odyssey, the Traders Guild are at peace with each other; the rough outlanders and rough tribes are hostile to everyone, even others of their own kind; pirates, savage and cannibal tribes, the mechanoids and the Horax cult are hostile to everyone; insects and Anomaly's entities are hostile to everyone but each other. No two factions start as allies.
+Not on the world map. How the factions feel about each other is set when the world is made and **never changes**: nothing you do moves it, and no faction takes, destroys or founds a town in play. The civil outlanders, the gentle tribes, the Empire and, with Odyssey, the Traders Guild are at peace with each other; the rough outlanders and fierce tribes are hostile to everyone, even others of their own kind; pirates, savage and cannibal tribes, the mechanoids and the Horax cult are hostile to everyone; insects and Anomaly's entities are hostile to everyone but each other. No two factions start as allies.
 
 Hostile factions fight only when they meet on a map, yours included, so raiders and insects, or pirates and mechanoids, will turn on each other. An ally may send soldiers when you are attacked, but only against a raid strong enough and only if the attackers are its enemies too.
 

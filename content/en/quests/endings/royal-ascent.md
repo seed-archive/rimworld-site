@@ -14,18 +14,18 @@ No. Waiting costs nothing, and declining is simply not accepting. The only way t
 
 ## What must I have before I can accept?
 
-A colonist whose Empire title is **archon** or higher. Earning it means honor from Imperial quests, title by title; how much and how fast is on [the Empire](/guides/world/empire). The colonist may be anywhere: at home, in a caravan or in flight.
+A colonist whose Empire title is **archon** or higher. Earning it means honor from Imperial quests, title by title; how much and how fast is on [the Empire](/guides/royalty/empire). The colonist may be anywhere: at home, in a caravan or in flight.
 
 Then rooms, and more of them than most players expect. The accept button stays grey until every titled pawn in the deal has a bedroom that meets his title:
 
-| Who | How many | The bedroom |
-| --- | --- | --- |
-| The High Stellarch | 1 | 30 m², impressiveness 80, fine floor throughout, a royal bed, an end table, a dresser and a drape |
-| Stellic wardens (melee guards), always knights | 2 | 24 m², impressiveness 40, floored, a double or royal bed, an end table and a dresser |
-| Stellic defenders (ranged guards), each an acolyte or a knight half the time | 0–2 | an acolyte's: 16 m², floored, a double or royal bed; a knight's as above |
-| Your own titled colonists | each | what his own title asks, already assigned to him |
+| Who                                                                          | How many | The bedroom                                                                                       |
+| ---------------------------------------------------------------------------- | -------- | ------------------------------------------------------------------------------------------------- |
+| The High Stellarch                                                           | 1        | 30 m², impressiveness 80, fine floor throughout, a royal bed, an end table, a dresser and a drape |
+| Stellic wardens (melee guards), always knights                               | 2        | 24 m², impressiveness 40, floored, a double or royal bed, an end table and a dresser              |
+| Stellic defenders (ranged guards), each an acolyte or a knight half the time | 0–2      | an acolyte's: 16 m², floored, a double or royal bed; a knight's as above                          |
+| Your own titled colonists                                                    | each     | what his own title asks, already assigned to him                                                  |
 
-The stellarch's room is exactly your archon's own room built a second time, so the archon's bedroom is your test piece. The guards are chosen when the offer arrives, so the quest already tells you whether one or both defenders need a room; plan on one extra and you are right half the time, on none or two a quarter each. An acolyte's room must also hold no production bench and no Biotech or Anomaly building.
+The stellarch's room is exactly your archon's own room built a second time, so the archon's bedroom is your test piece. The guards are chosen when the offer arrives, so the quest already tells you whether one or both defenders need a room; plan on one extra and you are right half the time, on none or two a quarter each. No titled bedroom may hold a production bench or a Biotech or Anomaly building; every title's demands are on [the Empire page](/guides/royalty/empire#what-rooms-does-each-title-demand).
 
 ## What happens once I accept?
 
@@ -37,7 +37,7 @@ Every raid scales with what you own when it starts, so the cheapest defence is t
 
 ## How do I keep him content?
 
-The quest fails if his mood stays under 25 % for 16 hours in a row; one moment above resets the clock. He expects what a royal expects, the worst of all expectations, and he eats only lavish meals, so stock them before you accept. A missing throne room costs him 8 more, and a grand throne room is a project of its own (80 m², impressiveness 160, a grand throne, six columns, two lit braziers, a piano, fine floor). Most colonies skip it and make up the mood with his bedroom, recreation and good food instead; [mood](/guides/colonists/mood) gives what each of those is worth. He may issue decrees as any noble of yours does.
+The quest fails if his mood stays under 25 % for 16 hours in a row; one moment above resets the clock. He [expects](/guides/colonists/mood#expectations-the-poorer-the-colony-the-happier) what a royal expects, the worst of all expectations, and he eats only [lavish meals](/guides/first-colony/food#what-to-cook), so stock them before you accept. Without a throne of his own he takes another −8. You can assign him one like any titled colonist, and his title asks for a grand throne room of 80 m² and impressiveness 160 ([the rooms](/guides/colonists/rooms#rooms-for-nobles-royalty)); if that is beyond you, make up the mood with his bedroom, recreation and good food; [mood](/guides/colonists/mood) gives what each of those is worth. He may issue decrees as any noble of yours does: a decree is free for 80 days, then costs him −5 mood, growing to −15 over the next 15 days, while you ignore it, so on a stay that must keep his mood above 25 % an old decree is worth fulfilling.
 
 ## How does it end?
 
@@ -49,4 +49,4 @@ Never send him off alone. He leaves satisfied, the quest counts as a success, bu
 
 A failure costs you 5 goodwill with the Empire and 22 days: the ascent comes back that long after it failed, and if he died, by anyone's hand, the Empire names a new High Stellarch to be your next guest. So a failed attempt is a delay, not the end of the run, with one exception: capturing him turns the Empire hostile ([relations](/guides/world/relations)), and a hostile Empire sends no offer at all. The guards' deaths fail nothing, so let them take the hits that would otherwise reach him.
 
-Take it the moment your archon has his room and the stellarch's twin, while your wealth is still low: 12 days of extra raids at 1.4 times strength are cheapest early, the offer will wait for you, and the only real way to lose it is to put him on his shuttle alone. If you want the run over by the fewest days instead, [the speedrun page](/guides/challenges/speedrun) sets this clock against the others; if you want an ending that closes the game for good, the next is [the Archonexus](/quests/endings/archonexus).
+Take it the moment your archon has his room and a second one like it for the stellarch, while your wealth is still low: 12 days of extra raids at 1.4 times strength are cheapest early, the offer will wait for you, and the only real way to lose it is to put him on his shuttle alone. If you want the run over by the fewest days instead, [the speedrun page](/guides/challenges/speedrun) sets this clock against the others; if you want an ending that closes the game for good, the next is [the Archonexus](/quests/endings/archonexus).

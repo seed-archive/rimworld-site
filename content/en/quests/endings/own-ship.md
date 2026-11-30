@@ -10,20 +10,20 @@ That freedom is the reason to choose it over [Ship to the Stars](/quests/endings
 
 ## What do I research?
 
-Starflight basics comes after advanced fabrication, and every ship project after it needs a hi-tech research bench with a multi-analyzer linked to it.
+Starflight basics comes after [advanced fabrication](/database/colony/research#AdvancedFabrication), and every ship project after it needs a hi-tech research bench with a [multi-analyzer](/database/colony/research#MultiAnalyzer) linked to it.
 
-| Project | Research | Unlocks | Also needs, unshown in the tree |
-| --- | --- | --- | --- |
-| Starflight basics | 4 000 | the structural beam | advanced fabrication |
-| Vacuum cryptosleep casket | 2 800 | the ship casket | cryptosleep (2 000) |
-| Starship reactor | 6 000 | the reactor | — |
-| Johnson-Tanaka drive | 6 000 | the engine | — |
-| Machine persuasion | 3 000 | the computer core | — |
-| Starflight sensors | 4 000 | the sensor cluster | long-range mineral scanner (2 000) |
+| Project                                                                | Research | Unlocks             | Also needs, unshown in the tree                                                         |
+| ---------------------------------------------------------------------- | -------- | ------------------- | --------------------------------------------------------------------------------------- |
+| [Starflight basics](/database/colony/research#ShipBasics)              | 4 000    | the structural beam | —                                                                                       |
+| [Vacuum cryptosleep casket](/database/colony/research#ShipCryptosleep) | 2 800    | the ship casket     | [cryptosleep](/database/colony/research#Cryptosleep) (2 000)                            |
+| [Starship reactor](/database/colony/research#ShipReactor)              | 6 000    | the reactor         | —                                                                                       |
+| [Johnson-Tanaka drive](/database/colony/research#ShipEngine)           | 6 000    | the engine          | —                                                                                       |
+| [Machine persuasion](/database/colony/research#ShipComputerCore)       | 3 000    | the computer core   | —                                                                                       |
+| [Starflight sensors](/database/colony/research#ShipSensorCluster)      | 4 000    | the sensor cluster  | [long-range mineral scanner](/database/colony/research#LongRangeMineralScanner) (2 000) |
 
 That is 25 800 points for the ship alone. The two hidden projects are the trap: the casket and the sensors stay locked until cryptosleep and the long-range mineral scanner are done, though the tree draws no line to them. An Industrial start with nothing researched needs about 48 100 points in all, from electricity up.
 
-How long it takes depends on your researcher. On Strive to survive, with a hi-tech bench and a multi-analyzer, the 25 800 points are about 47 days at the bench for one healthy researcher of Intellectual 8, 32 days at Intellectual 12, 25 days at Intellectual 16. A tribal start pays double for every ship project, since they are two tech levels above a tribe; Peaceful and Community builder research a fifth faster, Losing is fun a tenth slower. Put your best mind on the bench and a second one beside it: research is the longest part of this ending.
+How long it takes depends on your researcher. On Strive to survive, with a hi-tech bench and a multi-analyzer, the 25 800 points are about 47 days at the bench for one healthy researcher of Intellectual 8, 32 days at Intellectual 12, 25 days at Intellectual 16. A tribal start pays double for every ship project, since they are two tech levels above a tribe; Peaceful and Community builder research a fifth faster, Losing is fun a tenth slower ([what each difficulty changes](/guides/first-colony/difficulty#harvests-research-and-trade)). Put your best mind on the bench and a second one beside it: research is the longest part of this ending.
 
 Finish one ship project early on purpose. The moment any of them is done, every faction's comms console offers you the persona core, and the core is the part that can take longest to get.
 
@@ -44,16 +44,16 @@ Once you hold the core, guard it. A computer core that raiders destroy gives the
 
 The smallest ship is one of each part and three engines, all joined edge to edge, so that a path of touching ship parts links every piece. Every part must stand under open sky on ground that takes heavy buildings, and each casket's head must rest against a structural beam.
 
-| Part | Cost | Work | Construction | Hit points |
-| --- | --- | --- | --- | --- |
-| Structural beam (2×6) | 200 steel, 40 plasteel, 3 components, 1 advanced component | 8 000 | 5 | 400 |
-| Cryptosleep casket (1×2) | 120 steel, 14 uranium, 3 components, 3 advanced | 8 000 | 8 | 200 |
-| Computer core (2×2) | 150 steel, 4 advanced, 70 gold, the persona core | 16 000 | 8 | 150 |
-| Reactor (6×7) | 350 steel, 280 plasteel, 70 uranium, 8 advanced | 65 000 | 8 | 500 |
-| Engine (3×4), three of them | 260 steel, 140 plasteel, 70 uranium, 6 advanced each | 50 000 each | 8 | 400 |
-| Sensor cluster (2×2) | 140 steel, 4 gold, 6 components, 6 advanced | 30 000 | 8 | 100 |
+| Part                        | Cost                                                       | Work        | Construction | Hit points |
+| --------------------------- | ---------------------------------------------------------- | ----------- | ------------ | ---------- |
+| Structural beam (2×6)       | 200 steel, 40 plasteel, 3 components, 1 advanced component | 8 000       | 5            | 400        |
+| Cryptosleep casket (1×2)    | 120 steel, 14 uranium, 3 components, 3 advanced            | 8 000       | 8            | 200        |
+| Computer core (2×2)         | 150 steel, 4 advanced, 70 gold, the persona core           | 16 000      | 8            | 150        |
+| Reactor (6×7)               | 350 steel, 280 plasteel, 70 uranium, 8 advanced            | 65 000      | 8            | 500        |
+| Engine (3×4), three of them | 260 steel, 140 plasteel, 70 uranium, 6 advanced each       | 50 000 each | 8            | 400        |
+| Sensor cluster (2×2)        | 140 steel, 4 gold, 6 components, 6 advanced                | 30 000      | 8            | 100        |
 
-Start stockpiling plasteel and uranium early: the ship takes 1 740 steel, 740 plasteel, 294 uranium, 40 advanced components, 12 components, 74 gold and the core. If you fabricate the advanced components yourself (each takes a component, 20 steel, 10 plasteel and 3 gold, and a crafter of 8), it really costs 2 540 steel, 1 140 plasteel, 294 uranium, 52 components and 194 gold.
+Start stockpiling plasteel and uranium early: the ship takes 1 740 steel, 740 plasteel, 294 uranium, 40 [advanced components](/database/colony/materials#ComponentSpacer), 12 components, 74 gold and the core. If you fabricate the advanced components yourself (each takes a component, 20 steel, 10 plasteel and 3 gold, and a crafter of 8), it really costs 2 540 steel, 1 140 plasteel, 294 uranium, 52 components and 194 gold.
 
 The building is shorter than it looks: 277 000 work is about 65 hours of hands-on work for one healthy builder of Construction 8, and about 48 at Construction 12, before walking and hauling. Every part but the beam needs Construction 8.
 
@@ -67,13 +67,13 @@ Pressing startup on the reactor wakes it, and it runs after 14 days, a day soone
 
 During those 14 days your storyteller's own big threats on that map stop, and a fixed timetable replaces them: on Strive to survive, one or two raids in every day and a half (the table below gives every difficulty), the second sometimes an hour after the first. Each raid is your colony's own raid size, never less than 500 points; that floor is the raid five healthy colonists on Strive to survive meet at about 68 000 wealth after day 40, so a richer colony gets its usual raids, only far more of them. Small threats and other events go on as usual. The timetable is the same for Cassandra, Phoebe and Randy, so Phoebe's long quiet spells do not help here.
 
-| Difficulty | Raids in the 14 days, on average |
-| --- | --- |
-| Community builder | about 7 |
-| Adventure story | about 11 |
-| Strive to survive | about 14 |
-| Blood and dust | about 15 |
-| Losing is fun | about 17 |
+| Difficulty        | Raids in the 14 days, on average |
+| ----------------- | -------------------------------- |
+| Community builder | about 7                          |
+| Adventure story   | about 11                         |
+| Strive to survive | about 14                         |
+| Blood and dust    | about 15                         |
+| Losing is fun     | about 17                         |
 
 On Strive to survive, Cassandra would send about two big threats in the same fortnight, so the startup is seven times her usual pace. On Peaceful no raid comes at all. Each is an ordinary enemy raid at your colony's raid size, so expect the raids your wealth already brings ([what opens at which wealth](/guides/raids/colony-wealth#what-opens-at-which-wealth)).
 

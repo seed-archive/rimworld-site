@@ -4,13 +4,13 @@
 
 ## What a trade costs you
 
-The game prices everything at its market value, the number on its info card. A trader charges **140 %** of it when you buy and pays **60 %** when you sell. Your negotiator's trade price improvement narrows both: **1.5 % for each level of Social**, up to 39.5 % in all, and 2 % more if he is your Ideology leader. At a faction's own town you get 2 % more. The two hardest difficulties make both worse ([by how much](/guides/first-colony/storyteller-and-difficulty#what-difficulty-changes)).
+The game prices everything at its market value, the number on its info card. A trader charges **140 %** of it when you buy and pays **60 %** when you sell. Your negotiator's trade price improvement narrows both: **1.5 % for each level of Social**, up to 39.5 % in all, and 2 % more if he is your Ideology leader. At a faction's own town you get 2 % more. The two hardest difficulties make both worse ([by how much](/guides/first-colony/difficulty#harvests-research-and-trade)).
 
 | Negotiator's Social | You buy at | You sell at |
-|---|---|---|
-| 0 | 140 % | 60 % |
-| 10 | 119 % | 69 % |
-| 20 | 98 % | 78 % |
+| ------------------- | ---------- | ----------- |
+| 0                   | 140 %      | 60 %        |
+| 10                  | 119 %      | 69 %        |
+| 20                  | 98 %       | 78 %        |
 
 Silver trades one for one. So a master talker buys at about market value, and every deal with a poor one loses wealth; what that wealth does to your raids is on the [colony wealth page](/guides/raids/colony-wealth).
 
@@ -20,20 +20,21 @@ Every trader, of every faction, buys **valuable small goods**: gold, silver, jad
 
 ## Who sells and buys what
 
-| Trader | Sells | Also buys |
-|---|---|---|
-| Outlander town | nearly everything: steel, plasteel, components, gold, food, medicine, drugs, guns, armour, organs and bionics, furniture, art, techprints, books, farm animals and pets, sometimes slaves | everything it sells |
-| Outlander bulk goods caravan | silver, components, steel, cloth, chemfuel, neutroamine, food, basic apparel, books | textiles, drugs |
-| Outlander combat supplier | guns, melee weapons, armour, mortar shells, medicine | weapons, armour including power armour, drugs |
-| Outlander exotic caravan | spacer components, plasteel, glitterworld medicine, luciferium, hyperweave, bionics, techprints, rare animals | implants, psylink neuroformers, exotic buildings |
-| Pirate merchant | drugs, slaves, fighting animals | people |
-| Tribal town | wood, pemmican, herbal medicine, cloth, neolithic weapons and apparel, techprints, sometimes slaves | weapons, apparel and drugs of any tech |
-| Tribal war merchant | neolithic weapons and apparel | weapons, apparel, drugs |
-| Tribal slaver | slaves | people |
-| Tribal shaman | plasteel, gold, neutroamine, medicine, drugs, artifacts | thrumbo horns and tusks |
-| Empire town and caravan (Royalty, a Knight) | spacer guns, ultratech and bladelink weapons, power armour, royal apparel, implants, glitterworld medicine | psylink neuroformers, drugs |
-| Empire tribute collector (Royalty) | nothing; pays royal favour | people and gold |
-| Ships in orbit | the same lines as the caravans, in larger amounts | gravship upgrades (Odyssey) |
+| Trader                             | Sells                                                                                                                                                                                     | Also buys                                        |
+| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ |
+| Outlander town                     | nearly everything: steel, plasteel, components, gold, food, medicine, drugs, guns, armour, organs and bionics, furniture, art, techprints, books, farm animals and pets, sometimes slaves | everything it sells                              |
+| Outlander bulk goods caravan       | silver, components, steel, cloth, chemfuel, neutroamine, food, basic apparel, books                                                                                                       | textiles, drugs                                  |
+| Outlander combat supplier          | guns, melee weapons, armour, mortar shells, medicine                                                                                                                                      | weapons, armour including power armour, drugs    |
+| Outlander exotic caravan           | spacer components, plasteel, glitterworld medicine, luciferium, hyperweave, bionics, techprints, rare animals                                                                             | implants, psylink neuroformers, exotic buildings |
+| Pirate merchant                    | drugs, slaves, fighting animals                                                                                                                                                           | people                                           |
+| Tribal town                        | wood, pemmican, herbal medicine, cloth, neolithic weapons and apparel, techprints, sometimes slaves                                                                                       | weapons, apparel and drugs of any tech           |
+| Tribal war merchant                | neolithic weapons and apparel                                                                                                                                                             | weapons, apparel, drugs                          |
+| Tribal slaver                      | slaves                                                                                                                                                                                    | people                                           |
+| Tribal shaman                      | plasteel, gold, neutroamine, medicine, drugs, artifacts                                                                                                                                   | thrumbo horns and tusks                          |
+| Empire town (Royalty, a Knight)    | spacer guns, ultratech and bladelink weapons, high-tech armour, royal apparel, implants, glitterworld medicine                                                                            | psylink neuroformers                             |
+| Empire caravan (Royalty, a Knight) | spacer guns, high-tech armour, royal apparel, implants, glitterworld medicine                                                                                                             | drugs, psylink neuroformers                      |
+| Empire tribute collector (Royalty) | nothing; pays honour                                                                                                                                                                      | people and gold                                  |
+| Ships in orbit                     | the same lines as the caravans, in larger amounts                                                                                                                                         | gravship upgrades (Odyssey)                      |
 
 The Empire trades only with a colonist holding a title: a **Knight** for its towns and caravans, a **Baron** for its ships. With Odyssey, the ships belong to the Traders Guild, whose towns do not trade at all. Pirates never trade.
 
@@ -43,7 +44,7 @@ With Cassandra or Phoebe, a trade caravan comes about five times a year from day
 
 ## Prisoners and slaves
 
-Secure prisoners, slaves and tame animals can be sold; heal a prisoner first, since fresh wounds and lost abilities lower his price. A prisoner sold back to his own faction is a **ransom**: it is not selling into slavery, and it earns only the usual trade goodwill (1 for every 600 of value). Only towns, slavers, pirate merchants and the tribute collector buy people; the tribute collector pays 3 favour each. With Ideology, people sell for 60 % of the usual price, and a slave you buy costs 60 % too; a bought slave stays a slave, anyone else joins as a colonist. Slavers come only when your factions' ideoligions allow slavery.
+Secure prisoners, slaves and tame animals can be sold; heal a prisoner first, since fresh wounds and lost abilities lower his price. A prisoner sold back to his own faction is a **ransom**: it is not selling into slavery, and it earns only the usual trade goodwill (1 for every 600 of value). Only towns, slavers, pirate merchants and the tribute collector buy people; the tribute collector pays 3 honour each. With Ideology, people sell for 60 % of the usual price, and a slave you buy costs 60 % too; a bought slave stays a slave, anyone else joins as a colonist. Slavers come only when your factions' ideoligions allow slavery.
 
 A prisoner given as a gift to his own faction counts at **twice** his value toward goodwill, which usually beats selling him; releasing him healthy is free and worth 12 goodwill. Both are on the [relations page](/guides/world/relations), with gifts by caravan and transport pod. Prisoners of a faction you want as a friend are better given back than sold.
 

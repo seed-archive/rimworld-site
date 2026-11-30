@@ -14,6 +14,7 @@ import { Controller, useForm, useWatch } from "react-hook-form";
 import { FormattedMessage, type IntlShape, useIntl } from "react-intl";
 
 import { DatabasePage } from "@/components/database/DatabasePage";
+import { Picture } from "@/components/database/Picture";
 import { value } from "@/lib/rimworld/format";
 
 // The animals as the RimWorld generator writes them
@@ -44,6 +45,17 @@ export type Animal = Named & {
   riding: number | null;
   products: Product[];
   diet: string[];
+  // A grown one butchered on Strive to survive.
+  meat: number;
+  leather: number;
+  leatherLabel: string | null;
+  // Days of a pregnancy and the young it gives; null for an egg layer.
+  gestation: number | null;
+  litter: [number, number] | null;
+  adultDays: number;
+  // Life expectancy in years; the comfortable range in °C.
+  life: number;
+  comfy: [number, number];
 };
 export type AnimalsData = { animals: Animal[] };
 
@@ -91,6 +103,10 @@ const HEADS = [
   "caravan",
   "products",
   "diet",
+  "butchered",
+  "breeding",
+  "life",
+  "comfy",
   "filth",
 ] as const;
 
@@ -225,7 +241,11 @@ export function AnimalsPage({ data }: { data: AnimalsData }) {
                 <TableBody>
                   {animals.map((a) => (
                     <TableRow key={a.def} id={a.def}>
-                      <TableCell>{a.label}</TableCell>
+                      <TableCell>
+                        <Picture sheet="animals" def={a.def}>
+                          {a.label}
+                        </Picture>
+                      </TableCell>
                       <TableCell>{a.pack}</TableCell>
                       <TableCell align="right">
                         {intl.formatNumber(a.body)}
@@ -267,6 +287,57 @@ export function AnimalsPage({ data }: { data: AnimalsData }) {
                             }),
                           ),
                         )}
+                      </TableCell>
+                      <TableCell>
+                        <FormattedMessage
+                          id="pages.database.animals.meat"
+                          values={{ amount: a.meat }}
+                        />
+                        {a.leatherLabel !== null && a.leather > 0 && (
+                          <div>
+                            <FormattedMessage
+                              id="pages.database.animals.leather"
+                              values={{
+                                amount: a.leather,
+                                label: a.leatherLabel,
+                              }}
+                            />
+                          </div>
+                        )}
+                      </TableCell>
+                      <TableCell>
+                        {a.gestation !== null && a.litter !== null && (
+                          <FormattedMessage
+                            id={
+                              a.litter[1] === 1
+                                ? "pages.database.animals.gestationOne"
+                                : "pages.database.animals.gestation"
+                            }
+                            values={{
+                              days: a.gestation,
+                              low: a.litter[0],
+                              high: a.litter[1],
+                            }}
+                          />
+                        )}
+                        <div>
+                          <FormattedMessage
+                            id="pages.database.animals.adult"
+                            values={{ days: Math.round(a.adultDays) }}
+                          />
+                        </div>
+                      </TableCell>
+                      <TableCell align="right">
+                        <FormattedMessage
+                          id="pages.database.animals.life"
+                          values={{ years: a.life }}
+                        />
+                      </TableCell>
+                      <TableCell>
+                        <FormattedMessage
+                          id="pages.database.animals.comfy"
+                          values={{ low: a.comfy[0], high: a.comfy[1] }}
+                        />
                       </TableCell>
                       <TableCell align="right">
                         {intl.formatNumber(a.filth)}

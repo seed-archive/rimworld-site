@@ -4,12 +4,12 @@
 
 ## The quest
 
-| | |
-|---|---|
-| DLC | Biotech |
-| Recurs | yes, at most once in 200 days |
-| First possible | when your raids reach the size where raiders can come in drop pods: about 55,800 wealth for five colonists on Strive to survive, 28,200 for eight on Blood and dust ([what opens at which wealth](/guides/raids/colony-wealth#what-opens-at-which-wealth)) |
-| The offer stands | 2 days |
+|                  |                                                                                                                                                                                                                                                            |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| DLC              | Biotech                                                                                                                                                                                                                                                    |
+| Recurs           | yes, at most once in 200 days                                                                                                                                                                                                                              |
+| First possible   | when your raids reach the size where raiders can come in drop pods: about 55,800 wealth for five colonists on Strive to survive, 28,200 for eight on Blood and dust ([what opens at which wealth](/guides/raids/colony-wealth#what-opens-at-which-wealth)) |
+| The offer stands | 2 days                                                                                                                                                                                                                                                     |
 
 ## If you decline
 
@@ -17,16 +17,16 @@ Nothing happens: the offer lapses after 2 days and the shuttle never comes.
 
 ## If you accept
 
-A moment later the shuttle crashes on open ground near your colony. The master and his thralls first guard the wreck. They attack when you hurt one of them, or after 2 hours whatever you do, and they neither kidnap, steal nor flee. The thralls number 2 in a poor colony and up to 5 as your raid strength grows (the [raid size calculator](/tools/raid-size) shows yours). In a colony whose raids are past the size where 5 thralls come, 2 to 6 more drop in by pods 4 hours after the crash, with biocoded weapons that are worth nothing to you.
+A moment later the shuttle crashes on a random open spot of your map, away from its edges. The master and his thralls first guard the wreck. They attack when you hurt one of them, or after 2 hours whatever you do, and they neither kidnap, steal nor flee. The thralls number 2 in a poor colony and up to 5 as your raid strength grows (the [raid size calculator](/tools/raid-size) shows yours). In a colony whose raids are past the size where 5 thralls come, 1 to 6 more drop in by pods 4 hours after the crash, with biocoded weapons that are worth nothing to you; unlike the first group, these can kidnap a downed colonist.
 
 ## How it ends
 
 The quest succeeds on its own about 2 hours after the crash, or 4 with reinforcements, whatever became of the fight; it fails only if the map is abandoned. Neither outcome brings a letter of reward or costs goodwill: the sanguophages belong to a faction made for this quest alone.
 
-What you gain is the master. Down him, not kill him, and keep fire off him, since sanguophages burn easily. A downed sanguophage can be forced at once to give his xenogerm to one of your colonists, who becomes a sanguophage with every archite gene; or carry him to a prison bed first. Kept as a prisoner, he can turn one colonist every 100 to 140 days. The [Genes guide](/guides/colonists/genes#hunting-the-genes-players-want) says what being a sanguophage costs and why half of them arrive with their genes still regrowing.
+What you gain is the master. Down him, not kill him, and keep fire off him, since sanguophages burn easily. A downed sanguophage can be forced at once to give his xenogerm to one of your colonists, who becomes a sanguophage with every archite gene; or carry him to a [prison bed](/guides/colonists/captives) first. Kept as a prisoner, he can turn one colonist every 100 to 140 days. The [Genes guide](/guides/biotech/genes#hunting-the-genes-players-want) says what being a sanguophage costs and why half of them arrive with their genes still regrowing.
 
 ## What you need
 
-Enough guns to beat a small raid of 3 to 6, or 5 to 11 with reinforcements; a doctor and medicine to keep the master alive once he is down; a prison bed; and the colonist you mean to turn.
+Enough guns to beat a small raid of 3 to 6, or 7 to 12 with reinforcements; a doctor and medicine to keep the master alive once he is down; a prison bed; and the colonist you mean to turn.
 
-The quests that end a colony's story, and what each asks of you, are compared on the [endings page](/quests/endings/every-ending).
+The other way to a sanguophage is the [sanguophage meeting](/quests/visitors/sanguophage-meeting).

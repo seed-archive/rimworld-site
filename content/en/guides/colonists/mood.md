@@ -1,18 +1,18 @@
 # RimWorld mood: mental breaks, the tortured artist, and what moves each trait's mood
 
-**Why do my colonists break, and how do I stop it, or cause it on purpose?** A colonist breaks when his mood stays under his break threshold, 35 % for most people, not from one bad event. The longer and deeper he stays under it, the worse the break; after it he feels relief, +40 mood for 3 days. A tortured artist turns that into a tool: every break his low mood causes has a 50 % chance of ending in inspired creativity, the road to legendary items.
+**Why do my colonists break, and how do I stop it, or cause it on purpose?** A colonist breaks when his mood stays under his break threshold, 35 % for most people, not from one bad event. The longer and deeper he stays under it, the worse the break; after it he feels relief, +40 mood for 3 days. A [tortured artist](/database/people/traits#TorturedArtist) turns that into a tool: every break his low mood causes has a 50 % chance of ending in inspired creativity, the road to legendary items.
 
 ## When a colonist breaks
 
 Every colonist has three thresholds, all set by one number, his break threshold:
 
-| Break | Mood below (most colonists) | Iron-willed | Steadfast | Nervous | Volatile |
-|---|---|---|---|---|---|
-| Minor | 35 % | 17 % | 26 % | 43 % | 50 % |
-| Major | 20 % | 9.7 % | 14.9 % | 24.6 % | 28.6 % |
-| Extreme | 5 % | 2.4 % | 3.7 % | 6.1 % | 7.1 % |
+| Break   | Mood below (most colonists) | [Iron-willed](/database/people/traits#Nerves_2) | [Steadfast](/database/people/traits#Nerves_1) | [Nervous](/database/people/traits#Nerves_-1) | [Volatile](/database/people/traits#Nerves_-2) |
+| ------- | --------------------------- | ----------------------------------------------- | --------------------------------------------- | -------------------------------------------- | --------------------------------------------- |
+| Minor   | 35 %                        | 17 %                                            | 26 %                                          | 43 %                                         | 50 %                                          |
+| Major   | 20 %                        | 9.7 %                                           | 14.9 %                                        | 24.6 %                                       | 28.6 %                                        |
+| Extreme | 5 %                         | 2.4 %                                           | 3.7 %                                         | 6.1 %                                        | 7.1 %                                         |
 
-Neurotic breaks like nervous (43 / 24.6 / 6.1 %) and very neurotic at 49 / 28 / 7 %, but they pay for it with +20 % and +40 % work speed; too smart breaks at 47 / 26.9 / 6.7 % and learns 75 % faster. The minor threshold never goes above 50 %. No gene, precept, apparel or building changes the thresholds; scaria and Anomaly's neurosis pulse, duplicate sickness and cube interest raise them.
+[Neurotic](/database/people/traits#Neurotic_1) breaks like nervous (43 / 24.6 / 6.1 %) and [very neurotic](/database/people/traits#Neurotic_2) at 49 / 28 / 7 %, but make up for it with +20 % and +40 % work speed; [too smart](/database/people/traits#TooSmart) breaks at 47 / 26.9 / 6.7 % and learns 75 % faster. The minor threshold never goes above 50 %. No gene, precept, apparel or building changes the thresholds; scaria and Anomaly's neurosis pulse, duplicate sickness and cube interest raise them.
 
 How fast it comes:
 
@@ -23,23 +23,23 @@ How fast it comes:
 
 After the break comes **catharsis**: +40 mood for 3 days, which usually lifts him well clear of his thresholds. Breaks forced by a psycast, an item, a drug's withdrawal, a gene or a trait give none.
 
-Breaks come from mood held low for hours, not from one bad event, so the cure is a margin: keep each colonist above his minor threshold (35 % for most, 43–50 % for the nervous, volatile, neurotic and too smart) with good bedrooms, fine meals, a dining table and recreation, and low mood will not break him; only a gourmand's or pyromaniac's random break and a drug's withdrawal still can. Iron-willed and sanguine colonists give you the widest margin, volatile and depressive the narrowest. The one colonist worth keeping just under 35 % is a tortured artist, whose breaks can end in inspired creativity: [how to break him on purpose](/guides/colonists/crafting#breaking-a-tortured-artist-on-purpose).
+Breaks come from mood held low for hours, not from one bad event, so the cure is a margin: keep each colonist above his minor threshold (35 % for most, 43–50 % for the nervous, volatile, neurotic and too smart) with good bedrooms, fine meals, a dining table and recreation, and low mood will not break him; only a few traits ([gourmand](/database/people/traits#Gourmand), [pyromaniac](/database/people/traits#Pyromaniac), void fascination), a sanguophage's fear of fire, a drug's withdrawal and a few illnesses (resurrection psychosis, Royalty's psychic breakdown) still can. Iron-willed and [sanguine](/database/people/traits#NaturalMood_2) colonists give you the widest margin, volatile and depressive the narrowest. The one colonist worth keeping just under 35 % is a tortured artist, whose breaks can end in inspired creativity: [how to break him on purpose](/guides/colonists/crafting#breaking-a-tortured-artist-on-purpose).
 
 ## The kinds of break
 
-| Minor | Major | Extreme |
-|---|---|---|
-| Food binge | Drug binge | Berserk |
-| Sad wandering | Psychotic wandering (28–36 hours) | Hard drug binge |
-| Hiding in his room | Tantrum, targeted tantrum, bedroom tantrum (smashes things) | Catatonic (1.7–5 days in bed) |
-| Insulting spree, targeted insulting spree | Sadistic rage (beats prisoners) | Jailbreaker (frees a prisoner) |
-| | Corpse obsession (digs up and displays a corpse) | Slaughterer (kills your animals) |
-| | Wild decree (Royalty, a titled colonist) | Murderous rage (hunts one colonist to kill) |
-| | | Run wild (leaves the faction until tamed back) |
-| | | Give up and leave (leaves for good unless arrested) |
-| | | Fire-starting spree (pyromaniacs only) |
-| | | Ideoligion change (Ideology) |
-| | | Slave rebellion (Ideology, slaves only) |
+| Minor                                     | Major                                                       | Extreme                                             |
+| ----------------------------------------- | ----------------------------------------------------------- | --------------------------------------------------- |
+| Food binge                                | Drug binge                                                  | Berserk                                             |
+| Sad wandering                             | Psychotic wandering (28–36 hours)                           | Hard drug binge                                     |
+| Hiding in his room                        | Tantrum, targeted tantrum, bedroom tantrum (smashes things) | Catatonic (1.7–5 days in bed)                       |
+| Insulting spree, targeted insulting spree | Sadistic rage (beats prisoners)                             | Jailbreaker (frees a prisoner)                      |
+|                                           | Corpse obsession (digs up and displays a corpse)            | Slaughterer (kills your animals)                    |
+|                                           | Wild decree (Royalty, a knight to a count)                  | Murderous rage (hunts one colonist to kill)         |
+|                                           |                                                             | Run wild (leaves the faction until tamed back)      |
+|                                           |                                                             | Give up and leave (leaves for good unless arrested) |
+|                                           |                                                             | Fire-starting spree (pyromaniacs only)              |
+|                                           |                                                             | Ideoligion change (Ideology)                        |
+|                                           |                                                             | Slave rebellion (Ideology, slaves only)             |
 
 Most breaks last half a day to a day, and many end the moment the colonist falls asleep. What the colony looks like changes the odds:
 
@@ -55,47 +55,47 @@ Most breaks last half a day to a day, and many end the moment the colonist falls
 
 ### Traits that set mood for good
 
-| Trait | Mood |
-|---|---|
-| Sanguine | +12 |
-| Optimist | +6 |
-| Pessimist | −6 |
-| Tortured artist | −8 |
-| Depressive | −12 |
+| Trait                                                | Mood |
+| ---------------------------------------------------- | ---- |
+| Sanguine                                             | +12  |
+| [Optimist](/database/people/traits#NaturalMood_1)    | +6   |
+| [Pessimist](/database/people/traits#NaturalMood_-1)  | −6   |
+| Tortured artist                                      | −8   |
+| [Depressive](/database/people/traits#NaturalMood_-2) | −12  |
 
 ### Expectations: the poorer the colony, the happier
 
 Colonists expect more as the map grows rich, and the bonus they start with shrinks:
 
 | Map wealth below | 15 000 | 31 000 | 81 000 | 182 000 | 308 000 | above |
-|---|---|---|---|---|---|---|
-| Mood | +30 | +24 | +18 | +12 | +6 | 0 |
+| ---------------- | ------ | ------ | ------ | ------- | ------- | ----- |
+| Mood             | +30    | +24    | +18    | +12     | +6      | 0     |
 
-With Royalty a titled colonist expects more only if his title made him conceited, which for your colonists happens only with abrasive, greedy or jealous: then a baron expects −6 and a count or higher −12, issues decrees and demands food and recreation. With Ideology the leader and the moralist expect two steps more than the rest. How wealth also raises raids is in the [colony wealth guide](/guides/raids/colony-wealth).
+With Royalty a titled colonist expects more only if his title made him conceited, which for your colonists happens only with [abrasive](/database/people/traits#Abrasive), [greedy](/database/people/traits#Greedy) or [jealous](/database/people/traits#Jealous): then a baron expects −6 and a count or higher −12, issues decrees and demands food and recreation. With Ideology the leader and the moralist expect two steps more than the rest. How wealth also raises raids is in the [colony wealth guide](/guides/raids/colony-wealth).
 
 ### The big events
 
-| Event | Mood | For | Who does not care |
-|---|---|---|---|
-| A relative died or was lost (spouse or child −20, parent −8, [all of them](/guides/world/relations#your-relatives-among-the-raiders)) | −4 to −20 | 30 days | no trait, not even psychopath |
-| Friend died (by how close) | −1.5 to −10 | 20 days | psychopath |
-| Rival died | +1.5 to +10 | 10 days | — |
-| Bonded animal died | −8 | 20 days | psychopath (never bonds) |
-| Saw an ally die | −5 | 2 days | psychopath, bloodlust |
-| Colonist died, unseen | −3 | 6 days | psychopath, bloodlust |
-| Colonist left unburied | −10 | while it lasts | psychopath |
-| Prisoner executed | −5 | 6 days | psychopath, bloodlust, cannibal |
-| Organ harvested | −5 | 8 days | psychopath, bloodlust |
-| Ate without a table | −3 | 1 day | ascetic |
-| Ate raw food / kibble | −7 / −12 | 1 day | ascetic |
-| Ate human meat, raw / cooked | −20 / −15 | 1 day | cannibal (gets +20 / +15) |
-| Fine / lavish meal | +5 / +12 | 1 day | ascetic (gets neither) |
-| Darkness | −5 | while it lasts | night owl, undergrounder |
-| Saw a corpse / a rotting corpse | −4 / −6 | half a day | psychopath, bloodlust, cannibal / bloodlust only |
-| Wearing a dead man's clothes | −5 to −14 | while worn | bloodlust only |
-| Slept outside, on the ground, in cold or heat | −4 each | 1 day | — |
-| Insulted | −5 | 2 days | — |
-| Broken up with / cheated on / divorced | −15 / −20 / −20 | 25–30 days | — |
+| Event                                                                                                                                 | Mood            | For            | Who does not care                                                   |
+| ------------------------------------------------------------------------------------------------------------------------------------- | --------------- | -------------- | ------------------------------------------------------------------- |
+| A relative died or was lost (spouse or child −20, parent −8, [all of them](/guides/world/relations#your-relatives-among-the-raiders)) | −4 to −20       | 30 days        | no trait, not even psychopath                                       |
+| Friend died (by how close)                                                                                                            | −1.5 to −10     | 20 days        | [psychopath](/database/people/traits#Psychopath)                    |
+| Rival died                                                                                                                            | +1.5 to +10     | 10 days        | —                                                                   |
+| Bonded animal died                                                                                                                    | −8              | 20 days        | psychopath (never bonds)                                            |
+| Saw an ally die                                                                                                                       | −5              | 2 days         | psychopath, [bloodlust](/database/people/traits#Bloodlust)          |
+| Colonist died, unseen                                                                                                                 | −3              | 6 days         | psychopath, bloodlust                                               |
+| Colonist left unburied                                                                                                                | −10             | while it lasts | psychopath                                                          |
+| Prisoner executed                                                                                                                     | −5              | 6 days         | psychopath, bloodlust, [cannibal](/database/people/traits#Cannibal) |
+| Organ harvested                                                                                                                       | −5              | 8 days         | psychopath, bloodlust; cannibal for a guest's or prisoner's organ   |
+| Ate without a table                                                                                                                   | −3              | 1 day          | [ascetic](/database/people/traits#Ascetic)                          |
+| Ate raw food / kibble                                                                                                                 | −7 / −12        | 1 day          | ascetic                                                             |
+| Ate human meat, raw / cooked                                                                                                          | −20 / −15       | 1 day          | cannibal (gets +20 / +15)                                           |
+| Fine / lavish meal                                                                                                                    | +5 / +12        | 1 day          | ascetic (gets neither)                                              |
+| Darkness                                                                                                                              | −5              | while it lasts | night owl, undergrounder                                            |
+| Saw a corpse / a rotting corpse                                                                                                       | −4 / −6         | half a day     | psychopath, bloodlust, cannibal / bloodlust only                    |
+| Wearing a dead man's clothes                                                                                                          | −5 to −14       | while worn     | bloodlust only                                                      |
+| Slept outside, on the ground, in cold or heat                                                                                         | −4 each         | 1 day          | —                                                                   |
+| Insulted                                                                                                                              | −5              | 2 days         | —                                                                   |
+| Broken up with / cheated on / divorced                                                                                                | −15 / −20 / −20 | 25–30 days     | —                                                                   |
 
 The relatives' grief is the one no trait escapes. Each repeat of the same thought counts for less: a second colonist's death does not hit as hard as the first.
 
@@ -113,7 +113,7 @@ The relatives' grief is the one no trait escapes. Each repeat of the same though
 - **Body modder**: +4 for one added part, implant or xenogene, up to +13 for six, −4 with none. **Body purist**: −10 for one, down to −35 for six.
 - **Chemical interest / fascination**: −2 to −6 / −4 to −12 while craving drugs, +1 to +3 / +3 to +6 when satisfied.
 - **Recluse** (Biotech): +12 alone on the map, +6 with 2–4 people, −4 with 11–15, −8 with 16 or more.
-- **Kind**: never insults anyone, sometimes says kind words (+5 mood to the listener for 2 days), and ignores looks and annoying voices. **Abrasive**: insults 2.3 times as often.
+- **[Kind](/database/people/traits#Kind)**: never insults anyone, sometimes says kind words (+5 mood to the listener for 2 days), and ignores looks and annoying voices. **Abrasive**: insults 2.3 times as often.
 
 Ideology rewrites many of these through precepts: a cannibal ideoligion turns human meat into +2 to +6 and makes its absence hurt, vegetarian precepts punish any meat by −4 to −24, a required execution gives +10, a "rough living" precept removes the table, rain and sleeping-outside thoughts.
 
