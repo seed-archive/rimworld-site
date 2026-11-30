@@ -10,6 +10,7 @@
     "genes": "Genes",
     "traits": "Traits",
     "db": {
+      "uniqueWeapons": "Unique weapons",
       "ammo": "Grenades and shells",
       "apparel": "Apparel",
       "utility": "Utility",
@@ -131,6 +132,7 @@
       "title": "Database",
       "armourLine": "<b>Armour.</b> <link>Every piece of body armour and headgear</link>: its protection, what it covers and how it is made.",
       "weaponsLine": "<b>Weapons.</b> <link>Every gun and melee weapon</link>: damage, armour piercing, range, damage a second and how it is made.",
+      "uniqueWeaponsLine": "<b>Unique weapons.</b> <link>Odyssey's unique weapons</link>: every trait they can roll, its odds, and the best and worst a weapon can turn out.",
       "genesLine": "<b>Genes.</b> <link>Every gene of Biotech and Odyssey</link>: complexity, metabolism, archite, what it does, and which xenotypes carry it.",
       "genes": {
         "title": "Genes",
@@ -256,12 +258,66 @@
           "value": "Market value {value}"
         }
       },
+      "uniqueWeapons": {
+        "title": "Unique weapons",
+        "meta": "RimWorld unique weapons: every trait, its odds, and the best and worst roll — Seed Archive",
+        "lead": "Odyssey's thirteen unique weapons are never made at a bench: they come with one to three random traits. Here is what each can roll, how likely each trait is, and the worst and best a weapon can turn out, so you know which one to keep.",
+        "rollTitle": "How the traits are rolled",
+        "roll": "A unique weapon gets one, two or three traits, each count a third of the time. Each trait is drawn by weight from those that fit the weapon's kind: a gun's ammunition, a scope for a sighted gun, a bow's arrows. A few traits never come first, so a weapon never has them alone, and traits of one kind exclude each other: a weapon has at most one kind of rounds.",
+        "targetTitle": "Against whom",
+        "target": {
+          "tox": "<b>Tox rounds and toxic pellets</b> wound as usual and add toxic buildup: about 67 points of damage that get through kill a person by the toxin alone, wherever they hit. A smaller body fills faster. Mechanoids are immune to the toxin.",
+          "emp": "<b>EMP rounds</b> add an EMP blow to every hit: it stuns mechanoids and does nothing to people or animals.",
+          "incendiary": "<b>Incendiary rounds and pellets</b> may set the target on fire, up to three hits in ten against something fully flammable.",
+          "paralytic": "<b>Paralytic arrows</b> deal nerve damage instead of a cut."
+        },
+        "minigunTitle": "The toxic minigun",
+        "minigun": "Players say the minigun barely hurts and kills with tox rounds. Half of it is true. Its 25 bullets of 10 damage are about 42 damage a second if every shot hits, the most of any gun. With tox rounds a quarter of one burst landing on an unarmoured person kills him by the toxin alone. Against mechanoids the toxin does nothing: there you want the same gun with EMP rounds. A unique minigun rolls tox rounds about one time in nine.",
+        "weaponsTitle": "Every unique weapon",
+        "traitsTitle": "Every trait",
+        "head": {
+          "weapon": "Weapon",
+          "base": "Damage × shots",
+          "damage": "Damage",
+          "pierce": "Armour piercing",
+          "accuracy": "Accuracy, medium range",
+          "burst": "Shots a burst",
+          "rounds": "Rounds it can roll",
+          "trait": "Trait",
+          "does": "What it does",
+          "fits": "Fits"
+        },
+        "range": "{low}–{high}",
+        "chance": "{name} {chance}",
+        "effect": {
+          "+RangedWeapon_DamageMultiplier": "damage {value}",
+          "+RangedWeapon_ArmorPenetrationMultiplier": "armour piercing {value}",
+          "+RangedWeapon_RangeMultiplier": "range {value}",
+          "+RangedWeapon_WarmupMultiplier": "aiming time {value}",
+          "xRangedWeapon_Cooldown": "cooldown ×{value}",
+          "xAccuracyTouch": "accuracy up close ×{value}",
+          "xAccuracyShort": "short-range accuracy ×{value}",
+          "xAccuracyMedium": "medium-range accuracy ×{value}",
+          "xAccuracyLong": "long-range accuracy ×{value}",
+          "xburstCount": "shots a burst ×{value}",
+          "xburstSpeed": "burst speed ×{value}",
+          "+stopping": "stopping power {value}"
+        },
+        "damageKind": {
+          "Bullet_TraitTox": "bullets add toxic buildup",
+          "Bullet_TraitIncendiary": "bullets may set on fire",
+          "Nerve": "nerve damage",
+          "EMP": "an EMP blow of {amount} a hit"
+        },
+        "nothing": "Its look and value only"
+      },
       "weapons": {
         "title": "Weapons",
         "meta": "RimWorld weapons: every gun and blade, its quality and recipe — Seed Archive",
         "lead": "Every ranged and melee weapon in RimWorld and its DLCs, by DLC and in the order you can make it, each with its recipe. The numbers are at normal quality. Damage a second is before accuracy and armour: for a gun, as if every shot hit; for a melee weapon, as its info card gives it, over all its attacks, from the weakest material it takes to the strongest. What a colonist really deals, with his skill and at a distance, is in the colonist calculator among the tools.",
         "ranged": "Ranged weapons",
         "melee": "Melee weapons",
+        "uniqueLink": "Odyssey's unique weapons are not made at a bench; their rolls are on <link>their own page</link>.",
         "hit": "{power} {kind} every {cooldown} s",
         "head": {
           "name": "Weapon",

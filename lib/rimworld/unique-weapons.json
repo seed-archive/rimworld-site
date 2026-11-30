@@ -1,0 +1,1192 @@
+{
+  "weapons": {
+    "Gun_Revolver_Unique": {
+      "label": "unique revolver",
+      "categories": ["Ranged", "BulletFiring", "Gun", "Pistol", "Sighted"],
+      "pool": [
+        { "trait": "QuickReload", "chance": 0.1611 },
+        { "trait": "AimAssistance", "chance": 0.1611 },
+        { "trait": "CustomGrip", "chance": 0.0835 },
+        { "trait": "StabilizerBrace", "chance": 0.1611 },
+        { "trait": "PulseCharger", "chance": 0.1611 },
+        { "trait": "ToxRounds", "chance": 0.1111 },
+        { "trait": "PiercingRounds", "chance": 0.112 },
+        { "trait": "IncendiaryRounds", "chance": 0.1111 },
+        { "trait": "EMPRounds", "chance": 0.1111 },
+        { "trait": "HollowPointRounds", "chance": 0.112 },
+        { "trait": "HighPowerRounds", "chance": 0.112 },
+        { "trait": "ImprovedSights", "chance": 0.1579 },
+        { "trait": "ShoddySights", "chance": 0.0746 },
+        { "trait": "Ornamental", "chance": 0.0417 },
+        { "trait": "Ugly", "chance": 0.0417 },
+        { "trait": "Lightweight", "chance": 0.1579 },
+        { "trait": "Cumbersome", "chance": 0.0746 },
+        { "trait": "GoldInlay", "chance": 0.0271 },
+        { "trait": "JadeInlay", "chance": 0.0271 }
+      ],
+      "ranges": {
+        "+RangedWeapon_ArmorPenetrationMultiplier": { "low": 0.0, "high": 0.5 },
+        "+RangedWeapon_DamageMultiplier": { "low": -0.15, "high": 0.9 },
+        "+RangedWeapon_WarmupMultiplier": { "low": -0.2, "high": 0.2 },
+        "xAccuracyLong": { "low": 0.576, "high": 1.728 },
+        "xAccuracyMedium": { "low": 0.576, "high": 1.728 },
+        "xAccuracyShort": { "low": 0.72, "high": 1.584 },
+        "xAccuracyTouch": { "low": 0.72, "high": 1.584 },
+        "xRangedWeapon_Cooldown": { "low": 0.8, "high": 1.0 }
+      }
+    },
+    "Gun_BoltActionRifle_Unique": {
+      "label": "unique bolt-action rifle",
+      "categories": ["Ranged", "BulletFiring", "Gun", "Rifle", "Sighted"],
+      "pool": [
+        { "trait": "QuickReload", "chance": 0.1778 },
+        { "trait": "AimAssistance", "chance": 0.1778 },
+        { "trait": "CustomGrip", "chance": 0.0936 },
+        { "trait": "ToxRounds", "chance": 0.1177 },
+        { "trait": "PiercingRounds", "chance": 0.1187 },
+        { "trait": "IncendiaryRounds", "chance": 0.1177 },
+        { "trait": "EMPRounds", "chance": 0.1177 },
+        { "trait": "HollowPointRounds", "chance": 0.1187 },
+        { "trait": "HighPowerRounds", "chance": 0.1187 },
+        { "trait": "ExtendedBarrel", "chance": 0.1778 },
+        { "trait": "ImprovedSights", "chance": 0.1736 },
+        { "trait": "ShoddySights", "chance": 0.0827 },
+        { "trait": "Ornamental", "chance": 0.0468 },
+        { "trait": "Ugly", "chance": 0.0468 },
+        { "trait": "Lightweight", "chance": 0.1736 },
+        { "trait": "Cumbersome", "chance": 0.0827 },
+        { "trait": "GoldInlay", "chance": 0.0291 },
+        { "trait": "JadeInlay", "chance": 0.0291 }
+      ],
+      "ranges": {
+        "+RangedWeapon_ArmorPenetrationMultiplier": { "low": 0.0, "high": 0.2 },
+        "+RangedWeapon_DamageMultiplier": { "low": -0.15, "high": 0.3 },
+        "+RangedWeapon_RangeMultiplier": { "low": 0.0, "high": 0.2 },
+        "+RangedWeapon_WarmupMultiplier": { "low": -0.2, "high": 0.2 },
+        "xAccuracyLong": { "low": 0.72, "high": 1.44 },
+        "xAccuracyMedium": { "low": 0.72, "high": 1.44 },
+        "xAccuracyShort": { "low": 0.9, "high": 1.32 },
+        "xAccuracyTouch": { "low": 0.9, "high": 1.32 },
+        "xRangedWeapon_Cooldown": { "low": 0.8, "high": 1.0 }
+      }
+    },
+    "Gun_ChainShotgun_Unique": {
+      "label": "unique chain shotgun",
+      "categories": [
+        "Ranged",
+        "PelletFiring",
+        "Gun",
+        "Shotgun",
+        "BurstFire",
+        "Attachable"
+      ],
+      "pool": [
+        { "trait": "QuickReload", "chance": 0.1656 },
+        { "trait": "AimAssistance", "chance": 0.1656 },
+        { "trait": "CustomGrip", "chance": 0.0771 },
+        { "trait": "ToxPellets", "chance": 0.1495 },
+        { "trait": "IncendiaryPellets", "chance": 0.1495 },
+        { "trait": "BirdshotPellets", "chance": 0.056 },
+        { "trait": "ShortenedBarrel", "chance": 0.1656 },
+        { "trait": "RapidFire", "chance": 0.1656 },
+        { "trait": "ExtendedMagazine", "chance": 0.1656 },
+        { "trait": "Ornamental", "chance": 0.0386 },
+        { "trait": "Ugly", "chance": 0.0386 },
+        { "trait": "Lightweight", "chance": 0.1629 },
+        { "trait": "Cumbersome", "chance": 0.0676 },
+        { "trait": "GoldInlay", "chance": 0.028 },
+        { "trait": "JadeInlay", "chance": 0.028 },
+        { "trait": "GrenadeLauncher", "chance": 0.0753 },
+        { "trait": "EMPLauncher", "chance": 0.0753 },
+        { "trait": "SmokeLauncher", "chance": 0.0753 },
+        { "trait": "IncendiaryLauncher", "chance": 0.0753 },
+        { "trait": "BioferriteBurner", "chance": 0.0753 }
+      ],
+      "ranges": {
+        "+RangedWeapon_ArmorPenetrationMultiplier": {
+          "low": -0.25,
+          "high": 0.0
+        },
+        "+RangedWeapon_DamageMultiplier": { "low": -0.15, "high": 0.0 },
+        "+RangedWeapon_RangeMultiplier": { "low": -0.2, "high": 0.0 },
+        "+RangedWeapon_WarmupMultiplier": { "low": -0.4, "high": 0.2 },
+        "xAccuracyLong": { "low": 0.9, "high": 1.2 },
+        "xAccuracyMedium": { "low": 0.95, "high": 1.2 },
+        "xAccuracyShort": { "low": 1.0, "high": 1.584 },
+        "xAccuracyTouch": { "low": 1.0, "high": 1.716 },
+        "xRangedWeapon_Cooldown": { "low": 0.8, "high": 1.0 },
+        "xburstCount": { "low": 1.0, "high": 1.5 },
+        "xburstSpeed": { "low": 1.0, "high": 2.0 }
+      }
+    },
+    "Gun_HeavySMG_Unique": {
+      "label": "unique heavy SMG",
+      "categories": [
+        "Ranged",
+        "BulletFiring",
+        "Gun",
+        "Sighted",
+        "BurstFire",
+        "LowStoppingPower",
+        "Attachable"
+      ],
+      "pool": [
+        { "trait": "QuickReload", "chance": 0.1279 },
+        { "trait": "AimAssistance", "chance": 0.1279 },
+        { "trait": "CustomGrip", "chance": 0.067 },
+        { "trait": "ToxRounds", "chance": 0.0901 },
+        { "trait": "PiercingRounds", "chance": 0.0907 },
+        { "trait": "IncendiaryRounds", "chance": 0.0901 },
+        { "trait": "EMPRounds", "chance": 0.0901 },
+        { "trait": "HollowPointRounds", "chance": 0.0907 },
+        { "trait": "HighPowerRounds", "chance": 0.0907 },
+        { "trait": "ImprovedSights", "chance": 0.126 },
+        { "trait": "ShoddySights", "chance": 0.0615 },
+        { "trait": "RapidFire", "chance": 0.1279 },
+        { "trait": "ExtendedMagazine", "chance": 0.1279 },
+        { "trait": "OversizedRounds", "chance": 0.0907 },
+        { "trait": "Ornamental", "chance": 0.0335 },
+        { "trait": "Ugly", "chance": 0.0335 },
+        { "trait": "Lightweight", "chance": 0.126 },
+        { "trait": "Cumbersome", "chance": 0.0615 },
+        { "trait": "GoldInlay", "chance": 0.0242 },
+        { "trait": "JadeInlay", "chance": 0.0242 },
+        { "trait": "GrenadeLauncher", "chance": 0.0596 },
+        { "trait": "EMPLauncher", "chance": 0.0596 },
+        { "trait": "SmokeLauncher", "chance": 0.0596 },
+        { "trait": "IncendiaryLauncher", "chance": 0.0596 },
+        { "trait": "BioferriteBurner", "chance": 0.0596 }
+      ],
+      "ranges": {
+        "+RangedWeapon_ArmorPenetrationMultiplier": { "low": 0.0, "high": 0.2 },
+        "+RangedWeapon_DamageMultiplier": { "low": -0.15, "high": 0.3 },
+        "+RangedWeapon_WarmupMultiplier": { "low": -0.2, "high": 0.2 },
+        "+stopping": { "low": 0.0, "high": 2.0 },
+        "xAccuracyLong": { "low": 0.72, "high": 1.44 },
+        "xAccuracyMedium": { "low": 0.72, "high": 1.44 },
+        "xAccuracyShort": { "low": 0.9, "high": 1.32 },
+        "xAccuracyTouch": { "low": 0.9, "high": 1.32 },
+        "xRangedWeapon_Cooldown": { "low": 0.8, "high": 1.0 },
+        "xburstCount": { "low": 1.0, "high": 1.5 },
+        "xburstSpeed": { "low": 1.0, "high": 2.0 }
+      }
+    },
+    "Gun_LMG_Unique": {
+      "label": "unique LMG",
+      "categories": [
+        "Ranged",
+        "BulletFiring",
+        "Gun",
+        "Sighted",
+        "BurstFire",
+        "Attachable"
+      ],
+      "pool": [
+        { "trait": "QuickReload", "chance": 0.1328 },
+        { "trait": "AimAssistance", "chance": 0.1328 },
+        { "trait": "CustomGrip", "chance": 0.0678 },
+        { "trait": "ToxRounds", "chance": 0.0982 },
+        { "trait": "PiercingRounds", "chance": 0.099 },
+        { "trait": "IncendiaryRounds", "chance": 0.0982 },
+        { "trait": "EMPRounds", "chance": 0.0982 },
+        { "trait": "HollowPointRounds", "chance": 0.099 },
+        { "trait": "HighPowerRounds", "chance": 0.099 },
+        { "trait": "ImprovedSights", "chance": 0.1308 },
+        { "trait": "ShoddySights", "chance": 0.0619 },
+        { "trait": "RapidFire", "chance": 0.1328 },
+        { "trait": "ExtendedMagazine", "chance": 0.1328 },
+        { "trait": "Ornamental", "chance": 0.0339 },
+        { "trait": "Ugly", "chance": 0.0339 },
+        { "trait": "Lightweight", "chance": 0.1308 },
+        { "trait": "Cumbersome", "chance": 0.0619 },
+        { "trait": "GoldInlay", "chance": 0.0238 },
+        { "trait": "JadeInlay", "chance": 0.0238 },
+        { "trait": "GrenadeLauncher", "chance": 0.0617 },
+        { "trait": "EMPLauncher", "chance": 0.0617 },
+        { "trait": "SmokeLauncher", "chance": 0.0617 },
+        { "trait": "IncendiaryLauncher", "chance": 0.0617 },
+        { "trait": "BioferriteBurner", "chance": 0.0617 }
+      ],
+      "ranges": {
+        "+RangedWeapon_ArmorPenetrationMultiplier": { "low": 0.0, "high": 0.2 },
+        "+RangedWeapon_DamageMultiplier": { "low": -0.15, "high": 0.3 },
+        "+RangedWeapon_WarmupMultiplier": { "low": -0.2, "high": 0.2 },
+        "xAccuracyLong": { "low": 0.72, "high": 1.44 },
+        "xAccuracyMedium": { "low": 0.72, "high": 1.44 },
+        "xAccuracyShort": { "low": 0.9, "high": 1.32 },
+        "xAccuracyTouch": { "low": 0.9, "high": 1.32 },
+        "xRangedWeapon_Cooldown": { "low": 0.8, "high": 1.0 },
+        "xburstCount": { "low": 1.0, "high": 1.5 },
+        "xburstSpeed": { "low": 1.0, "high": 2.0 }
+      }
+    },
+    "Gun_AssaultRifle_Unique": {
+      "label": "unique assault rifle",
+      "categories": [
+        "Ranged",
+        "BulletFiring",
+        "Gun",
+        "Sighted",
+        "Rifle",
+        "BurstFire",
+        "LowStoppingPower",
+        "Attachable"
+      ],
+      "pool": [
+        { "trait": "QuickReload", "chance": 0.1193 },
+        { "trait": "AimAssistance", "chance": 0.1193 },
+        { "trait": "CustomGrip", "chance": 0.0618 },
+        { "trait": "ToxRounds", "chance": 0.0862 },
+        { "trait": "PiercingRounds", "chance": 0.0868 },
+        { "trait": "IncendiaryRounds", "chance": 0.0862 },
+        { "trait": "EMPRounds", "chance": 0.0862 },
+        { "trait": "HollowPointRounds", "chance": 0.0868 },
+        { "trait": "HighPowerRounds", "chance": 0.0868 },
+        { "trait": "ExtendedBarrel", "chance": 0.1193 },
+        { "trait": "ImprovedSights", "chance": 0.1177 },
+        { "trait": "ShoddySights", "chance": 0.0571 },
+        { "trait": "RapidFire", "chance": 0.1193 },
+        { "trait": "ExtendedMagazine", "chance": 0.1193 },
+        { "trait": "OversizedRounds", "chance": 0.0868 },
+        { "trait": "Ornamental", "chance": 0.0309 },
+        { "trait": "Ugly", "chance": 0.0309 },
+        { "trait": "Lightweight", "chance": 0.1177 },
+        { "trait": "Cumbersome", "chance": 0.0571 },
+        { "trait": "GoldInlay", "chance": 0.0228 },
+        { "trait": "JadeInlay", "chance": 0.0228 },
+        { "trait": "GrenadeLauncher", "chance": 0.0559 },
+        { "trait": "EMPLauncher", "chance": 0.0559 },
+        { "trait": "SmokeLauncher", "chance": 0.0559 },
+        { "trait": "IncendiaryLauncher", "chance": 0.0559 },
+        { "trait": "BioferriteBurner", "chance": 0.0559 }
+      ],
+      "ranges": {
+        "+RangedWeapon_ArmorPenetrationMultiplier": { "low": 0.0, "high": 0.2 },
+        "+RangedWeapon_DamageMultiplier": { "low": -0.15, "high": 0.3 },
+        "+RangedWeapon_RangeMultiplier": { "low": 0.0, "high": 0.2 },
+        "+RangedWeapon_WarmupMultiplier": { "low": -0.2, "high": 0.2 },
+        "+stopping": { "low": 0.0, "high": 2.0 },
+        "xAccuracyLong": { "low": 0.72, "high": 1.44 },
+        "xAccuracyMedium": { "low": 0.72, "high": 1.44 },
+        "xAccuracyShort": { "low": 0.9, "high": 1.32 },
+        "xAccuracyTouch": { "low": 0.9, "high": 1.32 },
+        "xRangedWeapon_Cooldown": { "low": 0.8, "high": 1.0 },
+        "xburstCount": { "low": 1.0, "high": 1.5 },
+        "xburstSpeed": { "low": 1.0, "high": 2.0 }
+      }
+    },
+    "Gun_SniperRifle_Unique": {
+      "label": "unique sniper rifle",
+      "categories": ["Ranged", "BulletFiring", "Gun", "Scoped", "Rifle"],
+      "pool": [
+        { "trait": "QuickReload", "chance": 0.1696 },
+        { "trait": "AimAssistance", "chance": 0.1696 },
+        { "trait": "CustomGrip", "chance": 0.0925 },
+        { "trait": "ToxRounds", "chance": 0.1129 },
+        { "trait": "PiercingRounds", "chance": 0.114 },
+        { "trait": "IncendiaryRounds", "chance": 0.1129 },
+        { "trait": "EMPRounds", "chance": 0.1129 },
+        { "trait": "HollowPointRounds", "chance": 0.114 },
+        { "trait": "HighPowerRounds", "chance": 0.114 },
+        { "trait": "ExtendedBarrel", "chance": 0.1696 },
+        { "trait": "PrecisionScope", "chance": 0.1591 },
+        { "trait": "RangefinderScope", "chance": 0.1591 },
+        { "trait": "Ornamental", "chance": 0.0462 },
+        { "trait": "Ugly", "chance": 0.0462 },
+        { "trait": "Lightweight", "chance": 0.1656 },
+        { "trait": "Cumbersome", "chance": 0.0823 },
+        { "trait": "GoldInlay", "chance": 0.0296 },
+        { "trait": "JadeInlay", "chance": 0.0296 }
+      ],
+      "ranges": {
+        "+RangedWeapon_ArmorPenetrationMultiplier": { "low": 0.0, "high": 0.2 },
+        "+RangedWeapon_DamageMultiplier": { "low": -0.15, "high": 0.3 },
+        "+RangedWeapon_RangeMultiplier": { "low": 0.0, "high": 0.3 },
+        "+RangedWeapon_WarmupMultiplier": { "low": -0.45, "high": 0.2 },
+        "xAccuracyLong": { "low": 0.9, "high": 1.2 },
+        "xAccuracyMedium": { "low": 0.9, "high": 1.2 },
+        "xAccuracyShort": { "low": 0.9, "high": 1.32 },
+        "xAccuracyTouch": { "low": 0.9, "high": 1.32 },
+        "xRangedWeapon_Cooldown": { "low": 0.8, "high": 1.0 }
+      }
+    },
+    "Gun_Minigun_Unique": {
+      "label": "unique minigun",
+      "categories": [
+        "Ranged",
+        "BulletFiring",
+        "Gun",
+        "BurstFire",
+        "LowStoppingPower"
+      ],
+      "pool": [
+        { "trait": "QuickReload", "chance": 0.1788 },
+        { "trait": "AimAssistance", "chance": 0.1788 },
+        { "trait": "CustomGrip", "chance": 0.1019 },
+        { "trait": "ToxRounds", "chance": 0.1068 },
+        { "trait": "PiercingRounds", "chance": 0.1077 },
+        { "trait": "IncendiaryRounds", "chance": 0.1068 },
+        { "trait": "EMPRounds", "chance": 0.1068 },
+        { "trait": "HollowPointRounds", "chance": 0.1077 },
+        { "trait": "HighPowerRounds", "chance": 0.1077 },
+        { "trait": "RapidFire", "chance": 0.1788 },
+        { "trait": "ExtendedMagazine", "chance": 0.1788 },
+        { "trait": "OversizedRounds", "chance": 0.1077 },
+        { "trait": "Ornamental", "chance": 0.051 },
+        { "trait": "Ugly", "chance": 0.051 },
+        { "trait": "Lightweight", "chance": 0.1736 },
+        { "trait": "Cumbersome", "chance": 0.0903 },
+        { "trait": "GoldInlay", "chance": 0.0329 },
+        { "trait": "JadeInlay", "chance": 0.0329 }
+      ],
+      "ranges": {
+        "+RangedWeapon_ArmorPenetrationMultiplier": { "low": 0.0, "high": 0.2 },
+        "+RangedWeapon_DamageMultiplier": { "low": -0.15, "high": 0.3 },
+        "+RangedWeapon_WarmupMultiplier": { "low": -0.2, "high": 0.2 },
+        "+stopping": { "low": 0.0, "high": 2.0 },
+        "xAccuracyLong": { "low": 0.9, "high": 1.2 },
+        "xAccuracyMedium": { "low": 0.9, "high": 1.2 },
+        "xAccuracyShort": { "low": 0.9, "high": 1.32 },
+        "xAccuracyTouch": { "low": 0.9, "high": 1.32 },
+        "xRangedWeapon_Cooldown": { "low": 0.8, "high": 1.0 },
+        "xburstCount": { "low": 1.0, "high": 1.5 },
+        "xburstSpeed": { "low": 1.0, "high": 2.0 }
+      }
+    },
+    "Bow_Great_Unique": {
+      "label": "unique greatbow",
+      "categories": ["Ranged", "Bow"],
+      "pool": [
+        { "trait": "PiercingArrows", "chance": 0.2047 },
+        { "trait": "ParalyticArrows", "chance": 0.2047 },
+        { "trait": "BroadheadArrows", "chance": 0.2047 },
+        { "trait": "LightweightArrows", "chance": 0.2047 },
+        { "trait": "ReinforcedLimbs", "chance": 0.3365 },
+        { "trait": "Ornamental", "chance": 0.097 },
+        { "trait": "Ugly", "chance": 0.097 },
+        { "trait": "Lightweight", "chance": 0.3117 },
+        { "trait": "Cumbersome", "chance": 0.145 },
+        { "trait": "GoldInlay", "chance": 0.097 },
+        { "trait": "JadeInlay", "chance": 0.097 }
+      ],
+      "ranges": {
+        "+RangedWeapon_ArmorPenetrationMultiplier": { "low": 0.0, "high": 0.3 },
+        "+RangedWeapon_DamageMultiplier": { "low": -0.25, "high": 0.3 },
+        "+RangedWeapon_RangeMultiplier": { "low": 0.0, "high": 0.45 },
+        "+RangedWeapon_WarmupMultiplier": { "low": -0.2, "high": 0.2 }
+      }
+    },
+    "Gun_ChargeRifle_Unique": {
+      "label": "unique charge rifle",
+      "categories": [
+        "Ranged",
+        "Gun",
+        "Sighted",
+        "Rifle",
+        "BurstFire",
+        "LowStoppingPower",
+        "PulseCharge",
+        "Attachable"
+      ],
+      "pool": [
+        { "trait": "QuickReload", "chance": 0.1444 },
+        { "trait": "AimAssistance", "chance": 0.1444 },
+        { "trait": "CustomGrip", "chance": 0.0664 },
+        { "trait": "ExtendedBarrel", "chance": 0.1444 },
+        { "trait": "ImprovedSights", "chance": 0.1424 },
+        { "trait": "ShoddySights", "chance": 0.0591 },
+        { "trait": "RapidFire", "chance": 0.1444 },
+        { "trait": "ExtendedMagazine", "chance": 0.1444 },
+        { "trait": "ChargeCapacitor", "chance": 0.1444 },
+        { "trait": "EMPPulser", "chance": 0.0645 },
+        { "trait": "OversizedRounds", "chance": 0.1444 },
+        { "trait": "Ornamental", "chance": 0.0332 },
+        { "trait": "Ugly", "chance": 0.0332 },
+        { "trait": "Lightweight", "chance": 0.1424 },
+        { "trait": "Cumbersome", "chance": 0.0591 },
+        { "trait": "GoldInlay", "chance": 0.0332 },
+        { "trait": "JadeInlay", "chance": 0.0332 },
+        { "trait": "GrenadeLauncher", "chance": 0.0645 },
+        { "trait": "EMPLauncher", "chance": 0.0645 },
+        { "trait": "SmokeLauncher", "chance": 0.0645 },
+        { "trait": "IncendiaryLauncher", "chance": 0.0645 },
+        { "trait": "BioferriteBurner", "chance": 0.0645 }
+      ],
+      "ranges": {
+        "+RangedWeapon_ArmorPenetrationMultiplier": { "low": 0.0, "high": 0.2 },
+        "+RangedWeapon_DamageMultiplier": { "low": -0.15, "high": 0.45 },
+        "+RangedWeapon_RangeMultiplier": { "low": 0.0, "high": 0.2 },
+        "+RangedWeapon_WarmupMultiplier": { "low": -0.2, "high": 0.2 },
+        "+stopping": { "low": 0.0, "high": 2.0 },
+        "xAccuracyLong": { "low": 0.8, "high": 1.44 },
+        "xAccuracyMedium": { "low": 0.8, "high": 1.44 },
+        "xAccuracyShort": { "low": 1.0, "high": 1.32 },
+        "xAccuracyTouch": { "low": 1.0, "high": 1.32 },
+        "xRangedWeapon_Cooldown": { "low": 0.8, "high": 1.0 },
+        "xburstCount": { "low": 1.0, "high": 1.5 },
+        "xburstSpeed": { "low": 1.0, "high": 2.0 }
+      }
+    },
+    "Gun_ChargeLance_Unique": {
+      "label": "unique charge lance",
+      "categories": ["Ranged", "Gun", "PulseCharge"],
+      "pool": [
+        { "trait": "QuickReload", "chance": 0.3307 },
+        { "trait": "AimAssistance", "chance": 0.3307 },
+        { "trait": "CustomGrip", "chance": 0.1386 },
+        { "trait": "ChargeCapacitor", "chance": 0.3307 },
+        { "trait": "EMPPulser", "chance": 0.1751 },
+        { "trait": "Ornamental", "chance": 0.0693 },
+        { "trait": "Ugly", "chance": 0.0693 },
+        { "trait": "Lightweight", "chance": 0.3196 },
+        { "trait": "Cumbersome", "chance": 0.0974 },
+        { "trait": "GoldInlay", "chance": 0.0693 },
+        { "trait": "JadeInlay", "chance": 0.0693 }
+      ],
+      "ranges": {
+        "+RangedWeapon_ArmorPenetrationMultiplier": { "low": 0.0, "high": 0.2 },
+        "+RangedWeapon_DamageMultiplier": { "low": -0.15, "high": 0.35 },
+        "+RangedWeapon_WarmupMultiplier": { "low": -0.2, "high": 0.2 },
+        "xAccuracyLong": { "low": 1.0, "high": 1.2 },
+        "xAccuracyMedium": { "low": 1.0, "high": 1.2 },
+        "xAccuracyShort": { "low": 1.0, "high": 1.32 },
+        "xAccuracyTouch": { "low": 1.0, "high": 1.32 },
+        "xRangedWeapon_Cooldown": { "low": 0.8, "high": 1.0 }
+      }
+    },
+    "Gun_HellcatRifle_Unique": {
+      "label": "unique hellcat rifle",
+      "categories": [
+        "Ranged",
+        "BulletFiring",
+        "Sighted",
+        "Rifle",
+        "BurstFire",
+        "LowStoppingPower",
+        "Gun"
+      ],
+      "pool": [
+        { "trait": "QuickReload", "chance": 0.1419 },
+        { "trait": "AimAssistance", "chance": 0.1419 },
+        { "trait": "CustomGrip", "chance": 0.0749 },
+        { "trait": "ToxRounds", "chance": 0.0958 },
+        { "trait": "PiercingRounds", "chance": 0.0965 },
+        { "trait": "IncendiaryRounds", "chance": 0.0958 },
+        { "trait": "EMPRounds", "chance": 0.0958 },
+        { "trait": "HollowPointRounds", "chance": 0.0965 },
+        { "trait": "HighPowerRounds", "chance": 0.0965 },
+        { "trait": "ExtendedBarrel", "chance": 0.1419 },
+        { "trait": "ImprovedSights", "chance": 0.1394 },
+        { "trait": "ShoddySights", "chance": 0.068 },
+        { "trait": "RapidFire", "chance": 0.1419 },
+        { "trait": "ExtendedMagazine", "chance": 0.1419 },
+        { "trait": "OversizedRounds", "chance": 0.0965 },
+        { "trait": "Ornamental", "chance": 0.0374 },
+        { "trait": "Ugly", "chance": 0.0374 },
+        { "trait": "Lightweight", "chance": 0.1394 },
+        { "trait": "Cumbersome", "chance": 0.068 },
+        { "trait": "GoldInlay", "chance": 0.026 },
+        { "trait": "JadeInlay", "chance": 0.026 }
+      ],
+      "ranges": {
+        "+RangedWeapon_ArmorPenetrationMultiplier": { "low": 0.0, "high": 0.2 },
+        "+RangedWeapon_DamageMultiplier": { "low": -0.15, "high": 0.3 },
+        "+RangedWeapon_RangeMultiplier": { "low": 0.0, "high": 0.2 },
+        "+RangedWeapon_WarmupMultiplier": { "low": -0.2, "high": 0.2 },
+        "+stopping": { "low": 0.0, "high": 2.0 },
+        "xAccuracyLong": { "low": 0.72, "high": 1.44 },
+        "xAccuracyMedium": { "low": 0.72, "high": 1.44 },
+        "xAccuracyShort": { "low": 0.9, "high": 1.32 },
+        "xAccuracyTouch": { "low": 0.9, "high": 1.32 },
+        "xRangedWeapon_Cooldown": { "low": 0.8, "high": 1.0 },
+        "xburstCount": { "low": 1.0, "high": 1.5 },
+        "xburstSpeed": { "low": 1.0, "high": 2.0 }
+      }
+    },
+    "Gun_BeamRepeater_Unique": {
+      "label": "unique beam repeater",
+      "categories": ["Ranged", "Gun", "BurstFire", "BeamWeapon"],
+      "pool": [
+        { "trait": "QuickReload", "chance": 0.2625 },
+        { "trait": "AimAssistance", "chance": 0.2625 },
+        { "trait": "CustomGrip", "chance": 0.1145 },
+        { "trait": "RapidFire", "chance": 0.2625 },
+        { "trait": "ExtendedMagazine", "chance": 0.2625 },
+        { "trait": "FrequencyAmplifier", "chance": 0.2625 },
+        { "trait": "Ornamental", "chance": 0.0573 },
+        { "trait": "Ugly", "chance": 0.0573 },
+        { "trait": "Lightweight", "chance": 0.2554 },
+        { "trait": "Cumbersome", "chance": 0.0887 },
+        { "trait": "GoldInlay", "chance": 0.0573 },
+        { "trait": "JadeInlay", "chance": 0.0573 }
+      ],
+      "ranges": {
+        "+RangedWeapon_DamageMultiplier": { "low": -0.15, "high": 0.5 },
+        "+RangedWeapon_RangeMultiplier": { "low": 0.0, "high": 0.3 },
+        "+RangedWeapon_WarmupMultiplier": { "low": -0.2, "high": 0.2 },
+        "xAccuracyLong": { "low": 1.0, "high": 1.2 },
+        "xAccuracyMedium": { "low": 1.0, "high": 1.2 },
+        "xAccuracyShort": { "low": 1.0, "high": 1.32 },
+        "xAccuracyTouch": { "low": 1.0, "high": 1.32 },
+        "xRangedWeapon_Cooldown": { "low": 0.8, "high": 1.5 },
+        "xburstCount": { "low": 1.0, "high": 1.5 },
+        "xburstSpeed": { "low": 1.0, "high": 2.0 }
+      }
+    }
+  },
+  "traits": {
+    "PsychicSensitivityUpMajor": {
+      "label": "psychic hypersensitizer",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon amplifies the wielder's psychic sensitivity by 40%. This only applies while the weapon is held.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "PsychicSensitivityUpMinor": {
+      "label": "psychic sensitizer",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon amplifies the wielder's psychic sensitivity by 20%. This only applies while the weapon is held.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "PsychicSensitivityDownMinor": {
+      "label": "psychic quiet",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon suppresses the wielder's psychic sensitivity by 15%. This only applies while the weapon is held.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "PsychicSensitivityDownMajor": {
+      "label": "psychic fog",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon suppresses the wielder's psychic sensitivity by 30%. This only applies while the weapon is held.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "ThoughtKind": {
+      "label": "kind thoughts",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon's persona is kind and supportive. It whispers kind thoughts to whoever it is bonded with, increasing their mood.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "ThoughtCalm": {
+      "label": "calm thoughts",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon's persona is relaxed and steady. It whispers calming thoughts to whoever it is bonded with, increasing their mood.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "ThoughtMuttering": {
+      "label": "mad muttering",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon's persona is neurotic and unstable. It mutters mad thoughts to whoever it is bonded with, reducing their mood.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "ThoughtWailing": {
+      "label": "mad wailing",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon's persona is highly disturbed and won't shut up about it. It wails mad notions to whoever it is bonded with, suppressing their mood.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "OnKill_PsyfocusGain": {
+      "label": "kill-focused",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon's persona focuses on deaths. If the weapon kills someone, the wielder will instantly gain 20% psyfocus.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "OnKill_ThoughtGood": {
+      "label": "kill-happy",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon's persona loves to kill. If this weapon kills someone, its joy will transmit psychically to the wielder, making them happier for a few days.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "OnKill_ThoughtBad": {
+      "label": "kill sorrow",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon's persona hates killing. If this weapon kills someone, its sorrow will transmit psychically to the wielder, reducing their mood for a few days.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "NeedKill": {
+      "label": "kill thirst",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon's persona finds purpose in bloodshed. If it does not kill for 20 days, it will become angry and psychically complain to whoever is bonded to it.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "PsyfocusMeditationBonus": {
+      "label": "psy-meditative",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon's persona is naturally meditative and helps its wielder focus in psychic meditation. The wielder gains an extra 10% psyfocus per day of meditation, as long as the weapon is held.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "NoPain": {
+      "label": "painless",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon's persona has some method of psychically disabling pain. The one holding the weapon will feel no pain of any kind.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "SpeedBoost": {
+      "label": "fast mover",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon's persona has a sense of motion. It confers this onto the wielder, making them move 15% faster as long as the weapon is held.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "HungerMaker": {
+      "label": "hunger pangs",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon's persona loves food, and transmits that onto whoever bonds with it. The bonded person's hunger rate will be 50% higher.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "NeuralHeatRecoveryGain": {
+      "label": "neural cooling",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon's persona has the ability to help dissipate the wielder's neural heat. The wielder's neural heat dissipation is improved by 0.15 per second.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "NeverBond": {
+      "label": "freewielder",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon's persona does not form bonds in the normal way. Anyone can pick it up and use it.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "Jealous": {
+      "label": "jealous",
+      "pack": "Royalty",
+      "category": "BladeLink",
+      "description": "This weapon's persona becomes angry when the bonded individual uses another weapon, thus reducing their mood.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "QuickReload": {
+      "label": "quick reload",
+      "pack": "Odyssey",
+      "category": "Gun",
+      "description": "This weapon has a quick release-and-replace mechanism that makes it faster to reload.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "xRangedWeapon_Cooldown": 0.8 }
+    },
+    "AimAssistance": {
+      "label": "aim assistance",
+      "pack": "Odyssey",
+      "category": "Gun",
+      "description": "This weapon contains a rudimentary aim assistant computer which helps track targets, increasing accuracy at all ranges. The device can account for environmental challenges, allowing the weapon to ignore the accuracy penalty from bad weather and smoke.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": true,
+      "effects": {
+        "xAccuracyTouch": 1.2,
+        "xAccuracyShort": 1.2,
+        "xAccuracyMedium": 1.2,
+        "xAccuracyLong": 1.2
+      }
+    },
+    "CustomGrip": {
+      "label": "custom grip",
+      "pack": "Odyssey",
+      "category": "Gun",
+      "description": "This weapon contains a customized grip that handles recoil better, improving accuracy at short range. It looks cool too.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "xAccuracyTouch": 1.1, "xAccuracyShort": 1.1 }
+    },
+    "StabilizerBrace": {
+      "label": "pistol brace",
+      "pack": "Odyssey",
+      "category": "Pistol",
+      "description": "This weapon has a stabilizing brace that connects to the user's arm, increasing its accuracy.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {
+        "xAccuracyTouch": 1.2,
+        "xAccuracyShort": 1.2,
+        "xAccuracyMedium": 1.2,
+        "xAccuracyLong": 1.2
+      }
+    },
+    "PulseCharger": {
+      "label": "pulse charger",
+      "pack": "Odyssey",
+      "category": "Pistol",
+      "description": "This weapon is retrofitted with pulse-charge technology, imbuing bullets with unstable energy. The weapon was clearly not designed for this, dramatically lowering its accuracy.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {
+        "xAccuracyTouch": 0.8,
+        "xAccuracyShort": 0.8,
+        "xAccuracyMedium": 0.8,
+        "xAccuracyLong": 0.8,
+        "+RangedWeapon_DamageMultiplier": 0.6,
+        "+RangedWeapon_ArmorPenetrationMultiplier": 0.3
+      }
+    },
+    "ToxRounds": {
+      "label": "tox rounds",
+      "pack": "Odyssey",
+      "category": "BulletFiring",
+      "description": "This weapon fires rounds coated with toxic chemicals, which sicken wounded targets.",
+      "damage": "Bullet_TraitTox",
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "PiercingRounds": {
+      "label": "piercing rounds",
+      "pack": "Odyssey",
+      "category": "BulletFiring",
+      "description": "This weapon fires rounds designed to penetrate thick armor.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "+RangedWeapon_ArmorPenetrationMultiplier": 0.2 }
+    },
+    "IncendiaryRounds": {
+      "label": "incendiary rounds",
+      "pack": "Odyssey",
+      "category": "BulletFiring",
+      "description": "This weapon fires ammunition that contains a flammable chemical. It has a chance to ignite targets.",
+      "damage": "Bullet_TraitIncendiary",
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "EMPRounds": {
+      "label": "EMP rounds",
+      "pack": "Odyssey",
+      "category": "BulletFiring",
+      "description": "This weapon fires rounds with embedded EMP capacitors, which will temporarily disable electronics and mechanoids.",
+      "damage": null,
+      "extra": [{ "def": "EMP", "amount": 4 }],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "HollowPointRounds": {
+      "label": "hollow-point rounds",
+      "pack": "Odyssey",
+      "category": "BulletFiring",
+      "description": "This weapon fires bullets that expand on impact, dealing more damage than normal.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "+RangedWeapon_DamageMultiplier": 0.2 }
+    },
+    "HighPowerRounds": {
+      "label": "high-power rounds",
+      "pack": "Odyssey",
+      "category": "BulletFiring",
+      "description": "Special ammunition makes this weapon more powerful than normal. The heavy recoil makes it less accurate.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {
+        "+RangedWeapon_DamageMultiplier": 0.3,
+        "+RangedWeapon_ArmorPenetrationMultiplier": 0.15,
+        "xAccuracyTouch": 0.9,
+        "xAccuracyShort": 0.9,
+        "xAccuracyMedium": 0.9,
+        "xAccuracyLong": 0.9
+      }
+    },
+    "ToxPellets": {
+      "label": "toxic pellets",
+      "pack": "Odyssey",
+      "category": "PelletFiring",
+      "description": "This weapon fires chemical pellets which cause toxic buildup.",
+      "damage": "Bullet_TraitTox",
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "IncendiaryPellets": {
+      "label": "incendiary pellets",
+      "pack": "Odyssey",
+      "category": "PelletFiring",
+      "description": "This weapon fires phosphorus pellets that have a chance to ignite targets.",
+      "damage": "Bullet_TraitIncendiary",
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "BirdshotPellets": {
+      "label": "birdshot pellets",
+      "pack": "Odyssey",
+      "category": "PelletFiring",
+      "description": "This weapon fires shells containing smaller pellets than normal. It's much more accurate at close range, but less effective at long range.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {
+        "+RangedWeapon_ArmorPenetrationMultiplier": -0.25,
+        "xAccuracyTouch": 1.3,
+        "xAccuracyShort": 1.2,
+        "xAccuracyMedium": 0.95,
+        "xAccuracyLong": 0.9
+      }
+    },
+    "PiercingArrows": {
+      "label": "piercing arrows",
+      "pack": "Odyssey",
+      "category": "Bow",
+      "description": "This bow shoots bodkin-tipped arrows, making it more effective against armored targets.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "+RangedWeapon_ArmorPenetrationMultiplier": 0.3 }
+    },
+    "ParalyticArrows": {
+      "label": "paralytic arrows",
+      "pack": "Odyssey",
+      "category": "Bow",
+      "description": "This bow shoots arrows embedded with a paralytic biotoxin, which briefly stuns targets.",
+      "damage": "Nerve",
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "BroadheadArrows": {
+      "label": "broadhead arrows",
+      "pack": "Odyssey",
+      "category": "Bow",
+      "description": "This bow shoots arrows tipped with sharp blades, increasing its damage.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "+RangedWeapon_DamageMultiplier": 0.3 }
+    },
+    "LightweightArrows": {
+      "label": "lightweight arrows",
+      "pack": "Odyssey",
+      "category": "Bow",
+      "description": "This bow is adept at firing lightweight arrows. They fly farther but deal less damage.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {
+        "+RangedWeapon_RangeMultiplier": 0.3,
+        "+RangedWeapon_DamageMultiplier": -0.1
+      }
+    },
+    "ReinforcedLimbs": {
+      "label": "reinforced bow limbs",
+      "pack": "Odyssey",
+      "category": "Bow",
+      "description": "The limbs of this bow have been strengthened, allowing it to shoot further.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "+RangedWeapon_RangeMultiplier": 0.15 }
+    },
+    "ExtendedBarrel": {
+      "label": "extended barrel",
+      "pack": "Odyssey",
+      "category": "Rifle",
+      "description": "This weapon has a longer range than normal.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "+RangedWeapon_RangeMultiplier": 0.2 }
+    },
+    "ImprovedSights": {
+      "label": "tactical sight",
+      "pack": "Odyssey",
+      "category": "Sighted",
+      "description": "This weapon has a custom sight, increasing its accuracy at long range.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "xAccuracyMedium": 1.2, "xAccuracyLong": 1.2 }
+    },
+    "ShoddySights": {
+      "label": "shoddy sights",
+      "pack": "Odyssey",
+      "category": "Sighted",
+      "description": "Defects in this weapon's sights decrease its accuracy at long ranges.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "xAccuracyMedium": 0.8, "xAccuracyLong": 0.8 }
+    },
+    "PrecisionScope": {
+      "label": "tracking scope",
+      "pack": "Odyssey",
+      "category": "Scoped",
+      "description": "This weapon's scope uses target recognition software to automate target tracking, making it faster to fire.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "+RangedWeapon_WarmupMultiplier": -0.25 }
+    },
+    "RangefinderScope": {
+      "label": "rangefinder",
+      "pack": "Odyssey",
+      "category": "Scoped",
+      "description": "This weapon's scope contains an advanced rangefinder, allowing it to fire further.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "+RangedWeapon_RangeMultiplier": 0.1 }
+    },
+    "ShortenedBarrel": {
+      "label": "shortened barrel",
+      "pack": "Odyssey",
+      "category": "Shotgun",
+      "description": "This weapon's barrel has been sawn off, reducing its range but making it quicker to aim and fire.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {
+        "+RangedWeapon_WarmupMultiplier": -0.2,
+        "+RangedWeapon_RangeMultiplier": -0.2
+      }
+    },
+    "RapidFire": {
+      "label": "rapid fire",
+      "pack": "Odyssey",
+      "category": "BurstFire",
+      "description": "This weapon contains an improved self-loading mechanism. When firing bursts of multiple rounds, the time between each round is dramatically reduced.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "xburstSpeed": 2 }
+    },
+    "ExtendedMagazine": {
+      "label": "extended magazine",
+      "pack": "Odyssey",
+      "category": "BurstFire",
+      "description": "This weapon fires 50% more shots in a single burst than normal.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "xburstCount": 1.5 }
+    },
+    "ChargeCapacitor": {
+      "label": "charge capacitor",
+      "pack": "Odyssey",
+      "category": "PulseCharge",
+      "description": "This weapon amplifies pulse-charge technology with a massive capacitor, increasing damage and armor penetration.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {
+        "+RangedWeapon_ArmorPenetrationMultiplier": 0.2,
+        "+RangedWeapon_DamageMultiplier": 0.35
+      }
+    },
+    "EMPPulser": {
+      "label": "EMP pulser",
+      "pack": "Odyssey",
+      "category": "PulseCharge",
+      "description": "This weapon can emit a burst of energy centered on the user. The burst will stun nearby electronic targets like mechanoids or turrets. Once used, the pulser takes some time to recharge.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "FrequencyAmplifier": {
+      "label": "frequency amplifier",
+      "pack": "Odyssey",
+      "category": "BeamWeapon",
+      "description": "This weapon passes the beam through a crystal amplifier, dramatically increasing the weapon's damage and range. The weapon needs to cool down between uses.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {
+        "+RangedWeapon_RangeMultiplier": 0.3,
+        "+RangedWeapon_DamageMultiplier": 0.5,
+        "xRangedWeapon_Cooldown": 1.5
+      }
+    },
+    "OversizedRounds": {
+      "label": "heavy rounds",
+      "pack": "Odyssey",
+      "category": "LowStoppingPower",
+      "description": "This weapon deals more damage and has a much higher stopping power than normal.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "+stopping": 2, "+RangedWeapon_DamageMultiplier": 0.1 }
+    },
+    "Ornamental": {
+      "label": "ornamental",
+      "pack": "Odyssey",
+      "category": "Ranged",
+      "description": "This weapon was crafted for aesthetics over functionality. It deals less damage but looks great.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "+RangedWeapon_DamageMultiplier": -0.15 }
+    },
+    "Ugly": {
+      "label": "ugly",
+      "pack": "Odyssey",
+      "category": "Ranged",
+      "description": "This weapon was crafted with no respect for aesthetics. It looks like junk but gets the job done. Traders will pay less for it.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "Lightweight": {
+      "label": "lightweight",
+      "pack": "Odyssey",
+      "category": "Ranged",
+      "description": "This weapon is much lighter than normal, lowering its aiming time.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "+RangedWeapon_WarmupMultiplier": -0.2 }
+    },
+    "Cumbersome": {
+      "label": "cumbersome",
+      "pack": "Odyssey",
+      "category": "Ranged",
+      "description": "This weapon is unwieldy to use, making it slower to aim.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": { "+RangedWeapon_WarmupMultiplier": 0.2 }
+    },
+    "GoldInlay": {
+      "label": "gold inlay",
+      "pack": "Odyssey",
+      "category": "Ranged",
+      "description": "This weapon is inlaid with gold. Traders will pay more for it.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "JadeInlay": {
+      "label": "jade inlay",
+      "pack": "Odyssey",
+      "category": "Ranged",
+      "description": "This weapon is adorned with jade. Traders will pay more for it.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "GrenadeLauncher": {
+      "label": "grenade launcher",
+      "pack": "Odyssey",
+      "category": "Attachable",
+      "description": "This weapon has an attached frag grenade launcher. Once fired, it must be reloaded using steel.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "EMPLauncher": {
+      "label": "EMP cannon",
+      "pack": "Odyssey",
+      "category": "Attachable",
+      "description": "This weapon has an attached EMP shell launcher. The shell emits a burst of electromagnetic energy that stuns electronic targets like turrets and mechanoids. Once fired, it must be reloaded using steel.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "SmokeLauncher": {
+      "label": "smoke launcher",
+      "pack": "Odyssey",
+      "category": "Attachable",
+      "description": "This weapon has an attached smoke shell launcher. The shell releases smoke that obscures incoming shots and prevents turrets from locking on. Once fired, it must be reloaded using steel.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "IncendiaryLauncher": {
+      "label": "incendiary launcher",
+      "pack": "Odyssey",
+      "category": "Attachable",
+      "description": "This weapon has an attached incendiary shell launcher. The shell creates a small flame explosion that ignites everything nearby. Once fired, it must be reloaded using chemfuel.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    },
+    "BioferriteBurner": {
+      "label": "bioferrite burner",
+      "pack": "Odyssey",
+      "category": "Attachable",
+      "description": "This weapon has a bioferrite-powered flamethrower unit. The burner generates a blast of flame from a pressurized bioferrite charge. Once used, it must be reloaded using bioferrite.",
+      "damage": null,
+      "extra": [],
+      "ignoresAccuracyMaluses": false,
+      "effects": {}
+    }
+  }
+}

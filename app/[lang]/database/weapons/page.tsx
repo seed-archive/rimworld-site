@@ -23,7 +23,10 @@ export async function generateMetadata(
 }
 
 export default function WeaponsDatabasePage() {
-  const list = weapons as Weapon[];
+  // Odyssey's unique weapons have their own page (unique-weapons), not a row here.
+  const list = (weapons as Weapon[]).filter(
+    (w) => w.category !== "WeaponsUnique",
+  );
   return (
     <WeaponsPage
       weapons={list}
