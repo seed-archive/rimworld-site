@@ -76,6 +76,7 @@
     "bionics": "Bionics",
     "mood": "Mood and mental breaks",
     "craftingGuide": "Crafting",
+    "food": "Food",
     "quests": "Quests",
     "sanguophageShip": "Sanguophage ship",
     "sanguophageMeeting": "Sanguophage meeting",
@@ -576,6 +577,7 @@
       "landingSite": "<b>Landing site.</b> <link>Where to land</link>: what hills, biome, rivers, coast and roads put on your map that the site panel does not say.",
       "bionics": "<b>Bionics.</b> <link>Every part you can replace or implant</link>: what each gives, how to get it, and which are worth it.",
       "mood": "<b>Mood.</b> <link>When a colonist breaks and how</link>, breaking a tortured artist for inspiration, and what moves each trait's mood.",
+      "food": "<b>Food.</b> <link>How much to grow and what to cook</link>: farm tiles a colonist, every meal a colony can make, food poisoning and storing food.",
       "crafting": "<b>Crafting.</b> <link>How to make legendary items</link>: the skill, the boosts, a crafter who only crafts, and inspirations.",
       "mechanoidsInsects": "<b>Mechanoids and insects.</b> <link>When they come and what you get from them</link>: steel, chips for the great mechs, insect jelly.",
       "endings": "<b>Endings.</b> <link>Every way to win</link>: what each ending asks, whether your colony plays on, and what you keep."
