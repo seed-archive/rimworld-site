@@ -5,11 +5,10 @@ import Typography from "@mui/material/Typography";
 import { useParams } from "next/navigation";
 import { FormattedMessage } from "react-intl";
 import { RecipeFinder, useCrafting } from "@seed-archive/ui/crafting";
-import { PageTrail } from "@seed-archive/ui/page-trail";
-
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { ArchiveFooter } from "@/components/archive/ArchiveFooter";
 import { CraftingScope } from "@/components/database/Craft";
+import { DatabaseTrail } from "@/components/database/DatabasePage";
 import type { RecipeData } from "@/lib/rimworld/craft";
 
 // The fields for what you have: our own choice, as No Man's Sky's three; most
@@ -34,17 +33,7 @@ export function RecipeBook({ data }: { data: RecipeData }) {
     <>
       <ArchiveBar />
       <Container component="main" sx={{ py: 6, minHeight: "70vh" }}>
-        <PageTrail
-          lang={lang}
-          steps={[
-            { name: <FormattedMessage id="archive.home" />, href: "/" },
-            {
-              name: <FormattedMessage id="archive.database" />,
-              href: "/database",
-            },
-            { name: <FormattedMessage id="archive.recipes" /> },
-          ]}
-        />
+        <DatabaseTrail lang={lang} crumb="archive.recipes" />
         <Typography variant="h3" component="h1" gutterBottom>
           <FormattedMessage id="pages.database.recipes.title" />
         </Typography>

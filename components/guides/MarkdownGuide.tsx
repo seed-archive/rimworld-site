@@ -9,17 +9,17 @@ import type { Guide } from "@/lib/content";
 import { serverFormat } from "@/lib/i18n/server";
 
 // A guide written in Markdown (`lib/content.ts`): the header, Home › its
-// section (Guides unless said) › the page, its h1 and its body, styled as the
-// other sites' guides: h2 as section headings, links in the theme's colour,
-// tables framed.
+// section › its group › the page, its h1 and its body, styled as the other
+// sites' guides: h2 as section headings, links in the theme's colour, tables
+// framed.
 export function MarkdownGuide(props: {
   guide: Guide;
   crumb: string;
   lang: string;
-  section?: { id: string; href: string };
+  section: { id: string; href: string };
+  group: { id: string; href: string };
 }) {
-  const { lang } = props;
-  const section = props.section ?? { id: "archive.guides", href: "/guides" };
+  const { lang, section, group } = props;
   return (
     <>
       <ArchiveBar />
@@ -33,6 +33,7 @@ export function MarkdownGuide(props: {
           steps={[
             { name: serverFormat(lang, "archive.home"), href: "/" },
             { name: serverFormat(lang, section.id), href: section.href },
+            { name: serverFormat(lang, group.id), href: group.href },
             { name: serverFormat(lang, props.crumb) },
           ]}
         />

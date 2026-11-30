@@ -210,7 +210,7 @@ export function GenesPage({ data }: { data: GenesData }) {
           id="pages.database.genes.guide"
           values={{
             link: (chunks: ReactNode[]) => (
-              <Link href="/guides/genes">{chunks}</Link>
+              <Link href="/guides/colonists/genes">{chunks}</Link>
             ),
           }}
         />

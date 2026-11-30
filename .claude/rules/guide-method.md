@@ -39,7 +39,8 @@ quest apart **exhaustively**, the rest of this method applying. Each page answer
    that sets the odds), and its size by the colony.
 6. **Failing it**: what fails it, and what failure costs (goodwill, a raid, nothing).
 7. **What you need**: the colonists, skills, buildings, items, caravan or defences the quest asks for.
-8. **The conclusion**: take it or not, and how, with the deciding numbers.
+8. **Take it or not**: and how, with the deciding numbers, as the page's last paragraph, never under a heading
+   of its own.
 
 A part with nothing to say gets one sentence ("Declining costs nothing"), never silence. A quest with an ending
 keeps its home in the Endings guide; the Quests index links it there.
@@ -65,15 +66,16 @@ keeps its home in the Endings guide; the Quests index links it there.
 6. **Do not repeat the game.** The storyteller's own description on the selection screen, the difficulty screen's
    texts and the in-game letters are left out. The site gives what the game hides: when, how strong, how often, and
    from what wealth.
-7. **Myths are answered by the code.** A belief players repeat (the `web-reader`'s list, with where it is said) gets
-   one line: the belief, the verdict (true, false, partly), the number that settles it. A myth not found among players
-   is not invented to be refuted.
+7. **No myth sections** (the owner, 2026-11-30: «Мы не разбиватели легенд. Мы аналитический портал»). A page has no
+   "Myths" or "What players believe" heading. When a belief players repeat hides a useful number, that number is
+   told in the section of the decision it serves, as a plain fact; a belief that changes no decision is left out.
 8. **A fact earns its place by a decision.** This group's decisions: which storyteller, which difficulty, how fast to
    grow wealth, what to build before which threat. A number or table that changes none of them leaves the page. One or
-   two values are a sentence; a table has three rows or more of one kind. **A conclusion stands under the data**: a
-   sentence or two saying what to choose or build and why, with the deciding numbers; a number the tables do not hold
-   is computed by the generator, never guessed. **A page ends with its conclusion**, the link to the next decision
-   inside it.
+   two values are a sentence; a table has three rows or more of one kind. **What to do stands under the data**: a
+   sentence or two saying what to choose or build and why, with the deciding numbers, inside the section the data is
+   in; a number the tables do not hold is computed by the generator, never guessed. **No "The conclusion" heading**
+   (the owner, 2026-11-30): a page is one continuous story, and it ends by handing the reader to the next page of
+   that story.
 9. **One home for every fact**, the page of the decision it serves; another page gives the consequence in a clause
    and links it.
 10. **Interactive where the reader's own colony decides.** A chart or calculator belongs on a guide page when the
@@ -89,6 +91,13 @@ keeps its home in the Endings guide; the Quests index links it there.
     never sections of one another: the fast start is its own page, linked once from the end of the usual stage it
     replaces. A remark for the other kind of player appears only as a footnote, a blockquote opening with the
     mode in bold ("> **Fast start** …").
+12b. **Three voices** (the owner, 2026-11-30): the site exists to make a player's game faster and better, showing
+    how to get an advantage quickly and with the least losses. The main story is the ordinary player's, who checks
+    mechanics and dies to raids and bosses because he does not know how they work. Two threads run beside it: the
+    speedrunner, who wants an ending in the fewest days, and the hardcore player, who sets custom rules or forbids
+    himself something (no ranged weapons, no melee) — the challenges, organised as Valheim's are. The game has no
+    plot order, but every place has its quests; the guides lead the reader through them as one story without an
+    order, as No Man's Sky tells its game (`guide-method-open`).
 13. **The check before the owner sees a page**, read whole as a reader from a search; each answer must be no:
     - Does a sentence need another page read first?
     - Is a fact told here that has its home on another page?
@@ -96,7 +105,7 @@ keeps its home in the Endings guide; the Quests index links it there.
     - Is a table under three rows, or a number that changes none of the group's decisions?
     - Does it tell what the game's own screens already tell?
     - Is a claim without its proof in the generator's docs, or stated more exactly than the code allows?
-    - Is a myth refuted that players do not hold?
+    - Is there a "Myths" or "The conclusion" heading?
     - Is a sample size given?
 
     One independent read-only reader answers the same list. Every remark of the owner becomes a question of it.

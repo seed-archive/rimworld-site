@@ -3708,6 +3708,36 @@
       ["Crafting", 8],
       false,
       "Odyssey"
+    ],
+    [
+      "thing:SubcoreRegular",
+      1,
+      [
+        ["thing:Human", 1],
+        ["thing:Steel", 50],
+        ["thing:ComponentIndustrial", 4]
+      ],
+      7500,
+      ["SubcoreSoftscanner"],
+      "StandardMechtech",
+      null,
+      false,
+      "Biotech"
+    ],
+    [
+      "thing:SubcoreHigh",
+      1,
+      [
+        ["thing:Human", 1],
+        ["thing:Steel", 50],
+        ["thing:ComponentIndustrial", 4]
+      ],
+      7500,
+      ["SubcoreRipscanner"],
+      "HighMechtech",
+      null,
+      false,
+      "Biotech"
     ]
   ],
   "items": {
@@ -5312,6 +5342,17 @@
       "label": "beam repeater",
       "pack": "Odyssey",
       "category": "WeaponsRanged"
+    },
+    "thing:Human": { "label": "human", "pack": "Core", "category": "" },
+    "thing:SubcoreSoftscanner": {
+      "label": "subcore softscanner",
+      "pack": "Biotech",
+      "category": ""
+    },
+    "thing:SubcoreRipscanner": {
+      "label": "subcore ripscanner",
+      "pack": "Biotech",
+      "category": ""
     },
     "thing:TextBook": {
       "label": "textbook",

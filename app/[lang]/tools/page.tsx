@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { ToolsIndex } from "@/components/tools/ToolsIndex";
+import { IndexPage } from "@/components/archive/IndexPage";
 import { alternates } from "@/lib/alternates";
 
 export async function generateMetadata(
@@ -15,5 +15,5 @@ export async function generateMetadata(
 }
 
 export default function ToolsPage() {
-  return <ToolsIndex />;
+  return <IndexPage href="/tools" />;
 }

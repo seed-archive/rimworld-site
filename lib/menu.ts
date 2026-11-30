@@ -3,23 +3,46 @@
 // each item its index page and the pages in its dropdown, with the sentence
 // its index gives each page. An item with no pages yet is a plain link, its
 // index noindex and out of the sitemap until the first page.
-// A page may belong to a group (`archive.group.<group>`), drawn as a heading
-// over its pages in the dropdown and on the index.
+// A page may belong to a group (`archive.group.<group>`). A group is a page of
+// its own, `<item>/<group>`, the index of its pages, and its pages stand
+// under it, `<item>/<group>/<slug>` (the portal's docs/seo.md: a page's
+// address follows the menu, level by level; every level is a page). The
+// shared header and index pages draw it (`@seed-archive/ui/menu`,
+// `components/archive/useMenu.ts`). A Markdown page names its search title
+// (`title`, a message id); its text is `content/<lang><item>/<group>/<slug>.md`.
 export type MenuPage = {
   href: string;
   id: string;
   line: string;
   group?: string;
+  title?: string;
 };
 
-// A database page of the generic kind (`/database/<group>`).
-const dbPage = (slug: string, group: string): MenuPage => ({
-  href: `/database/${slug}`,
-  id: `archive.db.${slug}`,
-  line: `pages.database.${slug}Line`,
-  group,
-});
+// A database page: its address under its group, its menu label and its
+// index sentence; a page with its own component keeps its own ids.
+const dbPage = (
+  group: string,
+  slug: string,
+  id = `archive.db.${slug}`,
+  line = `pages.database.${slug}Line`,
+): MenuPage => ({ href: `/database/${group}/${slug}`, id, line, group });
 export type MenuItem = { id: string; href: string; pages: MenuPage[] };
+
+// A Markdown page of a sectioned item: its address, its menu label
+// (`archive.<key>`), its index sentence (`pages.<item>.<key>`) and its
+// search title (`seo.<key>`).
+const markdownPage = (
+  item: "guides" | "quests",
+  group: string,
+  slug: string,
+  key: string,
+): MenuPage => ({
+  href: `/${item}/${group}/${slug}`,
+  id: `archive.${key}`,
+  line: `pages.${item}.${key}`,
+  group,
+  title: `seo.${key}`,
+});
 
 export const MENU: MenuItem[] = [
   {
@@ -29,167 +52,71 @@ export const MENU: MenuItem[] = [
     // wears, what goes into his body, what the colony makes, and who lives
     // in it.
     pages: [
-      {
-        href: "/database/weapons",
-        id: "archive.weapons",
-        line: "pages.database.weaponsLine",
-        group: "gear",
-      },
-      {
-        href: "/database/unique-weapons",
-        id: "archive.db.uniqueWeapons",
-        line: "pages.database.uniqueWeaponsLine",
-        group: "gear",
-      },
-      dbPage("ammo", "gear"),
-      {
-        href: "/database/armour",
-        id: "archive.armour",
-        line: "pages.database.armourLine",
-        group: "gear",
-      },
-      dbPage("apparel", "gear"),
-      dbPage("utility", "gear"),
-      dbPage("implants", "body"),
-      dbPage("drugs", "body"),
-      dbPage("food", "colony"),
-      dbPage("materials", "colony"),
-      dbPage("art", "colony"),
-      {
-        href: "/database/recipes",
-        id: "archive.recipes",
-        line: "pages.database.recipesLine",
-        group: "colony",
-      },
-      {
-        href: "/database/genes",
-        id: "archive.genes",
-        line: "pages.database.genesLine",
-        group: "people",
-      },
-      {
-        href: "/database/traits",
-        id: "archive.traits",
-        line: "pages.database.traitsLine",
-        group: "people",
-      },
-      dbPage("mechanoids", "people"),
+      dbPage("gear", "weapons", "archive.weapons"),
+      dbPage(
+        "gear",
+        "unique-weapons",
+        "archive.db.uniqueWeapons",
+        "pages.database.uniqueWeaponsLine",
+      ),
+      dbPage("gear", "ammo"),
+      dbPage("gear", "armour", "archive.armour"),
+      dbPage("gear", "apparel"),
+      dbPage("gear", "utility"),
+      dbPage("body", "implants"),
+      dbPage("body", "drugs"),
+      dbPage("colony", "food"),
+      dbPage("colony", "materials"),
+      dbPage("colony", "art"),
+      dbPage("colony", "recipes", "archive.recipes"),
+      dbPage("people", "genes", "archive.genes"),
+      dbPage("people", "traits", "archive.traits"),
+      dbPage("people", "mechanoids"),
     ],
   },
   {
+    // The ordinary player's story in the order a colony lives (the owner,
+    // 2026-11-30, after the forum of players: the guides were mixed between
+    // sections): the first colony, what attacks it, its people, the world
+    // around it. The quests and the endings are the Quests item's.
     id: "archive.guides",
     href: "/guides",
     pages: [
-      {
-        href: "/guides/landing-site",
-        id: "archive.landingSite",
-        line: "pages.guides.landingSite",
-      },
-      {
-        href: "/guides/storytellers",
-        id: "archive.storytellers",
-        line: "pages.guides.storytellers",
-      },
-      {
-        href: "/guides/colony-wealth",
-        id: "archive.colonyWealth",
-        line: "pages.guides.colonyWealth",
-      },
-      {
-        href: "/guides/threats",
-        id: "archive.threatsGuide",
-        line: "pages.guides.threats",
-      },
-      {
-        href: "/guides/combat",
-        id: "archive.combat",
-        line: "pages.guides.combat",
-      },
-      {
-        href: "/guides/trade",
-        id: "archive.trade",
-        line: "pages.guides.trade",
-      },
-      {
-        href: "/guides/relations",
-        id: "archive.relations",
-        line: "pages.guides.relations",
-      },
-      {
-        href: "/guides/factions",
-        id: "archive.factions",
-        line: "pages.guides.factions",
-      },
-      {
-        href: "/guides/genes",
-        id: "archive.genes",
-        line: "pages.guides.genes",
-      },
-      {
-        href: "/guides/xenotypes",
-        id: "archive.xenotypes",
-        line: "pages.guides.xenotypes",
-      },
-      {
-        href: "/guides/bionics",
-        id: "archive.bionics",
-        line: "pages.guides.bionics",
-      },
-      {
-        href: "/guides/mood",
-        id: "archive.mood",
-        line: "pages.guides.mood",
-      },
-      {
-        href: "/guides/crafting",
-        id: "archive.craftingGuide",
-        line: "pages.guides.crafting",
-      },
-      {
-        href: "/guides/food",
-        id: "archive.food",
-        line: "pages.guides.food",
-      },
-      {
-        href: "/guides/ancient-danger",
-        id: "archive.ancientDanger",
-        line: "pages.guides.ancientDanger",
-      },
-      {
-        href: "/guides/ruins",
-        id: "archive.ruins",
-        line: "pages.guides.ruins",
-      },
-      {
-        href: "/guides/site-quests",
-        id: "archive.siteQuests",
-        line: "pages.guides.siteQuests",
-      },
-      {
-        href: "/guides/ancient-complex",
-        id: "archive.ancientComplex",
-        line: "pages.guides.ancientComplex",
-      },
-      {
-        href: "/guides/gravcores",
-        id: "archive.gravcores",
-        line: "pages.guides.gravcores",
-      },
-      {
-        href: "/guides/space-sites",
-        id: "archive.spaceSites",
-        line: "pages.guides.spaceSites",
-      },
-      {
-        href: "/guides/mechanoids-insects",
-        id: "archive.mechanoidsInsects",
-        line: "pages.guides.mechanoidsInsects",
-      },
-      {
-        href: "/guides/endings",
-        id: "archive.endings",
-        line: "pages.guides.endings",
-      },
+      markdownPage("guides", "first-colony", "landing-site", "landingSite"),
+      markdownPage(
+        "guides",
+        "first-colony",
+        "storyteller-and-difficulty",
+        "storytellers",
+      ),
+      markdownPage("guides", "first-colony", "food", "food"),
+      markdownPage("guides", "raids", "threats", "threatsGuide"),
+      markdownPage("guides", "raids", "colony-wealth", "colonyWealth"),
+      markdownPage("guides", "raids", "mechanoids", "mechanoids"),
+      markdownPage("guides", "raids", "infestations", "infestations"),
+      markdownPage("guides", "raids", "anomaly", "anomaly"),
+      markdownPage("guides", "colonists", "mood", "mood"),
+      markdownPage("guides", "colonists", "xenotypes", "xenotypes"),
+      markdownPage("guides", "colonists", "genes", "genesGuide"),
+      markdownPage("guides", "colonists", "bionics", "bionics"),
+      markdownPage("guides", "colonists", "crafting", "craftingGuide"),
+      markdownPage("guides", "world", "factions", "factions"),
+      markdownPage("guides", "world", "relations", "relations"),
+      markdownPage("guides", "world", "trade", "trade"),
+      // The threads beside the ordinary player's story, as Valheim's
+      // challenges (the owner, 2026-11-30): the speedrunner's and the
+      // hardcore player's own pages, last.
+      markdownPage("guides", "challenges", "speedrun", "speedrun"),
+      markdownPage(
+        "guides",
+        "challenges",
+        "a-speedrunners-start",
+        "speedrunnersStart",
+      ),
+      markdownPage("guides", "challenges", "hardcore", "hardcore"),
+      markdownPage("guides", "challenges", "extreme-biomes", "extremeBiomes"),
+      markdownPage("guides", "challenges", "weapon-rules", "weaponRules"),
+      markdownPage("guides", "challenges", "other-rules", "otherRules"),
     ],
   },
   {
@@ -207,26 +134,46 @@ export const MENU: MenuItem[] = [
     ],
   },
   {
-    // The quests the guides name, a page each, as No Man's Sky's Quests (the
-    // owner, 2026-11-29).
+    // The places and quests a colony goes out to, a page each, as No Man's
+    // Sky's Quests (the owner, 2026-11-29); in three groups since
+    // 2026-11-30: places to loot, visitors who come to you, and the endings.
     id: "archive.quests",
     href: "/quests",
     pages: [
-      {
-        href: "/quests/sanguophage-ship",
-        id: "archive.sanguophageShip",
-        line: "pages.quests.sanguophageShip",
-      },
-      {
-        href: "/quests/sanguophage-meeting",
-        id: "archive.sanguophageMeeting",
-        line: "pages.quests.sanguophageMeeting",
-      },
-      {
-        href: "/quests/peace-talks",
-        id: "archive.peaceTalks",
-        line: "pages.quests.peaceTalks",
-      },
+      markdownPage("quests", "loot", "ancient-danger", "ancientDanger"),
+      markdownPage("quests", "loot", "ruins", "ruins"),
+      markdownPage("quests", "loot", "ancient-complex", "ancientComplex"),
+      markdownPage("quests", "loot", "site-quests", "siteQuests"),
+      markdownPage("quests", "loot", "space-sites", "spaceSites"),
+      markdownPage("quests", "visitors", "peace-talks", "peaceTalks"),
+      markdownPage(
+        "quests",
+        "visitors",
+        "sanguophage-meeting",
+        "sanguophageMeeting",
+      ),
+      markdownPage("quests", "visitors", "sanguophage-ship", "sanguophageShip"),
+      markdownPage("quests", "endings", "every-ending", "endings"),
+      markdownPage("quests", "endings", "gravcores", "gravcores"),
     ],
   },
 ];
+
+// A menu item by its address.
+export const itemOf = (href: string) => MENU.find((m) => m.href === href)!;
+
+// An item's groups in menu order, each with its pages; none for an item whose
+// pages have no group (Tools).
+export const groupsOf = (href: string) => {
+  const pages = itemOf(href).pages.filter((p) => p.group);
+  return [...new Set(pages.map((p) => p.group!))].map((group) => ({
+    group,
+    href: `${href}/${group}`,
+    pages: pages.filter((p) => p.group === group),
+  }));
+};
+
+// A database page's address by its last segment (`weapons` →
+// `/database/gear/weapons`), for the links the recipe book makes.
+export const databaseHref = (slug: string) =>
+  itemOf("/database").pages.find((p) => p.href.endsWith(`/${slug}`))!.href;
