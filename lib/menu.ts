@@ -146,6 +146,11 @@ export const MENU: MenuItem[] = [
         line: "pages.guides.crafting",
       },
       {
+        href: "/guides/food",
+        id: "archive.food",
+        line: "pages.guides.food",
+      },
+      {
         href: "/guides/mechanoids-insects",
         id: "archive.mechanoidsInsects",
         line: "pages.guides.mechanoidsInsects",
