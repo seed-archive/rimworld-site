@@ -8337,6 +8337,426 @@
       "label": "scattergun",
       "pack": "Odyssey",
       "category": "WeaponsRanged"
+    },
+    "thing:Meat_Bear_Grizzly": {
+      "label": "bear meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Cassowary": {
+      "label": "bird meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Cougar": {
+      "label": "cougar meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Panther": {
+      "label": "panther meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Lynx": {
+      "label": "lynx meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Cat": {
+      "label": "cat meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_YorkshireTerrier": {
+      "label": "yorkshire terrier meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_GuineaPig": {
+      "label": "guinea pig meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_LabradorRetriever": {
+      "label": "labrador retriever meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Husky": {
+      "label": "husky meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Monkey": {
+      "label": "monkey meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Chicken": {
+      "label": "chicken meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Duck": {
+      "label": "duck meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Turkey": {
+      "label": "turkey meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Cow": {
+      "label": "beef",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Boomalope": {
+      "label": "boomalope meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Muffalo": {
+      "label": "muffalo meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Bison": {
+      "label": "bison meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Dromedary": {
+      "label": "dromedary meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Goat": {
+      "label": "goat meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Elk": {
+      "label": "elk meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Yak": {
+      "label": "yak beef",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Caribou": {
+      "label": "caribou meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Horse": {
+      "label": "horse meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Donkey": {
+      "label": "donkey meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Elephant": {
+      "label": "elephant meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Rhinoceros": {
+      "label": "rhinoceros meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Hare": {
+      "label": "hare meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Megaspider": {
+      "label": "insect meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Thrumbo": {
+      "label": "thrumbo meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Cobra": {
+      "label": "cobra meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Tortoise": {
+      "label": "tortoise meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Alphabeaver": {
+      "label": "alphabeaver meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Pig": {
+      "label": "pork",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Ibex": {
+      "label": "ibex meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Deer": {
+      "label": "venison",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Gazelle": {
+      "label": "gazelle meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Chinchilla": {
+      "label": "chinchilla meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Sheep": {
+      "label": "sheep meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Alpaca": {
+      "label": "alpaca meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Megasloth": {
+      "label": "megasloth meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Capybara": {
+      "label": "capybara meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Squirrel": {
+      "label": "squirrel meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Rat": {
+      "label": "rat meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Boomrat": {
+      "label": "boomrat meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Raccoon": {
+      "label": "raccoon meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Iguana": {
+      "label": "iguana meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Warg": {
+      "label": "warg meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Wolf_Timber": {
+      "label": "wolf meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Fox_Fennec": {
+      "label": "fox meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Human": {
+      "label": "human meat",
+      "pack": "Core",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Dryad_Basic": {
+      "label": "immature dryad meat",
+      "pack": "Ideology",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_WasteRat": {
+      "label": "waste rat meat",
+      "pack": "Biotech",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Toxalope": {
+      "label": "toxalope meat",
+      "pack": "Biotech",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_BogHound": {
+      "label": "bog hound meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_MonitorLizard": {
+      "label": "monitor lizard meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_PrairieDog": {
+      "label": "prairie dog meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Porcupine": {
+      "label": "porcupine meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Mastodon": {
+      "label": "mastodon meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Cat_Scimitar": {
+      "label": "scimitar cat meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Wolverine": {
+      "label": "wolverine meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Wolf_Great": {
+      "label": "greatwolf meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Moose": {
+      "label": "moose meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_AlphaThrumbo": {
+      "label": "alpha thrumbo meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Muskox": {
+      "label": "muskox meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Tiger": {
+      "label": "tiger meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Mink": {
+      "label": "mink meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Gorilla": {
+      "label": "gorilla meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Badger": {
+      "label": "badger meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Panda": {
+      "label": "panda meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Hippo": {
+      "label": "hippo meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Megavole": {
+      "label": "megavole meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Armadillo": {
+      "label": "armadillo meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Alligator": {
+      "label": "alligator meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Bullfrog": {
+      "label": "bullfrog meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_ColossusToad": {
+      "label": "colossus toad meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_LavaSnail": {
+      "label": "lava snail meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Walrus": {
+      "label": "walrus meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_SeaLion": {
+      "label": "sea lion meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Seal": {
+      "label": "seal meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_HermitCrab": {
+      "label": "hermit crab meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_StoneCrab": {
+      "label": "stone crab meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_SeaTurtle": {
+      "label": "sea turtle meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
+    },
+    "thing:Meat_Otter": {
+      "label": "otter meat",
+      "pack": "Odyssey",
+      "category": "MeatRaw"
     }
   },
   "groups": {
@@ -8355,7 +8775,91 @@
       "thing:Fish_Marlin",
       "thing:Fish_Tuna",
       "thing:Fish_Flounder",
-      "thing:Fish_Toxfish"
+      "thing:Fish_Toxfish",
+      "thing:Meat_Bear_Grizzly",
+      "thing:Meat_Cassowary",
+      "thing:Meat_Cougar",
+      "thing:Meat_Panther",
+      "thing:Meat_Lynx",
+      "thing:Meat_Cat",
+      "thing:Meat_YorkshireTerrier",
+      "thing:Meat_GuineaPig",
+      "thing:Meat_LabradorRetriever",
+      "thing:Meat_Husky",
+      "thing:Meat_Monkey",
+      "thing:Meat_Chicken",
+      "thing:Meat_Duck",
+      "thing:Meat_Turkey",
+      "thing:Meat_Cow",
+      "thing:Meat_Boomalope",
+      "thing:Meat_Muffalo",
+      "thing:Meat_Bison",
+      "thing:Meat_Dromedary",
+      "thing:Meat_Goat",
+      "thing:Meat_Elk",
+      "thing:Meat_Yak",
+      "thing:Meat_Caribou",
+      "thing:Meat_Horse",
+      "thing:Meat_Donkey",
+      "thing:Meat_Elephant",
+      "thing:Meat_Rhinoceros",
+      "thing:Meat_Hare",
+      "thing:Meat_Megaspider",
+      "thing:Meat_Thrumbo",
+      "thing:Meat_Cobra",
+      "thing:Meat_Tortoise",
+      "thing:Meat_Alphabeaver",
+      "thing:Meat_Pig",
+      "thing:Meat_Ibex",
+      "thing:Meat_Deer",
+      "thing:Meat_Gazelle",
+      "thing:Meat_Chinchilla",
+      "thing:Meat_Sheep",
+      "thing:Meat_Alpaca",
+      "thing:Meat_Megasloth",
+      "thing:Meat_Capybara",
+      "thing:Meat_Squirrel",
+      "thing:Meat_Rat",
+      "thing:Meat_Boomrat",
+      "thing:Meat_Raccoon",
+      "thing:Meat_Iguana",
+      "thing:Meat_Warg",
+      "thing:Meat_Wolf_Timber",
+      "thing:Meat_Fox_Fennec",
+      "thing:Meat_Human",
+      "thing:Meat_Dryad_Basic",
+      "thing:Meat_WasteRat",
+      "thing:Meat_Toxalope",
+      "thing:Meat_BogHound",
+      "thing:Meat_MonitorLizard",
+      "thing:Meat_PrairieDog",
+      "thing:Meat_Porcupine",
+      "thing:Meat_Mastodon",
+      "thing:Meat_Cat_Scimitar",
+      "thing:Meat_Wolverine",
+      "thing:Meat_Wolf_Great",
+      "thing:Meat_Moose",
+      "thing:Meat_AlphaThrumbo",
+      "thing:Meat_Muskox",
+      "thing:Meat_Tiger",
+      "thing:Meat_Mink",
+      "thing:Meat_Gorilla",
+      "thing:Meat_Badger",
+      "thing:Meat_Panda",
+      "thing:Meat_Hippo",
+      "thing:Meat_Megavole",
+      "thing:Meat_Armadillo",
+      "thing:Meat_Alligator",
+      "thing:Meat_Bullfrog",
+      "thing:Meat_ColossusToad",
+      "thing:Meat_LavaSnail",
+      "thing:Meat_Walrus",
+      "thing:Meat_SeaLion",
+      "thing:Meat_Seal",
+      "thing:Meat_HermitCrab",
+      "thing:Meat_StoneCrab",
+      "thing:Meat_SeaTurtle",
+      "thing:Meat_Otter"
     ],
     "cat:AnimalProductRaw": [
       "thing:Milk",
@@ -8490,7 +8994,91 @@
       "thing:Fish_Marlin",
       "thing:Fish_Tuna",
       "thing:Fish_Flounder",
-      "thing:Fish_Toxfish"
+      "thing:Fish_Toxfish",
+      "thing:Meat_Bear_Grizzly",
+      "thing:Meat_Cassowary",
+      "thing:Meat_Cougar",
+      "thing:Meat_Panther",
+      "thing:Meat_Lynx",
+      "thing:Meat_Cat",
+      "thing:Meat_YorkshireTerrier",
+      "thing:Meat_GuineaPig",
+      "thing:Meat_LabradorRetriever",
+      "thing:Meat_Husky",
+      "thing:Meat_Monkey",
+      "thing:Meat_Chicken",
+      "thing:Meat_Duck",
+      "thing:Meat_Turkey",
+      "thing:Meat_Cow",
+      "thing:Meat_Boomalope",
+      "thing:Meat_Muffalo",
+      "thing:Meat_Bison",
+      "thing:Meat_Dromedary",
+      "thing:Meat_Goat",
+      "thing:Meat_Elk",
+      "thing:Meat_Yak",
+      "thing:Meat_Caribou",
+      "thing:Meat_Horse",
+      "thing:Meat_Donkey",
+      "thing:Meat_Elephant",
+      "thing:Meat_Rhinoceros",
+      "thing:Meat_Hare",
+      "thing:Meat_Megaspider",
+      "thing:Meat_Thrumbo",
+      "thing:Meat_Cobra",
+      "thing:Meat_Tortoise",
+      "thing:Meat_Alphabeaver",
+      "thing:Meat_Pig",
+      "thing:Meat_Ibex",
+      "thing:Meat_Deer",
+      "thing:Meat_Gazelle",
+      "thing:Meat_Chinchilla",
+      "thing:Meat_Sheep",
+      "thing:Meat_Alpaca",
+      "thing:Meat_Megasloth",
+      "thing:Meat_Capybara",
+      "thing:Meat_Squirrel",
+      "thing:Meat_Rat",
+      "thing:Meat_Boomrat",
+      "thing:Meat_Raccoon",
+      "thing:Meat_Iguana",
+      "thing:Meat_Warg",
+      "thing:Meat_Wolf_Timber",
+      "thing:Meat_Fox_Fennec",
+      "thing:Meat_Human",
+      "thing:Meat_Dryad_Basic",
+      "thing:Meat_WasteRat",
+      "thing:Meat_Toxalope",
+      "thing:Meat_BogHound",
+      "thing:Meat_MonitorLizard",
+      "thing:Meat_PrairieDog",
+      "thing:Meat_Porcupine",
+      "thing:Meat_Mastodon",
+      "thing:Meat_Cat_Scimitar",
+      "thing:Meat_Wolverine",
+      "thing:Meat_Wolf_Great",
+      "thing:Meat_Moose",
+      "thing:Meat_AlphaThrumbo",
+      "thing:Meat_Muskox",
+      "thing:Meat_Tiger",
+      "thing:Meat_Mink",
+      "thing:Meat_Gorilla",
+      "thing:Meat_Badger",
+      "thing:Meat_Panda",
+      "thing:Meat_Hippo",
+      "thing:Meat_Megavole",
+      "thing:Meat_Armadillo",
+      "thing:Meat_Alligator",
+      "thing:Meat_Bullfrog",
+      "thing:Meat_ColossusToad",
+      "thing:Meat_LavaSnail",
+      "thing:Meat_Walrus",
+      "thing:Meat_SeaLion",
+      "thing:Meat_Seal",
+      "thing:Meat_HermitCrab",
+      "thing:Meat_StoneCrab",
+      "thing:Meat_SeaTurtle",
+      "thing:Meat_Otter"
     ],
     "cat:Foods": [
       "thing:MealSurvivalPack",
@@ -8579,7 +9167,91 @@
       "thing:Fish_Marlin",
       "thing:Fish_Tuna",
       "thing:Fish_Flounder",
-      "thing:Fish_Toxfish"
+      "thing:Fish_Toxfish",
+      "thing:Meat_Bear_Grizzly",
+      "thing:Meat_Cassowary",
+      "thing:Meat_Cougar",
+      "thing:Meat_Panther",
+      "thing:Meat_Lynx",
+      "thing:Meat_Cat",
+      "thing:Meat_YorkshireTerrier",
+      "thing:Meat_GuineaPig",
+      "thing:Meat_LabradorRetriever",
+      "thing:Meat_Husky",
+      "thing:Meat_Monkey",
+      "thing:Meat_Chicken",
+      "thing:Meat_Duck",
+      "thing:Meat_Turkey",
+      "thing:Meat_Cow",
+      "thing:Meat_Boomalope",
+      "thing:Meat_Muffalo",
+      "thing:Meat_Bison",
+      "thing:Meat_Dromedary",
+      "thing:Meat_Goat",
+      "thing:Meat_Elk",
+      "thing:Meat_Yak",
+      "thing:Meat_Caribou",
+      "thing:Meat_Horse",
+      "thing:Meat_Donkey",
+      "thing:Meat_Elephant",
+      "thing:Meat_Rhinoceros",
+      "thing:Meat_Hare",
+      "thing:Meat_Megaspider",
+      "thing:Meat_Thrumbo",
+      "thing:Meat_Cobra",
+      "thing:Meat_Tortoise",
+      "thing:Meat_Alphabeaver",
+      "thing:Meat_Pig",
+      "thing:Meat_Ibex",
+      "thing:Meat_Deer",
+      "thing:Meat_Gazelle",
+      "thing:Meat_Chinchilla",
+      "thing:Meat_Sheep",
+      "thing:Meat_Alpaca",
+      "thing:Meat_Megasloth",
+      "thing:Meat_Capybara",
+      "thing:Meat_Squirrel",
+      "thing:Meat_Rat",
+      "thing:Meat_Boomrat",
+      "thing:Meat_Raccoon",
+      "thing:Meat_Iguana",
+      "thing:Meat_Warg",
+      "thing:Meat_Wolf_Timber",
+      "thing:Meat_Fox_Fennec",
+      "thing:Meat_Human",
+      "thing:Meat_Dryad_Basic",
+      "thing:Meat_WasteRat",
+      "thing:Meat_Toxalope",
+      "thing:Meat_BogHound",
+      "thing:Meat_MonitorLizard",
+      "thing:Meat_PrairieDog",
+      "thing:Meat_Porcupine",
+      "thing:Meat_Mastodon",
+      "thing:Meat_Cat_Scimitar",
+      "thing:Meat_Wolverine",
+      "thing:Meat_Wolf_Great",
+      "thing:Meat_Moose",
+      "thing:Meat_AlphaThrumbo",
+      "thing:Meat_Muskox",
+      "thing:Meat_Tiger",
+      "thing:Meat_Mink",
+      "thing:Meat_Gorilla",
+      "thing:Meat_Badger",
+      "thing:Meat_Panda",
+      "thing:Meat_Hippo",
+      "thing:Meat_Megavole",
+      "thing:Meat_Armadillo",
+      "thing:Meat_Alligator",
+      "thing:Meat_Bullfrog",
+      "thing:Meat_ColossusToad",
+      "thing:Meat_LavaSnail",
+      "thing:Meat_Walrus",
+      "thing:Meat_SeaLion",
+      "thing:Meat_Seal",
+      "thing:Meat_HermitCrab",
+      "thing:Meat_StoneCrab",
+      "thing:Meat_SeaTurtle",
+      "thing:Meat_Otter"
     ],
     "cat:PlantMatter": [
       "thing:RawHops",
