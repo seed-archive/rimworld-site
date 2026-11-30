@@ -35,6 +35,12 @@ export const MENU: MenuItem[] = [
         line: "pages.database.weaponsLine",
         group: "gear",
       },
+      {
+        href: "/database/unique-weapons",
+        id: "archive.db.uniqueWeapons",
+        line: "pages.database.uniqueWeaponsLine",
+        group: "gear",
+      },
       dbPage("ammo", "gear"),
       {
         href: "/database/armour",

@@ -17,6 +17,7 @@ import {
   Thing,
 } from "@/components/database/Craft";
 import { DatabasePage } from "@/components/database/DatabasePage";
+import Link from "@/components/LocaleLink";
 import type { RecipeData } from "@/lib/rimworld/craft";
 
 // One weapon as the RimWorld generator writes it (`lib/rimworld/weapons.json`).
@@ -89,6 +90,14 @@ export function WeaponsPage(props: {
   const name = (w: Weapon) => <Thing id={`thing:${w.def}`} />;
   return (
     <DatabasePage page="weapons" crumb="archive.weapons">
+      <Typography gutterBottom>
+        <FormattedMessage
+          id="pages.database.weapons.uniqueLink"
+          values={{
+            link: (text) => <Link href="/database/unique-weapons">{text}</Link>,
+          }}
+        />
+      </Typography>
       <QualityTable quality={props.quality} stats={WEAPON_QUALITY} />
       <CraftingScope data={props.book}>
         <PackSections
