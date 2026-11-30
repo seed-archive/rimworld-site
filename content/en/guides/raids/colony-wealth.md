@@ -24,11 +24,11 @@ Everything is counted at its market value, the price the game shows on the thing
 
 **Buildings**, which the raid counts at half, are everything you built, including **floors and smoothed stone**: smoothing adds 5 a floor tile and 7 a wall that was bare rock worth nothing. Roofs count for nothing, and damage does not lower a building. Turrets and walls count only as buildings, at half their value: the game adds nothing for how strong your defences are. The material decides most of the price:
 
-| One of | Wood | Stone blocks | Steel | Jade | Plasteel | Silver | Gold |
-|---|---|---|---|---|---|---|---|
-| Wall | 6 | 7–8 | 10 | 27 | 46 | 50 | 500 |
-| Door | 32 | 41 | 51 | — | 230 | — | 2,505 |
-| Floor tile | 4 | 8 (tile), 5 (flagstone) | 16 | — | — | 73 | 705 |
+| One of     | Wood | Stone blocks            | Steel | Jade | Plasteel | Silver | Gold  |
+| ---------- | ---- | ----------------------- | ----- | ---- | -------- | ------ | ----- |
+| Wall       | 6    | 7–8                     | 10    | 27   | 46       | 50     | 500   |
+| Door       | 32   | 41                      | 51    | —    | 230      | —      | 2,505 |
+| Floor tile | 4    | 8 (tile), 5 (flagstone) | 16    | —    | —        | 73     | 705   |
 
 A carpet tile is 13, a fine carpet 67 (Royalty), sterile tile 23, concrete 2. A steel mini-turret is 290, an autodoor 191. Quality multiplies: a marble small sculpture is 60 at awful, 120 at normal, 300 at masterwork and 600 at legendary; a grand one reaches 3,795.
 
@@ -58,16 +58,14 @@ Selling only swaps one kind of wealth for another, and at a loss: a trader pays 
 
 Here is the total wealth at which each kind of threat can first be chosen, for two colonies on day 60 that have lost no one, their wealth split 40 % items, 50 % buildings and 10 % creatures. A threat is rare at its line and grows more common above it: raiders dropping into the middle of your base, for one, reach their full share only at more than three times the points of their line.
 
-| Threat                                                                                                                                    | 5 colonists, Strive to survive | 8 colonists, Blood and dust |
-| ----------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ | --------------------------- |
-| Hate chanters (Anomaly)                                                                                                                   | 38,800                         | 17,900                      |
-| Shambler assault (Anomaly, from day 20)                                                                                                   | 47,300                         | 23,300                      |
-| Raiders in drop pods, also into the middle of the base; mechanoid raiders (from day 45); the revenant (Anomaly, from day 30, 5 colonists) | 55,800                         | 28,200                      |
-| Infestation; crashed mechanoid ship parts; mech cluster (Royalty)                                                                         | 72,800                         | 38,000                      |
-| Siege; pit gate (Anomaly)                                                                                                                 | 89,800                         | 47,800                      |
-| Sappers and breachers                                                                                                                     | 123,800                        | 67,300                      |
+| Threat                                                                                  | 5 colonists, Strive to survive | 8 colonists, Blood and dust |
+| --------------------------------------------------------------------------------------- | ------------------------------ | --------------------------- |
+| Raiders in drop pods, also into the middle of the base; mechanoid raiders (from day 45) | 55,800                         | 28,200                      |
+| Infestation; crashed mechanoid ship parts; mech cluster (Royalty)                       | 72,800                         | 38,000                      |
+| Siege                                                                                   | 89,800                         | 47,800                      |
+| Sappers and breachers                                                                   | 123,800                        | 67,300                      |
 
-Read the second column against the first: three more colonists and the harder difficulty bring every line down to about half the wealth, most of it the difficulty's 1.55. On any difficulty the order is the same: Anomaly's first horrors, then raiders who can drop into your base and mechanoids, then infestations and mech clusters, then sieges, and last sappers and breachers. With Randy each threat's points are rolled again, so a single raid can cross a line at less wealth than the table says, or wait for more.
+Read the second column against the first: three more colonists and the harder difficulty bring every line down to about half the wealth, most of it the difficulty's 1.55. On any difficulty the order is the same: raiders who can drop into your base and mechanoids, then infestations and mech clusters, then sieges, and last sappers and breachers. With Anomaly its horrors open below all of these; at which wealth each comes is on the [Anomaly page](/guides/raids/anomaly). With Randy each threat's points are rolled again, so a single raid can cross a line at less wealth than the table says, or wait for more.
 
 > Mechanoid raids wait until day 45 with every storyteller, unless no other faction is able to raid you; after that they start to be chosen at the drop-pod line above and take a full share from a little over twice its points.
 
@@ -83,14 +81,14 @@ Everything a raid leaves on your map counts toward your colony's wealth, and wea
 
 ### What a dead raider leaves
 
-| What | Counts toward your wealth | What to do |
-|---|---|---|
+| What                           | Counts toward your wealth                                         | What to do                                                                |
+| ------------------------------ | ----------------------------------------------------------------- | ------------------------------------------------------------------------- |
 | His weapon and what he carried | at once, in full for what its damage leaves, even while forbidden | keep what you use; sell, [gift](/guides/world/relations) or burn the rest |
-| His clothes, still on him | not at all | leave them on the body |
-| His clothes, stripped | a tenth of their value each | strip only what you will wear or sell |
-| His body, fresh | the value of its meat and leather | burn it, or let it rot |
-| His body, rotten | nothing | — |
-| A biocoded weapon | nothing | only the raider it was coded to could use it |
+| His clothes, still on him      | not at all                                                        | leave them on the body                                                    |
+| His clothes, stripped          | a tenth of their value each                                       | strip only what you will wear or sell                                     |
+| His body, fresh                | the value of its meat and leather                                 | burn it, or let it rot                                                    |
+| His body, rotten               | nothing                                                           | —                                                                         |
+| A biocoded weapon              | nothing                                                           | only the raider it was coded to could use it                              |
 
 Bows, clubs and damaged weapons are worth next to nothing: an item at 60 % of its hit points counts for half, at 50 % for a tenth. The guns, grenades and molotovs you do not use every day are what weigh. A trader pays 60 % of a good gun's value, so it is still worth selling; better still, send the spare guns to a friendly faction as a gift, which raises your [relations](/guides/world/relations) instead of your next raid.
 

@@ -13,10 +13,10 @@ A downed prisoner never breaks out. One more trigger sits outside his cell: a co
 The break is rolled by each prisoner, not by the room. Five prisoners are five rolls, and the first one to come up takes everyone in his cell with him, sleepers included. So a crowded cell does not change any one prisoner's own odds; it multiplies the cell's.
 
 | In one cell, one door | Breaks within 15 awake days | Within 30 awake days | A break, on average, every |
-| --- | --- | --- | --- |
-| 1 prisoner | 22 % | 39 % | 60 awake days |
-| 2 prisoners | 39 % | 63 % | 30 |
-| 5 prisoners | 71 % | 92 % | 12 |
+| --------------------- | --------------------------- | -------------------- | -------------------------- |
+| 1 prisoner            | 22 %                        | 39 %                 | 60 awake days              |
+| 2 prisoners           | 39 %                        | 63 %                 | 30                         |
+| 5 prisoners           | 71 %                        | 92 %                 | 12                         |
 
 For each prisoner the cost is the same: in a cell of five he is out in every break any of the five starts, five times as often as alone. A cell of one is the only cell whose breaks cost you one prisoner.
 
@@ -28,11 +28,11 @@ More than anything else you build. Every door that leads out of the cell to anot
 
 When a break starts, every other prison cell with any floor within **20 cells** of the prisoner who started it, counted in a straight line through walls, joins with a chance of one half, and everyone inside it comes too. Beyond 20 cells nothing joins. Five prisoners, one door each:
 
-| Layout | A break every | Prisoners out per break |
-| --- | --- | --- |
-| One cell of five | 12 awake days | 5 |
-| Five single cells side by side | 12 awake days | 3 on average |
-| Five single cells, each more than 20 cells from the others | 12 awake days | 1 |
+| Layout                                                     | A break every | Prisoners out per break |
+| ---------------------------------------------------------- | ------------- | ----------------------- |
+| One cell of five                                           | 12 awake days | 5                       |
+| Five single cells side by side                             | 12 awake days | 3 on average            |
+| Five single cells, each more than 20 cells from the others | 12 awake days | 1                       |
 
 The breaks come just as often; what the layout decides is how many come out. With many captives, build blocks of single cells and keep 20 cells of anything — rock, field, corridor — between the nearest floors of two blocks.
 
@@ -43,12 +43,12 @@ A slave's rebellion starts on his own roll too, and only while he is awake: a he
 The slave tab shows you the colony's interval for the slaves you have now; what it cannot show is what the next slave will do to it. The more slaves you keep, the longer each one waits, but the colony as a whole sees rebellions sooner:
 
 | Slaves on the map | At 50 % suppression: each | Any of them | At full suppression: each | Any of them |
-| --- | --- | --- | --- | --- |
-| 1 | 45 days | 45 days | 180 days | 180 days |
-| 2 | 60 | 30 | 240 | 120 |
-| 5 | 90 | 18 | 360 | 72 |
-| 10 | 150 | 15 | 600 | 60 |
-| 20 | 225 | 11 | 900 | 45 |
+| ----------------- | ------------------------- | ----------- | ------------------------- | ----------- |
+| 1                 | 45 days                   | 45 days     | 180 days                  | 180 days    |
+| 2                 | 60                        | 30          | 240                       | 120         |
+| 5                 | 90                        | 18          | 360                       | 72          |
+| 10                | 150                       | 15          | 600                       | 60          |
+| 20                | 225                       | 11          | 900                       | 45          |
 
 Three things cut the wait hard: a weapon he holds, or one he could pick up within 6.9 cells in the same indoor room, when he is capable of violence (÷4); a room touching the map edge (÷1.7); and a map with no free colonist up and about (÷20, so never leave slaves alone with a caravan gone).
 
@@ -62,18 +62,18 @@ You build that strength out of the room itself. Your walls count by their hit po
 
 What keeps an entity in is how far you build above its minimum. At the bare minimum most entities try every 60 days (a noctol 50, the revenant 45); 100 points to spare make that wait three times longer, 200 points eight times, and a room under the minimum makes it twenty times shorter. Put a gorehulk in a room below its minimum and it is out every 3 days or so; give it 33 points to spare and it waits about 100 days, 194 and about 460. The nociosphere never tries. Two rules decide how many share a room:
 
-- **Every other platform in the room cuts the strength by a tenth**, for every platform there.
+- **Every other platform in the room cuts what the walls, door, light and floor give by a tenth**, for every platform there; an inhibitor's bonus is not cut.
 - **An escape spreads only inside its room.** Each other entity held in the same room joins with a chance of one half at a 60-day interval, a third at 120 days, nine in ten when its own interval is 10 days or less. A platform behind a wall, however close, never joins.
 
 Gorehulks (minimum 60) in a lit granite-block room with a steel door, 93 strength for one platform, in their first 15 days held:
 
-| Platforms in the room | Strength each | Each escapes every | The room loses one every | Each other one joins |
-| --- | --- | --- | --- | --- |
-| 1 | 93 | 100 days | 100 days | — |
-| 2 | 84 | 88 | 44 | 42 % |
-| 3 | 75 | 78 | 26 | 45 % |
-| 5 | 61 | 61 | 12 | 50 % |
-| 6 | 55, under the minimum | 3 | under a day | 90 % |
+| Platforms in the room | Strength each         | Each escapes every | The room loses one every | Each other one joins |
+| --------------------- | --------------------- | ------------------ | ------------------------ | -------------------- |
+| 1                     | 93                    | 100 days           | 100 days                 | —                    |
+| 2                     | 84                    | 88                 | 44                       | 42 %                 |
+| 3                     | 75                    | 78                 | 26                       | 45 %                 |
+| 5                     | 61                    | 61                 | 12                       | 50 %                 |
+| 6                     | 55, under the minimum | 3                  | under a day              | 90 %                 |
 
 The number of doors does not matter for entities: the doors count by their average hit points, so a second door only hurts when it is weaker than the first. One entity a room, its own door, and walls between rooms are all the distance you need.
 
