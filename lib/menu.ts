@@ -99,6 +99,8 @@ export const MENU: MenuItem[] = [
       markdownPage("guides", "colonists", "xenotypes", "xenotypes"),
       markdownPage("guides", "colonists", "genes", "genesGuide"),
       markdownPage("guides", "colonists", "bionics", "bionics"),
+      markdownPage("guides", "colonists", "captives", "captives"),
+      markdownPage("guides", "colonists", "taming", "taming"),
       markdownPage("guides", "colonists", "crafting", "craftingGuide"),
       markdownPage("guides", "world", "factions", "factions"),
       markdownPage("guides", "world", "relations", "relations"),

@@ -5295,6 +5295,14 @@
       ["trade", "Visitor_Neolithic_Standard"],
       ["trade", "Visitor_Outlander_Standard"]
     ],
+    "thing:RelicInertCup": [["code", "RelicHunt"]],
+    "thing:RelicInertPendant": [["code", "RelicHunt"]],
+    "thing:RelicInertBox": [["code", "RelicHunt"]],
+    "thing:RelicInertTablet": [["code", "RelicHunt"]],
+    "thing:RelicInertFragment": [["code", "RelicHunt"]],
+    "thing:RelicInertSwordHandle": [["code", "RelicHunt"]],
+    "thing:RelicInertArk": [["code", "RelicHunt"]],
+    "thing:RelicInertCube": [["code", "RelicHunt"]],
     "thing:GauranlenSeed": [["harvest", "Plant_PodGauranlen"]],
     "thing:DetoxifierLung": [
       ["trade", "Base_Outlander_Standard"],
@@ -6031,6 +6039,7 @@
     "thing:GrayFleshSample": [["code", "GrayFlesh"]],
     "thing:FleshmassNeuralLump": [["code", "Fleshmass"]],
     "thing:RevenantFleshChunk": [["code", "Revenant"]],
+    "thing:MonolithFragment": [["code", "MonolithCollapse"]],
     "thing:Apparel_CultistMask": [
       ["loot", "MapGen_DefaultStockpile"],
       ["loot", "VisitorGift"],
