@@ -166,6 +166,21 @@ export const MENU: MenuItem[] = [
         line: "pages.guides.siteQuests",
       },
       {
+        href: "/guides/ancient-complex",
+        id: "archive.ancientComplex",
+        line: "pages.guides.ancientComplex",
+      },
+      {
+        href: "/guides/gravcores",
+        id: "archive.gravcores",
+        line: "pages.guides.gravcores",
+      },
+      {
+        href: "/guides/space-sites",
+        id: "archive.spaceSites",
+        line: "pages.guides.spaceSites",
+      },
+      {
         href: "/guides/mechanoids-insects",
         id: "archive.mechanoidsInsects",
         line: "pages.guides.mechanoidsInsects",
