@@ -35,6 +35,25 @@ The rooms with sleeping mechanoids (80–125 points) hold an ancient safe:
 | 3.6 % | a rare seed: polux, harbinger or archean |
 | 1.8 % | a unique weapon |
 
+## The Scarlands and the glacial plain
+
+Two biomes bring ruins of their own on every map, without a ruins tile.
+
+- **The Scarlands** cover 15 to 30 % of the map with ruins. They are emptier than a ruins tile: a fifth of the rooms are bare and one in eleven is flooded with toxic water around a corpse, while caskets, sleeping mechanoids with a safe and insect hives (under half a percent of rooms each) are rarer still. A shelf room with loot holds a hermetic crate.
+- **The glacial plain** hides only 1 to 5 % of its map in ruins, sealed in ice and roofed with rock: frozen living quarters, labs, storage rooms and chemfuel workshops. A frozen storage room may hold a sealed high-value crate inside a block of ice; a frozen operating room holds an ancient safe.
+
+The Scarlands' hermetic crate holds one of:
+
+| Chance | What |
+|---|---|
+| 15.1 % | 15–35 gravlite panels |
+| 10.1 % each | a schematic, textbook or map; 3–6 medicine; 5–12 luciferium; 30–100 silver; 10–30 chemfuel; 10–20 plasteel or hyperweave |
+| 5 % each | 1–3 advanced components, 1–3 glitterworld medicine, a rare seed, a sentience catalyst |
+| 2.5 % | a pack-hunter apparel |
+| 2 % | one top item: power armor, a charge weapon, an archotech part, a bionic, a serum… |
+
+The spacer crates scattered through all these ruins are empty. The frozen terraformer in the ice is not a biome ruin but a gravcore site; see the [gravcores guide](/guides/gravcores).
+
 ## The conclusion
 
-Ruins are a place to search, not a place to rush: the caskets are few and scattered, and every other one sits next to sleeping mechanoids. Clear the map room by room, wake the mechanoids on your terms, and count on a casket or two and an ancient safe rather than a vault.
+Ruins are a place to search, not a place to rush: the caskets are few and scattered, and every other one sits next to sleeping mechanoids. Clear the map room by room, wake the mechanoids on your terms, and count on a casket or two and an ancient safe rather than a vault. A Scarlands or glacial map gives the same in smaller measure, the Scarlands with more ruins and fewer prizes, the glacier with few ruins locked in ice.
