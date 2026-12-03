@@ -39,7 +39,7 @@ The room is laid out in 4 × 3 bays; each bay gets a casket three times out of f
 | Every casket holds a slave           | 20 %   |
 | Each casket rolls its own sleeper    | 50 %   |
 
-A casket that rolls its own holds, a fifth each: a friendly ancient, one who is incapacitated, a half-eaten body with scarabs, a hostile ancient, or a slave. So a mixed group of six can give you a [recruit](/guides/colonists/recruiting#where-new-colonists-come-from) or two and a fight at once; a [slave](/guides/colonists/captives#how-do-i-keep-slaves-from-rebelling-ideology) needs watching from the day he wakes.
+A casket that rolls its own holds, a fifth each: a friendly ancient, one who is incapacitated, a half-eaten body with scarabs, a hostile ancient, or a slave. So a mixed group of six can give you a [recruit](/guides/colonists/recruiting#where-new-colonists-come-from) or two and a fight at once; a [slave](/guides/ideology/slaves#how-often-slaves-rebel) needs watching from the day he wakes.
 
 The sleepers carry something: 65 % of them 10–50 gold, the rest 10–50 plasteel, and often a few components. Beside each casket, with Royalty, there is a 3.3 % chance of a techprint and 2 % each of a bladelink weapon and a psychic item.
 

@@ -1,4 +1,4 @@
-# RimWorld prisoners, slaves and entities: how to keep them from breaking out
+# RimWorld prisoners: how to keep them from breaking out
 
 **How many prisoners should share a cell?** One. Each prisoner rolls his own break, and any roll takes the whole room out, so five in one cell break out five times as often as each would alone; give each a cell with one door, and keep prison blocks more than 20 cells apart.
 
@@ -42,45 +42,6 @@ They run for the edge of the map. They first gather in the nearest open room out
 
 Half of all breaks have a sapper: the prisoner who started it digs and smashes through whatever walls stand on the shortest way to the edge instead of walking round by the doors, and the others follow him. So a wall is no barrier once a break has begun, and any weapon near the prison arms them: keep weapons and drugs out of the rooms around it, and catch them close to the cells, since you cannot know which edge they will run for.
 
-## How do I keep slaves from rebelling? (Ideology)
-
-A slave's rebellion starts on his own roll too, and only while he is awake: a healthy slave at 50 % suppression and 50 % mood starts one every 45 days. Doors do not count for slaves, and the room counts only in the two ways below. Suppression counts most of all: full suppression makes the wait four times longer, none makes it five times shorter. Terror helps only by slowing how fast suppression falls, and a little of it goes a long way ([suppression and terror](/guides/ideology/slaves)). Mood moves it a little: ×1.25 at full mood, ÷1.5 at none.
-
-The slave tab shows you the colony's interval for the slaves you have now; what it cannot show is what the next slave will do to it. The more slaves you keep, the longer each one waits, but the colony as a whole sees rebellions sooner:
-
-| Slaves on the map | At 50 % suppression: each | Any of them | At full suppression: each | Any of them |
-| ----------------- | ------------------------- | ----------- | ------------------------- | ----------- |
-| 1                 | 45 days                   | 45 days     | 180 days                  | 180 days    |
-| 2                 | 60                        | 30          | 240                       | 120         |
-| 5                 | 90                        | 18          | 360                       | 72          |
-| 10                | 150                       | 15          | 600                       | 60          |
-| 20                | 225                       | 11          | 900                       | 45          |
-
-Three things cut the wait hard: a weapon he holds, or one he could pick up within 6.9 cells in the same indoor room, when he is capable of violence (÷4); a room touching the map edge (÷1.7); and a map with no free colonist up and about (÷20, so never leave slaves alone with a caravan gone).
-
-A rebellion is one of three kinds, each as likely: the slave alone, every slave within **35 cells** of him, or every slave on the map. Half of them fight, half run. Distance between slave quarters therefore helps only against the middle kind; what helps against all three is sleep, since a sleeping slave never joins. Split your slaves into two sleep shifts and any rebellion finds half of them in bed.
-
-## How many entities can share a room? (Anomaly)
-
-A downed entity on a [holding platform](/guides/anomaly/entities#holding-them-containment-and-escape) stays as long as the room is strong enough, and the later entities need far stronger rooms: a containment strength of 30 for a sightstealer, 60 for a [gorehulk](/guides/anomaly/entities#gorehulks-chimeras-and-devourers) or noctol, 70 a chimera, 80 the [revenant](/guides/anomaly/entities#the-revenant), 90 a devourer, 110 a metalhorror.
-
-You build that strength out of the room itself. Your walls count by their hit points: about 51 for granite blocks, 84 for plasteel, 90 for a room dug into a granite mountain. Your door counts a fifth of its hit points: only 32 for a steel door, but 160 for a security door, more than any wall you can build. Light adds up to 10, a bioferrite floor 15, a powered electric inhibitor within 4 cells of the platform 10; a missing roof costs you 30, a bioferrite harvester 15, and a room touching the map edge holds nothing at all. So a lit granite-block cell with a steel door holds 93, and plasteel walls with a security door hold 254.
-
-What keeps an entity in is how far you build above its minimum. At the bare minimum most entities try every 60 days (a noctol 50, the revenant 45); 100 points to spare make that wait three times longer, 200 points eight times, and a room under the minimum makes it twenty times shorter. Put a gorehulk in a room below its minimum and it is out every 3 days or so; give it 33 points to spare and it waits about 100 days, and with 194 to spare (plasteel walls and a security door) about 460. The nociosphere never tries. Two rules decide how many share a room:
-
-- **Every other platform in the room cuts what the walls, door, light and floor give by a tenth**, for every platform there; an inhibitor's bonus is not cut.
-- **An escape spreads only inside its room.** Each other entity held in the same room joins with a chance of one half at a 60-day interval, a third at 120 days, nine in ten when its own interval is 10 days or less. A platform behind a wall, however close, never joins.
-
-Gorehulks (minimum 60) in a lit granite-block room with a steel door, 93 strength for one platform, in their first 15 days held:
-
-| Platforms in the room | Strength each         | Each escapes every | The room loses one every | Each other one joins |
-| --------------------- | --------------------- | ------------------ | ------------------------ | -------------------- |
-| 1                     | 93                    | 100 days           | 100 days                 | —                    |
-| 2                     | 84                    | 88                 | 44                       | 42 %                 |
-| 3                     | 75                    | 78                 | 26                       | 45 %                 |
-| 5                     | 61                    | 61                 | 12                       | 50 %                 |
-| 6                     | 55, under the minimum | 3                  | under a day              | 90 %                 |
-
-The number of doors does not matter for entities: the doors count by their average hit points, so a second door only hurts when it is weaker than the first. One entity a room, its own door, and walls between rooms are all the distance you need.
+Slaves (Ideology) rebel by rules of their own, on the [slaves page](/guides/ideology/slaves#how-often-slaves-rebel); Anomaly's entities escape their platforms by the strength of the room, on the [entities page](/guides/anomaly/entities#holding-them-containment-and-escape).
 
 A [recruited prisoner](/guides/colonists/recruiting#how-long-does-a-prisoner-take-to-recruit) brings his genes with him, and they decide what he will be good and bad at: the [xenotypes guide](/guides/biotech/xenotypes) shows each kind of human.

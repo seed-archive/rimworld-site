@@ -10,7 +10,7 @@ That freedom is the reason to choose it over [Ship to the Stars](/quests/endings
 
 ## What do I research?
 
-Starflight basics comes after [advanced fabrication](/database/colony/research#AdvancedFabrication), and every ship project after it needs a hi-tech research bench with a [multi-analyzer](/database/colony/research#MultiAnalyzer) linked to it.
+Starflight basics comes after [advanced fabrication](/database/colony/research#AdvancedFabrication), and every ship project after it needs a hi-tech research bench with a [multi-analyzer](/database/colony/research#MultiAnalyzer) linked to it. Those projects are long, so give the bench a room of its own: a clean laboratory kept between 9 and 35 °C, with full bookcases, researches about a third faster than the bench alone, while the same bench in a cold, dirty storeroom works at well under half its speed. The ship's cryptosleep caskets must touch a structural beam with their heads, up to 16 around one beam. Wall them in: a casket broken in a raid explodes in flame, and its sleeper falls out downed and wounded in the fire.
 
 | Project                                                                | Research | Unlocks             | Also needs, unshown in the tree                                                         |
 | ---------------------------------------------------------------------- | -------- | ------------------- | --------------------------------------------------------------------------------------- |
@@ -33,7 +33,7 @@ The computer core needs one, and the game gives you four ways to it.
 
 - **Buy its location.** Call a faction with goodwill 40 or more on the comms console and pay 1 500 silver, which must lie next to a powered orbital trade beacon. You get an item stash quest with the core inside; most stashes are guarded, and how they are guarded is on [site quests](/quests/loot/site-quests#the-bandit-camp-and-the-item-stash). Raising a faction to 40 is on [relations](/guides/world/relations#what-raises-goodwill).
 - **A reminder letter.** After two ship projects, if you own no persona core and no computer core, a non-hostile faction's leader writes once to say he knows where one is. The letter itself gives nothing: it points you back to the comms console.
-- **A quest reward.** Once the multi-analyzer is researched, any quest whose item reward can reach 2 500 silver may pay a persona core, and the game draws it five times as often while you own none.
+- **A quest reward.** Once the multi-analyzer is researched, any quest whose item reward can reach 2 500 silver may pay a persona core: while you own none, at least one such reward in 17 from an outlander or pirate giver, one in 21 from the Empire and one in 27 from a tribe; once you hold one, five times rarer.
 - **The mechhive (Odyssey).** After you destroy its core, the wreck it leaves drops a persona core when you break it, with 5 advanced components and 300 plasteel ([the mechhive](/quests/endings/mechhive)).
 
 No trader sells one, so do not wait for a caravan: buy the location as soon as you have the goodwill and the silver.
@@ -42,7 +42,7 @@ Once you hold the core, guard it. A computer core that raiders destroy gives the
 
 ## Which parts, and how do I place them?
 
-The smallest ship is one of each part and three engines, all joined edge to edge, so that a path of touching ship parts links every piece. Every part must stand under open sky on ground that takes heavy buildings, and each casket's head must rest against a structural beam.
+The smallest ship is one of each part and three engines, all joined edge to edge, so that a path of touching ship parts links every piece. Every part must stand under open sky on ground that takes heavy buildings, and each casket's head must rest against a structural beam. Stone, soil, sand, gravel, ice and any built floor take them; marshy soil, soft sand, mud, shallow water and a plain bridge do not.
 
 | Part                        | Cost                                                       | Work        | Construction | Hit points |
 | --------------------------- | ---------------------------------------------------------- | ----------- | ------------ | ---------- |

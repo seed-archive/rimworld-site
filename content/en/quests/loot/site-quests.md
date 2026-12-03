@@ -55,4 +55,40 @@ The two oldest site quests come from the storyteller from day 2, and repeat; the
 
 Both are built at your threat points cut down for a fight away from home, and the loot and rewards above go by that cut strength: a colony of five on Strive to survive worth about 175,000 meets a camp of 300, and only the richest colonies on hard difficulties see one of 900 (with a grav engine the cut is smaller: 600 and 2,000). A quest drawn as harder (two or three stars) multiplies the points by 1.5 or 2 first. Odyssey's traders, beggars and books offer both too, 20 to 60 tiles away and waiting 25 to 35 days; that camp pays only its loot. Take every bandit camp and item stash within reach: their defenders are well below a raid on your colony, and a camp pays a reward on top of its loot.
 
+### What an item stash can hold
+
+The quest names the items before you go: they are made with it, so read the offer and judge the trip by them. The game fills the stash from one kind of reward, up to 5,000 or so of its value, and pays anything above that in gold, plasteel or uranium. Each item is worth at least 15 % of the stash, so a stash holds at most six things and usually a few dear ones, never a heap of cheap ones: the game strongly favours the dearest items that still fit, and never puts the same weapon, armour or implant in twice. Goods that stack (medicine, components, luciferium, hyperweave) are then piled up until the stash reaches its full value; a stash of single pieces can come out up to a tenth short of it. Gear comes at good to legendary quality, mostly excellent; the weapons and furniture of the "fine work" kind come masterwork or legendary.
+
+| Kind (how often)              | What it can be (each needs its DLC)                                                                                                                                                                                                                                         |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Military and psychic (31 %)   | marine, recon, cataphract, locust and grenadier armour and helmets, mechlord suit and helmets, integrator headset, psychic insanity, shock and biomutation lances, archite capsule, deathrest capacity serum, orbital bombardment and power beam targeters, psychic pulsers, tornado generator |
+| Rare goods (19 %)             | archotech arm, eye and leg, advanced components, hyperweave, infinite chemreactor, luciferium, healer mech serum, glitterworld medicine, psychic emanator, reinforced barrel, antigrain warhead, techprof subpersona core, vanometric power cell                          |
+| Bionics and books (15 %)      | bionic arm, eye and leg, skin glands, eltex gear, vacsuit, genepack, resurrector mech serum, monosword, plasmasword, zeushammer, novel, textbook, tome, schematic, map                                                                                                     |
+| Fine work (9 %)               | shield belt, low-shield and jump packs, plate armour, assault rifle, sniper rifle, charge rifle and lance, LMG, minigun, heavy SMG, chain shotgun, beam repeater, hellcat rifle, incinerator, bows, gladius, longsword, spear, warhammer, televisions, harp, harpsichord, piano, royal bed, telescope, thrones |
+| Books (9 %)                   | books, worth 40 % more than their value share                                                                                                                                                                                                                             |
+| Odds and ends (6 %)           | Royalty's implants (stomachs, talons, enhancers, neurocalculator, field hand and more), joywire, painstopper, power claw, unique weapons, rocket launchers, serums, sculptures, sentience catalyst, shuttle engine                                                         |
+| Techprints (6 %, Royalty)     | techprints, worth 40 % more                                                                                                                                                                                                                                              |
+| Raw gold or plasteel (3 %)    | gold or plasteel                                                                                                                                                                                                                                                          |
+| AI persona core (1 %)         | an AI persona core, once you have researched the multi-analyzer and the stash is worth 2,500; 6 % when you own none                                                                                                                                                       |
+
+### What the rare ones do
+
+The one-use pieces in that list are worth knowing before you sell them: each settles one fight that would otherwise cost you colonists. The targeters, lances and the tornado generator are worn on the belt and fired by a drafted colonist; a non-violent one will not carry them.
+
+| Item | Uses | What it does |
+| --- | --- | --- |
+| Orbital bombardment targeter | 1 | 30 bombs over 9 seconds, each blast 6 to 8 tiles wide, scattered within 15 tiles of the target and thickest in the middle, with fires out to 25 tiles; walls take four times the damage. Range 45. |
+| Orbital power beam targeter | 1 | a beam that stands on the target for 10 seconds, setting fire to 4 tiles a moment within 15 tiles and burning everything on them for 65 to 100. Range 45. |
+| Tornado generator | 1 | a tornado that wanders on its own for one to four hours, tearing roofs and hitting everything near it; it does not choose sides, so aim it far from your base. |
+| Psychic insanity lance | 2 | one target goes berserk for 16 to 24 hours and turns on his own side. Range 42. |
+| Psychic shock lance | 2 | one target drops for 3 hours. Range 42. |
+| Biomutation lance (Anomaly) | 4 | one target becomes a fleshbeast. Range 26. |
+| Psychic animal pulser | 1 | every animal on the map that is not yours goes manhunter: a weapon against a siege camped among the wildlife. |
+| Psychic soothe pulser | 1 | +15 mood for a day to everyone on the map. |
+| Resurrector mech serum | 1 | raises a dead colonist with every lost limb back, sick for two days; see below. |
+
+Both lances brain-damage the target three times in ten, and every lance and pulser that hits another faction's people or animals costs 200 goodwill with them: use them on raiders, never on a trader's caravan.
+
+The resurrector serum works on a corpse that is not yet desiccated, but rot raises its risks. Each of dementia, blindness and resurrection psychosis comes 2 % of the time for a fresh body, and 80 % after five days of rotting. Resurrection psychosis is the one that kills: it grows for 100 days and then takes the colonist, unless a healer mech serum cures it first. So put a fallen colonist you may raise in the freezer at once: a frozen body does not rot and keeps the 2 % odds.
+
 Sites above the planet come from a different source, your orbital scanner; they are on the [orbital sites page](/quests/loot/space-sites).

@@ -66,6 +66,7 @@ export const MENU: MenuItem[] = [
       dbPage("body", "implants"),
       dbPage("body", "drugs"),
       dbPage("colony", "food"),
+      dbPage("colony", "plants"),
       dbPage("colony", "materials"),
       dbPage("colony", "art"),
       dbPage("colony", "recipes", "archive.recipes"),
@@ -89,6 +90,7 @@ export const MENU: MenuItem[] = [
       markdownPage("guides", "first-colony", "difficulty", "difficulty"),
       markdownPage("guides", "first-colony", "first-days", "firstDays"),
       markdownPage("guides", "first-colony", "food", "food"),
+      markdownPage("guides", "first-colony", "crops", "crops"),
       markdownPage("guides", "first-colony", "power", "power"),
       markdownPage("guides", "raids", "threats", "threatsGuide"),
       markdownPage("guides", "raids", "colony-wealth", "colonyWealth"),
@@ -119,6 +121,7 @@ export const MENU: MenuItem[] = [
       markdownPage("guides", "biotech", "pollution", "pollution"),
       markdownPage("guides", "anomaly", "entities", "anomaly"),
       markdownPage("guides", "anomaly", "obelisks", "obelisks"),
+      markdownPage("guides", "anomaly", "ghouls", "ghouls"),
       markdownPage("guides", "odyssey", "gravship", "gravship"),
       markdownPage("guides", "odyssey", "fishing", "fishing"),
       // The threads beside the ordinary player's story, as Valheim's
@@ -135,6 +138,9 @@ export const MENU: MenuItem[] = [
       markdownPage("guides", "challenges", "extreme-biomes", "extremeBiomes"),
       markdownPage("guides", "challenges", "weapon-rules", "weaponRules"),
       markdownPage("guides", "challenges", "other-rules", "otherRules"),
+      // Where the game's code does something other than its own cards say,
+      // as No Man's Sky's game-bugs page (the owner, 2026-12-01).
+      markdownPage("guides", "game", "game-bugs", "gameBugs"),
     ],
   },
   {
@@ -163,7 +169,10 @@ export const MENU: MenuItem[] = [
       markdownPage("quests", "loot", "ancient-complex", "ancientComplex"),
       markdownPage("quests", "loot", "site-quests", "siteQuests"),
       markdownPage("quests", "loot", "space-sites", "spaceSites"),
+      markdownPage("quests", "loot", "alpha-thrumbo", "alphaThrumbo"),
       markdownPage("quests", "visitors", "peace-talks", "peaceTalks"),
+      markdownPage("quests", "visitors", "hunted-noble", "huntedNoble"),
+      markdownPage("quests", "visitors", "deserter", "deserter"),
       markdownPage(
         "quests",
         "visitors",

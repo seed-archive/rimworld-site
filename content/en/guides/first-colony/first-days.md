@@ -63,7 +63,7 @@ What raises the raids is your wealth; at what wealth each new threat opens is on
 
 ## When does the first winter come, and what does it take?
 
-Unless you pick the season, the game lands you at the start of your tile's warm season. On a tile that has a winter, its coldest day falls 30 to 60 days after landing, so the first two weeks are the time to get ready for it. Each day also swings 7 °C above and below its mean, so nights are 14 °C colder than afternoons.
+Unless you pick the season, the game lands you at the start of your tile's warm season. On a tile that has a winter, its coldest day falls 30 to 60 days after landing: the 6th of Decembary north of the equator, the 6th of Jugust south of it, give or take a few days of weather. Read the date at the top of your screen and count; the first two weeks are the time to get ready for it. Each day also swings 7 °C above and below its mean, so nights are 14 °C colder than afternoons.
 
 Three things carry a colony through:
 

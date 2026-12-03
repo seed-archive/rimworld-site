@@ -58,6 +58,10 @@ Only animals of intermediate or advanced trainability bond: dogs, wargs, bears, 
 
 The bond pays: its master gets +5 mood while he is the master, and his training sessions with it succeed five times as often, up to every time. It costs too: a bonded colonist who is not the master gets −3, so make the bonded colonist the master. The animal's death or loss costs him −8 for 20 days and selling it −10 for 60 ([every big mood event](/guides/colonists/mood#the-big-events)). And if he dies, the animal breaks: berserk or manhunting half the time, a sad or psychotic wander otherwise. A bonded bear is a danger in the room where its master is shot.
 
+## Venerated animals (Ideology)
+
+An ideoligion may venerate one or more animal kinds; its believers then treat them as sacred. Tame them: each believer gets +1 mood while venerated animals are with him, rising with their total body size per colonist on the map or in the caravan to +2 at 1, +3 at 2, +4 at 4 and +5 at 6, and taming one goes twice as fast for a believer. Keep them alive: a tame one's death costs every believer 5 mood for 5 days, three deaths stacking. And never kill or eat them: a believer refuses to hunt or slaughter one, and eating its meat costs 8 mood for 5 days. A few thrumbos or elephants count for many colonists at once, so a big venerated animal is the cheapest steady mood in the game; a small one, a hen or a rat, needs a herd to reach the same.
+
 ## What an animal costs to keep
 
 **Food.** A fed adult animal eats its kind's share of a colonist's 1.6 nutrition a day:

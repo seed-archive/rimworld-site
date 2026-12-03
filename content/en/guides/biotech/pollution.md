@@ -28,4 +28,6 @@ Clearing pollution by hand bags every 6 cells into a wastepack; a pollution pump
 
 Bags you cannot destroy can be sent away, by drop pod or caravan, and left to dissolve on someone else's land. It costs goodwill with the town that suffers it: a full point for each wastepack dissolving on its own tile, half that one tile away, a fifth at two to four tiles, falling to a twentieth beyond 16. A faction that turns hostile may answer: the chance is the goodwill lost divided by 100, and the answer is either a raid at one and a half times your strength or drop pods of its own wastepacks onto your colony. Dump far from towns, on empty tiles more than 16 away, and the cost is a twentieth of a point a pack; dump on an enemy you mean to fight anyway, and you have only his answer to fear ([what moves goodwill](/guides/world/relations)).
 
+The trade also runs the other way. A friendly industrial faction may ask you to take 90 to 1,000 of its wastepacks, more as your raids grow. Accept and they land in one pod an hour later, and the reward comes at once: items worth what any quest of that size pays, and no goodwill at all. Take it only if you have somewhere to put the bags, since they are now yours to bury or to dump in turn.
+
 The ground you start on decides how much of this you face: [choosing a landing site](/guides/first-colony/landing-site).

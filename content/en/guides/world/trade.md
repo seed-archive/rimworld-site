@@ -40,7 +40,7 @@ The Empire trades only with a colonist holding a title: a **Knight** for its tow
 
 ## How often traders come
 
-With Cassandra or Phoebe, a trade caravan comes about five times a year from day 5, at least 6 days apart and less often when fewer factions are friendly; visitors four times a year, three groups in four with a trader; a ship in orbit about every 15 days. A faction's own town restocks every 30 days. An ally will send a caravan on request by comms, for 15 goodwill. Slaver and pirate caravans never come on request: they arrive by themselves.
+With Cassandra or Phoebe, a trade caravan comes about five times a year from day 5, at least 6 days apart and less often when fewer factions are friendly. With Randy, caravans come out of his random draw instead: about four a year, with no spacing at all, so two can arrive a few days apart and then none for a season. Visitors four times a year, three groups in four with a trader; a ship in orbit about every 15 days. A faction's own town restocks every 30 days. An ally will send a caravan on request by comms, for 15 goodwill. Slaver and pirate caravans never come on request: they arrive by themselves.
 
 ## Prisoners and slaves
 
