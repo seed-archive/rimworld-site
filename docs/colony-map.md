@@ -16,12 +16,13 @@ map interface (`worlds`, `tile`, `overlay`, `places`, `point`).
 - The generator then makes the map as the game does, step by step: elevation and fertility, the mutators that
   shape them, rock and roofs, ore lumps, terrain, the ruins (the simple ruins, the ancient utility building, the
   Ancient Danger's rect), the steam geysers, and after them the mechanoid remains' drop beacon, the
-  ancient landing pad and the void monolith; then the snow the map starts with, at the start the game picks itself
+  ancient landing pad and the void monolith; the rock chunks and their rubble; then the snow the map starts with, at the start the game picks itself
   (the first warm twelfth: the page passes no season), and with Odyssey the thin ice on frozen water.
 - `tile` returns one palette byte a cell, the terrain class or ruins (`TERRAIN_PALETTE`; thin ice is drawn as ice);
   `overlay` layer 0 marks each Ancient Danger's rect (`OVERLAYS`), layer 1 the defensible spots (`DEFENCE_LAYER`: 1
   fertile open ground in a half ring of natural rock, 2 in a nearly closed ring; how the rays are cast is the
-  RimWorld generator's), layer 2 the snow (`SNOW_LAYER`: 0 none, 1 to 4 by depth, a quarter of the full depth each);
+  RimWorld generator's), layer 2 the snow (`SNOW_LAYER`: 0 none, 1 to 4 by depth, a quarter of the full depth each),
+  layer 3 the rock chunks (`CHUNKS_LAYER`: 1 rock rubble, 2 a chunk);
   `places` gives the steam geysers and the temples (`PLACE_KINDS`, drawn as
   `DOTS`); `point` what a click reads (the biome among it).
 
@@ -32,9 +33,10 @@ map interface (`worlds`, `tile`, `overlay`, `places`, `point`).
 - An Ancient Danger is drawn as its empty rect: its insides (walls, caskets, loot) change from one launch of the
   game to the next on the same seed, and the page says so.
 - The ruins' buildings, the drop beacon, the landing pad's beacons and the monolith's 3 × 3 are drawn as ruins.
-- **Find a defensible spot** and **Snow at landing** (each off by default): each shows its layer and a note under
-  its switch (`pages.map.defenceNote`, `pages.map.snowNote`). `VISIBLE` holds one visibility object for each pair of
-  switches, so the viewer redraws only when a switch changes.
+- **Find a defensible spot**, **Snow at landing** and **Rock chunks** (each off by default): each shows its layer
+  and a note under its switch (`pages.map.defenceNote`, `pages.map.snowNote`, `pages.map.chunksNote`). `VISIBLE`
+  holds one visibility object for each combination of the switches (`SWITCHED`, keyed by `visibleKey`), so the
+  viewer redraws only when a switch changes.
 
 ## Limits
 
@@ -44,3 +46,6 @@ map interface (`worlds`, `tile`, `overlay`, `places`, `point`).
   the geysers keep away from, change each launch.
 - The snow equals the game's on the generator's reference maps, given the same ground; it is drawn on this map's
   own ground, so it differs wherever that ground does. A start in a season the player chooses is not offered yet.
+- The rock chunks equal the game's on some of the generator's reference maps, given the same ground; each formation
+  draws from one stream, so a difference in the ground before them (the scenario's scattered things are not
+  drawn) moves every formation after it.

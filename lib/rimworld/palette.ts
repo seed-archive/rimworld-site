@@ -62,6 +62,15 @@ export const SNOW_LAYER: Uint8ClampedArray = (() => {
   return out;
 })();
 
+// The colony map's layer of rock chunks: rubble (1) a faint grey, a chunk (2)
+// a solid dark grey (our own choice).
+export const CHUNKS_LAYER: Uint8ClampedArray = (() => {
+  const out = new Uint8ClampedArray(256 * 4);
+  out.set([150, 150, 150, 90], 1 * 4);
+  out.set([70, 70, 70, 230], 2 * 4);
+  return out;
+})();
+
 // A palette as the viewers take it: 256 RGBA entries, index 0 transparent.
 export function rgba(palette: Rgb[]): Uint8ClampedArray {
   const out = new Uint8ClampedArray(256 * 4);
