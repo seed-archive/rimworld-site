@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useForm, useWatch } from "react-hook-form";
 import dynamic from "next/dynamic";
 import Link from "@/components/LocaleLink";
@@ -19,7 +19,8 @@ import type { Marker, Overlay } from "@seed-archive/map/viewer";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { MapFields } from "@/components/rimworld/SettingsFields";
-import { rgba, TERRAIN_PALETTE } from "@/lib/rimworld/palette";
+import { rgba, TEMPLE_LAYER, TERRAIN_PALETTE } from "@/lib/rimworld/palette";
+import { BASE_PATH } from "@/lib/site";
 import {
   generatorKey,
   readSettings,
@@ -42,10 +43,35 @@ const MAX_ZOOM = 3;
 const MAX_NATIVE_ZOOM = 0;
 const BACKGROUND = "#1b1f24";
 // Kept as constants: the viewer rebuilds its tiles on a new array or object.
-const NO_OVERLAYS: Overlay[] = [];
-const ALL_VISIBLE: Record<string, boolean> = {};
+// The generator's layer 0 is the Ancient Dangers' rects.
+const OVERLAYS: Overlay[] = [
+  { id: "temples", layer: 0, palette: TEMPLE_LAYER },
+];
+const ALL_VISIBLE: Record<string, boolean> = { temples: true };
 // The kinds of places the generator numbers.
-const PLACE_KINDS = ["geyser"];
+const PLACE_KINDS = ["geyser", "temple"];
+// A temple's dot beside a geyser's white (our own choice).
+const DOTS = [
+  { radius: 5, fill: "#ffffff" },
+  { radius: 7, fill: "#e6963c" },
+];
+
+// The two static files the generator writes for a set of DLC: the world's
+// factions step (the tile's mutators come from it) and the colony map's tables.
+async function loadSet(client: MapClient, dlc: number): Promise<void> {
+  const bytes = async (name: string) =>
+    new Uint8Array(
+      await (
+        await fetch(`${BASE_PATH}/globe/${name}-${dlc}.bin`)
+      ).arrayBuffer(),
+    );
+  const [factions, colony] = await Promise.all([
+    bytes("factions"),
+    bytes("colony"),
+  ]);
+  await client.call<boolean>("globeFactionData", [dlc, factions]);
+  await client.call<boolean>("colonyData", [dlc, colony]);
+}
 
 function moduleUrl(): string {
   return new URL(WASM_PATH, window.location.href).href;
@@ -91,40 +117,46 @@ export function MapScreen() {
 
   const tile = settings.tile;
   const coverage = settings.coverage;
+  const dlc = settings.dlc;
+  const loadedSets = useRef<Record<number, Promise<void>>>({});
   useEffect(() => {
     if (!client || tile === null) {
       return;
     }
     let live = true;
-    client.worlds(key).then((w) => live && setWorlds(w));
     client
       .call<Float64Array>("globeCell", [key, coverage, tile])
       .then((cell) => live && setBiome(cell[0] ?? null));
-    client.places(key, 0).then((raw) => {
-      if (!live) {
-        return;
-      }
-      const out: Marker[] = [];
-      for (let i = 0; i + 3 <= raw.length; i += 3) {
-        const [kind, x, y] = raw.slice(i, i + 3);
-        out.push({
-          layer: "places",
-          x,
-          y,
-          card: {
-            title: t(`pages.map.places.${PLACE_KINDS[kind]}`),
-            meta: `x ${Math.floor(x)}, z ${Math.floor(y)}`,
-            lines: [],
-          },
-          dot: { radius: 5, fill: "#ffffff" },
-        });
-      }
-      setMarkers(out);
-    });
+    // The map is drawn once its set's data is in: the viewer mounts on the
+    // world, so it never asks for tiles before.
+    (loadedSets.current[dlc] ??= loadSet(client, dlc))
+      .then(() => Promise.all([client.worlds(key), client.places(key, 0)]))
+      .then(([w, raw]) => {
+        if (!live) {
+          return;
+        }
+        const out: Marker[] = [];
+        for (let i = 0; i + 3 <= raw.length; i += 3) {
+          const [kind, x, y] = raw.slice(i, i + 3);
+          out.push({
+            layer: "places",
+            x,
+            y,
+            card: {
+              title: t(`pages.map.places.${PLACE_KINDS[kind]}`),
+              meta: `x ${Math.floor(x)}, z ${Math.floor(y)}`,
+              lines: kind === 1 ? [t("pages.map.templeNote")] : [],
+            },
+            dot: DOTS[kind],
+          });
+        }
+        setMarkers(out);
+        setWorlds(w);
+      });
     return () => {
       live = false;
     };
-  }, [client, key, coverage, tile, t]);
+  }, [client, key, coverage, tile, dlc, t]);
 
   const world = useMemo(
     () => (worlds[0] ? { index: 0, bounds: worlds[0] } : null),
@@ -171,7 +203,7 @@ export function MapScreen() {
             world={world}
             palette={palette}
             background={BACKGROUND}
-            overlays={NO_OVERLAYS}
+            overlays={OVERLAYS}
             visible={ALL_VISIBLE}
             markers={markers}
             describe={describe}

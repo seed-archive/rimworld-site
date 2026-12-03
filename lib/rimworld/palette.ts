@@ -33,6 +33,14 @@ export const TERRAIN_PALETTE: Rgb[] = [
   [96, 94, 92],
 ];
 
+// The colony map's layer of Ancient Danger rects: index 1 a translucent amber
+// over the terrain (our own choice).
+export const TEMPLE_LAYER: Uint8ClampedArray = (() => {
+  const out = new Uint8ClampedArray(256 * 4);
+  out.set([230, 150, 60, 110], 4);
+  return out;
+})();
+
 // A palette as the viewers take it: 256 RGBA entries, index 0 transparent.
 export function rgba(palette: Rgb[]): Uint8ClampedArray {
   const out = new Uint8ClampedArray(256 * 4);

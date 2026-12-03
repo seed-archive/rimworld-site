@@ -1,4 +1,18 @@
 /**
+ * The colony map's tables for one set of DLC, as the page fetched them (`rw colony-data`). True when it reads.
+ * @param {number} packs
+ * @param {Uint8Array | number[]} bytes
+ * @returns {boolean}
+ */
+export function colonyData(packs, bytes) {
+    const val2 = +packs;
+    const ptr0 = passArray8ToWasm0(bytes, wasm.__wbindgen_malloc);
+    const len0 = WASM_VECTOR_LEN;
+    const ret = wasm.colonyData(val2, ptr0, len0);
+    return ret !== 0;
+}
+
+/**
  * What a click reads, empty for an id past the last tile: `[biome, corners, hilliness, map seed, elevation (m),
  * average temperature (°C), rainfall (mm), swampiness, latitude, longitude, lowest and highest temperature of the
  * year, three stone types (an index into the page's list, −1 for none), then the twelve twelfths' average
@@ -322,24 +336,24 @@ export function globeTowns(seed, coverage) {
 }
 
 /**
- * No layers over the colony map yet: every layer is empty.
- * @param {string} _seed
+ * Layer 0: 1 on the cells of an Ancient Danger's rect, 0 elsewhere.
+ * @param {string} seed
  * @param {number} _world
  * @param {number} _layer
- * @param {number} _x0
- * @param {number} _y0
- * @param {number} _step
+ * @param {number} x0
+ * @param {number} y0
+ * @param {number} step
  * @param {number} size
  * @returns {Uint8Array}
  */
-export function overlay(_seed, _world, _layer, _x0, _y0, _step, size) {
+export function overlay(seed, _world, _layer, x0, y0, step, size) {
     const val2 = +_world;
     const val3 = +_layer;
-    const val4 = +_x0;
-    const val5 = +_y0;
-    const val6 = +_step;
+    const val4 = +x0;
+    const val5 = +y0;
+    const val6 = +step;
     const val7 = +size;
-    const ptr0 = passStringToWasm0(_seed, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+    const ptr0 = passStringToWasm0(seed, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
     const len0 = WASM_VECTOR_LEN;
     const ret = wasm.overlay(ptr0, len0, val2, val3, val4, val5, val6, val7);
     var v8 = getArrayU8FromWasm0(ret[0], ret[1]).slice();
@@ -348,7 +362,8 @@ export function overlay(_seed, _world, _layer, _x0, _y0, _step, size) {
 }
 
 /**
- * Every place of the map, three numbers each: `kind, x, y`; kind 0 is a steam geyser.
+ * Every place of the map, three numbers each: `kind, x, y`. Kind 0 a steam geyser (the centre of its 2 × 2),
+ * kind 1 an Ancient Danger (its rect's centre).
  * @param {string} seed
  * @param {number} _world
  * @returns {Float32Array}
@@ -364,7 +379,7 @@ export function places(seed, _world) {
 }
 
 /**
- * What a click reads: `[terrain]`, 0 outside the map.
+ * What a click reads: `[terrain class]`, 0 outside the map.
  * @param {string} seed
  * @param {number} _world
  * @param {number} x
@@ -445,7 +460,8 @@ export function threatThresholds(items, buildings, creatures, colonists, day, di
 }
 
 /**
- * `size`² terrain classes: the top-left pixel centred at (`x0`, `y0`), `step` cells a pixel, rows going down.
+ * `size`² terrain classes: the top-left pixel centred at (`x0`, `y0`), `step` cells a pixel, rows going down; all
+ * 0 until the page has handed in the set's tables.
  * @param {string} seed
  * @param {number} _world
  * @param {number} x0

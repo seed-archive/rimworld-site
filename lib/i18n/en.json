@@ -1253,14 +1253,15 @@
     },
     "map": {
       "title": "Test colony map",
-      "lead": "The terrain and the geysers are a stand-in, not RimWorld's map generation.",
+      "lead": "RimWorld's own map generation as the generator ports it: terrain, rock and ore, steam geysers, and where each Ancient Danger stands (amber). A temple's insides change every time the game starts, so only its place is drawn.",
+      "templeNote": "Its walls, loot and caskets change every time the game starts; only its place comes from the seed.",
       "noTile": "Pick a tile on the planet first.",
       "where": "Seed {seed}, tile {tile}, {biome}",
       "toGlobe": "Back to the planet",
       "pin": "Pin",
       "removePin": "Remove pin",
       "length": "{n, plural, one {# cell} other {# cells}}",
-      "places": { "geyser": "Steam geyser" },
+      "places": { "geyser": "Steam geyser", "temple": "Ancient Danger" },
       "terrain": {
         "1": "Deep water",
         "2": "Shallow water",
