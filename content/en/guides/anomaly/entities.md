@@ -32,7 +32,7 @@ Shamblers come to every colony. Attune the monolith and sightstealers come at on
 
 ## Shamblers
 
-A shambler is a corpse that walks. It cannot open a door, keeps biting while it crawls, and dies of exhaustion on its own: a full swarm within 2.5 to 3.5 days, a small band of two to four within 10 to 18 hours, an assault within 4 to 10 hours. A swarm walks across your map to the far side; if it misses you, let it walk. Against an assault, shut the doors and let the clock kill most of it. A downed shambler dies one time in four, so expect to down more than the one you want to keep.
+A shambler is a corpse that walks. It cannot open a door, keeps biting while it crawls, and dies of exhaustion on its own: a full swarm within 2.5 to 3.5 days, a small band of two to four within 10 to 18 hours, an assault within 4 to 10 hours. A swarm walks across your map to the far side and attacks anything alive within 20 cells of its way, so call your colonists in behind closed doors until it has passed; if it misses you, let it walk. Against an assault, shut the doors and let the clock kill most of it. A downed shambler dies one time in four, so expect to down more than the one you want to keep.
 
 ## Sightstealers
 
@@ -48,13 +48,13 @@ A pit gate is worse: the moment it opens, fleshbeasts pour out, sized by your ra
 
 A gorehulk throws spines from range and fights poorly up close: rush it with melee rather than trading shots across a field.
 
-A chimera is the strongest early melee entity: three times a man's toughness and the heaviest claws and bite before the late entities. Meet it with turrets and a killbox, as you would a raid of strong brawlers.
+A chimera is the strongest early melee entity: three times a man's toughness and the heaviest claws and bite before the late entities. Meet it with turrets and a killbox, as you would a raid of strong brawlers. Its first wound enrages it: three quarters faster, deaf to pain and never staggered, and every later hit renews the rage until it is downed or heals, so once you open fire on it, finish it.
 
 A devourer leaps and swallows a colonist whole, and digests a person in 30 seconds. Kill or down it inside that time and he comes out with a light acid burn; let it finish and he takes an acid burn five times the worst an early rescue costs. Fight devourers with every gun you have pointed at one, not spread across several.
 
 ## The revenant
 
-The revenant hypnotizes one colonist, hides, and hunts again 1.8 to 3.2 days later, so its victims pile up. Reveal it as the table above says; killing it frees every victim at once. It leaves a spine, and a spine kept in the colony can wake into a new revenant.
+The revenant hypnotizes one colonist, hides, and hunts again 1.8 to 3.2 days later, so its victims pile up. Reveal it as the table above says; killing it frees every victim at once. It leaves a spine, and a spine kept in the colony can wake into a new revenant. Smash it, a few seconds' work that leaves a shard, or chain it to a holding platform and it reforms there as a captive revenant.
 
 ## Metalhorrors
 
@@ -76,7 +76,7 @@ The **golden cube** wins over everyone who handles it, and separation hurts them
 
 The **unnatural corpse** is the twin of one colonist. About 12 days after it arrives it begins to grow, then rises and walks to its twin, and kills him in 25 seconds or less once it reaches him. Hauling it away does not help: it turns up again on its own. Study it, and once your colonists know enough they can destroy it for good without any shard. Start the study the day it comes.
 
-**Harbinger trees** sprout as the monolith wakes, more with each stage. They eat corpses nearby and spread on what they eat, and a grown one cut down gives 15 bioferrite: keep corpses away from them and harvest them.
+**Harbinger trees** sprout as the monolith wakes, more with each stage: up to 3 on your map while it stirs, 6 once it wakes, 9 after that, one or two at a time on fertile open ground at least 20 cells from your buildings, each new one near the last. They eat corpses nearby and spread on what they eat, and a grown one cut down gives 15 bioferrite: keep corpses away from them and harvest them.
 
 A **creep joiner** asks to join from day 10. Each brings a gift and a hidden cost. The commonest cost is that he leaves 9 to 30 days later; another is that he turns on you after the same wait. Refused, half of them leave and half turn hostile, so turn him away only with your guns ready.
 
@@ -84,7 +84,43 @@ From day 50, with the monolith attuned, three warped obelisks can fall on your m
 
 ## Holding them: containment and escape
 
-A downed entity carried to a holding platform stays there, studied and harvested, as long as its room's containment strength stays above the entity's minimum, from 30 for a sightstealer to 110 for a metalhorror. Build one entity a room, lit and roofed, behind the strongest door you can make: the walls and the door give most of the strength, a security door more than any wall, every extra platform in a room weakens them all, and an escape can pull out the others in the same room. What each wall, door and light adds, and how often an entity escapes by its margin, is on [holding captives](/guides/colonists/captives#how-many-entities-can-share-a-room-anomaly).
+A downed entity carried to a holding platform stays there, studied and harvested, as long as its room's containment strength stays above the entity's minimum, from 20 for a fingerspike and 25 for a shambler to 110 for a metalhorror. Build one entity a room, lit and roofed, behind the strongest door you can make: the walls and the door give most of the strength, a security door more than any wall, every extra platform in a room weakens them all, and an escape can pull out the others in the same room.
+
+### How strong a room is
+
+The later entities need far stronger rooms: a containment strength of 30 for a sightstealer, 60 for a [gorehulk](#gorehulks-chimeras-and-devourers) or noctol, 70 a chimera, 80 the [revenant](#the-revenant), 90 a devourer, 110 a metalhorror.
+
+You build that strength out of the room itself. Your walls count by their hit points: about 51 for granite blocks, 84 for plasteel, 90 for a room dug into a granite mountain. Your door counts a fifth of its hit points: only 32 for a steel door, but 160 for a security door, more than any wall you can build. Light adds up to 10, a bioferrite floor 15, a powered electric inhibitor within 4 cells of the platform 10; a missing roof costs you 30, a bioferrite harvester 15, and a room touching the map edge holds nothing at all. So a lit granite-block cell with a steel door holds 93, and plasteel walls with a security door hold 254.
+
+### How often one escapes
+
+What keeps an entity in is how far you build above its minimum. At the bare minimum most entities try every 60 days (a noctol 50, the revenant 45); 100 points to spare make that wait three times longer, 200 points eight times, and a room under the minimum makes it twenty times shorter. Put a gorehulk in a room below its minimum and it is out every 3 days or so; give it 33 points to spare and it waits about 100 days, and with 194 to spare (plasteel walls and a security door) about 460.
+
+### How many share a room
+
+Two rules decide it:
+
+- **Every other platform in the room cuts what the walls, door, light and floor give by a tenth**, for every platform there; an inhibitor's bonus is not cut.
+- **An escape spreads only inside its room.** Each other entity held in the same room joins with a chance of one half at a 60-day interval, a third at 120 days, nine in ten when its own interval is 10 days or less. A platform behind a wall, however close, never joins.
+
+Gorehulks (minimum 60) in a lit granite-block room with a steel door, 93 strength for one platform, in their first 15 days held:
+
+| Platforms in the room | Strength each         | Each escapes every | The room loses one every | Each other one joins |
+| --------------------- | --------------------- | ------------------ | ------------------------ | -------------------- |
+| 1                     | 93                    | 100 days           | 100 days                 | —                    |
+| 2                     | 84                    | 88                 | 44                       | 42 %                 |
+| 3                     | 75                    | 78                 | 26                       | 45 %                 |
+| 5                     | 61                    | 61                 | 12                       | 50 %                 |
+| 6                     | 55, under the minimum | 3                  | under a day              | 90 %                 |
+
+The number of doors does not matter for entities: the doors count by their average hit points, so a second door only hurts when it is weaker than the first. One entity a room, its own door, and walls between rooms are all the distance you need. Prisoners follow other rules: [prison breaks](/guides/colonists/captives).
+
+### The ones that never escape
+
+A downed entity never escapes, whatever its room, and two never try at all: the nociosphere and the fleshmass nucleus. That makes the safest captives of all:
+
+- **A crippled fleshbeast.** Fleshbeasts do not regenerate, so one whose spine is destroyed lies down for good and stays on its platform forever, growing bioferrite. The spine is small: about 12 HP on a fingerspike, 8 on a trispike, 25 on a toughspike, so it breaks by luck more than aim, from a blunt blow or a stray shot to the torso. Two destroyed legs do the same. The rule holds for any entity that cannot regrow a part, the gorehulk, devourer and noctol among them; only the dreadmeld and the nucleus regenerate.
+- **The fleshmass nucleus.** It never escapes and drops twisted meat about once a day, 20 when calm and up to 120 as its activity climbs. But at full activity it grows back into a fleshmass heart, so keep it suppressed like an obelisk.
 
 ## What they give: bioferrite and shards
 

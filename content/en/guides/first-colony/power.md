@@ -14,7 +14,7 @@
 | Watermill (5×6)    | 1,100 W                           | a river                                                                              | 280 wood, 80 steel, 3 components; [Watermill](/database/colony/research#WatermillGenerator) |
 | Toxifier (Biotech) | 1,400 W                           | it pollutes 6 cells within 27 every 3 days ([pollution](/guides/biotech/pollution))  | 125 steel, 3 components; [Toxifier generator](/database/colony/research#ToxifierGenerator)  |
 
-A geyser is the best deal on the map: the most power of any generator, for nothing once it is built. Wind comes close to it in a strong wind but swings with the weather, and solar gives nothing at night, so both need batteries to carry you through. The two fuel burners are the steadiest and the hungriest: a wood-fired generator burns 22 logs every day.
+A geyser is the best deal on the map: the most power of any generator, for nothing once it is built. Wind comes close to it in a strong wind but swings with the weather: rain, snow, storms and windy days make the wind half again as strong, while fog and the gray pall halve it. Solar gives nothing at night, so both need batteries to carry you through. The two fuel burners are the steadiest and the hungriest: a wood-fired generator burns 22 logs every day.
 
 ## Power that runs on nothing
 
@@ -33,6 +33,7 @@ A battery holds 600 watt-days, but half of every watt you put in is lost on the 
 ## What cuts the power
 
 - **A solar flare** shuts down every electrical device on the planet for 4 to 12 hours, never more than once in 15 days. Nothing protects against it, not even the cells above. Keep a cooler or a heater's job covered by something that needs no power: a passive cooler, a campfire, a fueled stove.
+- **Ice on the river** (Odyssey): once the water under a watermill freezes, it stops within half an hour and starts again as soon as the ice melts, so a winter tile needs a second source for the cold months.
 - **A short circuit** drains every battery on a net and sets off a flame explosion with a radius of up to 15 cells, larger the more is stored. It can only start in an ordinary power conduit: hidden and waterproof conduits never short. Lay hidden or waterproof conduit wherever batteries share the net, and a short circuit can never start.
 - **An eclipse** dims the sky for about a day, and solar output falls with it.
 

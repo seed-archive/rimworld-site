@@ -29,8 +29,9 @@ The world page lets you add factions until 12 visible ones are on the list, each
 
 - **No more settlements.** The world's settlement count is fixed by its size and the population setting; each faction gets one town and a share of the rest. More factions only split the same towns among more owners.
 - **No more raids, but different raiders.** How often you are raided is the [storyteller's](/guides/first-colony/storytellers) choice. Who comes is a weighted pick among the hostile factions, each faction its own entry, and the one that raided you last counts at 0.4. So a second pirate faction raises the pirates' share of raids, from about a quarter to about two fifths in a world with one savage tribe and the mechanoids, and the two take turns.
-- **Fewer traders if you add enemies who could be friends.** The yearly number of trade caravans and visitors shrinks with the share of factions that could be at peace with you but are not. Pirates and savage tribes do not count, since they never can be. A hostile rough outlander or a hostile Traders Guild does, and lowers the rate for everyone.
-- **The Traders Guild comes back.** With Odyssey on, the game recreates the Traders Guild and the salvagers when the save is loaded, if you removed them.
+- **Fewer traders if you add enemies who could be friends.** The yearly number of trade caravans and visitors shrinks with the share of factions that could be at peace with you but are not. Pirates and savage tribes do not count, since they never can be. A hostile rough outlander or a hostile Traders Guild does, and lowers the rate for everyone. Each caravan then comes from any friendly faction that sends caravans with equal chance, so a second friendly town-faction halves the first one's share of visits without adding any.
+- **No more quests.** The number of quests does not grow with the factions; more factions only spread the same quests among more askers.
+- **The Traders Guild comes back.** With Odyssey on, the game recreates the Traders Guild and the salvagers when the save is loaded, if you removed them: not in the session you start the world in, but from the first time you load it.
 
 Keep the default list unless you want a different mix of enemies: an extra pirate faction means more pirates, not more raids, and an extra rough faction that stays hostile means fewer traders.
 

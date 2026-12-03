@@ -16,6 +16,23 @@ Try any set on the [colonist calculator](/tools/colonist): it puts the parts on 
 
 For a fighter, bionic legs and eyes first: two legs give 125 % moving, so a quarter more speed and four and a half levels of dodge; two eyes give three levels of shooting, archotech eyes six. For a worker, bionic arms: construction, mining, plant work, crafting and tending a quarter faster, and a drill arm or field hand for one job at more than twice the speed. A heart, lungs or stomach pay only for what they add besides efficiency: the detoxifier parts in a polluted world, a nuclear stomach to feed a colonist on a quarter of the food. A skin gland trades speed for armour on every part, the hands and feet included, which no clothing covers. Put a set together on the [colonist calculator](/tools/colonist) and compare.
 
+Buying a set takes patience: an outlander town stocks two to four kinds of bionic or prosthetic part, one of each; an exotic caravan three; an exotic trade ship three to five; a pirate merchant ship none about four times in ten. With Royalty, an Empire town has two or three kinds of its implants, one to three of each, and its caravans and ships one or two. So a full set of four bionics usually means several traders, or your own fabrication bench.
+
+## Growing a lost part back instead
+
+A lost arm need not take a bionic: several things grow the natural one back. Decide before the surgery, because nothing regrows a part while it, or a part above it, holds a prosthetic: a bionic arm shuts the arm, its hand and its fingers out of every way below for good.
+
+| Way | DLC | What grows back | How long |
+| --- | --- | --- | --- |
+| Resurrector mech serum, death refusal | — / Anomaly | every lost part at once, on rising from the dead | at once |
+| Healer mech serum | — | one condition a dose, by the order below | at once |
+| Biosculpter pod, bioregeneration cycle | Ideology | eyes, ears, nose, fingers, toes and tongue; never an arm, leg, hand, foot or jaw. Also heals every fresh wound, and one of: a scar, asthma, bad back, cataract, blindness, frailty, hearing loss or a blocked artery | 25 days, 2 glitterworld medicine |
+| Regeneration of a ghoul or a void-touched colonist | Anomaly | everything, limb by limb from the body outward, once the wounds are healed | 100 HP a day: a whole arm in about a day and a quarter, a leg in a day |
+| Unnatural healing (a creepjoiner's touch) | Anomaly | one condition, by the same order as the healer serum | at once, every 6 days; one adult in four grows a tentacle |
+| Luciferium, the scarless gene | — / Biotech | no lost part: one scar or chronic illness (bad back, frailty, cataract, asthma) every 15 to 30 days | |
+
+**The healer mech serum cures the worst condition first, and "worst" is the game's own order:** a condition about to kill; bleeding to death within the hour; a scar on the brain; a missing arm, leg, hand or foot; a scar on an eye; a disease that can kill; any other condition that can kill; then any other bad condition at all; a brain wound; a missing finger, toe, eye, ear, nose or jaw; an addiction; any scar; a fresh wound. That eighth step is the trap. Morning sickness and labor count as bad conditions, so a pregnant colonist's dose goes to her morning sickness before her missing fingers, her addiction or her scars, and so does a bad back, a cataract or frailty. The pregnancy itself is never cured, and a dose spent on labor does not stop the birth but hurries it: the first skips the dilation, a second delivers the baby on the spot, without a doctor. Use the serum on a colonist whose worst condition is the one you want gone: after the birth, after the illness, or once the earlier steps are clear.
+
 ## The parts
 
 Anomaly's twisted obelisk grows four more, of flesh, that no surgery installs: a flesh tentacle, a flesh whip, a fleshmass lung and a fleshmass stomach ([the twisted obelisk](/guides/anomaly/obelisks#the-twisted-obelisk-a-new-body-part)).

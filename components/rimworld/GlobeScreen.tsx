@@ -1,6 +1,6 @@
 "use client";
 
-import { type ReactNode, useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useForm, useWatch } from "react-hook-form";
 import Link from "@/components/LocaleLink";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
@@ -28,7 +28,14 @@ import { Glow } from "@seed-archive/globe-atmosphere/glow";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import {
+  CARD,
+  CARD_WIDTH,
+  CardRow,
+  TilePane,
+} from "@/components/rimworld/TilePane";
+import {
   DlcField,
+  FactionsField,
   MapFields,
   WorldFields,
   WorldSliders,
@@ -42,7 +49,9 @@ import {
 import { PALETTE, rgba } from "@/lib/rimworld/palette";
 import { BASE_PATH } from "@/lib/site";
 import {
+  DEV_MAP_SIZES,
   generatorKey,
+  MAP_SIZES,
   planetKey as planetKeyOf,
   readSettings,
   type Settings,
@@ -273,21 +282,9 @@ const GLOBE_HEIGHT = { xs: 420, md: "70vh" };
 // close enough to see a tile's picture).
 const LINK_FOCUS_DISTANCE = 1.15;
 
-// What is on a tile beyond its ground, in the badge: the settlement, the
-// landmark, the mutators (the game's labels), the roads and the pollution.
-// The card's colours: a dark glass panel over the globe's space, as the
-// game's own inspector sits dark over its world map (our own choice).
-const CARD = {
-  bg: "rgba(18, 22, 28, 0.9)",
-  line: "rgba(255, 255, 255, 0.12)",
-  text: "#ece9e2",
-  muted: "rgba(236, 233, 226, 0.62)",
-  pollution: "#9aa13a",
-};
-const CARD_WIDTH = 300;
+// The hover card's heading icon.
 const CARD_ICON = 28;
 
-// One labelled row of the card.
 // Selects the orbit or the surface by the camera's distance, as the game's
 // zoom does (`ORBIT_FROM`, `SURFACE_BELOW`); between the two it keeps the
 // layer it has.
@@ -313,33 +310,6 @@ function LayerByZoom({ onOrbit }: { onOrbit: (orbit: boolean) => void }) {
   return null;
 }
 
-function CardRow({ label, children }: { label: string; children: ReactNode }) {
-  return (
-    <Box
-      sx={{
-        display: "grid",
-        gridTemplateColumns: "84px 1fr",
-        gap: 1,
-        py: 0.5,
-      }}
-    >
-      <Typography
-        variant="caption"
-        sx={{
-          color: CARD.muted,
-          textTransform: "uppercase",
-          letterSpacing: 0.6,
-        }}
-      >
-        {label}
-      </Typography>
-      <Typography variant="body2" sx={{ color: CARD.text }}>
-        {children}
-      </Typography>
-    </Box>
-  );
-}
-
 // What the hovered tile holds, as a card in the globe's bottom-left corner: a
 // heading (the settlement, the landmark, or the biome), then the ground, the
 // roads, the pollution and the tile's features (the game's labels).
@@ -347,10 +317,13 @@ function TileCard({
   tile,
   rows,
   towns,
+  size,
 }: {
   tile: Tile;
   rows: string[][];
   towns: Town[];
+  // The map side chosen in the settings.
+  size: number;
 }) {
   const intl = useIntl();
   const of = (kind: string) => rows.filter((r) => r[0] === kind);
@@ -364,6 +337,11 @@ function TileCard({
     intl.formatMessage({ id: `pages.globe.roadKinds.${r[1]}` }),
   );
   const pollution = of("pollution")[0];
+  // The generator's geyser counts, one a side of the game's map sizes then the
+  // development ones, the order `MAP_SIZES` and `DEV_MAP_SIZES` keep.
+  const geysers = of("geysers")[0]?.[1].split(",").map(Number)[
+    [...MAP_SIZES, ...DEV_MAP_SIZES].indexOf(size)
+  ];
   const biome = intl.formatMessage({ id: `pages.globe.classes.${tile.biome}` });
   const title = settlement?.[1] ?? landmark?.[1] ?? biome;
   const subtitle = settlement?.[2] ?? landmark?.[2] ?? null;
@@ -485,6 +463,16 @@ function TileCard({
             {intl.formatList(mutators)}
           </CardRow>
         ) : null}
+        {geysers !== undefined && !isWater(tile) ? (
+          <CardRow
+            label={intl.formatMessage({ id: "pages.globe.badge.geysers" })}
+          >
+            <FormattedMessage
+              id="pages.globe.badge.geysersValue"
+              values={{ count: geysers, side: size }}
+            />
+          </CardRow>
+        ) : null}
       </Box>
     </Box>
   );
@@ -528,6 +516,8 @@ export function GlobeScreen() {
   // kind, then its fields, a row each).
   const [hoverFeatures, setHoverFeatures] = useState<string[][]>([]);
   const [picked, setPicked] = useState<Tile | null>(null);
+  // The picked tile's lines from `globeTileFeatures`, for its pane.
+  const [pickedFeatures, setPickedFeatures] = useState<string[][]>([]);
   const [focus, setFocus] = useState<GlobeProps["focus"]>(null);
   const focused = useRef(false);
   const [dev, setDev] = useState(false);
@@ -696,11 +686,15 @@ export function GlobeScreen() {
       return;
     }
     let live = true;
-    readTile(client, key, coverage, tile).then((t) => {
+    Promise.all([
+      readTile(client, key, coverage, tile),
+      client.call<string>("globeTileFeatures", [planetKey, coverage, tile]),
+    ]).then(([t, f]) => {
       if (!live) {
         return;
       }
       setPicked(t);
+      setPickedFeatures(f ? f.split("\n").map((l) => l.split("\t")) : []);
       // A link that names a tile opens the globe turned to it, once.
       if (t && t.id === initial.tile && !focused.current) {
         focused.current = true;
@@ -710,7 +704,7 @@ export function GlobeScreen() {
     return () => {
       live = false;
     };
-  }, [client, key, coverage, tile, initial.tile]);
+  }, [client, key, planetKey, coverage, tile, initial.tile, current]);
 
   const surface = useMemo((): CellsProps | null => {
     if (!client || !ground) {
@@ -925,8 +919,24 @@ export function GlobeScreen() {
               />
             </Toolbar>
           </Globe>
-          {hover ? (
-            <TileCard tile={hover} rows={hoverFeatures} towns={towns ?? []} />
+          {/* A clicked tile keeps the game's inspector pane; without one the
+              hovered tile gets the short card. */}
+          {shown ? (
+            <TilePane
+              tile={shown}
+              rows={pickedFeatures}
+              size={settings.size}
+              seed={seed}
+              coverage={coverage}
+              season={settings.season}
+            />
+          ) : hover ? (
+            <TileCard
+              tile={hover}
+              rows={hoverFeatures}
+              towns={towns ?? []}
+              size={settings.size}
+            />
           ) : !ground ? (
             <Paper
               elevation={2}
@@ -998,6 +1008,7 @@ export function GlobeScreen() {
           <Stack spacing={2}>
             <WorldSliders control={control} />
             <DlcField control={control} />
+            <FactionsField control={control} />
             <FormControlLabel
               control={
                 <Switch

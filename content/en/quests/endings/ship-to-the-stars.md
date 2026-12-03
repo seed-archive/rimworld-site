@@ -15,7 +15,7 @@ So keep your settlement and at least one free colonist on day 20, and the ship i
 
 ## How far is the ship, and how long is the walk?
 
-The ship lies 180 to 800 tiles from one of your settlements. A [loaded caravan](/guides/world/caravans#what-sets-a-caravans-speed) on easy ground needs about 20 to 90 days and an empty one about half that, for the reasons the [speedrun page](/guides/challenges/speedrun#ship-to-the-stars-the-day-20-offer) gives. Nobody waits for you there: the map is an ordinary one of its tile with the ship near the middle and no enemy camp.
+The ship lies 180 to 800 tiles from one of your settlements, but the size of the planet decides where in that range: on the default half-covered planet it is usually 300 to 530 tiles out, about 420 in the middle; on a 30 % planet 190 to 320, about 250. A [loaded caravan](/guides/world/caravans#what-sets-a-caravans-speed) on easy ground needs about 47 days for the middle of the default planet's range, 33 to 59 for most of it, 28 on a 30 % planet, and an empty one about half that, for the reasons the [speedrun page](/guides/challenges/speedrun#ship-to-the-stars-the-day-20-offer) gives. Nobody waits for you there: the map is an ordinary one of its tile with the ship near the middle and no enemy camp, though with Ideology it can hold the same ancient turrets, dormant mechs and ruins as any map.
 
 When your first caravan arrives, the ship's map becomes a second colony of yours, and the ship is already your building. From then on you run two maps, and the home one keeps its own storyteller and its own raids.
 
@@ -23,7 +23,7 @@ When your first caravan arrives, the ship's map becomes a second colony of yours
 
 The reactor starts in 14 days, though the game's letters say about 15. For those 14 days the ship's map is a beacon: one or two raids every day and a half, about 9 to 19 in all on Strive to survive and 14 on average.
 
-Each raid is sized by the ship's map alone: the colonists, gear and goods you brought, and the ship itself. Your home colony's wealth plays no part. Whatever that map holds, no raid is smaller than what a colony of five on Strive to survive gets at about 68 000 wealth after day 40, and that floor holds on every difficulty. An easier difficulty sends fewer of them instead:
+Each raid is sized by the ship's map alone: the colonists, gear and goods you brought, and the ship itself. Your home colony's wealth plays no part. Whatever that map holds, no raid is smaller than what a colony of five on Strive to survive gets at about 68 000 wealth after day 40, and that floor holds on every difficulty. The ship itself counts for about 25,600 of the map's wealth, so a caravan of fighters with its food and building stock stays well under the floor; only a map you fill with goods and art pushes the raids above it. An easier difficulty sends fewer of them instead:
 
 | Difficulty        | Raids while the reactor starts, against Strive to survive |
 | ----------------- | --------------------------------------------------------- |

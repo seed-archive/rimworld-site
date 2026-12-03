@@ -26,7 +26,7 @@ A twisted wave is one of three, drawn at random each time: [devourers with goreh
 
 ## How strong are the guards?
 
-Each structure's guard is a group of metalhorrors that holds its ground within about 35 cells of the structure and never comes to you. It is never weaker than the raid a colony of five on Strive to survive meets at about 72 800 wealth on day 60, so a poor colony meets guards stronger than its own raids; a richer one meets guards of three-quarters of its raid, down to half for a very rich colony. At 100 000 wealth, for that colony of five, a guard is one or two metalhorrors. [Metalhorrors](/guides/anomaly/entities#metalhorrors) burn more readily than any other entity, so fire does most of the work, and since a guard never leaves its post, you choose when to attack it.
+Each structure's guard is a group of metalhorrors that holds its ground within about 35 cells of the structure and never comes to you. It is never weaker than the raid a colony of five on Strive to survive meets at about 72 800 wealth on day 60, so a poor colony meets guards stronger than its own raids; a richer one meets guards of three-quarters of its raid, down to half for a very rich colony. A guard is one metalhorror for every 300 of its strength, rounded down: one for the poorest colony and two at 100 000 wealth for that colony of five, with one more for each step of that size as your raids grow. [Metalhorrors](/guides/anomaly/entities#metalhorrors) burn more readily than any other entity, so fire does most of the work, and since a guard never leaves its post, you choose when to attack it.
 
 ## Does the darkness hurt?
 
@@ -63,7 +63,7 @@ Either ending clears your map at once: the structures, the burrows and the void 
 
 **Disrupt the link** is the choice for a quieter game. The +50 goodwill turns any hostile faction at −50 or better into a neutral one and any faction at 25 or better into an ally ([how goodwill works](/guides/world/relations#the-scale)); the rough factions at −80 rise to −30 and stay hostile. Shamblers can still come, at the rate of the fallen monolith. No new harbinger trees sprout, but the ones already grown stay until you cut them down.
 
-**Embrace the void** is the choice for a stronger colony in the same dangers. The void-touched colonist needs neither sleep nor comfort, studies twice as fast, regenerates, can send an enemy fleeing from about 32 cells, and can rise from death four times. He also feels psychic attacks twice as hard, so a psychic drone hits him worst of all. And he loses his humanity: what others think of him means nothing to him, pain hurts him half as much, and the cold bothers him less. The entities keep coming as often as during the awakening itself, 30 threats in 100.
+**Embrace the void** is the choice for a stronger colony in the same dangers. The void-touched colonist needs neither sleep nor comfort, studies twice as fast, regenerates, can send an enemy fleeing from about 32 cells, and can rise from death four times: you press the button on his body, he stands up three seconds later with a one-in-ten chance of a new scar, and spends a day slightly dazed. Any rises he had before are replaced by the four. He also feels psychic attacks twice as hard, so a psychic drone hits him worst of all. And he loses his humanity: what others think of him means nothing to him, pain hurts him half as much, and the cold bothers him less. The entities keep coming as often as during the awakening itself, 30 threats in 100.
 
 ## What if I lose the map?
 

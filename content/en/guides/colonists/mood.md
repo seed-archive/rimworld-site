@@ -49,6 +49,7 @@ Most breaks last half a day to a day, and many end the moment the colonist falls
 - **Pyromaniacs** take only the fire-starting spree at the extreme level, **gourmands** only the food binge at the minor level. Both also break that way at any mood, once in 50 days on average.
 - **Biotech aggression genes**: dead calm never takes a violent break, aggressive twice as often, hyper-aggressive almost always (×999).
 - **Anomaly**: as the monolith wakes, up to 60 % of breaks turn into the void's own (dark visions, insane ramblings, killing or freeing captive entities, terrifying hallucinations).
+- **Anomaly, at any mood**: three to six hours out in a blood rain sends a colonist into a short berserk rage (an animal goes manhunter), so call people under a roof when it starts; a colonist taken with the golden cube breaks into sculpting cubes about once in five days at first and every two days once deep in its grip.
 - Visitors and other outsiders break only at the extreme level.
 
 ## What moves mood, and for whom
@@ -62,6 +63,8 @@ Most breaks last half a day to a day, and many end the moment the colonist falls
 | [Pessimist](/database/people/traits#NaturalMood_-1)  | −6   |
 | Tortured artist                                      | −8   |
 | [Depressive](/database/people/traits#NaturalMood_-2) | −12  |
+
+The Biotech mood genes do the same, a little more gently: very happy +10 (every highmate has it), happy +5, unhappy −5 (every impid), very unhappy −10. A tortured artist almost always gets a burning passion for Artistic with the trait, so his −8 buys a fast-learning artist.
 
 ### Expectations: the poorer the colony, the happier
 

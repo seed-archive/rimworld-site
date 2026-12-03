@@ -11,12 +11,12 @@ import { FormattedMessage, FormattedNumber } from "react-intl";
 
 // The game's growing temperatures for a twelfth's average, °C (a plant's
 // optimal range when none is chosen).
-const GROWING_MIN = 6;
-const GROWING_MAX = 42;
+export const GROWING_MIN = 6;
+export const GROWING_MAX = 42;
 // A twelfth is five days; the year sixty.
-const DAYS_PER_TWELFTH = 5;
+export const DAYS_PER_TWELFTH = 5;
 // Hours a time zone: the game's 15° of longitude.
-const DEGREES_PER_HOUR = 15;
+export const DEGREES_PER_HOUR = 15;
 // The water biomes (the generator's numbering): no colony map, no stones.
 const WATER = new Set([5, 13, 14]);
 

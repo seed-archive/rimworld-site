@@ -57,6 +57,22 @@ The panel's growing period counts only the twelfths of the year whose average te
 - **Fish** (Odyssey): a small pond keeps only a token stock; a full one needs a body of water the size of a huge river, a lake or the sea.
 - **Coast.** The ocean takes a strip along the map's edge, about a tenth of the width deep water, a tenth shallows and a tenth beach. The map is not enlarged for it.
 - **Roads.** A friendly or neutral group that walks in starts at a road's end three times in four, a hostile one once in five; raids are not more frequent for it. Roads lay bridges over the water they cross; with Ideology an ancient asphalt road brings rusted vehicles.
-- **Steam geysers**: about 4–6 on a 250 map with open ground, more on a bigger one, whatever the hills; none in grasslands or glacial plains, half again as many in a lava field.
+
+## Steam geysers
+
+A [geothermal generator](/guides/first-colony/power) on a steam geyser gives 3,600 W for nothing once it is built, so the number of geysers decides how many of your bases can run on free power. That number is set by the map's size, the biome and one tile feature, never by hills or rivers; where it falls within each range below is fixed by the tile itself.
+
+| Map size  | Most biomes | Lava field (Odyssey) | High geothermal activity (Odyssey) |
+| --------- | ----------- | -------------------- | ---------------------------------- |
+| 200 × 200 | 3–4         | 4–6                  | 6–8                                |
+| 225 × 225 | 4–5         | 6–8                  | 8–10                               |
+| 250 × 250 | 4–6         | 6–9                  | 8–12                               |
+| 275 × 275 | 5–8         | 8–12                 | 10–16                              |
+| 300 × 300 | 6–9         | 9–14                 | 12–18                              |
+| 325 × 325 | 7–11        | 10–16                | 14–22                              |
+
+Grasslands and glacial plains get none, and so do icebergs, dunes and a tile under water. High geothermal activity is a rare tile feature that doubles the count, never found in grasslands or glacial plains; the [planet tool](/tools/globe) shows it among a tile's features. Each geyser needs a 9 × 9 patch of buildable ground clear of rock, more than 14 cells from the map's edge and 25 from the next geyser, so a map that is mostly mountain or water can fall short of its number.
+
+If you want a geyser beside every base, take a larger map or a tile with high geothermal activity; a lava field gives half again as many, at the price of its lava.
 
 So for a first colony, a temperate or boreal forest on small or large hills with a river or creek gives you wood and soil for the first years, a ceiling of 50 to 69 ore lumps on a 250 map against 25 on flat ground, and a watermill on the river; infestations stay away while you build away from overhead mountain. Grasslands are fertile but nearly treeless, and their droughts cut harvests; the tropics give the most wood and the most malaria and sleeping sickness. The extreme biomes, the scarlands and the glowforest each take away something the others give for free: soil, clean water and healthy animals, or daylight. Find such a tile for a seed on the [planet tool](/tools/globe), then choose who will tell your colony's story and how hard: [storyteller](/guides/first-colony/storytellers) and [difficulty](/guides/first-colony/difficulty).

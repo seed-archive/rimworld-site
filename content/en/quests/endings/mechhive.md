@@ -29,7 +29,7 @@ Your gravship sets down on a mechanoid platform at least 250 cells wide, and the
 
 The guard outposts stay put, so path around the ones you do not need. Each stabilizer room's cluster is worth about six scythers for a colony of five worth 200 000 (Strive to survive, after day 40), and about nine at 400 000.
 
-The birthers are the clock. They build a garrison up to a cap, about eight scythers' worth at 200 000 wealth and thirteen at 400 000 for the same colony, and roughly every two days, never sooner than one day after the last, the whole garrison marches on your people. A weaker hive births only light mechs; centipedes come into the mix only when the hive was made at about 300 000 wealth or more for that colony, and the diabolus (Biotech) a little above that. Every day you spend on the hive is another wave, so a slow, careful siege costs more than a fast one.
+The birthers are the clock. They build a garrison up to a cap, about eight scythers' worth at 200 000 wealth and thirteen at 400 000 for the same colony, and roughly every two days, never sooner than one day after the last, the whole garrison marches on your people. The clock starts when you land: the first wave never comes within your first day, comes half the time by about two and a half days, and on average on the third. A weaker hive births only light mechs; centipedes come into the mix only when the hive was made at about 300 000 wealth or more for that colony, and the diabolus (Biotech) a little above that. Every day you spend on the hive is another wave, so a slow, careful siege costs more than a fast one.
 
 ## How do you break the stabilizers?
 
