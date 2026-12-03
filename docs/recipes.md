@@ -16,7 +16,14 @@ the site computes nothing of the game.
     recipe's other stations (`alsoAt`), its research, its skill and its work;
   - the ingredients, one a line after the icon, each with its count, or its nutrition for a cooking recipe that
     counts nutrition; ingredients that stand for one another (any of them) joined by "or".
-- A thing a recipe makes is a link to its own recipe (`recipeHref`), so the reader walks down the chain.
+- Every thing's name opens its card (`ItemCard`): the shared recipe tree of `@seed-archive/ui/crafting`
+  (`RecipeTree`, with its Short / Full switch and the raw total), and, when a recipe makes the thing, a button to
+  its recipe (`recipeHref`). A click on an item inside the tree opens that item's card (`CraftingProvider`'s
+  `onOpen`).
+- The tree's book (`craftingBook` in `lib/rimworld/craft.ts`): each recipe's product and count, its ingredients
+  (any of them; nutrition for a cooking recipe), its stations, its research (`research:<key>`) and skill as needs,
+  and its work; each thing's name and its tile in the recipes' sprite (`RECIPE_SHEET`). The tree follows the first
+  recipe that makes a thing, and stops at a thing no recipe makes.
 
 ## The address
 
@@ -24,7 +31,8 @@ the site computes nothing of the game.
 to (its row id is the def). A change of station rewrites the address with the station alone. The Database links each
 thing it lists to `recipeHref` of the first recipe that makes it, at that recipe's first station.
 
-## Not yet
+## Tests
 
-The item card with the shared recipe tree (`@seed-archive/ui/crafting`) comes when the UI session releases the new
-tree (packages#75).
+`test/recipes.test.ts`: every Database link opens a station whose table holds the thing; every product's tree
+stands on its first recipe's ingredients; every station is offered once. `test/messages.test.ts`: the site's
+messages hold every key the shared packages read.

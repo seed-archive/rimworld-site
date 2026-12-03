@@ -70,7 +70,7 @@ A slow stage must never be the first thing to find an error a quick check finds 
 | Publish / release | full suite and build green on the exact commit being released; `git status` clean; `lerna changed` shows the expected packages and versions |
 
 - Before the first slow stage in a repository, find out which quick variant each tool offers there and use it; if a stage has no quick variant, say so before starting the slow one.
-- In the script that runs the stages (`long-running` rule, Variant 1), the quick checks are the first `[k/N]` steps, each with its exit code, and the script stops on the first failing step.
+- In the script that runs the stages (`long-running` rule), the quick checks are the first steps, each with its exit code, and the script stops on the first failing step.
 - Name in the report which quick checks ran before each slow stage.
 
 ## Releases: fix everything first, release once
