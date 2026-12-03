@@ -42,6 +42,16 @@ export const TEMPLE_LAYER: Uint8ClampedArray = (() => {
   return out;
 })();
 
+// The colony map's layer of defensible spots: fertile soil in a half ring of
+// rock (1) a pale blue, in a nearly closed ring (2) a stronger one (our own
+// choice).
+export const DEFENCE_LAYER: Uint8ClampedArray = (() => {
+  const out = new Uint8ClampedArray(256 * 4);
+  out.set([80, 160, 255, 90], 1 * 4);
+  out.set([40, 110, 255, 170], 2 * 4);
+  return out;
+})();
+
 // A palette as the viewers take it: 256 RGBA entries, index 0 transparent.
 export function rgba(palette: Rgb[]): Uint8ClampedArray {
   const out = new Uint8ClampedArray(256 * 4);

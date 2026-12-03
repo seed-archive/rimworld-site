@@ -19,7 +19,12 @@ import type { Marker, Overlay } from "@seed-archive/map/viewer";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { MapFields } from "@/components/rimworld/SettingsFields";
-import { rgba, TEMPLE_LAYER, TERRAIN_PALETTE } from "@/lib/rimworld/palette";
+import {
+  DEFENCE_LAYER,
+  rgba,
+  TEMPLE_LAYER,
+  TERRAIN_PALETTE,
+} from "@/lib/rimworld/palette";
 import { BASE_PATH } from "@/lib/site";
 import {
   generatorKey,
@@ -43,11 +48,17 @@ const MAX_ZOOM = 3;
 const MAX_NATIVE_ZOOM = 0;
 const BACKGROUND = "#1b1f24";
 // Kept as constants: the viewer rebuilds its tiles on a new array or object.
-// The generator's layer 0 is the Ancient Dangers' rects.
+// The generator's layer 0 is the Ancient Dangers' rects, layer 1 the
+// defensible spots.
 const OVERLAYS: Overlay[] = [
   { id: "temples", layer: 0, palette: TEMPLE_LAYER },
+  { id: "defence", layer: 1, palette: DEFENCE_LAYER },
 ];
-const ALL_VISIBLE: Record<string, boolean> = { temples: true };
+const WITHOUT_DEFENCE: Record<string, boolean> = {
+  temples: true,
+  defence: false,
+};
+const WITH_DEFENCE: Record<string, boolean> = { temples: true, defence: true };
 // The kinds of places the generator numbers.
 const PLACE_KINDS = ["geyser", "temple"];
 // A temple's dot beside a geyser's white (our own choice).
@@ -89,6 +100,7 @@ export function MapScreen() {
   const params = useSearchParams();
   const [initial] = useState(() => readSettings(params));
   const [dev, setDev] = useState(false);
+  const [defence, setDefence] = useState(false);
   const { control } = useForm<Settings>({ defaultValues: initial });
   const values = useWatch({ control }) as Settings;
   const settings: Settings = { ...initial, ...values };
@@ -204,7 +216,7 @@ export function MapScreen() {
             palette={palette}
             background={BACKGROUND}
             overlays={OVERLAYS}
-            visible={ALL_VISIBLE}
+            visible={defence ? WITH_DEFENCE : WITHOUT_DEFENCE}
             markers={markers}
             describe={describe}
             ruler
@@ -252,6 +264,21 @@ export function MapScreen() {
               </Typography>
             </Box>
             <MapFields control={control} dev={dev} size={settings.size} />
+            <FormControlLabel
+              control={
+                <Switch
+                  id="map-defence"
+                  checked={defence}
+                  onChange={(event) => setDefence(event.target.checked)}
+                />
+              }
+              label={t("pages.map.defence")}
+            />
+            {defence ? (
+              <Typography variant="body2" color="text.secondary">
+                <FormattedMessage id="pages.map.defenceNote" />
+              </Typography>
+            ) : null}
             <FormControlLabel
               control={
                 <Switch
