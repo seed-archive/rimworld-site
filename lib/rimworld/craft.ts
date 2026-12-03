@@ -94,6 +94,16 @@ type Stored = {
 
 export const RECIPES = recipes as unknown as Stored;
 
+// Tools → Recipes, opened on a recipe's first station with its product picked
+// (the portal's docs/crafting.md: `?station=<station>&want=<item>`).
+export const recipeHref = (row: RecipeRow) =>
+  `/tools/recipes?${new URLSearchParams({ station: row[4][0], want: row[0] })}`;
+
+// Every station some recipe names, by its def.
+export const stationsOf = (rows: RecipeRow[]) => [
+  ...new Set(rows.flatMap((r) => r[4])),
+];
+
 // The things' icons, one sprite a page that the RimWorld generator draws from
 // the game's own textures (`public/icons/<page>.webp`, its tiles by the
 // thing's def in `icons/<page>.json`), as No Man's Sky's pages have them.

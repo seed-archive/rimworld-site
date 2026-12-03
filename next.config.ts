@@ -58,7 +58,16 @@ const nextConfig: NextConfig = {
           },
         ].map((r) => ({ ...r, permanent: false }))
       : [];
-    return [...portal, ...bare, ...untranslated];
+    // Pages that moved inside the section (the portal's docs/crafting.md: the
+    // recipes went from the Database to Tools).
+    const moved = [
+      {
+        source: `/:lang(${langs})/database/colony/recipes`,
+        destination: "/:lang/tools/recipes",
+        permanent: true,
+      },
+    ];
+    return [...portal, ...bare, ...untranslated, ...moved];
   },
 };
 

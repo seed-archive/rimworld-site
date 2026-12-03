@@ -42,7 +42,7 @@ Only what your colony can make day after day counts here. Every meal below is co
 | Packaged survival meal               | 0.3 + 0.3                             | 0.9   | stove, Cooking 8           | 8                           | —             |
 | Pemmican (16 a batch)                | 0.25 + 0.25                           | 0.8   | campfire or stove          | 12 a batch                  | —             |
 
-Every recipe, with its stations and ingredients, is on [recipes](/database/colony/recipes); every food item on [food](/database/colony/food).
+Every recipe, with its stations and ingredients, is on [recipes](/tools/recipes); every food item on [food](/database/colony/food).
 
 Eating raw costs −7 mood for a day, eating without a table −3; both stack on top of any meal.
 

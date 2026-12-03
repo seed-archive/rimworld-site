@@ -69,7 +69,6 @@ export const MENU: MenuItem[] = [
       dbPage("colony", "plants"),
       dbPage("colony", "materials"),
       dbPage("colony", "art"),
-      dbPage("colony", "recipes", "archive.recipes"),
       dbPage("colony", "research", "archive.db.research"),
       dbPage("people", "genes", "archive.genes"),
       dbPage("people", "traits", "archive.traits"),
@@ -155,6 +154,12 @@ export const MENU: MenuItem[] = [
         line: "pages.tools.threats",
       },
       { href: "/tools/colonist", id: "archive.doll", line: "pages.tools.doll" },
+      // What is made where (the portal's docs/crafting.md).
+      {
+        href: "/tools/recipes",
+        id: "archive.recipes",
+        line: "pages.tools.recipesLine",
+      },
     ],
   },
   {

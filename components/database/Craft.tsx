@@ -12,17 +12,22 @@ import Typography from "@mui/material/Typography";
 import { FormattedMessage, useIntl } from "react-intl";
 import { SlotTile } from "@seed-archive/ui/slot-tile";
 
-import type { RecipeData, RecipeRow } from "@/lib/rimworld/craft";
+import Link from "@/components/LocaleLink";
+import {
+  recipeHref,
+  type RecipeData,
+  type RecipeRow,
+} from "@/lib/rimworld/craft";
 import { BASE_PATH } from "@/lib/site";
 
 import { StyledGroupTable } from "./styled";
 
-// The parts of a crafting page shared by every group: the recipe's cells, the
-// sections by DLC, and the table of what quality does.
+// The parts of a database page shared by every group: how to get a thing, the
+// sections by DLC, and the table of what quality does. The recipes themselves
+// live in Tools → Recipes (the portal's docs/crafting.md); a row links there.
 
-// The recipe's columns; a table that names the benches above its recipes
-// leaves out `bench`.
-const RECIPE_HEADS = ["from", "bench", "research", "work"];
+// The column after a table's own: how to get the thing.
+const OBTAIN_HEADS = ["obtain"];
 
 // The packs in the order they came out.
 const PACK_ORDER = [
@@ -122,7 +127,7 @@ export function CraftingScope(props: {
 }
 
 // The page's data; every recipe cell stands in a `CraftingScope`.
-function usePageData(): RecipeData {
+export function usePageData(): RecipeData {
   const data = useContext(PageData);
   if (!data) {
     throw new Error("A recipe cell outside CraftingScope");
@@ -159,79 +164,34 @@ export function Thing(props: {
   );
 }
 
-// A thing's recipe as its cells: what it takes, where (unless the table names
-// the bench above), what research and skill, how much work; or, when nothing
-// makes it, where it comes from across them.
-export function RecipeCells(props: {
-  id: string;
-  row: RecipeRow | null;
-  station?: boolean;
-}) {
+// How to get the things of a row: a link to the recipe in Tools → Recipes at
+// its first station when a recipe makes them, else where they come from.
+export function ObtainCell(props: { ids: string[]; row: RecipeRow | null }) {
   const data = usePageData();
-  const intl = useIntl();
   const { row } = props;
-  const station = props.station ?? true;
   if (!row) {
     return (
-      <TableCell colSpan={station ? 4 : 3}>
-        <Sources ids={[props.id]} />
+      <TableCell>
+        <Sources ids={props.ids} />
       </TableCell>
     );
   }
-  const label = (id: string) => data.items[id]?.label ?? id;
   return (
-    <>
-      <TableCell>
-        {row[2].map(([id, count], k) => (
-          <Thing key={k} id={String(id).split("|")[0]}>
-            {row[7]
-              ? intl.formatMessage(
-                  { id: "pages.database.craft.nutrition" },
-                  { count: Number(count) },
-                )
-              : `${count} × `}
-            {intl.formatList(String(id).split("|").map(label), {
-              type: "disjunction",
-            })}
-          </Thing>
-        ))}
-      </TableCell>
-      {station ? (
-        <TableCell>
-          {intl.formatList(
-            row[4].map((b) => label(`thing:${b}`)),
-            { type: "disjunction" },
-          )}
-        </TableCell>
-      ) : null}
-      <TableCell>
-        {intl.formatList(
-          [
-            ...(row[5] ? [data.research[row[5]] ?? row[5]] : []),
-            ...(row[6]
-              ? [
-                  intl.formatMessage(
-                    { id: "pages.database.craft.skill" },
-                    { skill: String(row[6][0]), level: Number(row[6][1]) },
-                  ),
-                ]
-              : []),
-          ],
-          { type: "unit" },
-        ) || "—"}
-      </TableCell>
-      <TableCell>{intl.formatNumber(row[3])}</TableCell>
-    </>
+    <TableCell>
+      <Link href={recipeHref(row)}>
+        <FormattedMessage
+          id="pages.database.craft.recipeAt"
+          values={{
+            station: data.items[`thing:${row[4][0]}`]?.label ?? row[4][0],
+          }}
+        />
+      </Link>
+    </TableCell>
   );
 }
 
-// A table head of the page's own columns, then the recipe's.
-export function Head(props: {
-  ids: string[];
-  prefix: string;
-  station?: boolean;
-}) {
-  const station = props.station ?? true;
+// A table head of the page's own columns, then how to get the thing.
+export function Head(props: { ids: string[]; prefix: string }) {
   return (
     <TableHead>
       <TableRow>
@@ -240,7 +200,7 @@ export function Head(props: {
             <FormattedMessage id={`${props.prefix}.${id}`} />
           </TableCell>
         ))}
-        {RECIPE_HEADS.filter((id) => station || id !== "bench").map((id) => (
+        {OBTAIN_HEADS.map((id) => (
           <TableCell key={id}>
             <FormattedMessage id={`pages.database.craft.head.${id}`} />
           </TableCell>
@@ -340,25 +300,15 @@ export function QualityTable(props: {
 // A row of a generic group: one recipe, or things no recipe makes.
 type Entry = { ids: string[]; row: RecipeRow | null };
 
-// The stations of a recipe, by which a section's recipes are grouped (the
-// owner, 2026-11-30: recipes grouped by where they are made, not each line
-// naming its stations); none for the things no recipe makes.
-const stationsOf = (e: Entry) => e.row?.[4].join("|") ?? "";
-
-// A generic crafting group by DLC: in each, the recipes grouped by their
-// stations, each group under a line naming them, then the things no recipe
-// makes, things that come from the same places sharing a row.
+// A generic group by DLC: each thing once, with how to get it; things that
+// come from the same places share a row.
 export function GroupTable({ book }: { book: RecipeData }) {
-  const intl = useIntl();
+  // One row a made thing, though several recipes may make it.
+  const made = [...new Map(book.rows.map((row) => [row[0], row])).values()];
   const entries: Entry[] = [
-    ...book.rows.map((row) => ({ ids: [row[0]], row })),
+    ...made.map((row) => ({ ids: [row[0]], row })),
     ...book.looseRows.map((ids) => ({ ids, row: null })),
   ];
-  const stationsLine = (key: string) =>
-    intl.formatList(
-      key.split("|").map((b) => book.items[`thing:${b}`]?.label ?? b),
-      { type: "unit" },
-    );
   return (
     <CraftingScope data={book}>
       <PackSections
@@ -367,46 +317,18 @@ export function GroupTable({ book }: { book: RecipeData }) {
         render={(mine) => (
           <TableContainer>
             <StyledGroupTable size="small">
-              <Head
-                ids={["product"]}
-                prefix="pages.database.craft.head"
-                station={false}
-              />
+              <Head ids={["product"]} prefix="pages.database.craft.head" />
               <TableBody>
-                {[...new Set(mine.map(stationsOf))].map((key) => [
-                  key ? (
-                    <TableRow key={`stations-${key}`}>
-                      {/* The product and the recipe's columns but the bench. */}
-                      <TableCell colSpan={RECIPE_HEADS.length}>
-                        <Typography variant="subtitle2" component="h3">
-                          {stationsLine(key)}
-                        </Typography>
-                      </TableCell>
-                    </TableRow>
-                  ) : null,
-                  ...mine
-                    .filter((e) => stationsOf(e) === key)
-                    .map((e) => (
-                      <TableRow key={entries.indexOf(e)}>
-                        <TableCell>
-                          {e.ids.map((id) => (
-                            <Thing key={id} id={id} count={e.row?.[1]} />
-                          ))}
-                        </TableCell>
-                        {e.row ? (
-                          <RecipeCells
-                            id={e.ids[0]}
-                            row={e.row}
-                            station={false}
-                          />
-                        ) : (
-                          <TableCell colSpan={RECIPE_HEADS.length - 1}>
-                            <Sources ids={e.ids} />
-                          </TableCell>
-                        )}
-                      </TableRow>
-                    )),
-                ])}
+                {mine.map((e) => (
+                  <TableRow key={entries.indexOf(e)}>
+                    <TableCell>
+                      {e.ids.map((id) => (
+                        <Thing key={id} id={id} />
+                      ))}
+                    </TableCell>
+                    <ObtainCell ids={e.ids} row={e.row} />
+                  </TableRow>
+                ))}
               </TableBody>
             </StyledGroupTable>
           </TableContainer>
