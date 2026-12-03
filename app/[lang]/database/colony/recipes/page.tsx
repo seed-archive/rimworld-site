@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 
 import { RecipeBook } from "@/components/database/RecipeBook";
@@ -16,7 +17,12 @@ export async function generateMetadata(
   };
 }
 
-// Every recipe; `?item=<id>` opens a thing's window with the page.
+// Every recipe; the book reads `?product=` from the address, so it renders in
+// the browser.
 export default function RecipesDatabasePage() {
-  return <RecipeBook data={bookOf(RECIPES.rows, "recipes")} />;
+  return (
+    <Suspense>
+      <RecipeBook data={bookOf(RECIPES.rows, "recipes")} />
+    </Suspense>
+  );
 }

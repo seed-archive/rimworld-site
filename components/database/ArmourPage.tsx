@@ -13,7 +13,7 @@ import {
   PackSections,
   QualityTable,
   CraftingScope,
-  RecipeCell,
+  RecipeCells,
   Thing,
 } from "@/components/database/Craft";
 import { DatabasePage } from "@/components/database/DatabasePage";
@@ -87,7 +87,7 @@ function ArmourTable({ rows, book }: { rows: Armour[]; book: RecipeData }) {
                   {percent(a.armour[i], a.armourMax[i])}
                 </TableCell>
               ))}
-              <RecipeCell id={`thing:${a.def}`} row={recipe(book, a.def)} />
+              <RecipeCells id={`thing:${a.def}`} row={recipe(book, a.def)} />
             </TableRow>
           ))}
         </TableBody>

@@ -44,37 +44,6 @@
       "visitors": "Visitors and talks",
       "endings": "Endings"
     },
-    "crafting": {
-      "amount": "{unit, select, kg {{n} kg} kgs {{n} kg/s} nutrition {{n} nutrition} other {×{n}}}",
-      "oneOf": "One of",
-      "kept": "Not used up",
-      "material": "Material: changes the product",
-      "byproducts": "On the way you also get",
-      "andMore": "{amount} and more",
-      "needs": "Needs {needs}",
-      "level": "Level {level}",
-      "skill": "{skill} {level}",
-      "seconds": "{seconds} s",
-      "work": "{work} work",
-      "rawTotal": "Raw materials",
-      "tree": "Steps",
-      "madeBy": "Made from",
-      "usedIn": "Used in",
-      "more": "and {count} more",
-      "home": "Its page",
-      "close": "Close",
-      "have": "Thing {number} you have",
-      "want": "What you want to make",
-      "station": "Bench",
-      "anyStation": "Any bench",
-      "clear": "Clear",
-      "count": "{count, plural, one {# recipe} other {# recipes}}",
-      "showMore": "Show {count} more",
-      "showMade": "Show these recipes",
-      "showUsed": "Show recipes with it",
-      "result": "Result",
-      "ingredients": "Ingredients"
-    },
     "tools": "Tools",
     "globe": "Planet",
     "map": "Colony map",
@@ -656,7 +625,27 @@
       "recipesLine": "<b>Recipes.</b> <link>What makes what</link>: find a recipe by what it makes, what it takes or its bench.",
       "recipes": {
         "title": "Recipes",
-        "lead": "Every crafting, cooking and production recipe in RimWorld and its DLCs. Pick what you want to make, what you have, or a bench; click any item to see what it is made from and what it goes into."
+        "lead": "Every crafting, cooking and production recipe in RimWorld and its DLCs. Pick what you want to make, what you have, or a bench; click any item to see what it is made from and what it goes into.",
+        "find": {
+          "product": "I want to make",
+          "ingredient": "I have",
+          "bench": "At the bench"
+        },
+        "clear": "Clear",
+        "count": "{total, plural, one {# recipe} other {# recipes}}, {shown} shown",
+        "head": {
+          "product": "Makes",
+          "ingredients": "From",
+          "bench": "Bench",
+          "research": "Research",
+          "work": "Work"
+        },
+        "nutrition": "{count} nutrition of ",
+        "or": " or ",
+        "skill": "{skill} {level}",
+        "madeFrom": "Made from",
+        "usedIn": "Used in",
+        "close": "Close"
       },
       "armour": {
         "title": "Armour",
@@ -729,9 +718,14 @@
       "craft": {
         "head": {
           "product": "Makes",
-          "recipe": "Recipe"
+          "from": "From",
+          "bench": "Bench",
+          "research": "Research and skill",
+          "work": "Work"
         },
+        "nutrition": "{count} nutrition of ",
         "notMade": "Not crafted",
+        "skill": "{skill} {level}",
         "pack": {
           "Core": "Base game",
           "Royalty": "Royalty",

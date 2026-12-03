@@ -1,34 +1,258 @@
 "use client";
 
+import { useState } from "react";
+import { Controller, useForm, useWatch } from "react-hook-form";
+import { FormattedMessage, useIntl } from "react-intl";
+import Autocomplete from "@mui/material/Autocomplete";
+import Button from "@mui/material/Button";
 import Container from "@mui/material/Container";
+import Dialog from "@mui/material/Dialog";
+import DialogActions from "@mui/material/DialogActions";
+import DialogContent from "@mui/material/DialogContent";
+import DialogTitle from "@mui/material/DialogTitle";
+import Link from "@mui/material/Link";
+import Stack from "@mui/material/Stack";
+import Table from "@mui/material/Table";
+import TableBody from "@mui/material/TableBody";
+import TableCell from "@mui/material/TableCell";
+import TableContainer from "@mui/material/TableContainer";
+import TableHead from "@mui/material/TableHead";
+import TableRow from "@mui/material/TableRow";
+import TextField from "@mui/material/TextField";
 import Typography from "@mui/material/Typography";
-import { useParams } from "next/navigation";
-import { FormattedMessage } from "react-intl";
-import { RecipeFinder, useCrafting } from "@seed-archive/ui/crafting";
+import { useParams, useSearchParams } from "next/navigation";
+
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { ArchiveFooter } from "@/components/archive/ArchiveFooter";
-import { CraftingScope } from "@/components/database/Craft";
+import { CraftingScope, Thing } from "@/components/database/Craft";
 import { DatabaseTrail } from "@/components/database/DatabasePage";
-import type { RecipeData } from "@/lib/rimworld/craft";
+import type { RecipeData, RecipeRow } from "@/lib/rimworld/craft";
 
-// The fields for what you have: our own choice, as No Man's Sky's three; most
-// recipes of the game take one to three things.
-const SLOTS = 3;
+// The recipe book as the RimWorld generator writes it (`lib/rimworld/craft.ts`).
 
-// The archive's shared recipe search over every recipe of the game: by what you
-// have, what you want, and the bench; every thing opens its window, and the
-// address's `?want=` and `?have=` start it.
-function Finder() {
-  const { book } = useCrafting();
-  const stations = [...new Set(book.recipes.flatMap((r) => r.at))].sort(
-    (a, b) => book.items[a].name.localeCompare(book.items[b].name),
+// How many recipes the table shows before the reader narrows the search.
+const TABLE_ROWS = 60;
+
+type Filter = {
+  product: string | null;
+  ingredient: string | null;
+  bench: string | null;
+};
+const EMPTY: Filter = { product: null, ingredient: null, bench: null };
+
+const ingredientIds = (row: RecipeRow) =>
+  row[2].flatMap(([id]) => String(id).split("|"));
+
+function matches(row: RecipeRow, filter: Filter) {
+  return (
+    (!filter.product || row[0] === filter.product) &&
+    (!filter.ingredient || ingredientIds(row).includes(filter.ingredient)) &&
+    (!filter.bench || row[4].includes(filter.bench))
   );
-  return <RecipeFinder slots={SLOTS} stations={stations} />;
 }
 
-// The database's recipe book.
+function Rows(props: {
+  rows: RecipeRow[];
+  data: RecipeData;
+  onOpen: (id: string) => void;
+}) {
+  const intl = useIntl();
+  const label = (id: string) => {
+    const item = props.data.items[id];
+    return item
+      ? `${item.label}${item.pack === "Core" ? "" : ` (${item.pack})`}`
+      : id;
+  };
+  const item = (id: string) => (
+    <Link
+      component="button"
+      type="button"
+      onClick={() => props.onOpen(id)}
+      key={id}
+    >
+      {label(id)}
+    </Link>
+  );
+  return (
+    <TableContainer>
+      <Table size="small">
+        <TableHead>
+          <TableRow>
+            {["product", "ingredients", "bench", "research", "work"].map(
+              (head) => (
+                <TableCell key={head}>
+                  <FormattedMessage
+                    id={`pages.database.recipes.head.${head}`}
+                  />
+                </TableCell>
+              ),
+            )}
+          </TableRow>
+        </TableHead>
+        <TableBody>
+          {props.rows.map((row, i) => (
+            <TableRow key={`${row[0]}-${i}`}>
+              <TableCell>
+                <Thing id={row[0]}>
+                  {row[1] === 1 ? null : `${row[1]} × `}
+                  {item(row[0])}
+                </Thing>
+              </TableCell>
+              <TableCell>
+                {row[2].map(([id, count], k) => (
+                  <Thing key={k} id={String(id).split("|")[0]}>
+                    {row[7]
+                      ? intl.formatMessage(
+                          { id: "pages.database.recipes.nutrition" },
+                          { count: Number(count) },
+                        )
+                      : `${count} × `}
+                    {String(id)
+                      .split("|")
+                      .map((one, j) => (
+                        <span key={one}>
+                          {j > 0
+                            ? intl.formatMessage({
+                                id: "pages.database.recipes.or",
+                              })
+                            : null}
+                          {item(one)}
+                        </span>
+                      ))}
+                  </Thing>
+                ))}
+              </TableCell>
+              <TableCell>
+                {intl.formatList(
+                  row[4].map((b) => label(`thing:${b}`)),
+                  { type: "disjunction" },
+                )}
+              </TableCell>
+              <TableCell>
+                {intl.formatList(
+                  [
+                    ...(row[5] ? [props.data.research[row[5]] ?? row[5]] : []),
+                    ...(row[6]
+                      ? [
+                          intl.formatMessage(
+                            { id: "pages.database.recipes.skill" },
+                            {
+                              skill: String(row[6][0]),
+                              level: Number(row[6][1]),
+                            },
+                          ),
+                        ]
+                      : []),
+                  ],
+                  { type: "unit" },
+                ) || "—"}
+              </TableCell>
+              <TableCell>{intl.formatNumber(row[3])}</TableCell>
+            </TableRow>
+          ))}
+        </TableBody>
+      </Table>
+    </TableContainer>
+  );
+}
+
+// One item's card: how it is made and what it goes into.
+function ItemCard(props: {
+  id: string;
+  data: RecipeData;
+  onOpen: (id: string) => void;
+  onClose: () => void;
+}) {
+  const made = props.data.rows.filter((r) => r[0] === props.id);
+  const used = props.data.rows.filter((r) =>
+    ingredientIds(r).includes(props.id),
+  );
+  return (
+    <Dialog open onClose={props.onClose} maxWidth="lg" fullWidth>
+      <DialogTitle>{props.data.items[props.id]?.label ?? props.id}</DialogTitle>
+      <DialogContent>
+        <Typography variant="h6" gutterBottom>
+          <FormattedMessage id="pages.database.recipes.madeFrom" />
+        </Typography>
+        {made.length ? (
+          <Rows rows={made} data={props.data} onOpen={props.onOpen} />
+        ) : (
+          <Typography>—</Typography>
+        )}
+        <Typography variant="h6" sx={{ mt: 3 }} gutterBottom>
+          <FormattedMessage id="pages.database.recipes.usedIn" />
+        </Typography>
+        {used.length ? (
+          <Rows
+            rows={used.slice(0, TABLE_ROWS)}
+            data={props.data}
+            onOpen={props.onOpen}
+          />
+        ) : (
+          <Typography>—</Typography>
+        )}
+      </DialogContent>
+      <DialogActions>
+        <Button onClick={props.onClose}>
+          <FormattedMessage id="pages.database.recipes.close" />
+        </Button>
+      </DialogActions>
+    </Dialog>
+  );
+}
+
+// The database's recipe book, the No Man's Sky site's way: find a recipe by
+// what it makes, by what it takes, or by its bench; every item opens its card.
 export function RecipeBook({ data }: { data: RecipeData }) {
   const { lang } = useParams<{ lang: string }>();
+  const intl = useIntl();
+  // `?product=thing:<def>`: opened from a catalogue on that thing's recipe.
+  const asked = useSearchParams().get("product");
+  const { control, reset } = useForm<Filter>({
+    defaultValues: {
+      ...EMPTY,
+      product: asked && data.items[asked] ? asked : null,
+    },
+  });
+  const filter = useWatch({ control }) as Filter;
+  const [open, setOpen] = useState<string | null>(null);
+  const label = (id: string) => data.items[id]?.label ?? id;
+  const sorted = (ids: string[]) =>
+    [...new Set(ids)].sort((a, b) => label(a).localeCompare(label(b)));
+  const products = sorted(data.rows.map((r) => r[0]));
+  const ingredients = sorted(data.rows.flatMap(ingredientIds));
+  const benches = sorted(
+    data.rows.flatMap((r) => r[4].map((b) => `thing:${b}`)),
+  );
+  const shown = data.rows.filter((r) =>
+    matches(r, {
+      ...filter,
+      bench: filter.bench?.replace(/^thing:/, "") ?? null,
+    }),
+  );
+  const field = (name: keyof Filter, options: string[]) => (
+    <Controller
+      name={name}
+      control={control}
+      render={({ field: f }) => (
+        <Autocomplete
+          sx={{ minWidth: 240, flex: 1 }}
+          options={options}
+          getOptionLabel={label}
+          value={f.value}
+          onChange={(_, value) => f.onChange(value)}
+          renderInput={(params) => (
+            <TextField
+              {...params}
+              label={intl.formatMessage({
+                id: `pages.database.recipes.find.${name}`,
+              })}
+            />
+          )}
+        />
+      )}
+    />
+  );
   return (
     <>
       <ArchiveBar />
@@ -40,8 +264,41 @@ export function RecipeBook({ data }: { data: RecipeData }) {
         <Typography gutterBottom>
           <FormattedMessage id="pages.database.recipes.lead" />
         </Typography>
+        <Stack
+          direction={{ xs: "column", md: "row" }}
+          spacing={2}
+          sx={{ my: 3 }}
+        >
+          {field("product", products)}
+          {field("ingredient", ingredients)}
+          {field("bench", benches)}
+          <Button onClick={() => reset(EMPTY)}>
+            <FormattedMessage id="pages.database.recipes.clear" />
+          </Button>
+        </Stack>
+        <Typography gutterBottom>
+          <FormattedMessage
+            id="pages.database.recipes.count"
+            values={{
+              shown: Math.min(shown.length, TABLE_ROWS),
+              total: shown.length,
+            }}
+          />
+        </Typography>
         <CraftingScope data={data}>
-          <Finder />
+          <Rows
+            rows={shown.slice(0, TABLE_ROWS)}
+            data={data}
+            onOpen={setOpen}
+          />
+          {open ? (
+            <ItemCard
+              id={open}
+              data={data}
+              onOpen={setOpen}
+              onClose={() => setOpen(null)}
+            />
+          ) : null}
         </CraftingScope>
       </Container>
       <ArchiveFooter />
