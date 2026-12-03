@@ -336,6 +336,31 @@ export function globeTowns(seed, coverage) {
 }
 
 /**
+ * The world's named features (islands, seas, mountain ranges, biome regions…), one line a feature in the order the
+ * game adds them: `kind	name	latitude	longitude	size`, the centre of the tile its label stands on (degrees in the
+ * globe's frame, as `globeTowns`) and the label's longest span in tiles (0 for a feature one tile deep). Empty
+ * before the set's data, whose grammar names them.
+ * @param {string} seed
+ * @param {number} coverage
+ * @returns {string}
+ */
+export function globeWorldFeatures(seed, coverage) {
+    let deferred3_0;
+    let deferred3_1;
+    try {
+        const val2 = +coverage;
+        const ptr0 = passStringToWasm0(seed, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+        const len0 = WASM_VECTOR_LEN;
+        const ret = wasm.globeWorldFeatures(ptr0, len0, val2);
+        deferred3_0 = ret[0];
+        deferred3_1 = ret[1];
+        return getStringFromWasm0(ret[0], ret[1]);
+    } finally {
+        wasm.__wbindgen_free(deferred3_0, deferred3_1, 1);
+    }
+}
+
+/**
  * Layer 0: 1 on the cells of an Ancient Danger's rect, 0 elsewhere. Layer 1: the defensible spots, 1 in a half
  * ring of rock, 2 in a nearly closed one (`colony::defence`). Layer 2: the snow at the start, 0 none, 1 to 4 by
  * depth, a quarter each (`colony::snow`). Layer 3: 1 rock rubble, 2 a rock chunk (`colony::chunks`).

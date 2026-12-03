@@ -1141,6 +1141,7 @@
       "show": "Show",
       "town": "{town}, {faction}",
       "ownArt": "Our own pictures instead of RimWorld's",
+      "featureNames": "Names of seas, islands, mountains and regions",
       "goodStart": "Find a good start",
       "goodStartNote": "Amber: tiles on or beside a road that reaches a town of every faction trading with you from day one (a civil outlander union, a gentle tribe, a nudist tribe). Green: the same, with large hills or mountains within two tiles to quarry stone.",
       "dayNight": "Day and night",
