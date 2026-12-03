@@ -1253,7 +1253,7 @@
     },
     "map": {
       "title": "Test colony map",
-      "lead": "RimWorld's own map generation as the generator ports it: terrain, rock and ore, steam geysers, and where each Ancient Danger stands (amber). A temple's insides change every time the game starts, so only its place is drawn.",
+      "lead": "RimWorld's own map generation as the generator ports it: terrain, rock and ore, the ancient ruins, steam geysers, and where each Ancient Danger stands (amber). A temple's insides change every time the game starts, so only its place is drawn.",
       "templeNote": "Its walls, loot and caskets change every time the game starts; only its place comes from the seed.",
       "noTile": "Pick a tile on the planet first.",
       "where": "Seed {seed}, tile {tile}, {biome}",
@@ -1271,7 +1271,8 @@
         "6": "Rich soil",
         "7": "Gravel",
         "8": "Ice",
-        "9": "Rock"
+        "9": "Rock",
+        "10": "Ancient ruins"
       }
     }
   }
