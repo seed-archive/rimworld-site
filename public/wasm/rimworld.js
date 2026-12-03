@@ -256,8 +256,9 @@ export function globeSprites(seed, coverage) {
 
 /**
  * What is on a tile beyond its ground, one line a thing, by tabs, in the game's English labels:
- * `settlement	name	faction name`, `landmark	name	kind`, `mutator	label`, `road	def`, `pollution	0..1`.
- * Empty before the set's data.
+ * `settlement	name	faction name`, `landmark	name	kind`, `mutator	label`, `road	def`, `pollution	0..1`, and last
+ * `geysers	a,b,…`: the steam geysers its colony map would try to place, one count a side of
+ * `colony::map::MAP_SIDES` (the game's map sizes, then the development ones). Empty before the set's data.
  * @param {string} seed
  * @param {number} coverage
  * @param {number} tile
