@@ -338,7 +338,7 @@ export function globeTowns(seed, coverage) {
 /**
  * Layer 0: 1 on the cells of an Ancient Danger's rect, 0 elsewhere. Layer 1: the defensible spots, 1 in a half
  * ring of rock, 2 in a nearly closed one (`colony::defence`). Layer 2: the snow at the start, 0 none, 1 to 4 by
- * depth, a quarter each (`colony::snow`).
+ * depth, a quarter each (`colony::snow`). Layer 3: 1 rock rubble, 2 a rock chunk (`colony::chunks`).
  * @param {string} seed
  * @param {number} _world
  * @param {number} layer

@@ -20,6 +20,7 @@ import type { Marker, Overlay } from "@seed-archive/map/viewer";
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { MapFields } from "@/components/rimworld/SettingsFields";
 import {
+  CHUNKS_LAYER,
   DEFENCE_LAYER,
   rgba,
   SNOW_LAYER,
@@ -50,21 +51,25 @@ const MAX_NATIVE_ZOOM = 0;
 const BACKGROUND = "#1b1f24";
 // Kept as constants: the viewer rebuilds its tiles on a new array or object.
 // The generator's layer 0 is the Ancient Dangers' rects, layer 1 the
-// defensible spots, layer 2 the snow at the start.
+// defensible spots, layer 2 the snow at the start, layer 3 the rock chunks.
 const OVERLAYS: Overlay[] = [
   { id: "temples", layer: 0, palette: TEMPLE_LAYER },
   { id: "defence", layer: 1, palette: DEFENCE_LAYER },
   { id: "snow", layer: 2, palette: SNOW_LAYER },
+  { id: "chunks", layer: 3, palette: CHUNKS_LAYER },
 ];
-// One object per pair of switches, so the viewer sees a new one only when a
-// switch changes.
+// The switchable layers; one visibility object per combination of switches,
+// so the viewer sees a new one only when a switch changes.
+const SWITCHED = ["defence", "snow", "chunks"];
+const visibleKey = (on: Record<string, boolean>) =>
+  SWITCHED.map((id) => Number(on[id])).join("");
 const VISIBLE: Record<string, Record<string, boolean>> = Object.fromEntries(
-  [false, true].flatMap((defence) =>
-    [false, true].map((snow) => [
-      `${defence}${snow}`,
-      { temples: true, defence, snow },
-    ]),
-  ),
+  Array.from({ length: 2 ** SWITCHED.length }, (_, mask) => {
+    const on = Object.fromEntries(
+      SWITCHED.map((id, bit) => [id, Boolean(mask & (1 << bit))]),
+    );
+    return [visibleKey(on), { temples: true, ...on }];
+  }),
 );
 // The kinds of places the generator numbers.
 const PLACE_KINDS = ["geyser", "temple"];
@@ -109,6 +114,7 @@ export function MapScreen() {
   const [dev, setDev] = useState(false);
   const [defence, setDefence] = useState(false);
   const [snow, setSnow] = useState(false);
+  const [chunks, setChunks] = useState(false);
   const { control } = useForm<Settings>({ defaultValues: initial });
   const values = useWatch({ control }) as Settings;
   const settings: Settings = { ...initial, ...values };
@@ -224,7 +230,7 @@ export function MapScreen() {
             palette={palette}
             background={BACKGROUND}
             overlays={OVERLAYS}
-            visible={VISIBLE[`${defence}${snow}`]}
+            visible={VISIBLE[visibleKey({ defence, snow, chunks })]}
             markers={markers}
             describe={describe}
             ruler
@@ -300,6 +306,21 @@ export function MapScreen() {
             {snow ? (
               <Typography variant="body2" color="text.secondary">
                 <FormattedMessage id="pages.map.snowNote" />
+              </Typography>
+            ) : null}
+            <FormControlLabel
+              control={
+                <Switch
+                  id="map-chunks"
+                  checked={chunks}
+                  onChange={(event) => setChunks(event.target.checked)}
+                />
+              }
+              label={t("pages.map.chunks")}
+            />
+            {chunks ? (
+              <Typography variant="body2" color="text.secondary">
+                <FormattedMessage id="pages.map.chunksNote" />
               </Typography>
             ) : null}
             <FormControlLabel
