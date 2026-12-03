@@ -1,0 +1,48 @@
+# The planet page
+
+`/tools/globe`: `app/[lang]/tools/globe/page.tsx`, the screen `components/rimworld/GlobeScreen.tsx`, the tile card
+`components/rimworld/TilePane.tsx` and `TileDetails.tsx`. The planet is drawn by the shared globe packages
+(`@seed-archive/globe` with its cells plugin); everything on it is computed in the visitor's browser by the RimWorld
+generator's WebAssembly (`public/wasm/`), in a worker.
+
+## What it computes and when
+
+- The settings come from the address ([settings.md](settings.md)); the planet is keyed by `planetKey`, so picking
+  another tile recomputes nothing but the tile.
+- The ground: the generator's cells (`grid` from the coverage), the ground colours, the depth layer
+  (`DEPTH_LAYER`: water darkens over `DEPTH_BANDS` bands to `DEPTH_MAX_ALPHA`) and the pollution layer
+  (`POLLUTION_LAYER`, Biotech, `POLLUTION_BANDS` bands).
+- Rivers: `globeLines`, drawn as lines through the tile centres in the shallow water's colour with no outline
+  (`RIVER_WIDTHS`, `NARROW`, `BANK`; a mouth from the coastline, `MOUTH_FLARE`).
+- Settlements, roads and landmarks need the factions' tables of the chosen set of DLC: the page fetches
+  `public/globe/factions-<dlc>.bin` once a set and hands it to the worker (`globeFactionData`); then
+  `globeTowns`, `globeTownNames`, `globeFactions`, `globeRoads` (the game's road layers, order and colours, each
+  road at the game's widths, `ROAD_VISIBLE` of it shown), `globeLandmarkSprites` and `globeLandmarkMasks`
+  (Odyssey's landmarks as pictures), `globeOrbitTowns` and `globeOrbitNames` (Odyssey's orbit stations).
+- The tile under the pointer or picked: `globeTileFeatures` (its mutators, landmark and the labels the card shows).
+
+## What the visitor switches
+
+- **Our art or the game's** (`ownArt`): the hill sprites, the landmarks' pictures and the like, the game's (© Ludeon
+  Studios, from the generator) or our own in the same layout. One switch for all of them.
+- **Day and night** (`dayNight`, off by default): the sun stands at noon over the picked tile on day 0, at the
+  game's latitude for that day (`SUN_LATITUDE`); without it the light rides with the camera.
+- **The orbit**: zooming out past `ORBIT_FROM` radii shows Odyssey's stations at `ORBIT_ALTITUDE` and hides the
+  surface's settlements; zooming back in past `SURFACE_BELOW` returns to the surface, as the game switches its
+  layers by zoom.
+- Development-mode choices (`dev`): the coverages and map sizes only the game's development mode offers.
+
+## The tile card
+
+A dark pane over the globe, as the game's world inspector (`WorldInspectPane`): the tile's biome, hills, terrain,
+rainfall, temperatures, growing period, stones, roads (in the game's priority order), pollution (in the game's
+description steps), movement difficulty with winter's addition, diseases' frequency, the landmark and its
+mutators. Its Terrain and Planet tabs open above it as the game's do. Water tiles have no colony map and no stones.
+Picking a tile writes it into the address and opens the way to the colony map ([colony-map.md](colony-map.md)).
+
+## Limits
+
+- The generator gives settlements and roads for every set of DLC (`FACTION_SETS`, all 32), Tested against saves of
+  the game with Core alone, Core with each of Royalty, Biotech, Anomaly and Odyssey, and all five.
+- The first thing ID of a game is not from the seed (the game's counter runs across the game); the page starts it
+  at 0, a fresh game's first world.
