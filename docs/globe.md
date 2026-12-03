@@ -27,6 +27,13 @@ generator's WebAssembly (`public/wasm/`), in a worker.
   Studios, from the generator) or our own in the same layout. One switch for all of them.
 - **Day and night** (`dayNight`, off by default): the sun stands at noon over the picked tile on day 0, at the
   game's latitude for that day (`SUN_LATITUDE`); without it the light rides with the camera.
+- **Find a good start** (`goodStart`, off by default): once the settlements and roads are in, the page asks the
+  worker for `globeColors` layer `GOOD_START_LAYER` and draws it with `GOOD_START_PALETTE`: amber (1) on or beside a
+  road network that reaches a town of every faction trading with the player from the first day (a civil outlander
+  union, a gentle tribe, a nudist tribe; whichever the world has), green (2) the same with large hills or mountains
+  within two tiles. Which factions and how the networks are found is the RimWorld generator's. The layer is kept
+  with the world it was computed for, so a changed world never shows the old one. A note under the switch says what
+  the colours mean (`pages.globe.goodStartNote`).
 - **The orbit**: zooming out past `ORBIT_FROM` radii shows Odyssey's stations at `ORBIT_ALTITUDE` and hides the
   surface's settlements; zooming back in past `SURFACE_BELOW` returns to the surface, as the game switches its
   layers by zoom.

@@ -97,6 +97,16 @@ const POLLUTION_PALETTE = (() => {
   }
   return out;
 })();
+// The generator's good start layer: 1 on or beside a road that reaches a town
+// of every faction trading with you from the start, 2 with large hills or
+// mountains near for stone (our own colours: amber, then green).
+const GOOD_START_LAYER = 4;
+const GOOD_START_PALETTE = (() => {
+  const out = new Uint8ClampedArray(256 * 4);
+  out.set([240, 170, 30, 170], 1 * 4);
+  out.set([40, 200, 80, 210], 2 * 4);
+  return out;
+})();
 // The hill sprites over hilly tiles: the game's own, written by the RimWorld
 // generator, art © Ludeon Studios; ours in the same layout (8 × 2 cells of
 // 64 px, four hilliness kinds of two columns each, two variants a row).
@@ -497,6 +507,12 @@ export function GlobeScreen() {
   // `VisibleWhenLayerNotSelected` false), the stations at full opacity.
   const [orbitView, setOrbitView] = useState(false);
   const [dayNight, setDayNight] = useState(false);
+  const [goodStart, setGoodStart] = useState(false);
+  // The good start layer with the world it was computed for.
+  const [goodStartColors, setGoodStartColors] = useState<{
+    key: string;
+    colors: Uint8Array;
+  } | null>(null);
   const [quads, setQuads] = useState<Float32Array | null>(null);
   const [narrowRivers, setNarrowRivers] = useState<Uint32Array | null>(null);
   // The settlements and roads with the world they were computed for.
@@ -680,6 +696,25 @@ export function GlobeScreen() {
     };
   }, [client, planetKey, coverage, dlc]);
 
+  // The good start layer needs the settlements and roads, so it is asked for
+  // once they are in, and only while its switch is on.
+  useEffect(() => {
+    if (!client || !goodStart || !current) {
+      return;
+    }
+    let live = true;
+    client
+      .colors(planetKey, coverage, GOOD_START_LAYER)
+      .then((c) => live && setGoodStartColors({ key: settledKey, colors: c }));
+    return () => {
+      live = false;
+    };
+  }, [client, goodStart, current, planetKey, coverage, settledKey]);
+  const goodStartLayer =
+    goodStart && goodStartColors?.key === settledKey
+      ? goodStartColors.colors
+      : null;
+
   // The picked tile, read again whenever the planet changes under it.
   useEffect(() => {
     if (!client || tile === null) {
@@ -725,6 +760,15 @@ export function GlobeScreen() {
         ...(pollution
           ? [{ id: "pollution", colors: pollution, palette: POLLUTION_PALETTE }]
           : []),
+        ...(goodStartLayer
+          ? [
+              {
+                id: "goodStart",
+                colors: goodStartLayer,
+                palette: GOOD_START_PALETTE,
+              },
+            ]
+          : []),
         { id: "pick", colors: pick, palette: PICK_PALETTE },
       ],
       lines: [
@@ -753,7 +797,17 @@ export function GlobeScreen() {
       // The game draws no cell borders (the owner's screenshots, 2026-11-26).
       borders: false,
     };
-  }, [client, coverage, ground, depth, pollution, narrowRivers, roads, tile]);
+  }, [
+    client,
+    coverage,
+    ground,
+    depth,
+    pollution,
+    goodStartLayer,
+    narrowRivers,
+    roads,
+    tile,
+  ]);
   const orbitTowns = current?.orbit ?? null;
   const inOrbit = orbitView && (orbitTowns?.length ?? 0) > 0;
   const visible = useMemo(
@@ -761,6 +815,7 @@ export function GlobeScreen() {
       pick: true,
       depth: true,
       pollution: true,
+      goodStart: true,
       riversNarrow: !inOrbit,
       [SPRITES_ID]: true,
       [ROADS_ID]: !inOrbit,
@@ -1019,6 +1074,21 @@ export function GlobeScreen() {
               }
               label={intl.formatMessage({ id: "pages.globe.ownArt" })}
             />
+            <FormControlLabel
+              control={
+                <Switch
+                  id="globe-good-start"
+                  checked={goodStart}
+                  onChange={(event) => setGoodStart(event.target.checked)}
+                />
+              }
+              label={intl.formatMessage({ id: "pages.globe.goodStart" })}
+            />
+            {goodStart ? (
+              <Typography variant="body2" color="text.secondary">
+                <FormattedMessage id="pages.globe.goodStartNote" />
+              </Typography>
+            ) : null}
             <FormControlLabel
               control={
                 <Switch
