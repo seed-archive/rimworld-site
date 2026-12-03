@@ -1262,6 +1262,8 @@
       "noTile": "Pick a tile on the planet first.",
       "where": "Seed {seed}, tile {tile}, {biome}",
       "toGlobe": "Back to the planet",
+      "defence": "Find a defensible spot",
+      "defenceNote": "Blue: open fertile soil with natural rock on at least half of its sides within 24 cells. Deep blue: rock on all sides but a gap or two, a pocket you wall in at its mouth.",
       "pin": "Pin",
       "removePin": "Remove pin",
       "length": "{n, plural, one {# cell} other {# cells}}",

@@ -336,19 +336,20 @@ export function globeTowns(seed, coverage) {
 }
 
 /**
- * Layer 0: 1 on the cells of an Ancient Danger's rect, 0 elsewhere.
+ * Layer 0: 1 on the cells of an Ancient Danger's rect, 0 elsewhere. Layer 1: the defensible spots, 1 in a half
+ * ring of rock, 2 in a nearly closed one (`colony::defence`).
  * @param {string} seed
  * @param {number} _world
- * @param {number} _layer
+ * @param {number} layer
  * @param {number} x0
  * @param {number} y0
  * @param {number} step
  * @param {number} size
  * @returns {Uint8Array}
  */
-export function overlay(seed, _world, _layer, x0, y0, step, size) {
+export function overlay(seed, _world, layer, x0, y0, step, size) {
     const val2 = +_world;
-    const val3 = +_layer;
+    const val3 = +layer;
     const val4 = +x0;
     const val5 = +y0;
     const val6 = +step;

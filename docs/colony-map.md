@@ -18,7 +18,8 @@ map interface (`worlds`, `tile`, `overlay`, `places`, `point`).
   Ancient Danger's rect), the steam geysers, and after them the mechanoid remains' drop beacon, the
   ancient landing pad and the void monolith.
 - `tile` returns one palette byte a cell, the terrain class or ruins (`TERRAIN_PALETTE`); `overlay` layer 0 marks
-  each Ancient Danger's rect (`OVERLAYS`); `places` gives the steam geysers and the temples (`PLACE_KINDS`, drawn as
+  each Ancient Danger's rect (`OVERLAYS`), layer 1 the defensible spots (`DEFENCE_LAYER`: 1 fertile open ground in a
+  half ring of natural rock, 2 in a nearly closed ring; how the rays are cast is the RimWorld generator's); `places` gives the steam geysers and the temples (`PLACE_KINDS`, drawn as
   `DOTS`); `point` what a click reads (the biome among it).
 
 ## What it shows and says
@@ -28,6 +29,8 @@ map interface (`worlds`, `tile`, `overlay`, `places`, `point`).
 - An Ancient Danger is drawn as its empty rect: its insides (walls, caskets, loot) change from one launch of the
   game to the next on the same seed, and the page says so.
 - The ruins' buildings, the drop beacon, the landing pad's beacons and the monolith's 3 × 3 are drawn as ruins.
+- **Find a defensible spot** (off by default): shows the defensible layer (`WITH_DEFENCE` / `WITHOUT_DEFENCE`
+  visibility) and a note under the switch on what the two blues mean (`pages.map.defenceNote`).
 
 ## Limits
 
