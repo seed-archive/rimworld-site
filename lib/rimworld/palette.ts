@@ -19,7 +19,7 @@ export const PALETTE: Rgb[] = [
 ];
 
 // A colony map's terrain: deep and shallow water, marsh, sand, soil, rich
-// soil, gravel, ice, rock.
+// soil, gravel, ice, rock, and the ancient ruins' buildings.
 export const TERRAIN_PALETTE: Rgb[] = [
   [0, 0, 0],
   [36, 70, 112],
@@ -31,6 +31,7 @@ export const TERRAIN_PALETTE: Rgb[] = [
   [150, 142, 128],
   [226, 234, 240],
   [96, 94, 92],
+  [196, 188, 170],
 ];
 
 // The colony map's layer of Ancient Danger rects: index 1 a translucent amber
