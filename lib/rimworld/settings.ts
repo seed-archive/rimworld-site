@@ -1,3 +1,4 @@
+import { defaultFactions, FACTIONS } from "@/lib/rimworld/factions";
 import { BASE_PATH } from "@/lib/site";
 
 // Everything the game lets a player choose for a world and a colony map, with
@@ -22,6 +23,9 @@ export type Settings = {
   season: string;
   // The DLC the world is made with, one bit each in `DLCS`' order.
   dlc: number;
+  // The world page's faction list, the factions' def names in order; null
+  // for the game's default list of the chosen DLC.
+  factions: string[] | null;
 };
 
 // The game's DLC, each a bit of `Settings.dlc` in this order (the generator's
@@ -65,6 +69,7 @@ export const DEFAULTS: Settings = {
   season: "auto",
   // Every DLC, as the owner plays.
   dlc: ALL_DLC,
+  factions: null,
 };
 
 const NUMBERS = [
@@ -92,6 +97,9 @@ export function readSettings(params: URLSearchParams): Settings {
   out.tile = params.has("tile") && Number.isInteger(tile) ? tile : null;
   const season = params.get("season");
   out.season = season && SEASONS.includes(season) ? season : DEFAULTS.season;
+  const factions = params.get("factions");
+  out.factions =
+    factions === null ? null : factions.split(",").filter((d) => d in FACTIONS);
   return out;
 }
 
@@ -110,7 +118,15 @@ export function settingsQuery(s: Settings): string {
   if (s.season !== DEFAULTS.season) {
     params.set("season", s.season);
   }
+  if (s.factions !== null) {
+    params.set("factions", s.factions.join(","));
+  }
   return params.toString();
+}
+
+// The faction list the world is made with: the player's, or the game's default.
+export function factionList(factions: string[] | null, dlc: number): string[] {
+  return factions ?? defaultFactions(dlc);
 }
 
 // The generator's key: one setting a line, in the order it reads them.
@@ -126,23 +142,26 @@ export function generatorKey(s: Settings): string {
     s.tile ?? 0,
     s.size,
     s.dlc,
+    factionList(s.factions, s.dlc).join(","),
   ].join("\n");
 }
 
-// The part of the key that shapes the planet itself (the rest empty, so the
-// generator takes its defaults): one key for every tile picked.
+// The part of the key that shapes the planet and its settlements (the tile
+// and map size empty, so the generator takes its defaults): one key for every
+// tile picked.
 export function planetKey(s: Settings): string {
   return [
     s.seed,
     s.coverage,
     s.temperature,
     s.rainfall,
-    "",
+    s.population,
     s.landmarks,
     s.pollution,
     "",
     "",
     s.dlc,
+    factionList(s.factions, s.dlc).join(","),
   ].join("\n");
 }
 
