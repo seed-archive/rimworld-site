@@ -9,6 +9,11 @@ yet is a plain link, its index `noindex` and out of the sitemap. A page may belo
 stand under it, `<item>/<group>/<slug>` (an address follows the menu, level by level). The shared header and index
 pages of `@seed-archive/ui/menu` draw it, through `components/archive/useMenu.ts`.
 
+An index draws each page as its name, a bold link, with its `line` message below in plain text (the portal's
+`docs/seo.md` → An index line): a description that starts with a capital, reads as a whole phrase, holds no colon,
+question or markup, is at most `INDEX_LINE_MAX` characters and does not repeat the page's name. `test/guides.test.ts`
+checks every line.
+
 ## Guides and quests
 
 - Markdown in `content/<lang>/<item>/<group>/<slug>.md` (`lib/content.ts`): the first line the page's h1, the

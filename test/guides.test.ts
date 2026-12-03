@@ -22,6 +22,8 @@ const message = (id: string) =>
     );
 
 const LANG = "en";
+// The longest index line (the portal's docs/seo.md → An index line).
+const INDEX_LINE_MAX = 160;
 const pages = MENU.flatMap((item) => item.pages);
 const markdownPages = pages.filter((page) => page.title !== undefined);
 
@@ -68,6 +70,20 @@ describe("the menu", () => {
       const line = message(page.line);
       expect(typeof label).toEqual("string");
       expect(typeof line).toEqual("string");
+    },
+  );
+
+  // The portal's docs/seo.md → An index line: below the page's name, a
+  // description that stands alone.
+  it.each(pages.map((page) => [page.href, page] as const))(
+    "%s has an index line that reads alone",
+    (_, page) => {
+      const label = message(page.id) as string;
+      const line = message(page.line) as string;
+      expect(line.length).toBeLessThanOrEqual(INDEX_LINE_MAX);
+      expect(line[0]).toEqual(line[0].toUpperCase());
+      expect(line).not.toMatch(/[:?<]/);
+      expect(line.toLowerCase()).not.toContain(label.toLowerCase());
     },
   );
 
