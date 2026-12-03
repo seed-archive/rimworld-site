@@ -1,3 +1,5 @@
+import type { Book } from "@seed-archive/ui/crafting";
+
 import ammo from "@/lib/rimworld/icons/ammo.json";
 import apparel from "@/lib/rimworld/icons/apparel.json";
 import armour from "@/lib/rimworld/icons/armour.json";
@@ -98,6 +100,44 @@ export const RECIPES = recipes as unknown as Stored;
 // (the portal's docs/crafting.md: `?station=<station>&want=<item>`).
 export const recipeHref = (row: RecipeRow) =>
   `/tools/recipes?${new URLSearchParams({ station: row[4][0], want: row[0] })}`;
+
+// The shared recipe tree's book (`@seed-archive/ui/crafting`) from a page's
+// data: each recipe's products, ingredients (any of them; nutrition for a
+// cooking recipe), stations, research and skill as its needs, and work; each
+// thing's name and its tile in the page's sprite, `RECIPE_SHEET`.
+export const RECIPE_SHEET = "recipes";
+export function craftingBook(data: RecipeData): Book {
+  const items: Book["items"] = {};
+  for (const [id, item] of Object.entries(data.items)) {
+    const tile = data.icons?.[id];
+    items[id] = {
+      name: item.label,
+      ...(tile === undefined ? {} : { icon: { sheet: RECIPE_SHEET, tile } }),
+    };
+  }
+  for (const [key, name] of Object.entries(data.research)) {
+    items[`research:${key}`] = { name };
+  }
+  const recipes = data.rows.map((r) => ({
+    out: [{ item: r[0], n: r[1] }],
+    in: r[2].map(([id, count]) => ({
+      any: String(id)
+        .split("|")
+        .map((item) => ({
+          item,
+          n: Number(count),
+          ...(r[7] ? { unit: "nutrition" as const } : {}),
+        })),
+    })),
+    at: r[4].map((b) => `thing:${b}`),
+    ...(r[5] ? { unlock: [`research:${r[5]}`] } : {}),
+    ...(r[6]
+      ? { skill: { item: String(r[6][0]), level: Number(r[6][1]) } }
+      : {}),
+    work: r[3],
+  }));
+  return { recipes, items };
+}
 
 // Every station some recipe names, by its def.
 export const stationsOf = (rows: RecipeRow[]) => [

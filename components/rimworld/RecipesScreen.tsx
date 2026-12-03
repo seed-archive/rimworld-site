@@ -1,10 +1,16 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Controller, useForm, useWatch } from "react-hook-form";
 import { FormattedMessage, useIntl } from "react-intl";
 import Autocomplete from "@mui/material/Autocomplete";
+import Button from "@mui/material/Button";
 import Container from "@mui/material/Container";
+import Dialog from "@mui/material/Dialog";
+import DialogActions from "@mui/material/DialogActions";
+import DialogContent from "@mui/material/DialogContent";
+import DialogTitle from "@mui/material/DialogTitle";
+import MuiLink from "@mui/material/Link";
 import Table from "@mui/material/Table";
 import TableBody from "@mui/material/TableBody";
 import TableCell from "@mui/material/TableCell";
@@ -19,6 +25,12 @@ import {
   useRouter,
   useSearchParams,
 } from "next/navigation";
+import {
+  CraftingProvider,
+  RecipeTree,
+  type Sheet,
+  useCrafting,
+} from "@seed-archive/ui/crafting";
 import { PageTrail } from "@seed-archive/ui/page-trail";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
@@ -26,11 +38,14 @@ import { ArchiveFooter } from "@/components/archive/ArchiveFooter";
 import { CraftingScope, Thing, usePageData } from "@/components/database/Craft";
 import Link from "@/components/LocaleLink";
 import {
+  craftingBook,
+  RECIPE_SHEET,
   recipeHref,
   type RecipeData,
   type RecipeRow,
   stationsOf,
 } from "@/lib/rimworld/craft";
+import { BASE_PATH } from "@/lib/site";
 
 // Tools → Recipes (the portal's docs/crafting.md): pick a station, see what it
 // makes as Result | Ingredients, one ingredient a line; the recipe's other
@@ -62,12 +77,49 @@ function Ingredients({ row }: { row: RecipeRow }) {
   ));
 }
 
-// A thing's name, a link to its own recipe when a recipe makes it.
+// A thing's name, opening its card.
 function Named({ id }: { id: string }) {
   const data = usePageData();
-  const made = data.rows.find((r) => r[0] === id);
-  const name = data.items[id]?.label ?? id;
-  return made ? <Link href={recipeHref(made)}>{name}</Link> : <>{name}</>;
+  const { open } = useCrafting();
+  return (
+    <MuiLink component="button" type="button" onClick={() => open(id)}>
+      {data.items[id]?.label ?? id}
+    </MuiLink>
+  );
+}
+
+// A thing's card (the portal's docs/crafting.md): the shared recipe tree, and
+// a link to its recipe when one makes it.
+function ItemCard(props: { id: string; onClose: () => void }) {
+  const data = usePageData();
+  const made = data.rows.find((r) => r[0] === props.id);
+  return (
+    <Dialog open onClose={props.onClose} maxWidth="lg" fullWidth>
+      <DialogTitle>{data.items[props.id]?.label ?? props.id}</DialogTitle>
+      <DialogContent>
+        <RecipeTree item={props.id} />
+      </DialogContent>
+      <DialogActions>
+        {made ? (
+          <Button
+            component={Link}
+            href={recipeHref(made)}
+            onClick={props.onClose}
+          >
+            <FormattedMessage
+              id="pages.tools.recipes.open"
+              values={{
+                station: data.items[`thing:${made[4][0]}`]?.label ?? made[4][0],
+              }}
+            />
+          </Button>
+        ) : null}
+        <Button onClick={props.onClose}>
+          <FormattedMessage id="archive.crafting.close" />
+        </Button>
+      </DialogActions>
+    </Dialog>
+  );
 }
 
 // What a recipe needs besides its ingredients, under its result.
@@ -122,6 +174,16 @@ export function RecipesScreen({ data }: { data: RecipeData }) {
   );
   const asked = params.get("station");
   const want = params.get("want");
+  const book = useMemo(() => craftingBook(data), [data]);
+  const sheets = useMemo(() => {
+    const out: Record<string, Sheet> = {};
+    if (data.sprite) {
+      out[RECIPE_SHEET] = data.sprite;
+    }
+    return out;
+  }, [data]);
+  // The thing whose card is open; a click in the tree opens another.
+  const [open, setOpen] = useState<string | null>(null);
   const { control } = useForm<Form>({
     defaultValues: {
       station: asked && stations.includes(asked) ? asked : stations[0],
@@ -191,38 +253,49 @@ export function RecipesScreen({ data }: { data: RecipeData }) {
           )}
         />
         <CraftingScope data={data}>
-          <TableContainer>
-            <Table size="small">
-              <TableHead>
-                <TableRow>
-                  {["result", "ingredients"].map((head) => (
-                    <TableCell key={head}>
-                      <FormattedMessage
-                        id={`pages.tools.recipes.head.${head}`}
-                      />
-                    </TableCell>
-                  ))}
-                </TableRow>
-              </TableHead>
-              <TableBody>
-                {rows.map((row, i) => (
-                  <TableRow
-                    key={`${row[0]}-${i}`}
-                    id={rowId(row[0])}
-                    selected={row[0] === want}
-                  >
-                    <TableCell>
-                      <Thing id={row[0]} count={row[1]} />
-                      <Notes row={row} station={station} />
-                    </TableCell>
-                    <TableCell>
-                      <Ingredients row={row} />
-                    </TableCell>
+          <CraftingProvider
+            book={book}
+            sheets={sheets}
+            basePath={BASE_PATH}
+            onOpen={setOpen}
+          >
+            <TableContainer>
+              <Table size="small">
+                <TableHead>
+                  <TableRow>
+                    {["result", "ingredients"].map((head) => (
+                      <TableCell key={head}>
+                        <FormattedMessage
+                          id={`pages.tools.recipes.head.${head}`}
+                        />
+                      </TableCell>
+                    ))}
                   </TableRow>
-                ))}
-              </TableBody>
-            </Table>
-          </TableContainer>
+                </TableHead>
+                <TableBody>
+                  {rows.map((row, i) => (
+                    <TableRow
+                      key={`${row[0]}-${i}`}
+                      id={rowId(row[0])}
+                      selected={row[0] === want}
+                    >
+                      <TableCell>
+                        <Thing id={row[0]}>
+                          {row[1] === 1 ? null : `${row[1]} × `}
+                          <Named id={row[0]} />
+                        </Thing>
+                        <Notes row={row} station={station} />
+                      </TableCell>
+                      <TableCell>
+                        <Ingredients row={row} />
+                      </TableCell>
+                    </TableRow>
+                  ))}
+                </TableBody>
+              </Table>
+            </TableContainer>
+            {open ? <ItemCard id={open} onClose={() => setOpen(null)} /> : null}
+          </CraftingProvider>
         </CraftingScope>
       </Container>
       <ArchiveFooter />

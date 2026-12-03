@@ -1,6 +1,13 @@
 import { describe, expect, it } from "vitest";
+import { tree } from "@seed-archive/ui/crafting";
 
-import { RECIPES, recipeHref, stationsOf } from "@/lib/rimworld/craft";
+import {
+  bookOf,
+  craftingBook,
+  RECIPES,
+  recipeHref,
+  stationsOf,
+} from "@/lib/rimworld/craft";
 
 // The portal's docs/crafting.md: a Database row links to its recipe in Tools →
 // Recipes as `?station=<station>&want=<item>`, and that station's table holds
@@ -19,6 +26,23 @@ describe("Tools → Recipes", () => {
       expect(url.pathname).toEqual("/tools/recipes");
       expect(url.searchParams.get("want")).toEqual(product);
       expect(madeAt(station)).toContain(product);
+    },
+  );
+
+  // The card's shared tree: under each product, the ingredients of the first
+  // recipe that makes it.
+  const book = craftingBook(bookOf(RECIPES.rows, "recipes"));
+  const firstRecipe = new Map(
+    [...RECIPES.rows].reverse().map((row) => [row[0], row]),
+  );
+  it.each([...firstRecipe.values()].map((row) => [row[0], row] as const))(
+    "%s's tree stands on its first recipe's ingredients",
+    (product, row) => {
+      const root = tree(book, product);
+      const options = row[2].map(([id]) => String(id).split("|"));
+      expect(root.item).toEqual(product);
+      expect(root.parts).toHaveLength(options.length);
+      root.parts.forEach((part, k) => expect(options[k]).toContain(part.item));
     },
   );
 
