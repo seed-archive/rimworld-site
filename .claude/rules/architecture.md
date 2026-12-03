@@ -68,6 +68,11 @@ owner's word; Vercel then deploys each app through its Git link to `main`. The s
   **Only what a player uses** (the owner, 2026-11-17): a line is written for a changed guide, tool or data, or a guide
   regenerated for a new game version; never for headings, menus, packages, builds or anything else of how the site
   works inside (`docs/releases.md`, What the release notes say).
+  **Only what a player sees as new** (the owner, 2026-12-01): a line names something a visitor sees on the site that
+  was not there before or now answers differently. No line for finishing work already announced (a translation
+  completed after "now reads in Russian…"), for shared components, cards or pages rebuilt inside, or for anything a
+  player cannot tell from the page itself. The coordinator writes the lines: a game's session may propose them, and
+  the coordinator keeps only those that pass this test.
 - **"How it works" stays with each game** (`/<slug>/about`).
 - **The portal's footer** shows the global pages and what concerns the whole archive; **a game's footer** is about that
   game and links to the global privacy and terms. The move is planned in D12 of `seed-archive/docs/architecture.md`.

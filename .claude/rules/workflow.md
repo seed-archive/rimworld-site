@@ -23,6 +23,15 @@ Every known bug is a GitHub issue in the repository that owns the fix. The coord
 - The PR that fixes it says `Fixes seed-archive/<repo>#<n>` (or `Fixes #<n>` in the same repository), so the merge closes it. A PR that fixes several issues names each one.
 - The plan file points to the issue instead of repeating its text. Opening an issue is not a go to fix it: the usual rules on who decides still apply.
 
+### Two labels on any issue (the owner, 2026-12-03, in every repository)
+
+- **`needs-decision`**: the issue is a question to the owner. Its body says the question in one sentence and the
+  options. It waits on his answer; once he answers, the answer goes into the issue and the label comes off.
+- **`on-hold`**: no session ever takes the issue on its own, and the coordinator never hands it out. Only the
+  owner's own word, for that issue, takes the label off.
+- When the coordinator hands out work, it skips both: it takes open issues without either label. A session that
+  finds its next issue carries one of them moves to the next.
+
 ## CI
 
 - Verify locally: run the repository's checks (build, tests, lint) on your machine and name them in the PR description with their outcome. A green local run is the gate.
