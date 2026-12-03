@@ -1,13 +1,7 @@
 "use client";
 
-import {
-  createContext,
-  type ReactNode,
-  useCallback,
-  useContext,
-  useMemo,
-} from "react";
-import { useParams } from "next/navigation";
+import { createContext, type ReactNode, useContext } from "react";
+import Stack from "@mui/material/Stack";
 import Table from "@mui/material/Table";
 import TableBody from "@mui/material/TableBody";
 import TableCell from "@mui/material/TableCell";
@@ -16,23 +10,19 @@ import TableHead from "@mui/material/TableHead";
 import TableRow from "@mui/material/TableRow";
 import Typography from "@mui/material/Typography";
 import { FormattedMessage, useIntl } from "react-intl";
-import {
-  CraftingProvider,
-  ItemSlot,
-  RecipeLine,
-} from "@seed-archive/ui/crafting";
+import { SlotTile } from "@seed-archive/ui/slot-tile";
 
-import { anchorOf, recipeOf, sheetsOf, toBook } from "@/lib/crafting";
-import { databaseHref } from "@/lib/menu";
 import type { RecipeData, RecipeRow } from "@/lib/rimworld/craft";
 import { BASE_PATH } from "@/lib/site";
 
 import { StyledGroupTable } from "./styled";
 
-// The parts of a crafting page shared by every group: the recipe book of the
-// page and its item window, the recipe's cell, the sections by DLC, and the
-// table of what quality does. The recipe is drawn by the archive's shared
-// crafting components (`@seed-archive/ui/crafting`).
+// The parts of a crafting page shared by every group: the recipe's cells, the
+// sections by DLC, and the table of what quality does.
+
+// The recipe's columns; a table that names the benches above its recipes
+// leaves out `bench`.
+const RECIPE_HEADS = ["from", "bench", "research", "work"];
 
 // The packs in the order they came out.
 const PACK_ORDER = [
@@ -44,18 +34,8 @@ const PACK_ORDER = [
   "Odyssey",
 ];
 
-// What the game files say of a thing beside its recipes, in its window: the
-// DLC it comes from.
-function ItemFacts(props: { data: RecipeData; id: string }) {
-  const pack = props.data.items[props.id]?.pack;
-  return pack ? (
-    <Typography variant="body2" color="text.secondary">
-      <FormattedMessage id={`pages.database.craft.pack.${pack}`} />
-    </Typography>
-  ) : null;
-}
-
-// The page's data, for the cells that say where an uncrafted thing comes from.
+// The page's data, for the cells that name things, draw their icons and say
+// where an uncrafted thing comes from.
 const PageData = createContext<RecipeData | null>(null);
 
 // The kinds of source, in the order a cell lists them (`sources.json`).
@@ -84,9 +64,9 @@ const NAMED_BY_SITE = ["code", "loot"];
 // kind of source; that nothing makes them only when no source is known
 // (the owner, 2026-11-30: a raw material needs no "not crafted").
 function Sources({ ids }: { ids: string[] }) {
-  const data = useContext(PageData);
+  const data = usePageData();
   const intl = useIntl();
-  const of = ids.flatMap((id) => data?.sources[id] ?? []);
+  const of = ids.flatMap((id) => data.sources[id] ?? []);
   if (!of.length) {
     return (
       <Typography variant="body2" color="text.secondary">
@@ -105,7 +85,7 @@ function Sources({ ids }: { ids: string[] }) {
               ([, name]) =>
                 (NAMED_BY_SITE.includes(kind)
                   ? undefined
-                  : data?.sourceLabels[`${kind}:${name}`]) ??
+                  : data.sourceLabels[`${kind}:${name}`]) ??
                 // A place, a set, or a town's trader, which the game leaves
                 // unnamed: the site's own name for it.
                 intl.formatMessage({
@@ -131,83 +111,140 @@ function Sources({ ids }: { ids: string[] }) {
   );
 }
 
-// A page's recipe book, built in the browser from what the page sent, for
-// the shared crafting components under it; the package holds the window a
-// click on any thing opens.
+// The page's data for the recipe cells and things under it.
 export function CraftingScope(props: {
   data: RecipeData;
   children: ReactNode;
 }) {
-  const { lang } = useParams<{ lang: string }>();
-  const { data } = props;
-  const book = useMemo(
-    () =>
-      toBook(
-        data,
-        (page, item) =>
-          `${BASE_PATH}/${lang}${databaseHref(page)}#${anchorOf(item)}`,
-      ),
-    [data, lang],
-  );
-  const sheets = useMemo(() => sheetsOf(data), [data]);
-  const facts = useCallback(
-    (item: string) => <ItemFacts data={data} id={item} />,
-    [data],
-  );
   return (
-    <CraftingProvider
-      book={book}
-      sheets={sheets}
-      basePath={BASE_PATH}
-      facts={facts}
-    >
-      <PageData.Provider value={data}>{props.children}</PageData.Provider>
-    </CraftingProvider>
+    <PageData.Provider value={props.data}>{props.children}</PageData.Provider>
   );
 }
 
-// A thing in its slot, its window a click away.
-export function Thing(props: { id: string; count?: number }) {
+// The page's data; every recipe cell stands in a `CraftingScope`.
+function usePageData(): RecipeData {
+  const data = useContext(PageData);
+  if (!data) {
+    throw new Error("A recipe cell outside CraftingScope");
+  }
+  return data;
+}
+
+// A thing's name after its icon, framed as an inventory slot, when the page
+// has icons; the name alone when it has none. `children` replaces the name.
+export function Thing(props: {
+  id: string;
+  count?: number;
+  children?: ReactNode;
+}) {
+  const data = usePageData();
+  const name = (
+    <>
+      {props.count && props.count !== 1 ? `${props.count} × ` : null}
+      {data.items[props.id]?.label ?? props.id}
+    </>
+  );
+  if (!data.icons || !data.sprite) {
+    return <span>{props.children ?? name}</span>;
+  }
   return (
-    <ItemSlot
-      item={props.id}
-      amount={props.count && props.count !== 1 ? { n: props.count } : undefined}
-    />
+    <Stack direction="row" spacing={1.5} sx={{ alignItems: "center", my: 0.5 }}>
+      <SlotTile
+        tile={data.icons[props.id]}
+        sprite={data.sprite}
+        basePath={BASE_PATH}
+      />
+      <span>{props.children ?? name}</span>
+    </Stack>
   );
 }
 
-// A thing's recipe in one cell (the archive's shared recipe line), or that
-// nothing makes it and where it comes from. A table that names the stations
-// above its recipes leaves them out of the line.
-export function RecipeCell(props: {
+// A thing's recipe as its cells: what it takes, where (unless the table names
+// the bench above), what research and skill, how much work; or, when nothing
+// makes it, where it comes from across them.
+export function RecipeCells(props: {
   id: string;
   row: RecipeRow | null;
   station?: boolean;
 }) {
-  return (
-    <TableCell>
-      {props.row ? (
-        <RecipeLine recipe={recipeOf(props.row)} station={props.station} />
-      ) : (
+  const data = usePageData();
+  const intl = useIntl();
+  const { row } = props;
+  const station = props.station ?? true;
+  if (!row) {
+    return (
+      <TableCell colSpan={station ? 4 : 3}>
         <Sources ids={[props.id]} />
-      )}
-    </TableCell>
+      </TableCell>
+    );
+  }
+  const label = (id: string) => data.items[id]?.label ?? id;
+  return (
+    <>
+      <TableCell>
+        {row[2].map(([id, count], k) => (
+          <Thing key={k} id={String(id).split("|")[0]}>
+            {row[7]
+              ? intl.formatMessage(
+                  { id: "pages.database.craft.nutrition" },
+                  { count: Number(count) },
+                )
+              : `${count} × `}
+            {intl.formatList(String(id).split("|").map(label), {
+              type: "disjunction",
+            })}
+          </Thing>
+        ))}
+      </TableCell>
+      {station ? (
+        <TableCell>
+          {intl.formatList(
+            row[4].map((b) => label(`thing:${b}`)),
+            { type: "disjunction" },
+          )}
+        </TableCell>
+      ) : null}
+      <TableCell>
+        {intl.formatList(
+          [
+            ...(row[5] ? [data.research[row[5]] ?? row[5]] : []),
+            ...(row[6]
+              ? [
+                  intl.formatMessage(
+                    { id: "pages.database.craft.skill" },
+                    { skill: String(row[6][0]), level: Number(row[6][1]) },
+                  ),
+                ]
+              : []),
+          ],
+          { type: "unit" },
+        ) || "—"}
+      </TableCell>
+      <TableCell>{intl.formatNumber(row[3])}</TableCell>
+    </>
   );
 }
 
 // A table head of the page's own columns, then the recipe's.
-export function Head({ ids, prefix }: { ids: string[]; prefix: string }) {
+export function Head(props: {
+  ids: string[];
+  prefix: string;
+  station?: boolean;
+}) {
+  const station = props.station ?? true;
   return (
     <TableHead>
       <TableRow>
-        {ids.map((id) => (
+        {props.ids.map((id) => (
           <TableCell key={id}>
-            <FormattedMessage id={`${prefix}.${id}`} />
+            <FormattedMessage id={`${props.prefix}.${id}`} />
           </TableCell>
         ))}
-        <TableCell>
-          <FormattedMessage id="pages.database.craft.head.recipe" />
-        </TableCell>
+        {RECIPE_HEADS.filter((id) => station || id !== "bench").map((id) => (
+          <TableCell key={id}>
+            <FormattedMessage id={`pages.database.craft.head.${id}`} />
+          </TableCell>
+        ))}
       </TableRow>
     </TableHead>
   );
@@ -317,13 +354,6 @@ export function GroupTable({ book }: { book: RecipeData }) {
     ...book.rows.map((row) => ({ ids: [row[0]], row })),
     ...book.looseRows.map((ids) => ({ ids, row: null })),
   ];
-  // A thing's anchor on its first row, its window's link home.
-  const anchored = new Map<Entry, string>();
-  for (const e of entries) {
-    if (![...anchored.values()].includes(e.ids[0])) {
-      anchored.set(e, e.ids[0]);
-    }
-  }
   const stationsLine = (key: string) =>
     intl.formatList(
       key.split("|").map((b) => book.items[`thing:${b}`]?.label ?? b),
@@ -337,12 +367,17 @@ export function GroupTable({ book }: { book: RecipeData }) {
         render={(mine) => (
           <TableContainer>
             <StyledGroupTable size="small">
-              <Head ids={["product"]} prefix="pages.database.craft.head" />
+              <Head
+                ids={["product"]}
+                prefix="pages.database.craft.head"
+                station={false}
+              />
               <TableBody>
                 {[...new Set(mine.map(stationsOf))].map((key) => [
                   key ? (
                     <TableRow key={`stations-${key}`}>
-                      <TableCell colSpan={2}>
+                      {/* The product and the recipe's columns but the bench. */}
+                      <TableCell colSpan={RECIPE_HEADS.length}>
                         <Typography variant="subtitle2" component="h3">
                           {stationsLine(key)}
                         </Typography>
@@ -351,32 +386,26 @@ export function GroupTable({ book }: { book: RecipeData }) {
                   ) : null,
                   ...mine
                     .filter((e) => stationsOf(e) === key)
-                    .map((e) => {
-                      const anchor = anchored.get(e);
-                      return (
-                        <TableRow
-                          key={entries.indexOf(e)}
-                          id={anchor ? anchorOf(anchor) : undefined}
-                        >
-                          <TableCell>
-                            {e.ids.map((id) => (
-                              <Thing key={id} id={id} count={e.row?.[1]} />
-                            ))}
+                    .map((e) => (
+                      <TableRow key={entries.indexOf(e)}>
+                        <TableCell>
+                          {e.ids.map((id) => (
+                            <Thing key={id} id={id} count={e.row?.[1]} />
+                          ))}
+                        </TableCell>
+                        {e.row ? (
+                          <RecipeCells
+                            id={e.ids[0]}
+                            row={e.row}
+                            station={false}
+                          />
+                        ) : (
+                          <TableCell colSpan={RECIPE_HEADS.length - 1}>
+                            <Sources ids={e.ids} />
                           </TableCell>
-                          {e.row ? (
-                            <RecipeCell
-                              id={e.ids[0]}
-                              row={e.row}
-                              station={false}
-                            />
-                          ) : (
-                            <TableCell>
-                              <Sources ids={e.ids} />
-                            </TableCell>
-                          )}
-                        </TableRow>
-                      );
-                    }),
+                        )}
+                      </TableRow>
+                    )),
                 ])}
               </TableBody>
             </StyledGroupTable>

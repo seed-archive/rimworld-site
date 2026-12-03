@@ -205,8 +205,3 @@ export const groupsOf = (href: string) => {
     pages: pages.filter((p) => p.group === group),
   }));
 };
-
-// A database page's address by its last segment (`weapons` →
-// `/database/gear/weapons`), for the links the recipe book makes.
-export const databaseHref = (slug: string) =>
-  itemOf("/database").pages.find((p) => p.href.endsWith(`/${slug}`))!.href;
