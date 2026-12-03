@@ -22,6 +22,7 @@ import { MapFields } from "@/components/rimworld/SettingsFields";
 import {
   DEFENCE_LAYER,
   rgba,
+  SNOW_LAYER,
   TEMPLE_LAYER,
   TERRAIN_PALETTE,
 } from "@/lib/rimworld/palette";
@@ -49,16 +50,22 @@ const MAX_NATIVE_ZOOM = 0;
 const BACKGROUND = "#1b1f24";
 // Kept as constants: the viewer rebuilds its tiles on a new array or object.
 // The generator's layer 0 is the Ancient Dangers' rects, layer 1 the
-// defensible spots.
+// defensible spots, layer 2 the snow at the start.
 const OVERLAYS: Overlay[] = [
   { id: "temples", layer: 0, palette: TEMPLE_LAYER },
   { id: "defence", layer: 1, palette: DEFENCE_LAYER },
+  { id: "snow", layer: 2, palette: SNOW_LAYER },
 ];
-const WITHOUT_DEFENCE: Record<string, boolean> = {
-  temples: true,
-  defence: false,
-};
-const WITH_DEFENCE: Record<string, boolean> = { temples: true, defence: true };
+// One object per pair of switches, so the viewer sees a new one only when a
+// switch changes.
+const VISIBLE: Record<string, Record<string, boolean>> = Object.fromEntries(
+  [false, true].flatMap((defence) =>
+    [false, true].map((snow) => [
+      `${defence}${snow}`,
+      { temples: true, defence, snow },
+    ]),
+  ),
+);
 // The kinds of places the generator numbers.
 const PLACE_KINDS = ["geyser", "temple"];
 // A temple's dot beside a geyser's white (our own choice).
@@ -101,6 +108,7 @@ export function MapScreen() {
   const [initial] = useState(() => readSettings(params));
   const [dev, setDev] = useState(false);
   const [defence, setDefence] = useState(false);
+  const [snow, setSnow] = useState(false);
   const { control } = useForm<Settings>({ defaultValues: initial });
   const values = useWatch({ control }) as Settings;
   const settings: Settings = { ...initial, ...values };
@@ -216,7 +224,7 @@ export function MapScreen() {
             palette={palette}
             background={BACKGROUND}
             overlays={OVERLAYS}
-            visible={defence ? WITH_DEFENCE : WITHOUT_DEFENCE}
+            visible={VISIBLE[`${defence}${snow}`]}
             markers={markers}
             describe={describe}
             ruler
@@ -277,6 +285,21 @@ export function MapScreen() {
             {defence ? (
               <Typography variant="body2" color="text.secondary">
                 <FormattedMessage id="pages.map.defenceNote" />
+              </Typography>
+            ) : null}
+            <FormControlLabel
+              control={
+                <Switch
+                  id="map-snow"
+                  checked={snow}
+                  onChange={(event) => setSnow(event.target.checked)}
+                />
+              }
+              label={t("pages.map.snow")}
+            />
+            {snow ? (
+              <Typography variant="body2" color="text.secondary">
+                <FormattedMessage id="pages.map.snowNote" />
               </Typography>
             ) : null}
             <FormControlLabel
