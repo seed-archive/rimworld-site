@@ -11,27 +11,27 @@ components in `components/database/`. Every page reads JSON the RimWorld generat
 Four groups (the menu, `lib/menu.ts`): gear, body, colony and people. A group is a page of its own (its index) and
 its pages stand under it, `/database/<group>/<page>`.
 
-- Pages with a component of their own: weapons, unique weapons, armour (gear); recipes, research, plants
-  (colony); genes, traits, animals (people).
+- Pages with a component of their own: weapons, unique weapons, armour (gear); research, plants (colony); genes,
+  traits, animals (people).
 - The crafting groups without one (ammo, apparel, utility, implants, drugs, food, materials, art, mechanoids) share
-  one route, `app/[lang]/database/[group]/[slug]/page.tsx` (`GroupPage`): the group's recipes by DLC.
+  one route, `app/[lang]/database/[group]/[slug]/page.tsx` (`GroupPage`): the group's things by DLC.
 
 ## What a page holds
 
+The portal's `docs/crafting.md`: the Database lists each thing once with its stats and no recipe; the recipes are in
+Tools → Recipes ([recipes.md](recipes.md)).
+
 - A frame (`DatabasePage.tsx`): the bar, the trail Home › Database › its group › the page, the title and lead
   (`pages.database.<page>.title`, `.lead`), the footer.
-- Recipes are the site's own cells (`Craft.tsx`; the owner chose them over the shared crafting components of
-  `@seed-archive/ui`): what a recipe takes, its bench, research and skill, and work (`RECIPE_HEADS`), each thing after
-  its icon in the page's sprite (`bookOf` in `lib/rimworld/craft.ts` sends only the names and tiles the page shows).
-  A generic group names the benches above their recipes and leaves the bench column out. A thing nothing makes
-  says where it comes from instead (`sources.json`: traders, factions, places, in a fixed order of kinds); things
-  of one category from the same places share a row.
-- The recipe book (`RecipeBook.tsx`, `/database/colony/recipes`): find a recipe by what it makes, what it takes or
-  its bench (`?product=<id>` starts on a thing), `TABLE_ROWS` shown at most; a click on a thing opens its card, what
-  it is made from and what it goes into.
+- Each thing after its icon in the page's sprite (`bookOf` in `lib/rimworld/craft.ts` sends only the names and
+  tiles the page shows), and one column, how to get it (`ObtainCell` in `Craft.tsx`): a link to its recipe at the
+  recipe's first station (`recipeHref`, `/tools/recipes?station=…&want=…`) when a recipe makes it; else where it
+  comes from (`sources.json`: traders, factions, places, in a fixed order of kinds), things of one category from the
+  same places sharing a row.
 - Sections by DLC in the order the packs came out; what quality does, from the game's quality tables.
 - Armour: armour at normal quality against sharp, blunt and heat, from the worst to the best material, body armour
-  and headgear, each piece with its recipe.
+  and headgear, each piece with how to get it.
+- `/database/colony/recipes`, where the recipes stood, redirects to `/tools/recipes` (`next.config.ts`).
 
 ## Tests
 

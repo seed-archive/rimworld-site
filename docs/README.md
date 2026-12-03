@@ -13,4 +13,5 @@ the site never builds; the WebAssembly it ships is that generator's, built elsew
 | [raid-size.md](raid-size.md)         | The raid size calculator (`/tools/raid-size`)                             |
 | [colonist.md](colonist.md)           | The colonist calculator (`/tools/colonist`)                               |
 | [database.md](database.md)           | The database pages (`/database/…`)                                        |
+| [recipes.md](recipes.md)             | Tools → Recipes (`/tools/recipes`): what each station makes               |
 | [guides.md](guides.md)               | The guides and quests (`/guides/…`, `/quests/…`) and the menu             |

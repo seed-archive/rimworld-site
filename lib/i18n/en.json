@@ -258,11 +258,11 @@
       "group": {
         "gear": "What a colonist carries and wears.",
         "body": "What goes into a colonist's body: implants, drugs and medicine.",
-        "colony": "What the colony makes and eats, every recipe and every research project.",
+        "colony": "What the colony makes and eats, and every research project.",
         "people": "Who lives in the colony: genes, traits, animals and mechanoids."
       },
-      "armourLine": "Every vest, suit and helmet with its protection, the body parts it covers and how it is made.",
-      "weaponsLine": "Every gun and melee weapon with its damage, armour piercing, range, damage a second and recipe.",
+      "armourLine": "Every vest, suit and helmet with its protection, the body parts it covers and how to get it.",
+      "weaponsLine": "Every gun and melee weapon with its damage, armour piercing, range, damage a second and how to get it.",
       "uniqueWeaponsLine": "Every trait Odyssey's one-of-a-kind guns can roll, its odds, and the best and worst a weapon can turn out.",
       "genesLine": "Every Biotech and Odyssey gene with its complexity, metabolism and archite cost, what it does and which xenotypes carry it.",
       "genes": {
@@ -605,8 +605,8 @@
       },
       "weapons": {
         "title": "Weapons",
-        "meta": "RimWorld weapons: every gun and blade, its quality and recipe — Seed Archive",
-        "lead": "Every ranged and melee weapon in RimWorld and its DLCs, by DLC and in the order you can make it, each with its recipe. The numbers are at normal quality. Damage a second is before accuracy and armour: for a gun, as if every shot hit; for a melee weapon, as its info card gives it, over all its attacks, from the weakest material it takes to the strongest. What a colonist really deals, with his skill and at a distance, is in the colonist calculator among the tools.",
+        "meta": "RimWorld weapons: every gun and blade, its stats and quality — Seed Archive",
+        "lead": "Every ranged and melee weapon in RimWorld and its DLCs, by DLC and in the order you can make it, each with how to get it. The numbers are at normal quality. Damage a second is before accuracy and armour: for a gun, as if every shot hit; for a melee weapon, as its info card gives it, over all its attacks, from the weakest material it takes to the strongest. What a colonist really deals, with his skill and at a distance, is in the colonist calculator among the tools.",
         "ranged": "Ranged weapons",
         "melee": "Melee weapons",
         "uniqueLink": "Odyssey's unique weapons are not made at a bench; their rolls are on <link>their own page</link>.",
@@ -622,35 +622,10 @@
           "dpsMelee": "Damage a second"
         }
       },
-      "recipesLine": "What makes what, searched by the product, by what it takes or by the bench.",
-      "recipes": {
-        "title": "Recipes",
-        "lead": "Every crafting, cooking and production recipe in RimWorld and its DLCs. Pick what you want to make, what you have, or a bench; click any item to see what it is made from and what it goes into.",
-        "find": {
-          "product": "I want to make",
-          "ingredient": "I have",
-          "bench": "At the bench"
-        },
-        "clear": "Clear",
-        "count": "{total, plural, one {# recipe} other {# recipes}}, {shown} shown",
-        "head": {
-          "product": "Makes",
-          "ingredients": "From",
-          "bench": "Bench",
-          "research": "Research",
-          "work": "Work"
-        },
-        "nutrition": "{count} nutrition of ",
-        "or": " or ",
-        "skill": "{skill} {level}",
-        "madeFrom": "Made from",
-        "usedIn": "Used in",
-        "close": "Close"
-      },
       "armour": {
         "title": "Armour",
-        "meta": "RimWorld armour: every piece, its quality and recipe — Seed Archive",
-        "lead": "Every piece of armour in RimWorld and its DLCs, by DLC and in the order you can make it, each with its recipe. Protection is at normal quality; for armour made of a material, from the weakest material it takes to the strongest.",
+        "meta": "RimWorld armour: every piece, its protection and quality — Seed Archive",
+        "lead": "Every piece of armour in RimWorld and its DLCs, by DLC and in the order you can make it, each with how to get it. Protection is at normal quality; for armour made of a material, from the weakest material it takes to the strongest.",
         "body": "Body armour",
         "headgear": "Headgear",
         "head": {
@@ -661,71 +636,67 @@
           "heat": "Heat"
         }
       },
-      "ammoLine": "Every frag, EMP and other throwable and every mortar round, with how it is made.",
-      "apparelLine": "Every piece of clothing and headgear that is not armour, with how it is made.",
-      "utilityLine": "Shield belts, jump packs and every other belt slot item, with how each is made.",
-      "implantsLine": "Every prosthetic, bionic and other replacement body part, with how it is made.",
-      "drugsLine": "Every pill, joint, brew and healing kit with its recipe.",
-      "foodLine": "Every meal and prepared dish with its recipe.",
-      "materialsLine": "Components, stone blocks, chemfuel and the other manufactured goods, with how each is made.",
-      "mechanoidsLine": "Every mech a mechanitor can gestate in Biotech, and what it costs to make.",
-      "artLine": "Sculptures, game tables and the other joy buildings, with what they are made from.",
+      "ammoLine": "Every frag, EMP and other throwable and every mortar round, and where each is made or found.",
+      "apparelLine": "Every piece of clothing and headgear that is not armour, and where each is made or found.",
+      "utilityLine": "Shield belts, jump packs and every other belt slot item, and where each is made or found.",
+      "implantsLine": "Every prosthetic, bionic and other replacement body part, and where each is made or found.",
+      "drugsLine": "Every pill, joint, brew and healing kit, and where each is made or found.",
+      "foodLine": "Every meal and prepared dish, and where each is cooked or found.",
+      "materialsLine": "Components, stone blocks, chemfuel and the other goods, and where each is made or found.",
+      "mechanoidsLine": "Every mech a mechanitor can gestate in Biotech, and where each is made or found.",
+      "artLine": "Sculptures, game tables and the other joy buildings, and where each is made.",
       "ammo": {
-        "meta": "RimWorld grenades and mortar shells: every recipe — Seed Archive",
+        "meta": "RimWorld grenades and mortar shells: every one and how to get it — Seed Archive",
         "title": "Grenades and shells",
-        "lead": "Every grenade and mortar shell in RimWorld and its DLCs, by DLC, with its recipe when it has one."
+        "lead": "Every grenade and mortar shell in RimWorld and its DLCs, by DLC, with a link to its recipe or where it is found."
       },
       "apparel": {
-        "meta": "RimWorld apparel: every recipe — Seed Archive",
+        "meta": "RimWorld apparel: every piece and how to get it — Seed Archive",
         "title": "Apparel",
-        "lead": "Every piece of clothing and headgear that is not armour, by DLC, with its recipe when it has one. Armour has its own page."
+        "lead": "Every piece of clothing and headgear that is not armour, by DLC, with a link to its recipe or where it is found. Armour has its own page."
       },
       "utility": {
-        "meta": "RimWorld utility items: every recipe — Seed Archive",
+        "meta": "RimWorld utility items: every one and how to get it — Seed Archive",
         "title": "Utility",
-        "lead": "Shield belts, jump packs, lances, targeters and every other item worn in the utility slot, by DLC, with its recipe when it has one."
+        "lead": "Shield belts, jump packs, lances, targeters and every other item worn in the utility slot, by DLC, with a link to its recipe or where it is found."
       },
       "implants": {
-        "meta": "RimWorld implants and bionics: every recipe — Seed Archive",
+        "meta": "RimWorld implants and bionics: every part and how to get it — Seed Archive",
         "title": "Implants",
-        "lead": "Every prosthetic, bionic and other body part, by DLC, with its recipe when it has one."
+        "lead": "Every prosthetic, bionic and other body part, by DLC, with a link to its recipe or where it is found."
       },
       "drugs": {
-        "meta": "RimWorld drugs and medicine: every recipe — Seed Archive",
+        "meta": "RimWorld drugs and medicine: every one and how to get it — Seed Archive",
         "title": "Drugs and medicine",
-        "lead": "Every drug and medicine, by DLC, with its recipe when it has one."
+        "lead": "Every drug and medicine, by DLC, with a link to its recipe or where it is found."
       },
       "food": {
-        "meta": "RimWorld food: every recipe — Seed Archive",
+        "meta": "RimWorld food: every meal and how to get it — Seed Archive",
         "title": "Food",
-        "lead": "Every meal and prepared food, by DLC, with its recipe when it has one. Cooking ingredients are counted in nutrition."
+        "lead": "Every meal and prepared food, by DLC, with a link to its recipe or where it is found."
       },
       "materials": {
-        "meta": "RimWorld materials: every recipe — Seed Archive",
+        "meta": "RimWorld materials: every one and how to get it — Seed Archive",
         "title": "Materials",
-        "lead": "Components, stone blocks, chemfuel, leathers, textiles and the other materials, by DLC, with the recipe of each one you can make."
+        "lead": "Components, stone blocks, chemfuel, leathers, textiles and the other materials, by DLC, with a link to the recipe of each one you can make, or where it is found."
       },
       "mechanoids": {
-        "meta": "RimWorld mechanoids to gestate: every recipe — Seed Archive",
+        "meta": "RimWorld mechanoids to gestate: every one and how to get it — Seed Archive",
         "title": "Mechanoids",
-        "lead": "Every mechanoid, by DLC; for each one a mechanitor can gestate (Biotech), what it costs and the research it needs."
+        "lead": "Every mechanoid, by DLC, with a link to the recipe of each one a mechanitor can gestate (Biotech)."
       },
       "art": {
-        "meta": "RimWorld art and recreation: every recipe — Seed Archive",
+        "meta": "RimWorld art and recreation: every item and how to get it — Seed Archive",
         "title": "Art and recreation",
-        "lead": "Sculptures and recreation items, by DLC, with the recipe of each one you make at a bench."
+        "lead": "Sculptures and recreation items, by DLC, with a link to the recipe of each one you make at a bench."
       },
       "craft": {
         "head": {
-          "product": "Makes",
-          "from": "From",
-          "bench": "Bench",
-          "research": "Research and skill",
-          "work": "Work"
+          "product": "Item",
+          "obtain": "How to get it"
         },
-        "nutrition": "{count} nutrition of ",
+        "recipeAt": "Recipe at the {station}",
         "notMade": "Not crafted",
-        "skill": "{skill} {level}",
         "pack": {
           "Core": "Base game",
           "Royalty": "Royalty",
@@ -855,6 +826,21 @@
     },
     "tools": {
       "title": "Tools",
+      "recipesLine": "What each workbench, stove and fabricator makes, with every ingredient of every product.",
+      "recipes": {
+        "title": "Recipes",
+        "meta": "RimWorld recipes by workbench: what each station makes and from what — Seed Archive",
+        "lead": "Every crafting, cooking and production recipe in RimWorld and its DLCs, by the station that makes it. Pick a station; an item's name leads to its own recipe.",
+        "station": "Station",
+        "head": {
+          "result": "Result",
+          "ingredients": "Ingredients"
+        },
+        "nutrition": "{count} nutrition of ",
+        "skill": "{skill} {level}",
+        "work": "{work} work",
+        "alsoAt": "also at the {stations}"
+      },
       "globe": "The world as RimWorld generates it, set up as in a new game, with any tile read as the game shows it.",
       "map": "The map of the tile you picked, in every size the game offers, with its ruins, geysers, snow and rock chunks.",
       "threats": "Your colony's raid points, and the wealth at which drop pods, sieges, infestations and mechanoids begin.",

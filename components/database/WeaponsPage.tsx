@@ -13,7 +13,7 @@ import {
   PackSections,
   QualityTable,
   CraftingScope,
-  RecipeCells,
+  ObtainCell,
   Thing,
 } from "@/components/database/Craft";
 import { DatabasePage } from "@/components/database/DatabasePage";
@@ -145,8 +145,8 @@ export function WeaponsPage(props: {
                                   .ranged!.accuracy.map((a) => pct(a))
                                   .join(" / ")}
                               </TableCell>
-                              <RecipeCells
-                                id={`thing:${w.def}`}
+                              <ObtainCell
+                                ids={[`thing:${w.def}`]}
                                 row={recipe(props.book, w.def)}
                               />
                             </TableRow>
@@ -188,8 +188,8 @@ export function WeaponsPage(props: {
                                   ? n(w.melee!.dps)
                                   : `${n(w.melee!.dps)}–${n(w.melee!.dpsMax)}`}
                               </TableCell>
-                              <RecipeCells
-                                id={`thing:${w.def}`}
+                              <ObtainCell
+                                ids={[`thing:${w.def}`]}
                                 row={recipe(props.book, w.def)}
                               />
                             </TableRow>
