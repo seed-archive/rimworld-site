@@ -52,6 +52,16 @@ export const DEFENCE_LAYER: Uint8ClampedArray = (() => {
   return out;
 })();
 
+// The colony map's layer of snow at the start: bands 1 to 4, a quarter of the
+// full depth each, white growing more opaque with depth (our own choice).
+export const SNOW_LAYER: Uint8ClampedArray = (() => {
+  const out = new Uint8ClampedArray(256 * 4);
+  [70, 120, 170, 220].forEach((alpha, i) =>
+    out.set([250, 252, 255, alpha], (i + 1) * 4),
+  );
+  return out;
+})();
+
 // A palette as the viewers take it: 256 RGBA entries, index 0 transparent.
 export function rgba(palette: Rgb[]): Uint8ClampedArray {
   const out = new Uint8ClampedArray(256 * 4);

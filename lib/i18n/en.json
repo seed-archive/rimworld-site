@@ -1258,6 +1258,8 @@
       "toGlobe": "Back to the planet",
       "defence": "Find a defensible spot",
       "defenceNote": "Blue: open fertile soil with natural rock on at least half of its sides within 24 cells. Deep blue: rock on all sides but a gap or two, a pocket you wall in at its mouth.",
+      "snow": "Snow at landing",
+      "snowNote": "The snow you land in when the game picks the season: the whiter, the deeper. None lies under roofs and rock, and hot springs and lava clear it nearby. In frost with Odyssey, shallow water and marsh freeze into thin ice, drawn as ice.",
       "pin": "Pin",
       "removePin": "Remove pin",
       "length": "{n, plural, one {# cell} other {# cells}}",
