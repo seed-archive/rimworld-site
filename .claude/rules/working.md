@@ -11,6 +11,12 @@ owner's word; the dates say when.
   (2026-11-11). Code, docs and commits stay in English.
 - A question is answered, not acted on: when the owner asks why something is so, say why and stop. Work starts only
   on his word ("сделай", "работай"). "Add it to the plan" means the plan only (2026-11-03).
+- **How a question to the owner is put** (the owner, 2026-12-04), in chat and in a `needs-decision` issue alike, so
+  he can answer it without digging:
+  1. **The problem**: what is wrong or undecided, in plain words, without the session's internal names;
+  2. **What it affects**: what the player, the site or the work loses or gains, and what waits on the answer;
+  3. **The options**, when there are any: each in one line with its consequence, the recommended one first and
+     marked so. When there is only one way, say so and ask for the go-ahead instead of inventing options.
 - Replies are short, with questions at the top. A question the owner leaves unanswered goes into the repository's
   `docs/questions.md`, or `docs/missing.md` when only the game can answer it; it leaves the file once answered and the
   answer goes where it belongs (2026-11-03).
