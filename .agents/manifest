@@ -1,7 +1,7 @@
 # Rendered kit files in this repository, with the hash of what sync wrote. Sync updates a file only while it still has that hash; a file changed here is held for manual handling. Put repository changes into .agents/rules.
 .claude/agents/web-reader.md	f640e41e91d23ec6c0de195be54053f6abcb79adf35e9a6be2c20e45d329cb8d
 .claude/hooks/issues-at-end.mjs	8ac018771eedd80de76080ab97351fcfca3f2df334ed39514826665b8761e4f6
-.claude/rules/architecture.md	4f8c3201d9f188b14842b79629a30cfb7dfaccb08e188e7278043622e13756ce
+.claude/rules/architecture.md	4c1e4c3c86a6fb09213cfcbf33d5f6212950764d536a0ce3808c70db3e15eabf
 .claude/rules/docs.md	6ebf2cc4a0e953872efd0d273dfc61c00b20d3fb82794d787aadf8b7069205ab
 .claude/rules/documentation.md	78145267189faeb2f884fefe048dfecdd6f3503cb4d93da958560d9094f8072d
 .claude/rules/editing.md	0a41e4ff3f9956e8e029dd0acc9fe7450bde7583be8a1475c57be8872b1d571b
@@ -17,8 +17,8 @@
 .claude/rules/site-text.md	4de5075d88cfa8407568a6fde15de991ac9b1e546940d15b0957d74d1c23a58f
 .claude/rules/testing.md	b945651c7358194fb115a65bd5a172bfad592a5af59ca7162e64b4c6a1457b16
 .claude/rules/typescript.md	d53b19479b8c80703ca09fb020848f35d7f9c467f94ce0711855b09f15bbfb85
-.claude/rules/versions.md	cf9319724307ba2dcfce8cd3c49c829440fff83011e82ef795c1e23413a5bef5
-.claude/rules/workflow.md	ae8908e13851e1d2b885c0e78ed25a8dbeecd52c604c6b85a9589e7effc3a574
+.claude/rules/versions.md	8fce3e813de2b3299ba0c8c085570366064c013b686afcad89a90e0db64c322c
+.claude/rules/workflow.md	d2bdb4fb015aaeecba70f1577ae13eb2762dc238bc4ca9f897825a085ddb3e8d
 .claude/rules/working.md	d924f2365d0e40488f588a7d2fb5584722db7d5430c1c1cf49d30dafb9ea836b
 .claude/skills/guide-method-open/SKILL.md	7aa5d0cdb8a97376b063c99745681d5a5e69c436020c8d58895c5579af3ea445
 .claude/skills/guide-method/SKILL.md	58c06b75e063226aec01c6d167b04009f831eb70dc202a7151e27ac087b3632d
