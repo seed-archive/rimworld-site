@@ -278,6 +278,27 @@ const MASK_SHEET = {
   columns: 16,
   rows: 2,
 };
+// The world's named features (islands, seas, mountain ranges, biome
+// regions; the generator's `globeWorldFeatures`): a label each, on the tile
+// the game centres it on, its size grown with the feature's span in tiles
+// (the label's size steps are our own choice).
+const FEATURES_ID = "features";
+const FEATURE_LABEL_MIN = 10;
+const FEATURE_LABEL_PER_TILE = 0.25;
+const FEATURE_LABEL_MAX = 20;
+type WorldLabel = { name: string; lat: number; lon: number; span: number };
+const escapeHtml = (text: string) =>
+  text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const featureLabel = (label: WorldLabel) => {
+  const px = Math.min(
+    FEATURE_LABEL_MAX,
+    FEATURE_LABEL_MIN + label.span * FEATURE_LABEL_PER_TILE,
+  );
+  return {
+    size: 0,
+    html: `<span style="position:absolute;transform:translate(-50%,-50%);white-space:nowrap;pointer-events:none;font:600 ${px}px sans-serif;color:#fff;text-shadow:0 0 3px #000,0 0 2px #000">${escapeHtml(label.name)}</span>`,
+  };
+};
 const townIcon = (icon: string, color: string) => {
   const url = `${BASE_PATH}/globe/icons/${icon}.png`;
   return {
@@ -526,7 +547,11 @@ export function GlobeScreen() {
     masks: Float32Array;
     // Odyssey's orbit stations: empty without it.
     orbit: Town[];
+    // The world's named features.
+    features: WorldLabel[];
   } | null>(null);
+  // The feature names on the globe, as the game shows them by default.
+  const [featureNames, setFeatureNames] = useState(true);
   const [hover, setHover] = useState<Tile | null>(null);
   // What is on the hovered tile beyond its ground (`globeTileFeatures`: a
   // kind, then its fields, a row each).
@@ -631,6 +656,7 @@ export function GlobeScreen() {
           ]),
           client.call<Float64Array>("globeOrbitTowns", [planetKey, coverage]),
           client.call<string>("globeOrbitNames", [planetKey, coverage]),
+          client.call<string>("globeWorldFeatures", [planetKey, coverage]),
         ]),
       )
       .then(
@@ -644,6 +670,7 @@ export function GlobeScreen() {
           masks,
           orbitAt,
           orbitNames,
+          featureLines,
         ]) => {
           if (!live) {
             return;
@@ -681,6 +708,19 @@ export function GlobeScreen() {
               lon: orbitAt[k + 2],
             });
           }
+          // kind, name, latitude, longitude, span, one feature a line.
+          const features = featureLines
+            .split("\n")
+            .filter(Boolean)
+            .map((l) => {
+              const [, name, lat, lon, span] = l.split("\t");
+              return {
+                name,
+                lat: Number(lat),
+                lon: Number(lon),
+                span: Number(span),
+              };
+            });
           setSettled({
             key: `${planetKey}\n${coverage}`,
             towns: out,
@@ -688,6 +728,7 @@ export function GlobeScreen() {
             landmarks,
             masks,
             orbit,
+            features,
           });
         },
       );
@@ -823,9 +864,11 @@ export function GlobeScreen() {
       [LANDMARKS_ID]: !inOrbit,
       [ORBIT_ID]: inOrbit,
       [MASKS_ID]: true,
+      [FEATURES_ID]: featureNames && !inOrbit,
     }),
-    [inOrbit],
+    [inOrbit, featureNames],
   );
+  const worldLabels = current?.features ?? null;
   // The settlements only: a landmark shows as its picture on the ground and
   // its name in the tile card, not as a pin (the owner, 2026-11-27).
   const markers = useMemo(() => {
@@ -846,8 +889,15 @@ export function GlobeScreen() {
         icon: townIcon(ORBIT_ICON, t.color),
         altitude: ORBIT_ALTITUDE,
       })),
+      ...(worldLabels ?? []).map((label) => ({
+        layer: FEATURES_ID,
+        lat: label.lat,
+        lon: label.lon,
+        icon: featureLabel(label),
+        interactive: false,
+      })),
     ];
-  }, [towns, orbitTowns, intl]);
+  }, [towns, orbitTowns, worldLabels, intl]);
   const landmarkQuads = current?.landmarks ?? null;
   const masks = current?.masks ?? null;
   const sprites = useMemo(
@@ -1073,6 +1123,16 @@ export function GlobeScreen() {
                 />
               }
               label={intl.formatMessage({ id: "pages.globe.ownArt" })}
+            />
+            <FormControlLabel
+              control={
+                <Switch
+                  id="globe-feature-names"
+                  checked={featureNames}
+                  onChange={(event) => setFeatureNames(event.target.checked)}
+                />
+              }
+              label={intl.formatMessage({ id: "pages.globe.featureNames" })}
             />
             <FormControlLabel
               control={

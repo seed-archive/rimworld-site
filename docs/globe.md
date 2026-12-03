@@ -18,13 +18,20 @@ generator's WebAssembly (`public/wasm/`), in a worker.
   `public/globe/factions-<dlc>.bin` once a set and hands it to the worker (`globeFactionData`); then
   `globeTowns`, `globeTownNames`, `globeFactions`, `globeRoads` (the game's road layers, order and colours, each
   road at the game's widths, `ROAD_VISIBLE` of it shown), `globeLandmarkSprites` and `globeLandmarkMasks`
-  (Odyssey's landmarks as pictures), `globeOrbitTowns` and `globeOrbitNames` (Odyssey's orbit stations).
+  (Odyssey's landmarks as pictures), `globeOrbitTowns` and `globeOrbitNames` (Odyssey's orbit stations), and
+  `globeWorldFeatures` (the world's named features: islands, seas, oceans, bays, mountain ranges and biome regions,
+  as the game names them; one line each, kind, name, latitude, longitude, span in tiles). Each feature is a marker
+  of layer `FEATURES_ID`: its name centred on the point, not interactive, its font from `FEATURE_LABEL_MIN` growing
+  by `FEATURE_LABEL_PER_TILE` a tile of span up to `FEATURE_LABEL_MAX`; the name is escaped before it goes into the
+  marker's HTML.
 - The tile under the pointer or picked: `globeTileFeatures` (its mutators, landmark and the labels the card shows).
 
 ## What the visitor switches
 
 - **Our art or the game's** (`ownArt`): the hill sprites, the landmarks' pictures and the like, the game's (© Ludeon
   Studios, from the generator) or our own in the same layout. One switch for all of them.
+- **Feature names** (`featureNames`, on by default, as the game shows them): the named features' labels; hidden in
+  the orbit view, as the game hides the surface's.
 - **Day and night** (`dayNight`, off by default): the sun stands at noon over the picked tile on day 0, at the
   game's latitude for that day (`SUN_LATITUDE`); without it the light rides with the camera.
 - **Find a good start** (`goodStart`, off by default): once the settlements and roads are in, the page asks the
