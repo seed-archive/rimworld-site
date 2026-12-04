@@ -16,7 +16,78 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": null,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": []
+        },
+        {
+          "severity": 0.15,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.1,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.3,
+          "label": "moderate",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.2,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.45,
+          "label": "severe",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.4,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.6,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.4,
+              "style": null
+            },
+            {
+              "kind": "capacityMax",
+              "subject": "consciousness",
+              "value": 0.1,
+              "style": null
+            }
+          ]
+        }
+      ],
+      "cures": [],
+      "every": [],
+      "victims": null,
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "ToxicBuildup",
@@ -34,7 +105,94 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": null,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": "initial",
+          "threatening": false,
+          "effects": []
+        },
+        {
+          "severity": 0.04,
+          "label": "initial",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.05,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.2,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.1,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.4,
+          "label": "moderate",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.15,
+              "style": null
+            },
+            { "kind": "vomit", "subject": null, "value": 5, "style": null }
+          ]
+        },
+        {
+          "severity": 0.6,
+          "label": "serious",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.25,
+              "style": null
+            },
+            { "kind": "vomit", "subject": null, "value": 1, "style": null }
+          ]
+        },
+        {
+          "severity": 0.8,
+          "label": "extreme",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacityMax",
+              "subject": "consciousness",
+              "value": 0.1,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.25,
+              "style": null
+            },
+            { "kind": "vomit", "subject": null, "value": 0.5, "style": null }
+          ]
+        }
+      ],
+      "cures": [],
+      "every": [],
+      "victims": null,
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "HeartAttack",
@@ -52,7 +210,43 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": null,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": "painful",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.4, "style": null },
+            {
+              "kind": "capacityFactor",
+              "subject": "consciousness",
+              "value": 0.5,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.6,
+          "label": "debilitating",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.6, "style": null },
+            {
+              "kind": "capacityMax",
+              "subject": "consciousness",
+              "value": 0.1,
+              "style": null
+            }
+          ]
+        },
+        { "severity": 1, "label": "fatal", "threatening": false, "effects": [] }
+      ],
+      "cures": [{ "kind": "gene", "label": "non-senescent", "by": null }],
+      "every": [],
+      "victims": null,
+      "causes": ["high on wake-up", "artery blockage"],
+      "birthday": null
     },
     {
       "def": "DrugOverdose",
@@ -70,7 +264,48 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": null,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": []
+        },
+        {
+          "severity": 0.5,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacityMax",
+              "subject": "consciousness",
+              "value": 0.5,
+              "style": null
+            },
+            { "kind": "vomit", "subject": null, "value": 0.3, "style": null }
+          ]
+        },
+        {
+          "severity": 0.75,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacityMax",
+              "subject": "consciousness",
+              "value": 0.1,
+              "style": null
+            },
+            { "kind": "death", "subject": null, "value": 3, "style": null }
+          ]
+        }
+      ],
+      "cures": [],
+      "every": [],
+      "victims": null,
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "Malnutrition",
@@ -88,7 +323,84 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": null,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": "trivial",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.05,
+              "style": null
+            },
+            { "kind": "hunger", "subject": null, "value": 0.5, "style": null }
+          ]
+        },
+        {
+          "severity": 0.2,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.1,
+              "style": null
+            },
+            { "kind": "hunger", "subject": null, "value": 0.6, "style": null }
+          ]
+        },
+        {
+          "severity": 0.4,
+          "label": "moderate",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.2,
+              "style": null
+            },
+            { "kind": "hunger", "subject": null, "value": 0.6, "style": null }
+          ]
+        },
+        {
+          "severity": 0.6,
+          "label": "severe",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.3,
+              "style": null
+            },
+            { "kind": "hunger", "subject": null, "value": 0.6, "style": null }
+          ]
+        },
+        {
+          "severity": 0.8,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            {
+              "kind": "capacityMax",
+              "subject": "consciousness",
+              "value": 0.1,
+              "style": null
+            },
+            { "kind": "hunger", "subject": null, "value": 0.6, "style": null }
+          ]
+        }
+      ],
+      "cures": [],
+      "every": [],
+      "victims": null,
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "Heatstroke",
@@ -106,7 +418,86 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": null,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": "initial",
+          "threatening": false,
+          "effects": []
+        },
+        {
+          "severity": 0.04,
+          "label": "initial",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.05,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.2,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "moving",
+              "value": -0.1,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.1,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.35,
+          "label": "serious",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.15, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "moving",
+              "value": -0.3,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.2,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.62,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.3, "style": null },
+            {
+              "kind": "capacityMax",
+              "subject": "consciousness",
+              "value": 0.1,
+              "style": null
+            }
+          ]
+        }
+      ],
+      "cures": [],
+      "every": [],
+      "victims": null,
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "Hypothermia",
@@ -124,7 +515,104 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": null,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": "shivering",
+          "threatening": false,
+          "effects": []
+        },
+        {
+          "severity": 0.04,
+          "label": "shivering",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.08,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.05,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.2,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "moving",
+              "value": -0.1,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.2,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.1,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.35,
+          "label": "serious",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.15, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "moving",
+              "value": -0.3,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.5,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.2,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.62,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.3, "style": null },
+            {
+              "kind": "capacityMax",
+              "subject": "consciousness",
+              "value": 0.1,
+              "style": null
+            }
+          ]
+        }
+      ],
+      "cures": [],
+      "every": [],
+      "victims": null,
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "Alzheimers",
@@ -142,7 +630,66 @@
       "lethal": null,
       "lasts": null,
       "immuneDays": null,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.05,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.2,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.1,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.5,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.15,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.8,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.2,
+              "style": null
+            }
+          ]
+        }
+      ],
+      "cures": [{ "kind": "gene", "label": "non-senescent", "by": null }],
+      "every": [],
+      "victims": null,
+      "causes": [],
+      "birthday": 0.002
     },
     {
       "def": "Asthma",
@@ -160,7 +707,60 @@
       "lethal": null,
       "lasts": null,
       "immuneDays": null,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.1,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.3,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.3,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.45,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.5,
+              "style": null
+            }
+          ]
+        }
+      ],
+      "cures": [
+        {
+          "kind": "biosculpter",
+          "label": "bioregeneration",
+          "by": "biosculpter pod"
+        },
+        { "kind": "gene", "label": "non-senescent", "by": null }
+      ],
+      "every": [],
+      "victims": null,
+      "causes": ["smokeleaf tolerance"],
+      "birthday": 0.001344
     },
     {
       "def": "HeartArteryBlockage",
@@ -178,7 +778,86 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": null,
-      "deathDays": [475.7, 2854.3]
+      "deathDays": [475.7, 2854.3],
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.05,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.2,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.1,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.4,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.15,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.6,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.35,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.9,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.6,
+              "style": null
+            }
+          ]
+        }
+      ],
+      "cures": [
+        {
+          "kind": "biosculpter",
+          "label": "bioregeneration",
+          "by": "biosculpter pod"
+        },
+        { "kind": "gene", "label": "non-senescent", "by": null }
+      ],
+      "every": [],
+      "victims": null,
+      "causes": [],
+      "birthday": 0.0016
     },
     {
       "def": "OrganDecay",
@@ -196,7 +875,91 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": null,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.05, "style": null },
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.1,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.2,
+          "label": "moderate",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.1, "style": null },
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.25,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.4,
+          "label": "severe",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.15, "style": null },
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.5,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.6,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.25, "style": null },
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.75,
+              "style": null
+            }
+          ]
+        }
+      ],
+      "cures": [{ "kind": "gene", "label": "perfect immunity", "by": null }],
+      "every": [
+        ["orbit", 60],
+        ["space", 60],
+        ["labyrinth", 1360],
+        ["cold bog", 1485],
+        ["temperate swamp", 1880],
+        ["tropical swamp", 2190],
+        ["boreal forest", 2220],
+        ["glacial plain", 2250],
+        ["ice sheet", 2250],
+        ["sea ice", 2250],
+        ["grassland", 2350],
+        ["scarlands", 2350],
+        ["temperate forest", 2350],
+        ["arid shrubland", 2535],
+        ["lava field", 2535],
+        ["tropical rainforest", 2555],
+        ["tundra", 2640],
+        ["extreme desert", 2970],
+        ["desert", 3330],
+        ["glowforest", 3650]
+      ],
+      "victims": [0.2, 0.5],
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "GutWorms",
@@ -214,7 +977,50 @@
       "lethal": null,
       "lasts": null,
       "immuneDays": null,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": null,
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.2, "style": null },
+            { "kind": "hunger", "subject": null, "value": 1, "style": null },
+            { "kind": "vomit", "subject": null, "value": 1, "style": null }
+          ]
+        }
+      ],
+      "cures": [
+        { "kind": "biosculpter", "label": "medic", "by": "biosculpter pod" },
+        { "kind": "immune", "label": "bionic stomach", "by": null },
+        { "kind": "immune", "label": "sterilizing stomach", "by": null },
+        { "kind": "immune", "label": "reprocessor stomach", "by": null },
+        { "kind": "immune", "label": "nuclear stomach", "by": null },
+        { "kind": "immune", "label": "fleshmass stomach", "by": null },
+        { "kind": "gene", "label": "perfect immunity", "by": null }
+      ],
+      "every": [
+        ["tropical swamp", 274],
+        ["tropical rainforest", 319],
+        ["temperate swamp", 376],
+        ["arid shrubland", 423],
+        ["lava field", 423],
+        ["boreal forest", 444],
+        ["glowforest", 456],
+        ["grassland", 470],
+        ["scarlands", 470],
+        ["temperate forest", 470],
+        ["cold bog", 495],
+        ["desert", 555],
+        ["extreme desert", 743],
+        ["undercave", 853],
+        ["underground", 853],
+        ["tundra", 880],
+        ["labyrinth", 907]
+      ],
+      "victims": [0.2, 0.5],
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "MuscleParasites",
@@ -232,7 +1038,61 @@
       "lethal": null,
       "lasts": null,
       "immuneDays": null,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": null,
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.2, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.3,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "moving",
+              "value": -0.3,
+              "style": null
+            },
+            {
+              "kind": "stat",
+              "subject": "sleep fall rate",
+              "value": 1,
+              "style": "PercentZero"
+            }
+          ]
+        }
+      ],
+      "cures": [
+        { "kind": "biosculpter", "label": "medic", "by": "biosculpter pod" },
+        { "kind": "gene", "label": "perfect immunity", "by": null }
+      ],
+      "every": [
+        ["tropical swamp", 274],
+        ["tropical rainforest", 319],
+        ["temperate swamp", 376],
+        ["arid shrubland", 423],
+        ["lava field", 423],
+        ["boreal forest", 444],
+        ["glowforest", 456],
+        ["grassland", 470],
+        ["scarlands", 470],
+        ["temperate forest", 470],
+        ["cold bog", 495],
+        ["desert", 555],
+        ["extreme desert", 743],
+        ["undercave", 853],
+        ["underground", 853],
+        ["tundra", 880],
+        ["labyrinth", 907]
+      ],
+      "victims": [0.2, 0.5],
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "FibrousMechanites",
@@ -250,7 +1110,99 @@
       "lethal": null,
       "lasts": [15, 30],
       "immuneDays": null,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": "mild pain",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.2, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": 0.5,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "moving",
+              "value": 0.5,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "blood pumping",
+              "value": 0.5,
+              "style": null
+            },
+            {
+              "kind": "stat",
+              "subject": "sleep fall rate",
+              "value": 0.7,
+              "style": "PercentZero"
+            }
+          ]
+        },
+        {
+          "severity": 0.5,
+          "label": "intense pain",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.6, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": 0.5,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "moving",
+              "value": 0.5,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "blood pumping",
+              "value": 0.5,
+              "style": null
+            },
+            {
+              "kind": "stat",
+              "subject": "sleep fall rate",
+              "value": 1,
+              "style": "PercentZero"
+            }
+          ]
+        }
+      ],
+      "cures": [],
+      "every": [
+        ["cold bog", 371],
+        ["temperate swamp", 627],
+        ["undercave", 640],
+        ["underground", 640],
+        ["tundra", 660],
+        ["labyrinth", 680],
+        ["tropical swamp", 730],
+        ["boreal forest", 740],
+        ["glacial plain", 750],
+        ["ice sheet", 750],
+        ["sea ice", 750],
+        ["grassland", 783],
+        ["scarlands", 783],
+        ["temperate forest", 783],
+        ["arid shrubland", 845],
+        ["lava field", 845],
+        ["tropical rainforest", 852],
+        ["extreme desert", 990],
+        ["desert", 1110],
+        ["glowforest", 1217]
+      ],
+      "victims": [0.2, 0.5],
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "SensoryMechanites",
@@ -268,7 +1220,111 @@
       "lethal": null,
       "lasts": [15, 30],
       "immuneDays": null,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": "mild pain",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.2, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "sight",
+              "value": 0.5,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "hearing",
+              "value": 0.5,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "talking",
+              "value": 0.5,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": 0.3,
+              "style": null
+            },
+            {
+              "kind": "stat",
+              "subject": "sleep fall rate",
+              "value": 0.7,
+              "style": "PercentZero"
+            }
+          ]
+        },
+        {
+          "severity": 0.5,
+          "label": "intense pain",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.6, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "sight",
+              "value": 0.5,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "hearing",
+              "value": 0.5,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "talking",
+              "value": 0.5,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": 0.3,
+              "style": null
+            },
+            {
+              "kind": "stat",
+              "subject": "sleep fall rate",
+              "value": 1,
+              "style": "PercentZero"
+            }
+          ]
+        }
+      ],
+      "cures": [],
+      "every": [
+        ["cold bog", 371],
+        ["temperate swamp", 627],
+        ["undercave", 640],
+        ["underground", 640],
+        ["tundra", 660],
+        ["labyrinth", 680],
+        ["tropical swamp", 730],
+        ["boreal forest", 740],
+        ["glacial plain", 750],
+        ["ice sheet", 750],
+        ["sea ice", 750],
+        ["grassland", 783],
+        ["scarlands", 783],
+        ["temperate forest", 783],
+        ["arid shrubland", 845],
+        ["lava field", 845],
+        ["tropical rainforest", 852],
+        ["extreme desert", 990],
+        ["desert", 1110],
+        ["glowforest", 1217]
+      ],
+      "victims": [0.2, 0.5],
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "WoundInfection",
@@ -286,7 +1342,67 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": 1.6,
-      "deathDays": [1.2, 1.2]
+      "deathDays": [1.2, 1.2],
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.05, "style": null }
+          ]
+        },
+        {
+          "severity": 0.33,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.08, "style": null }
+          ]
+        },
+        {
+          "severity": 0.78,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.12, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.05,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.87,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.85, "style": null },
+            {
+              "kind": "capacityMax",
+              "subject": "consciousness",
+              "value": 0.1,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "breathing",
+              "value": -0.05,
+              "style": null
+            }
+          ]
+        }
+      ],
+      "cures": [
+        { "kind": "biosculpter", "label": "medic", "by": "biosculpter pod" },
+        { "kind": "gene", "label": "perfect immunity", "by": null }
+      ],
+      "every": [],
+      "victims": null,
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "Flu",
@@ -304,7 +1420,116 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": 4.2,
-      "deathDays": [4, 4]
+      "deathDays": [4, 4],
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.05,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.05,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "breathing",
+              "value": -0.1,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.666,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.1,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.1,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "breathing",
+              "value": -0.15,
+              "style": null
+            },
+            { "kind": "vomit", "subject": null, "value": 1.5, "style": null }
+          ]
+        },
+        {
+          "severity": 0.833,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.05, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.15,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.2,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "breathing",
+              "value": -0.2,
+              "style": null
+            },
+            { "kind": "vomit", "subject": null, "value": 0.75, "style": null }
+          ]
+        }
+      ],
+      "cures": [
+        { "kind": "biosculpter", "label": "medic", "by": "biosculpter pod" },
+        { "kind": "gene", "label": "perfect immunity", "by": null }
+      ],
+      "every": [
+        ["cold bog", 149],
+        ["temperate swamp", 188],
+        ["tropical swamp", 219],
+        ["boreal forest", 222],
+        ["glacial plain", 225],
+        ["ice sheet", 225],
+        ["sea ice", 225],
+        ["grassland", 235],
+        ["scarlands", 235],
+        ["temperate forest", 235],
+        ["arid shrubland", 254],
+        ["lava field", 254],
+        ["tropical rainforest", 256],
+        ["undercave", 256],
+        ["underground", 256],
+        ["tundra", 264],
+        ["labyrinth", 272],
+        ["extreme desert", 297],
+        ["desert", 333],
+        ["glowforest", 365]
+      ],
+      "victims": [0.2, 0.5],
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "Animal_Flu",
@@ -322,7 +1547,113 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": 3.8,
-      "deathDays": [4, 4]
+      "deathDays": [4, 4],
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.05,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.05,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "breathing",
+              "value": -0.1,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.666,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.1,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.1,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "breathing",
+              "value": -0.15,
+              "style": null
+            },
+            { "kind": "vomit", "subject": null, "value": 1.5, "style": null }
+          ]
+        },
+        {
+          "severity": 0.833,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.05, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.15,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.2,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "breathing",
+              "value": -0.2,
+              "style": null
+            },
+            { "kind": "vomit", "subject": null, "value": 0.75, "style": null }
+          ]
+        }
+      ],
+      "cures": [],
+      "every": [
+        ["tropical swamp", 60],
+        ["tropical rainforest", 70],
+        ["temperate swamp", 80],
+        ["cold bog", 81],
+        ["glowforest", 100],
+        ["grassland", 100],
+        ["scarlands", 100],
+        ["temperate forest", 100],
+        ["boreal forest", 120],
+        ["arid shrubland", 130],
+        ["lava field", 130],
+        ["labyrinth", 144],
+        ["tundra", 144],
+        ["undercave", 144],
+        ["underground", 144],
+        ["desert", 162],
+        ["extreme desert", 162],
+        ["glacial plain", 162],
+        ["ice sheet", 162],
+        ["sea ice", 162]
+      ],
+      "victims": [0.3, 0.7],
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "Plague",
@@ -340,7 +1671,125 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": 1.9,
-      "deathDays": [1.5, 1.5]
+      "deathDays": [1.5, 1.5],
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.2, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.05,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.05,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.6,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.35, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.2,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.2,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.8,
+          "label": "extreme",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.6, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.3,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.3,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.9,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.85, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.3,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.3,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "breathing",
+              "value": -0.15,
+              "style": null
+            }
+          ]
+        }
+      ],
+      "cures": [
+        { "kind": "biosculpter", "label": "medic", "by": "biosculpter pod" },
+        { "kind": "immune", "label": "penoxycyline", "by": null },
+        { "kind": "gene", "label": "perfect immunity", "by": null }
+      ],
+      "every": [
+        ["cold bog", 186],
+        ["temperate swamp", 188],
+        ["tropical swamp", 219],
+        ["boreal forest", 222],
+        ["grassland", 235],
+        ["scarlands", 235],
+        ["temperate forest", 235],
+        ["arid shrubland", 254],
+        ["lava field", 254],
+        ["tropical rainforest", 256],
+        ["glacial plain", 281],
+        ["ice sheet", 281],
+        ["sea ice", 281],
+        ["undercave", 320],
+        ["underground", 320],
+        ["tundra", 330],
+        ["labyrinth", 340],
+        ["glowforest", 365],
+        ["extreme desert", 371],
+        ["desert", 416]
+      ],
+      "victims": [0.2, 0.5],
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "Animal_Plague",
@@ -358,7 +1807,121 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": 1.6,
-      "deathDays": [1.5, 1.5]
+      "deathDays": [1.5, 1.5],
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.2, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.05,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.05,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.6,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.35, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.2,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.2,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.8,
+          "label": "extreme",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.6, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.3,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.3,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.9,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.85, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.3,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.3,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "breathing",
+              "value": -0.15,
+              "style": null
+            }
+          ]
+        }
+      ],
+      "cures": [],
+      "every": [
+        ["tropical swamp", 60],
+        ["tropical rainforest", 70],
+        ["temperate swamp", 80],
+        ["glowforest", 100],
+        ["grassland", 100],
+        ["scarlands", 100],
+        ["temperate forest", 100],
+        ["cold bog", 101],
+        ["boreal forest", 120],
+        ["arid shrubland", 130],
+        ["lava field", 130],
+        ["labyrinth", 180],
+        ["tundra", 180],
+        ["undercave", 180],
+        ["underground", 180],
+        ["desert", 203],
+        ["extreme desert", 203],
+        ["glacial plain", 203],
+        ["ice sheet", 203],
+        ["sea ice", 203]
+      ],
+      "victims": [0.3, 0.7],
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "Malaria",
@@ -376,7 +1939,99 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": 3.2,
-      "deathDays": [2.7, 2.7]
+      "deathDays": [2.7, 2.7],
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "blood filtration",
+              "value": -0.1,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.05,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.78,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.3, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "blood filtration",
+              "value": -0.2,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.12,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.08,
+              "style": null
+            },
+            { "kind": "vomit", "subject": null, "value": 1.5, "style": null }
+          ]
+        },
+        {
+          "severity": 0.91,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.3, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "blood filtration",
+              "value": -0.22,
+              "style": null
+            },
+            {
+              "kind": "capacityMax",
+              "subject": "consciousness",
+              "value": 0.1,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.1,
+              "style": null
+            },
+            { "kind": "vomit", "subject": null, "value": 0.75, "style": null }
+          ]
+        }
+      ],
+      "cures": [
+        { "kind": "biosculpter", "label": "medic", "by": "biosculpter pod" },
+        { "kind": "immune", "label": "penoxycyline", "by": null },
+        { "kind": "gene", "label": "perfect immunity", "by": null }
+      ],
+      "every": [
+        ["tropical swamp", 137],
+        ["tropical rainforest", 160],
+        ["temperate swamp", 188],
+        ["glowforest", 228],
+        ["grassland", 235],
+        ["scarlands", 235],
+        ["temperate forest", 235]
+      ],
+      "victims": [0.2, 0.5],
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "SleepingSickness",
@@ -394,7 +2049,125 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": 10,
-      "deathDays": [8.3, 8.3]
+      "deathDays": [8.3, 8.3],
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.02, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.02,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.02,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.4375,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.03, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.04,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.04,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.625,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.05, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.15,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.06,
+              "style": null
+            },
+            { "kind": "vomit", "subject": null, "value": 3.5, "style": null }
+          ]
+        },
+        {
+          "severity": 0.875,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.1, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.2,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.2,
+              "style": null
+            },
+            { "kind": "vomit", "subject": null, "value": 1.75, "style": null }
+          ]
+        },
+        {
+          "severity": 0.9375,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.15, "style": null },
+            {
+              "kind": "capacityMax",
+              "subject": "consciousness",
+              "value": 0.1,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "manipulation",
+              "value": -0.2,
+              "style": null
+            },
+            { "kind": "vomit", "subject": null, "value": 1, "style": null }
+          ]
+        }
+      ],
+      "cures": [
+        { "kind": "biosculpter", "label": "medic", "by": "biosculpter pod" },
+        { "kind": "immune", "label": "penoxycyline", "by": null },
+        { "kind": "gene", "label": "perfect immunity", "by": null }
+      ],
+      "every": [
+        ["tropical swamp", 156],
+        ["tropical rainforest", 183],
+        ["glowforest", 261]
+      ],
+      "victims": [0.2, 0.5],
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "LungRot",
@@ -412,7 +2185,62 @@
       "lethal": 1,
       "lasts": [4, 8],
       "immuneDays": null,
-      "deathDays": [3.3, 3.3]
+      "deathDays": [3.3, 3.3],
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.05, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "breathing",
+              "value": -0.05,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.6,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.05, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "breathing",
+              "value": -0.1,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.85,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.1, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "breathing",
+              "value": -0.15,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.1,
+              "style": null
+            }
+          ]
+        }
+      ],
+      "cures": [{ "kind": "gene", "label": "perfect immunity", "by": null }],
+      "every": [],
+      "victims": null,
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "ScariaInfection",
@@ -430,7 +2258,58 @@
       "lethal": null,
       "lasts": null,
       "immuneDays": 1.6,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.05, "style": null },
+            {
+              "kind": "stat",
+              "subject": "mental break threshold",
+              "value": 0.02,
+              "style": "PercentZero"
+            }
+          ]
+        },
+        {
+          "severity": 0.33,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.08, "style": null },
+            {
+              "kind": "stat",
+              "subject": "mental break threshold",
+              "value": 0.04,
+              "style": "PercentZero"
+            }
+          ]
+        },
+        {
+          "severity": 0.78,
+          "label": "extreme",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.12, "style": null },
+            {
+              "kind": "stat",
+              "subject": "mental break threshold",
+              "value": 0.08,
+              "style": "PercentZero"
+            }
+          ]
+        }
+      ],
+      "cures": [
+        { "kind": "biosculpter", "label": "medic", "by": "biosculpter pod" }
+      ],
+      "every": [],
+      "victims": null,
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "ResurrectionPsychosis",
@@ -448,7 +2327,97 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": null,
-      "deathDays": [99.9, 99.9]
+      "deathDays": [99.9, 99.9],
+      "stages": [
+        {
+          "severity": 0,
+          "label": "early",
+          "threatening": false,
+          "effects": []
+        },
+        {
+          "severity": 0.1,
+          "label": "early",
+          "threatening": false,
+          "effects": [
+            { "kind": "breaks", "subject": null, "value": 9, "style": null }
+          ]
+        },
+        {
+          "severity": 0.25,
+          "label": "moderate",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.1,
+              "style": null
+            },
+            { "kind": "breaks", "subject": null, "value": 6, "style": null }
+          ]
+        },
+        {
+          "severity": 0.4,
+          "label": "advanced",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.2,
+              "style": null
+            },
+            { "kind": "breaks", "subject": null, "value": 3, "style": null }
+          ]
+        },
+        {
+          "severity": 0.55,
+          "label": "severe",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.3,
+              "style": null
+            },
+            { "kind": "breaks", "subject": null, "value": 0.5, "style": null }
+          ]
+        },
+        {
+          "severity": 0.7,
+          "label": "total",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.4,
+              "style": null
+            },
+            { "kind": "breaks", "subject": null, "value": 0.25, "style": null }
+          ]
+        },
+        {
+          "severity": 0.85,
+          "label": "catatonic",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacityMax",
+              "subject": "consciousness",
+              "value": 0.1,
+              "style": null
+            }
+          ]
+        }
+      ],
+      "cures": [],
+      "every": [],
+      "victims": null,
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "BloodRot",
@@ -466,7 +2435,74 @@
       "lethal": 1,
       "lasts": [30, 40],
       "immuneDays": null,
-      "deathDays": [2.5, 2.5]
+      "deathDays": [2.5, 2.5],
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "blood filtration",
+              "value": -0.05,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "blood pumping",
+              "value": -0.05,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.6,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacity",
+              "subject": "blood filtration",
+              "value": -0.1,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "blood pumping",
+              "value": -0.1,
+              "style": null
+            },
+            { "kind": "vomit", "subject": null, "value": 1.5, "style": null }
+          ]
+        },
+        {
+          "severity": 0.85,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.05, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "blood filtration",
+              "value": -0.15,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "blood pumping",
+              "value": -0.15,
+              "style": null
+            },
+            { "kind": "vomit", "subject": null, "value": 0.75, "style": null }
+          ]
+        }
+      ],
+      "cures": [{ "kind": "surgery", "label": "cure blood rot", "by": null }],
+      "every": [],
+      "victims": [0, 0.2],
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "Abasia",
@@ -484,7 +2520,33 @@
       "lethal": null,
       "lasts": [30, 40],
       "immuneDays": null,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": null,
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacityMax",
+              "subject": "moving",
+              "value": 0.1,
+              "style": null
+            }
+          ]
+        }
+      ],
+      "cures": [
+        {
+          "kind": "surgery",
+          "label": "anti-abasia mechanite infusion",
+          "by": null
+        }
+      ],
+      "every": [],
+      "victims": [0, 0.25],
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "InfantIllness",
@@ -502,7 +2564,92 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": 10,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.05, "style": null },
+            {
+              "kind": "stat",
+              "subject": "sleep fall rate",
+              "value": 1,
+              "style": "PercentZero"
+            },
+            { "kind": "vomit", "subject": null, "value": 2.5, "style": null }
+          ]
+        },
+        {
+          "severity": 0.33,
+          "label": "major",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.08, "style": null },
+            {
+              "kind": "stat",
+              "subject": "sleep fall rate",
+              "value": 1,
+              "style": "PercentZero"
+            },
+            { "kind": "vomit", "subject": null, "value": 1, "style": null }
+          ]
+        },
+        {
+          "severity": 0.78,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.12, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.05,
+              "style": null
+            },
+            {
+              "kind": "stat",
+              "subject": "sleep fall rate",
+              "value": 1,
+              "style": "PercentZero"
+            },
+            { "kind": "vomit", "subject": null, "value": 0.75, "style": null }
+          ]
+        },
+        {
+          "severity": 0.87,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.85, "style": null },
+            {
+              "kind": "capacityMax",
+              "subject": "consciousness",
+              "value": 0.1,
+              "style": null
+            },
+            {
+              "kind": "capacity",
+              "subject": "breathing",
+              "value": -0.05,
+              "style": null
+            },
+            {
+              "kind": "stat",
+              "subject": "sleep fall rate",
+              "value": 1,
+              "style": "PercentZero"
+            },
+            { "kind": "vomit", "subject": null, "value": 0.5, "style": null }
+          ]
+        }
+      ],
+      "cures": [],
+      "every": [],
+      "victims": null,
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "GeneticDrugNeed",
@@ -520,7 +2667,59 @@
       "lethal": 12,
       "lasts": null,
       "immuneDays": null,
-      "deathDays": [60, 60]
+      "deathDays": [60, 60],
+      "stages": [
+        { "severity": 0, "label": null, "threatening": false, "effects": [] },
+        {
+          "severity": 0.001,
+          "label": null,
+          "threatening": false,
+          "effects": []
+        },
+        {
+          "severity": 1,
+          "label": "deficiency",
+          "threatening": false,
+          "effects": [
+            {
+              "kind": "capacityMax",
+              "subject": "consciousness",
+              "value": 0.7,
+              "style": null
+            },
+            {
+              "kind": "capacityMax",
+              "subject": "moving",
+              "value": 0.8,
+              "style": null
+            },
+            {
+              "kind": "capacityMax",
+              "subject": "manipulation",
+              "value": 0.5,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 6,
+          "label": "deficiency coma",
+          "threatening": true,
+          "effects": [
+            {
+              "kind": "capacityMax",
+              "subject": "consciousness",
+              "value": 0.1,
+              "style": null
+            }
+          ]
+        }
+      ],
+      "cures": [],
+      "every": [],
+      "victims": null,
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "OrganDecayCreepjoiner",
@@ -538,7 +2737,70 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": null,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": "minor",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.05, "style": null },
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.1,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.2,
+          "label": "moderate",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.1, "style": null },
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.25,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.4,
+          "label": "severe",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.15, "style": null },
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.5,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.6,
+          "label": "extreme",
+          "threatening": true,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.25, "style": null },
+            {
+              "kind": "partEfficiency",
+              "subject": null,
+              "value": -0.75,
+              "style": null
+            }
+          ]
+        }
+      ],
+      "cures": [],
+      "every": [],
+      "victims": null,
+      "causes": [],
+      "birthday": null
     },
     {
       "def": "VacuumExposure",
@@ -556,7 +2818,76 @@
       "lethal": 1,
       "lasts": null,
       "immuneDays": null,
-      "deathDays": null
+      "deathDays": null,
+      "stages": [
+        {
+          "severity": 0,
+          "label": "initial",
+          "threatening": false,
+          "effects": []
+        },
+        {
+          "severity": 0.15,
+          "label": "initial",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.05, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.05,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.3,
+          "label": "mild",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.08, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.1,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.5,
+          "label": "moderate",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.1, "style": null },
+            {
+              "kind": "capacity",
+              "subject": "consciousness",
+              "value": -0.2,
+              "style": null
+            }
+          ]
+        },
+        {
+          "severity": 0.85,
+          "label": "extreme",
+          "threatening": false,
+          "effects": [
+            { "kind": "pain", "subject": null, "value": 0.2, "style": null },
+            {
+              "kind": "capacityMax",
+              "subject": "consciousness",
+              "value": 0.1,
+              "style": null
+            }
+          ]
+        }
+      ],
+      "cures": [],
+      "every": [],
+      "victims": null,
+      "causes": [],
+      "birthday": null
     }
   ],
   "injuries": [
@@ -567,7 +2898,7 @@
       "bleed": 0.06,
       "infection": null,
       "pain": 0.0125,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "Burn",
@@ -576,7 +2907,7 @@
       "bleed": 0,
       "infection": 0.3,
       "pain": 0.01875,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "ElectricalBurn",
@@ -585,7 +2916,7 @@
       "bleed": 0,
       "infection": 0.3,
       "pain": 0.01875,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "ChemicalBurn",
@@ -594,7 +2925,7 @@
       "bleed": 0,
       "infection": 0.3,
       "pain": 0.01875,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "Crush",
@@ -603,7 +2934,7 @@
       "bleed": 0.01,
       "infection": 0.15,
       "pain": 0.0125,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "Crack",
@@ -612,7 +2943,7 @@
       "bleed": 0,
       "infection": null,
       "pain": 0.01,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "Cut",
@@ -621,7 +2952,7 @@
       "bleed": 0.06,
       "infection": 0.15,
       "pain": 0.0125,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "SurgicalCut",
@@ -630,7 +2961,7 @@
       "bleed": 0.06,
       "infection": null,
       "pain": 0.0125,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "ExecutionCut",
@@ -639,7 +2970,7 @@
       "bleed": 0,
       "infection": null,
       "pain": 1,
-      "scars": false
+      "scar": null
     },
     {
       "def": "Scratch",
@@ -648,7 +2979,7 @@
       "bleed": 0.06,
       "infection": 0.15,
       "pain": 0.0125,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "Bite",
@@ -657,7 +2988,7 @@
       "bleed": 0.06,
       "infection": 0.3,
       "pain": 0.0125,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "Stab",
@@ -666,7 +2997,7 @@
       "bleed": 0.06,
       "infection": 0.15,
       "pain": 0.0125,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "Gunshot",
@@ -675,7 +3006,7 @@
       "bleed": 0.06,
       "infection": 0.15,
       "pain": 0.0125,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "Shredded",
@@ -684,7 +3015,7 @@
       "bleed": 0.06,
       "infection": 0.2,
       "pain": 0.0125,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "Bruise",
@@ -693,7 +3024,7 @@
       "bleed": 0,
       "infection": null,
       "pain": 0.0125,
-      "scars": false
+      "scar": null
     },
     {
       "def": "Frostbite",
@@ -702,7 +3033,7 @@
       "bleed": 0,
       "infection": 0.25,
       "pain": 0.0125,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "AcidBurn",
@@ -711,7 +3042,7 @@
       "bleed": 0,
       "infection": 0.3,
       "pain": 0.01875,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "Decayed",
@@ -720,7 +3051,7 @@
       "bleed": 0,
       "infection": null,
       "pain": 1,
-      "scars": false
+      "scar": null
     },
     {
       "def": "BeamWound",
@@ -729,7 +3060,7 @@
       "bleed": 0.06,
       "infection": null,
       "pain": 0.0125,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "Scarification",
@@ -738,7 +3069,7 @@
       "bleed": 0,
       "infection": null,
       "pain": 1,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "Digested",
@@ -747,7 +3078,7 @@
       "bleed": 0,
       "infection": null,
       "pain": 1,
-      "scars": false
+      "scar": null
     },
     {
       "def": "EnergyBolt",
@@ -756,7 +3087,7 @@
       "bleed": 0.03,
       "infection": 0.05,
       "pain": 0.0125,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "PsychicInjury",
@@ -765,7 +3096,7 @@
       "bleed": 0,
       "infection": null,
       "pain": 0.0125,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "PsychicInjurySkin",
@@ -774,7 +3105,7 @@
       "bleed": 0,
       "infection": 0.15,
       "pain": 0.0125,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "PsychicInjurySolid",
@@ -783,7 +3114,7 @@
       "bleed": 0,
       "infection": null,
       "pain": 0.01,
-      "scars": true
+      "scar": 0.02
     },
     {
       "def": "VacuumBurn",
@@ -792,7 +3123,7 @@
       "bleed": 0,
       "infection": null,
       "pain": 0.0125,
-      "scars": false
+      "scar": null
     }
   ]
 }

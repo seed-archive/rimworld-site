@@ -748,7 +748,8 @@
       "mechanoids": {
         "meta": "RimWorld mechanoids: health, armour, attacks and drops of every mech — Seed Archive",
         "title": "Mechanoids",
-        "lead": "Every mechanoid in RimWorld and its DLCs, the ones that raid you and the ones a mechanitor gestates (Biotech), by DLC. Health multiplies the hit points of every body part; armour is against sharp, blunt and heat; the guns are those its kind is given in a raid. What a corpse gives shredded or smashed is at full efficiency. The last column links the gestation recipe of every mech you can make, or says where the others come from."
+        "lead": "Every mechanoid in RimWorld and its DLCs, the ones that raid you and the ones a mechanitor gestates (Biotech), by DLC. Health multiplies the hit points of every body part; armour is against sharp, blunt and heat; the guns are those its kind is given in a raid. What a corpse gives shredded or smashed is at full efficiency. Turrets on a mech's own body are listed with its guns. Combat power is the raid points it costs, so the larger it is, the fewer of it come; bandwidth is what a mechanitor's bandwidth it takes. Odyssey's drones stand with the mechs. The last column links the gestation recipe of every mech you can make, or says where the others come from.",
+        "bandwidth": "Bandwidth"
       },
       "creatures": {
         "head": {
@@ -759,6 +760,7 @@
           "speed": "Move speed",
           "melee": "Melee",
           "guns": "Guns",
+          "combat": "Combat power",
           "drops": "Drops"
         },
         "speed": "{speed} c/s",
@@ -768,8 +770,10 @@
         "leaving": "{amount} {label}",
         "leavingHostile": "{amount} {label} if it was hostile",
         "meat": "{amount, number} meat",
+        "turret": "{label} (on its body): {damage} × {burst}, range {range}",
         "butchered": {
           "mechanoid": "Shredded or smashed: {list}",
+          "drone": "Shredded or smashed: {list}",
           "insect": "Butchered: {list}",
           "entity": "Butchered: {list}"
         },
@@ -786,16 +790,32 @@
       "entities": {
         "meta": "RimWorld entities and insects: health, armour, attacks and drops — Seed Archive",
         "title": "Entities and insects",
-        "lead": "Every Anomaly entity and every insect in RimWorld and its DLCs, with health (it multiplies the hit points of every body part), body size, armour against sharp, blunt and heat, move speed, every melee attack, and what it leaves: butchered at full efficiency, and where it dies.",
+        "lead": "Every Anomaly entity and every insect in RimWorld and its DLCs, with health (it multiplies the hit points of every body part), body size, armour against sharp, blunt and heat, move speed, every melee attack, the raid points it costs, and what it leaves: butchered at full efficiency, and where it dies. For an entity you hold on a platform: the containment strength it needs, how often it tries to escape before your containment, its movement and its days held change that, what one study session gives at full study efficiency, and the bioferrite it yields a day. Then what hurts it or does not: flammability, psychic sensitivity and toxic resistance.",
         "group": {
           "entity": "Anomaly's entities",
           "insect": "Insects"
-        }
+        },
+        "head": {
+          "holding": "Held on a platform",
+          "weak": "Weak or hardy"
+        },
+        "containment": "needs containment {value, number}",
+        "escape": "tries to escape every {days, number} days",
+        "noEscape": "never escapes on its own",
+        "study": {
+          "Basic": "a study gives {knowledge, number} basic knowledge, every {days, number} days",
+          "Advanced": "a study gives {knowledge, number} advanced knowledge, every {days, number} days"
+        },
+        "bioferrite": "{amount, number} bioferrite a day",
+        "flammability": "flammability {value}",
+        "psychic": "psychic sensitivity {value}",
+        "toxic": "toxic resistance {value}",
+        "cold": "easier to hold in the cold"
       },
       "diseases": {
         "meta": "RimWorld diseases and wounds: severity, immunity, tending, bleeding and infection — Seed Archive",
         "title": "Diseases and wounds",
-        "lead": "Every disease and deadly condition in RimWorld and its DLCs, and every kind of wound. Severity is shown as a share: the disease kills when it reaches its lethal severity. A disease you race with your immunity worsens a set amount a day until you are immune, then fades; tending adds its own change a day while the tend holds, scaled by the tend's quality (the table gives it at full quality). Immunity grows faster while he rests in bed, more in a hospital bed, and slower when he is hungry, tired or old; the days here are for normal immunity. If he is immune before the disease kills him, he lives.",
+        "lead": "Every disease and deadly condition in RimWorld and its DLCs, and every kind of wound. Severity is shown as a share: the disease kills when it reaches its lethal severity. A disease you race with your immunity worsens a set amount a day until you are immune, then fades; tending adds its own change a day while the tend holds, scaled by the tend's quality (the table gives it at full quality). Immunity grows faster while he rests in bed, more in a hospital bed, and slower when he is hungry, tired or old; the days here are for normal immunity. If he is immune before the disease kills him, he lives. Then what each stage of it does, how often a disease event brings it on Strive to survive (it differs by biome) and how much of the colony it strikes, and what cures it or keeps it away.",
         "group": {
           "immunity": "Diseases you race with immunity",
           "chronic": "Chronic diseases",
@@ -809,12 +829,44 @@
           "race": "The race, untended",
           "tended": "A tend, at full quality",
           "lethal": "Kills",
+          "stages": "What each stage does",
+          "catching": "How you catch it",
+          "cures": "What cures it or keeps it away",
           "wound": "Wound",
           "bleed": "Bleeding a day, a point of damage",
           "infection": "May get infected",
           "pain": "Pain, a point of damage",
           "scars": "May scar"
         },
+        "stage": "{label} (from {severity}): {effects}",
+        "stageThreatening": "{label} (from {severity}, life-threatening): {effects}",
+        "effect": {
+          "pain": "pain {value}",
+          "painFactor": "pain {value}",
+          "capacity": "{subject} {value}",
+          "capacityFactor": "{subject} {value}",
+          "capacityMax": "{subject} at most {value}",
+          "stat": "{subject} {value}",
+          "statFactor": "{subject} {value}",
+          "hunger": "hunger {value}",
+          "hungerFactor": "hunger {value}",
+          "restFactor": "tiredness {value}",
+          "partEfficiency": "the part works {value}",
+          "vomit": "vomits every {value} days on average",
+          "breaks": "a mental break every {value} days on average",
+          "death": "may die, every {value} days on average"
+        },
+        "every": "one case every {days} days on average, by biome; most often in the {biome}",
+        "victims": "strikes {low}–{high} of the colony at once",
+        "birthday": "{chance} a birthday, near the end of a life",
+        "causes": "brought on by {list}",
+        "cure": {
+          "surgery": "surgery: {label}",
+          "biosculpter": "{by}: {label} cycle",
+          "immune": "{label} keeps it away",
+          "gene": "gene: {label}"
+        },
+        "scar": "up to {chance}",
         "perDay": "{value} a day",
         "range": "{low}–{high}",
         "factor": "× {low}–{high}, drawn for each case",
@@ -827,14 +879,13 @@
         "notLethal": "no",
         "animals": "{label} (animals)",
         "wounds": "Wounds",
-        "woundsLead": "Each wound bleeds and hurts by its damage: on a colonist, a 10-damage gunshot bleeds ten times the figure here, more or less by the body part it hit. A tended wound stops bleeding. A fresh wound that may get infected rolls its chance once; a good tend and a clean room lower the odds that the infection then takes hold.",
-        "yes": "yes",
+        "woundsLead": "Each wound bleeds and hurts by its damage: on a colonist, a 10-damage gunshot bleeds ten times the figure here, more or less by the body part it hit. A tended wound stops bleeding. A fresh wound that may get infected rolls its chance once; a good tend and a clean room lower the odds that the infection then takes hold. A wound of 14 damage or more may leave a scar at the chance shown, a lighter one less, one of 4 damage or less never; on an eye or another delicate part any wound counts in full. A scar never comes on a bionic part or under one.",
         "no": "no"
       },
       "buildings": {
         "meta": "RimWorld buildings and defences: cost, hit points, beauty, work and power — Seed Archive",
         "title": "Buildings and defences",
-        "lead": "Walls, doors, beds, cover, traps, turrets, generators, heaters and coolers in RimWorld and its DLCs, with what each costs, and its hit points, beauty and work to build at normal quality. For a building made of a material, each runs from the material that gives the least to the one that gives the most. Power is what it uses, or for a generator the most it makes.",
+        "lead": "Walls, doors, beds, cover, traps, turrets, generators, heaters and coolers in RimWorld and its DLCs, with what each costs, and its hit points, beauty and work to build at normal quality. For a building made of a material, each runs from the material that gives the least to the one that gives the most. Wealth is what it adds to your colony's wealth, which sets the size of raids: its materials' value and its work, at normal quality. A bed's comfort and rest effectiveness, a heater's or cooler's heat a second (a heater gives its full heat up to 20 °C and less above), and a turret's gun stand under what it does. Power is what it uses, or for a generator the most it makes.",
         "group": {
           "wall": "Walls",
           "door": "Doors",
@@ -851,6 +902,8 @@
           "hitPoints": "Hit points",
           "beauty": "Beauty",
           "work": "Work to build",
+          "value": "Wealth",
+          "use": "What it does",
           "power": "Power",
           "research": "Research"
         },
@@ -858,7 +911,13 @@
         "stuff": "{count} {categories}",
         "costItem": "{count} {label}",
         "uses": "uses {watts, number} W",
-        "makes": "makes up to {watts, number} W"
+        "makes": "makes up to {watts, number} W",
+        "comfort": "comfort {value}",
+        "rest": "rest effectiveness {value}",
+        "heats": "gives {value, number} heat a second",
+        "cools": "draws {value, number} heat a second",
+        "heatLimit": "stops at {temperature}",
+        "gun": "{label}: {damage} × {burst}, range {range}, a burst every {cooldown} s"
       },
       "art": {
         "meta": "RimWorld art and recreation: every item and how to get it — Seed Archive",

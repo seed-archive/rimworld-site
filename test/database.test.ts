@@ -5,16 +5,19 @@ import {
   type BuildingsData,
 } from "@/components/database/BuildingsPage";
 import {
-  CreatureKind,
-  type CreaturesData,
-} from "@/components/database/Creatures";
-import {
+  CureKind,
   DiseaseKind,
   type DiseasesData,
+  StageEffectKind,
 } from "@/components/database/DiseasesPage";
 import en from "@/lib/i18n/en.json";
 import { bookOfThings, RECIPES, recipeOf } from "@/lib/rimworld/craft";
 import buildingsFile from "@/lib/rimworld/buildings.json";
+import {
+  CreatureKind,
+  type CreaturesData,
+  MECHANOID_KINDS,
+} from "@/lib/rimworld/creatures";
 import creaturesFile from "@/lib/rimworld/creatures.json";
 import diseasesFile from "@/lib/rimworld/diseases.json";
 
@@ -34,7 +37,9 @@ const message = (id: string) =>
 const { diseases, injuries } = diseasesFile as DiseasesData;
 const { buildings } = buildingsFile as BuildingsData;
 const { creatures } = creaturesFile as CreaturesData;
-const mechs = creatures.filter((c) => c.kind === CreatureKind.mechanoid);
+const mechs = creatures.filter((c) => MECHANOID_KINDS.includes(c.kind));
+const effects = diseases.flatMap((d) => d.stages.flatMap((s) => s.effects));
+const cures = diseases.flatMap((d) => d.cures);
 
 describe("the data files", () => {
   // A row of a kind its page does not draw would silently vanish.
@@ -42,6 +47,12 @@ describe("the data files", () => {
     ["diseases", diseases.map((d) => d.kind), Object.values(DiseaseKind)],
     ["buildings", buildings.map((b) => b.kind), Object.values(BuildingKind)],
     ["creatures", creatures.map((c) => c.kind), Object.values(CreatureKind)],
+    [
+      "stage effects",
+      effects.map((e) => e.kind),
+      Object.values(StageEffectKind),
+    ],
+    ["cures", cures.map((c) => c.kind), Object.values(CureKind)],
   ] as const)(
     "every row of %s is of a kind its page draws",
     (_, kinds, known) => {
@@ -68,6 +79,15 @@ describe("the data files", () => {
         c.melee.map((a) => `pages.database.creatures.damage.${a.kind}`),
       ),
     ),
+    ...Object.values(StageEffectKind).map(
+      (k) => `pages.database.diseases.effect.${k}`,
+    ),
+    ...Object.values(CureKind).map((k) => `pages.database.diseases.cure.${k}`),
+    ...new Set(
+      creatures.flatMap((c) =>
+        c.study ? [`pages.database.entities.study.${c.study.category}`] : [],
+      ),
+    ),
     ...new Set(
       [...diseases, ...injuries, ...buildings, ...creatures].map(
         (r) => `pages.database.craft.pack.${r.pack}`,
@@ -80,11 +100,47 @@ describe("the data files", () => {
 
   it("gives every range from its least to its most", () => {
     const pairs = [
-      ...buildings.flatMap((b) => [b.hitPoints, b.beauty, b.work]),
-      ...diseases.flatMap((d) => [d.deathDays, d.lasts, d.worsensFactor]),
+      ...buildings.flatMap((b) => [
+        b.hitPoints,
+        b.beauty,
+        b.work,
+        b.value,
+        b.comfort,
+        b.rest,
+      ]),
+      ...diseases.flatMap((d) => [
+        d.deathDays,
+        d.lasts,
+        d.worsensFactor,
+        d.victims,
+      ]),
     ].filter((p) => p !== null);
     const reversed = pairs.filter((p) => p[0] > p[1]);
     expect(reversed).toEqual([]);
+  });
+
+  // The page reads a disease's biomes as shortest first, and its stages from
+  // the least severity.
+  it("orders every disease's biomes and stages", () => {
+    const unordered = diseases.filter(
+      (d) =>
+        d.every.some((e, i) => i > 0 && e[1] < d.every[i - 1][1]) ||
+        d.stages.some(
+          (s, i) => i > 0 && s.severity <= d.stages[i - 1].severity,
+        ),
+    );
+    expect(unordered.map((d) => d.def)).toEqual([]);
+  });
+
+  // Only beds have comfort and rest, only heaters, coolers and fires heat,
+  // only turrets have a gun.
+  it("gives a building's use only to the kind that has it", () => {
+    const misplaced = buildings.filter(
+      (b) =>
+        (b.comfort !== null) !== (b.kind === BuildingKind.bed) ||
+        (b.gun !== null) !== (b.kind === BuildingKind.turret),
+    );
+    expect(misplaced.map((b) => b.def)).toEqual([]);
   });
 });
 
@@ -112,5 +168,14 @@ describe("the mechanoids page", () => {
   it("lists the mechs that come only as enemies too", () => {
     const hostileOnly = mechs.filter((m) => recipeOf(book, m.def) === null);
     expect(hostileOnly.map((m) => m.def)).toContain("Mech_Termite");
+  });
+
+  it("lists Odyssey's drones beside the mechs", () => {
+    const drones = mechs.filter((m) => m.kind === CreatureKind.drone);
+    expect(drones.map((m) => m.def)).toEqual([
+      "Drone_Hunter",
+      "Drone_Wasp",
+      "Drone_Sentry",
+    ]);
   });
 });

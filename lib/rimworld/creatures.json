@@ -14,6 +14,17 @@
         { "label": "head", "power": 4, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 40,
+      "bandwidth": null,
+      "containment": null,
+      "escapeDays": 120,
+      "coldBonus": true,
+      "study": { "knowledge": 1, "category": "Basic", "days": 2 },
+      "bioferrite": null,
+      "flammability": 0.7,
+      "psychic": 1,
+      "toxic": 1,
       "butchered": [],
       "killed": [],
       "meat": 31,
@@ -35,6 +46,17 @@
         { "label": "head", "power": 6, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 75,
+      "bandwidth": null,
+      "containment": null,
+      "escapeDays": 120,
+      "coldBonus": true,
+      "study": { "knowledge": 1, "category": "Basic", "days": 2 },
+      "bioferrite": null,
+      "flammability": 0.7,
+      "psychic": 1,
+      "toxic": 1,
       "butchered": [],
       "killed": [],
       "meat": 112,
@@ -56,6 +78,17 @@
         { "label": "head", "power": 7, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 150,
+      "bandwidth": null,
+      "containment": null,
+      "escapeDays": 120,
+      "coldBonus": true,
+      "study": { "knowledge": 1, "category": "Basic", "days": 2 },
+      "bioferrite": null,
+      "flammability": 0.7,
+      "psychic": 1,
+      "toxic": 1,
       "butchered": [],
       "killed": [],
       "meat": 168,
@@ -83,6 +116,17 @@
           "range": 26.9
         }
       ],
+      "turrets": [],
+      "combat": 400,
+      "bandwidth": 4,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.75,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 30, "max": 30, "hostileOnly": false },
         { "label": "plasteel", "min": 10, "max": 10, "hostileOnly": false }
@@ -109,6 +153,17 @@
         { "label": "minigun", "damage": 10, "burst": 25, "range": 30.9 },
         { "label": "unique minigun", "damage": 10, "burst": 25, "range": 30.9 }
       ],
+      "turrets": [],
+      "combat": 400,
+      "bandwidth": 4,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.75,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 30, "max": 30, "hostileOnly": false },
         { "label": "plasteel", "min": 10, "max": 10, "hostileOnly": false }
@@ -134,6 +189,17 @@
       "guns": [
         { "label": "inferno cannon", "damage": null, "burst": 1, "range": 26.9 }
       ],
+      "turrets": [],
+      "combat": 400,
+      "bandwidth": 4,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.75,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 30, "max": 30, "hostileOnly": false },
         { "label": "plasteel", "min": 10, "max": 10, "hostileOnly": false }
@@ -166,6 +232,17 @@
           "range": 32.9
         }
       ],
+      "turrets": [],
+      "combat": 190,
+      "bandwidth": 3,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.5,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
       ],
@@ -189,6 +266,17 @@
         { "label": "head", "power": 9, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 150,
+      "bandwidth": 2,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.5,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
       ],
@@ -214,6 +302,17 @@
       "guns": [
         { "label": "needle gun", "damage": 15, "burst": 1, "range": 44.9 }
       ],
+      "turrets": [],
+      "combat": 110,
+      "bandwidth": 2,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.5,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
       ],
@@ -238,6 +337,17 @@
       "guns": [
         { "label": "thump cannon", "damage": 9, "burst": 1, "range": 24.9 }
       ],
+      "turrets": [],
+      "combat": 110,
+      "bandwidth": 1,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.75,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 30, "max": 30, "hostileOnly": false },
         { "label": "plasteel", "min": 10, "max": 10, "hostileOnly": false }
@@ -266,6 +376,17 @@
         }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 250,
+      "bandwidth": 3,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.5,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 20, "max": 20, "hostileOnly": false },
         { "label": "plasteel", "min": 10, "max": 10, "hostileOnly": false }
@@ -291,6 +412,17 @@
       "guns": [
         { "label": "mini-shotgun", "damage": 10, "burst": 1, "range": 12.9 }
       ],
+      "turrets": [],
+      "combat": 45,
+      "bandwidth": 1,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.5,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 10, "max": 10, "hostileOnly": false }
       ],
@@ -313,6 +445,17 @@
         { "label": "head", "power": 6, "cooldown": 2.6, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 10,
+      "bandwidth": 1,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.5,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 10, "max": 10, "hostileOnly": false }
       ],
@@ -336,6 +479,17 @@
         { "label": "torso", "power": 10, "cooldown": 2.9, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 10,
+      "bandwidth": 1,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.5,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 10, "max": 10, "hostileOnly": false }
       ],
@@ -358,6 +512,17 @@
         { "label": "head", "power": 6, "cooldown": 2.6, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 10,
+      "bandwidth": 1,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.5,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 10, "max": 10, "hostileOnly": false }
       ],
@@ -381,6 +546,17 @@
         { "label": "blade", "power": 8, "cooldown": 2, "kind": "Cut" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 10,
+      "bandwidth": 1,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.5,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 10, "max": 10, "hostileOnly": false }
       ],
@@ -403,6 +579,17 @@
         { "label": "head", "power": 6, "cooldown": 2.6, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 10,
+      "bandwidth": 1,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.5,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 10, "max": 10, "hostileOnly": false }
       ],
@@ -425,6 +612,17 @@
         { "label": "head", "power": 6, "cooldown": 2.6, "kind": "Blunt" }
       ],
       "guns": [{ "label": "spiner", "damage": 12, "burst": 1, "range": 6.9 }],
+      "turrets": [],
+      "combat": 10,
+      "bandwidth": 1,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.5,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 10, "max": 10, "hostileOnly": false }
       ],
@@ -447,6 +645,17 @@
         { "label": "head", "power": 6, "cooldown": 2.6, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 10,
+      "bandwidth": 1,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.5,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 10, "max": 10, "hostileOnly": false }
       ],
@@ -472,6 +681,17 @@
       "guns": [
         { "label": "needle launcher", "damage": 15, "burst": 1, "range": 24.9 }
       ],
+      "turrets": [],
+      "combat": 150,
+      "bandwidth": 2,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.5,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
       ],
@@ -497,6 +717,17 @@
       "guns": [
         { "label": "beam graser", "damage": null, "burst": 5, "range": 24.9 }
       ],
+      "turrets": [],
+      "combat": 150,
+      "bandwidth": 3,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.5,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
       ],
@@ -527,6 +758,17 @@
           "range": 4.9
         }
       ],
+      "turrets": [],
+      "combat": 75,
+      "bandwidth": 1,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.5,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
       ],
@@ -551,6 +793,17 @@
       "guns": [
         { "label": "toxic needle gun", "damage": 25, "burst": 1, "range": 44.9 }
       ],
+      "turrets": [],
+      "combat": 600,
+      "bandwidth": 2,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.5,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
       ],
@@ -580,6 +833,24 @@
         { "label": "head", "power": 12, "cooldown": 2, "kind": "Demolish" }
       ],
       "guns": [],
+      "turrets": [
+        {
+          "label": "charge blaster turret",
+          "damage": 15,
+          "burst": 1,
+          "range": 44.9
+        }
+      ],
+      "combat": 250,
+      "bandwidth": 5,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.75,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 50, "max": 50, "hostileOnly": false },
         { "label": "plasteel", "min": 20, "max": 20, "hostileOnly": false }
@@ -603,6 +874,24 @@
         { "label": "head", "power": 4, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [
+        {
+          "label": "charge blaster turret",
+          "damage": 15,
+          "burst": 1,
+          "range": 44.9
+        }
+      ],
+      "combat": 600,
+      "bandwidth": 5,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.75,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 50, "max": 50, "hostileOnly": false },
         { "label": "plasteel", "min": 20, "max": 20, "hostileOnly": false }
@@ -635,6 +924,24 @@
           "range": 18.9
         }
       ],
+      "turrets": [
+        {
+          "label": "charge blaster turret",
+          "damage": 15,
+          "burst": 1,
+          "range": 44.9
+        }
+      ],
+      "combat": 500,
+      "bandwidth": 5,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.75,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 50, "max": 50, "hostileOnly": false },
         { "label": "plasteel", "min": 20, "max": 20, "hostileOnly": false }
@@ -658,6 +965,17 @@
       "speed": 0,
       "melee": [],
       "guns": [],
+      "turrets": [],
+      "combat": 800,
+      "bandwidth": null,
+      "containment": null,
+      "escapeDays": -1,
+      "coldBonus": false,
+      "study": { "knowledge": 2.5, "category": "Advanced", "days": 2 },
+      "bioferrite": 7.2,
+      "flammability": 0,
+      "psychic": 1,
+      "toxic": 1,
       "butchered": [],
       "killed": [
         { "label": "shard", "min": 2, "max": 2, "hostileOnly": false },
@@ -690,6 +1008,17 @@
         { "label": "head", "power": 9, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 300,
+      "bandwidth": null,
+      "containment": 110,
+      "escapeDays": 60,
+      "coldBonus": false,
+      "study": { "knowledge": 4, "category": "Advanced", "days": 2 },
+      "bioferrite": 4,
+      "flammability": 2,
+      "psychic": 1.5,
+      "toxic": 1,
       "butchered": [],
       "killed": [
         { "label": "bioferrite", "min": 10, "max": 20, "hostileOnly": false },
@@ -713,6 +1042,17 @@
         { "label": "head", "power": 3, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 300,
+      "bandwidth": null,
+      "containment": 80,
+      "escapeDays": 45,
+      "coldBonus": false,
+      "study": { "knowledge": 3, "category": "Advanced", "days": 2 },
+      "bioferrite": 4,
+      "flammability": 0,
+      "psychic": 2,
+      "toxic": 1,
       "butchered": [],
       "killed": [],
       "meat": 0,
@@ -734,6 +1074,17 @@
         { "label": "head", "power": 3, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 70,
+      "bandwidth": null,
+      "containment": 30,
+      "escapeDays": 60,
+      "coldBonus": false,
+      "study": { "knowledge": 1.5, "category": "Basic", "days": 2 },
+      "bioferrite": 1.6,
+      "flammability": 0.7,
+      "psychic": 2,
+      "toxic": 0.5,
       "butchered": [],
       "killed": [],
       "meat": 56,
@@ -756,6 +1107,17 @@
         { "label": "head", "power": 9, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 80,
+      "bandwidth": null,
+      "containment": 60,
+      "escapeDays": 50,
+      "coldBonus": false,
+      "study": { "knowledge": 1, "category": "Advanced", "days": 2 },
+      "bioferrite": 3,
+      "flammability": 0.7,
+      "psychic": 1,
+      "toxic": 0.5,
       "butchered": [],
       "killed": [],
       "meat": 70,
@@ -774,6 +1136,17 @@
       "speed": 0,
       "melee": [],
       "guns": [],
+      "turrets": [],
+      "combat": 100,
+      "bandwidth": null,
+      "containment": null,
+      "escapeDays": -1,
+      "coldBonus": false,
+      "study": { "knowledge": 3, "category": "Advanced", "days": 2 },
+      "bioferrite": 3,
+      "flammability": 0,
+      "psychic": 1,
+      "toxic": 1,
       "butchered": [],
       "killed": [
         {
@@ -803,6 +1176,17 @@
         { "label": "head", "power": 3, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 75,
+      "bandwidth": null,
+      "containment": 60,
+      "escapeDays": 60,
+      "coldBonus": false,
+      "study": { "knowledge": 2, "category": "Basic", "days": 2 },
+      "bioferrite": 3,
+      "flammability": 0.7,
+      "psychic": 2,
+      "toxic": 0,
       "butchered": [],
       "killed": [],
       "meat": 140,
@@ -824,6 +1208,17 @@
         { "label": "teeth", "power": 15, "cooldown": 2.5, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 250,
+      "bandwidth": null,
+      "containment": 90,
+      "escapeDays": 60,
+      "coldBonus": false,
+      "study": { "knowledge": 2, "category": "Advanced", "days": 2 },
+      "bioferrite": 4,
+      "flammability": 0.7,
+      "psychic": 2,
+      "toxic": 0.5,
       "butchered": [],
       "killed": [],
       "meat": 280,
@@ -846,6 +1241,17 @@
         { "label": "head", "power": 11, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 135,
+      "bandwidth": null,
+      "containment": 70,
+      "escapeDays": 60,
+      "coldBonus": false,
+      "study": { "knowledge": 1, "category": "Advanced", "days": 2 },
+      "bioferrite": 3.22,
+      "flammability": 0.7,
+      "psychic": 1,
+      "toxic": 0.5,
       "butchered": [],
       "killed": [],
       "meat": 151,
@@ -867,6 +1273,17 @@
         { "label": "head", "power": 3, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 360,
+      "bandwidth": null,
+      "containment": 75,
+      "escapeDays": 60,
+      "coldBonus": true,
+      "study": { "knowledge": 2.5, "category": "Advanced", "days": 2 },
+      "bioferrite": 7,
+      "flammability": 1.25,
+      "psychic": 1,
+      "toxic": 0.5,
       "butchered": [],
       "killed": [],
       "meat": 245,
@@ -888,6 +1305,17 @@
         { "label": "head", "power": 3, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 70,
+      "bandwidth": null,
+      "containment": 50,
+      "escapeDays": 60,
+      "coldBonus": true,
+      "study": { "knowledge": 2, "category": "Basic", "days": 2 },
+      "bioferrite": 2,
+      "flammability": 1.25,
+      "psychic": 1,
+      "toxic": 0.5,
       "butchered": [],
       "killed": [],
       "meat": 70,
@@ -909,6 +1337,17 @@
         { "label": "head", "power": 3, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 90,
+      "bandwidth": null,
+      "containment": 40,
+      "escapeDays": 60,
+      "coldBonus": true,
+      "study": { "knowledge": 2, "category": "Basic", "days": 2 },
+      "bioferrite": 2,
+      "flammability": 1.25,
+      "psychic": 1,
+      "toxic": 0.5,
       "butchered": [],
       "killed": [],
       "meat": 70,
@@ -930,6 +1369,17 @@
         { "label": "head", "power": 3, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 25,
+      "bandwidth": null,
+      "containment": 20,
+      "escapeDays": 60,
+      "coldBonus": true,
+      "study": { "knowledge": 1, "category": "Basic", "days": 2 },
+      "bioferrite": 1.2,
+      "flammability": 1.25,
+      "psychic": 1,
+      "toxic": 0.5,
       "butchered": [],
       "killed": [],
       "meat": 42,
@@ -951,6 +1401,17 @@
         { "label": "head", "power": 3, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 650,
+      "bandwidth": null,
+      "containment": null,
+      "escapeDays": 60,
+      "coldBonus": true,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 1.25,
+      "psychic": 0.5,
+      "toxic": 0.8,
       "butchered": [],
       "killed": [
         { "label": "shard", "min": 3, "max": 3, "hostileOnly": false },
@@ -975,6 +1436,17 @@
         { "label": "head", "power": 4, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 25,
+      "bandwidth": null,
+      "containment": null,
+      "escapeDays": 120,
+      "coldBonus": true,
+      "study": { "knowledge": 1, "category": "Basic", "days": 2 },
+      "bioferrite": null,
+      "flammability": 0.7,
+      "psychic": 1,
+      "toxic": 1,
       "butchered": [],
       "killed": [],
       "meat": 31,
@@ -996,6 +1468,17 @@
         { "label": "head", "power": 14, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 500,
+      "bandwidth": null,
+      "containment": null,
+      "escapeDays": 120,
+      "coldBonus": true,
+      "study": { "knowledge": 1, "category": "Basic", "days": 2 },
+      "bioferrite": null,
+      "flammability": 0.7,
+      "psychic": 1,
+      "toxic": 1,
       "butchered": [
         {
           "label": "insect jelly",
@@ -1024,10 +1507,128 @@
         { "label": "head", "power": 4, "cooldown": 2, "kind": "Blunt" }
       ],
       "guns": [],
+      "turrets": [],
+      "combat": 55,
+      "bandwidth": null,
+      "containment": null,
+      "escapeDays": 120,
+      "coldBonus": true,
+      "study": { "knowledge": 1, "category": "Basic", "days": 2 },
+      "bioferrite": null,
+      "flammability": 0.7,
+      "psychic": 1,
+      "toxic": 1,
       "butchered": [],
       "killed": [],
       "meat": 84,
       "meatLabel": "insect meat",
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Drone_Hunter",
+      "label": "hunter drone",
+      "pack": "Odyssey",
+      "kind": "drone",
+      "body": 0.7,
+      "health": 0.35,
+      "armour": [0.25, 0.05, 1.5],
+      "speed": 3.4,
+      "melee": [
+        { "label": "shell spike", "power": 6, "cooldown": 2.6, "kind": "Stab" }
+      ],
+      "guns": [],
+      "turrets": [],
+      "combat": 75,
+      "bandwidth": null,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0,
+      "toxic": 1,
+      "butchered": [
+        { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
+      ],
+      "killed": [
+        { "label": "machine bits", "min": 4, "max": 4, "hostileOnly": false }
+      ],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Drone_Wasp",
+      "label": "wasp",
+      "pack": "Odyssey",
+      "kind": "drone",
+      "body": 0.25,
+      "health": 0.35,
+      "armour": [0.25, 0.05, 1.5],
+      "speed": 5.8,
+      "melee": [
+        { "label": "stinger", "power": 6, "cooldown": 2.4, "kind": "Stab" }
+      ],
+      "guns": [],
+      "turrets": [],
+      "combat": 25,
+      "bandwidth": null,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0,
+      "toxic": 1,
+      "butchered": [
+        { "label": "steel", "min": 5, "max": 5, "hostileOnly": false }
+      ],
+      "killed": [
+        { "label": "machine bits", "min": 4, "max": 4, "hostileOnly": false }
+      ],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Drone_Sentry",
+      "label": "sentry drone",
+      "pack": "Odyssey",
+      "kind": "drone",
+      "body": 1,
+      "health": 1.3,
+      "armour": [0.45, 0.15, 1.5],
+      "speed": 2.9,
+      "melee": [
+        { "label": "shell spike", "power": 6, "cooldown": 2.6, "kind": "Stab" }
+      ],
+      "guns": [
+        { "label": "scattergun", "damage": 13, "burst": 1, "range": 19.9 }
+      ],
+      "turrets": [],
+      "combat": 75,
+      "bandwidth": null,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0,
+      "toxic": 1,
+      "butchered": [
+        { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
+      ],
+      "killed": [
+        { "label": "machine bits", "min": 4, "max": 4, "hostileOnly": false }
+      ],
+      "meat": 0,
+      "meatLabel": null,
       "leather": 0,
       "leatherLabel": null
     },
@@ -1053,6 +1654,17 @@
         },
         { "label": "beam repeater", "damage": 5, "burst": 30, "range": 21.9 }
       ],
+      "turrets": [],
+      "combat": 110,
+      "bandwidth": 2,
+      "containment": null,
+      "escapeDays": null,
+      "coldBonus": false,
+      "study": null,
+      "bioferrite": null,
+      "flammability": 0,
+      "psychic": 0.5,
+      "toxic": 1,
       "butchered": [
         { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
       ],

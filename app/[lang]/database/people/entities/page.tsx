@@ -1,12 +1,9 @@
 import type { Metadata } from "next";
 
-import {
-  CreatureKind,
-  type CreaturesData,
-} from "@/components/database/Creatures";
 import { EntitiesPage } from "@/components/database/EntitiesPage";
 import { alternates } from "@/lib/alternates";
 import { serverFormat } from "@/lib/i18n/server";
+import { type CreaturesData, MECHANOID_KINDS } from "@/lib/rimworld/creatures";
 import creatures from "@/lib/rimworld/creatures.json";
 
 export async function generateMetadata(
@@ -21,9 +18,9 @@ export async function generateMetadata(
 }
 
 export default function EntitiesDatabasePage() {
-  // The mechanoids have their own page.
+  // The mechanoids and drones have their own page.
   const list = (creatures as CreaturesData).creatures.filter(
-    (c) => c.kind !== CreatureKind.mechanoid,
+    (c) => !MECHANOID_KINDS.includes(c.kind),
   );
   return <EntitiesPage creatures={list} />;
 }

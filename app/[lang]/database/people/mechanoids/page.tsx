@@ -1,13 +1,10 @@
 import type { Metadata } from "next";
 
-import {
-  CreatureKind,
-  type CreaturesData,
-} from "@/components/database/Creatures";
 import { MechanoidsPage } from "@/components/database/MechanoidsPage";
 import { alternates } from "@/lib/alternates";
 import { serverFormat } from "@/lib/i18n/server";
 import { bookOfThings } from "@/lib/rimworld/craft";
+import { type CreaturesData, MECHANOID_KINDS } from "@/lib/rimworld/creatures";
 import creatures from "@/lib/rimworld/creatures.json";
 
 export async function generateMetadata(
@@ -22,8 +19,8 @@ export async function generateMetadata(
 }
 
 export default function MechanoidsDatabasePage() {
-  const mechs = (creatures as CreaturesData).creatures.filter(
-    (c) => c.kind === CreatureKind.mechanoid,
+  const mechs = (creatures as CreaturesData).creatures.filter((c) =>
+    MECHANOID_KINDS.includes(c.kind),
   );
   return (
     <MechanoidsPage

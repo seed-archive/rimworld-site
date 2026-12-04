@@ -15,6 +15,7 @@ import {
   PackNote,
   useNameFilter,
 } from "@/components/database/Filters";
+import type { Gun } from "@/lib/rimworld/creatures";
 
 // The buildings as the RimWorld generator writes them
 // (`lib/rimworld/buildings.json`), each keyed by the game's def.
@@ -40,6 +41,19 @@ export type Building = {
   hitPoints: number[];
   beauty: number[];
   work: number[];
+  // The wealth it adds to the colony, from the cheapest material to the
+  // dearest.
+  value: number[];
+  // A bed's comfort and rest effectiveness.
+  comfort: number[] | null;
+  rest: number[] | null;
+  // Heat a second it gives (below 0 it cools), and the temperature it stops
+  // at.
+  heat: number | null;
+  heatLimit: number | null;
+  // A turret's gun, and the seconds between its bursts.
+  gun: Gun | null;
+  gunCooldown: number | null;
   // Watts used above 0, made (at most) below 0.
   power: number | null;
   research: string | null;
@@ -52,6 +66,8 @@ const HEADS = [
   "hitPoints",
   "beauty",
   "work",
+  "value",
+  "use",
   "power",
   "research",
 ] as const;
@@ -65,12 +81,15 @@ export interface IBuildingsPageProps {
 export function BuildingsPage({ data }: IBuildingsPageProps) {
   const intl = useIntl();
   const { control, shown, packs } = useNameFilter(data.buildings);
-  const range = (pair: number[]) =>
+  const range = (
+    pair: number[],
+    format = (v: number) => intl.formatNumber(v, { maximumFractionDigits: 2 }),
+  ) =>
     pair[0] === pair[1]
-      ? intl.formatNumber(pair[0])
+      ? format(pair[0])
       : intl.formatMessage(
           { id: "pages.database.buildings.range" },
-          { low: pair[0], high: pair[1] },
+          { low: format(pair[0]), high: format(pair[1]) },
         );
   const cost = (b: Building) => [
     ...(b.stuff
@@ -92,6 +111,68 @@ export function BuildingsPage({ data }: IBuildingsPageProps) {
         { count: c.count, label: c.label },
       ),
     ),
+  ];
+  const pctRange = (pair: number[]) =>
+    range(pair, (v) => intl.formatNumber(v, { style: "percent" }));
+  // What it does for the colony: a bed's comfort and rest, a heater's or a
+  // cooler's heat, a turret's gun.
+  const use = (b: Building) => [
+    ...(b.comfort
+      ? [
+          intl.formatMessage(
+            { id: "pages.database.buildings.comfort" },
+            { value: range(b.comfort) },
+          ),
+        ]
+      : []),
+    ...(b.rest
+      ? [
+          intl.formatMessage(
+            { id: "pages.database.buildings.rest" },
+            { value: pctRange(b.rest) },
+          ),
+        ]
+      : []),
+    ...(b.heat !== null
+      ? [
+          intl.formatMessage(
+            {
+              id:
+                b.heat < 0
+                  ? "pages.database.buildings.cools"
+                  : "pages.database.buildings.heats",
+            },
+            { value: Math.abs(b.heat) },
+          ),
+        ]
+      : []),
+    ...(b.heatLimit !== null
+      ? [
+          intl.formatMessage(
+            { id: "pages.database.buildings.heatLimit" },
+            {
+              temperature: intl.formatNumber(b.heatLimit, {
+                style: "unit",
+                unit: "celsius",
+              }),
+            },
+          ),
+        ]
+      : []),
+    ...(b.gun
+      ? [
+          intl.formatMessage(
+            { id: "pages.database.buildings.gun" },
+            {
+              label: b.gun.label,
+              damage: b.gun.damage ?? "—",
+              burst: b.gun.burst,
+              range: b.gun.range ?? "—",
+              cooldown: b.gunCooldown ?? "—",
+            },
+          ),
+        ]
+      : []),
   ];
   const sorted = [...shown].sort((a, b) => a.label.localeCompare(b.label));
   return (
@@ -132,6 +213,12 @@ export function BuildingsPage({ data }: IBuildingsPageProps) {
                       <TableCell align="right">{range(b.hitPoints)}</TableCell>
                       <TableCell align="right">{range(b.beauty)}</TableCell>
                       <TableCell align="right">{range(b.work)}</TableCell>
+                      <TableCell align="right">{range(b.value)}</TableCell>
+                      <TableCell>
+                        {use(b).map((line) => (
+                          <div key={line}>{line}</div>
+                        ))}
+                      </TableCell>
                       <TableCell>
                         {b.power !== null && (
                           <FormattedMessage
