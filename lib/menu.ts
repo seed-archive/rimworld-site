@@ -108,6 +108,7 @@ export const MENU: MenuItem[] = [
       markdownPage("guides", "world", "relations", "relations"),
       markdownPage("guides", "world", "trade", "trade"),
       markdownPage("guides", "world", "caravans", "caravans"),
+      markdownPage("guides", "world", "roads", "roads"),
       // A group a DLC (the owner, 2026-11-30): what each expansion adds, its
       // mechanics on its own pages; the base game's pages link into them.
       markdownPage("guides", "royalty", "empire", "empire"),
