@@ -2,7 +2,7 @@
 
 **How does wealth make raids bigger?** A raid's strength comes from your wealth, with buildings counted at half, plus a share for each colonist, scaled by the difficulty; a typical colony of five on Strive to survive can first meet raiders dropping in pods at the map's edge at about 21,800 wealth, pods into the middle of the base at about 56,000, infestations at about 73,000, sieges at about 90,000 and sappers and breachers at about 124,000.
 
-The game counts a raid's strength in raid points, and each kind of threat can only be chosen once a raid is worth enough of them. The storyteller picks the moment ([how the three differ](/guides/first-colony/storytellers)); the points come from your colony the same way for all three, with Randy multiplying each threat's points by a random 0.5 to 1.5 on top. Your wealth is in the History tab, in three lines: items, buildings and creatures. The [raid size calculator](/tools/raid-size) takes those three numbers and gives your colony's points and every line below.
+The game counts a raid's strength in [raid points](/guides/first-colony/words#what-comes-at-you), and each kind of threat can only be chosen once a raid is worth enough of them. The storyteller picks the moment ([how the three differ](/guides/first-colony/storytellers)); the points come from your colony the same way for all three, with Randy multiplying each threat's points by a random 0.5 to 1.5 on top. Your wealth is in the History tab, in three lines: items, buildings and creatures. The [raid size calculator](/tools/raid-size) takes those three numbers and gives your colony's points and every line below.
 
 ## What counts
 

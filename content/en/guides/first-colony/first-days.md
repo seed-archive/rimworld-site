@@ -34,7 +34,7 @@ A tribe pays half again for medieval research and double for industrial. A colon
 | [Smithing](/database/colony/research#Smithing)                  | half the way to machining, with electricity the other half                                                                     | 1,050              | about 88                           |
 | [Electricity](/database/colony/research#Electricity)            | power, lamps, heaters, and every industrial project after it                                                                   | 3,200              | about 270                          |
 
-Take complex furniture first: it is cheap and pays every night. Complex clothing comes second if your tile has a winter, because tribal clothing alone does not get a colonist through a hard frost (below). Electricity is about 270 hours at the bench for a tribe; leave it until the colony runs without you.
+Take complex furniture first: it is cheap and pays every night. Complex clothing comes second if your tile has a winter, because tribal clothing alone does not get a colonist through a hard frost (below; [how fast the cold kills](/guides/first-colony/temperature#how-fast-do-the-cold-and-the-heat-kill)). Electricity is about 270 hours at the bench for a tribe; leave it until the colony runs without you.
 
 Crashlanded starts with all of these but the bows and smithing, so its first research goes to what your tile lacks, not to the basics.
 
@@ -63,12 +63,12 @@ What raises the raids is your wealth; at what wealth each new threat opens is on
 
 ## When does the first winter come, and what does it take?
 
-Unless you pick the season, the game lands you at the start of your tile's warm season. On a tile that has a winter, its coldest day falls 30 to 60 days after landing: the 6th of Decembary north of the equator, the 6th of Jugust south of it, give or take a few days of weather. Read the date at the top of your screen and count; the first two weeks are the time to get ready for it. Each day also swings 7 °C above and below its mean, so nights are 14 °C colder than afternoons.
+Unless you pick the season, the game lands you at the start of your tile's warm season. On a tile that has a winter, its coldest day falls 30 to 60 days after landing: the 6th of Decembary north of the equator, the 6th of Jugust south of it ([the quadrums](/guides/first-colony/words#time)), give or take a few days of weather. Read the date at the top of your screen and count; the first two weeks are the time to get ready for it. Each day also swings 7 °C above and below its mean, so nights are 14 °C colder than afternoons.
 
 Three things carry a colony through:
 
 - **Food stored in summer.** Crops stop growing at 0 °C and die a little colder ([the growing season](/guides/first-colony/landing-site#the-growing-season)); plant so the harvest outlasts the cold.
-- **Clothes.** A colonist is comfortable from 16 °C down to however much his clothes add, and gets hypothermia 10 °C below that. Tribal clothing of cloth keeps him comfortable to about 6 °C and safe to about −4 °C; a cloth parka, to −20 and −30, and quality stretches that: a good parka about 4 °C further, a masterwork 18, a legendary nearly 30. Parkas need a tailoring bench, which is why complex clothing comes so early for a tribe.
-- **Fire and its wood.** A campfire heats a room up to 28 °C and burns 10 wood a day; a torch, 2 a day. Thirty cold days by one campfire take 300 wood. A tribe can sow trees from the start, by a grower of Plants 6 or more: a poplar takes about 27 days to grow and gives 27 wood when cut full-grown, half that if you cut it at the earliest, so a dozen tiles sown in your first week heat one room through the winter.
+- **Clothes.** Tribal clothing of cloth keeps a colonist safe only to about −4 °C; a cloth parka to about −30, and quality stretches that: a good parka about 4 °C further, a masterwork 18, a legendary nearly 30 ([what clothes add](/guides/first-colony/temperature#what-do-clothes-add)). Parkas need a tailoring bench, which is why complex clothing comes so early for a tribe.
+- **Fire and its wood.** A campfire burns 10 wood a day and a torch 2 ([how much each heats](/guides/first-colony/temperature#how-many-heaters-does-a-room-need)). Thirty cold days by one campfire take 300 wood. A tribe can sow trees from the start, by a grower of Plants 6 or more: a poplar takes about 27 days to grow and gives 27 wood when cut full-grown, half that if you cut it at the earliest, so a dozen tiles sown in your first week heat one room through the winter.
 
 With a roof, beds and the first raider in a cell, the colony stands. What it eats next, and how much to grow, is on [food](/guides/first-colony/food).

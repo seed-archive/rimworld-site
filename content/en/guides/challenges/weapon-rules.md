@@ -14,7 +14,7 @@ The [brawler](/database/people/traits#Brawler) is made for this rule. A brawler 
 
 Genes shift the same odds. The xenotypes with [strong melee damage](/database/people/genes#MeleeDamage_Strong) (dirtmoles, yttakin, Neanderthals) and the hussar, great at both, belong in the melee line; starjacks and impids are weak at it ([every xenotype](/guides/biotech/xenotypes#the-xenotypes-at-a-glance)). Recruit for the rule you set.
 
-> **Ideology** A melee specialist (a role for the Raider or Supremacist meme, Melee 6 or more) can never take a ranged weapon, hits and dodges as though seven levels better, and has the berserk trance; he will not craft, cook, farm, mine, build or hunt.
+> **Ideology** A melee specialist (a [role](/guides/ideology/ideoligion#roles) for the Raider or Supremacist meme, Melee 6 or more) can never take a ranged weapon, hits and dodges as though seven levels better, and has the berserk trance; he will not craft, cook, farm, mine, build or hunt.
 
 ## A colony with no guns in hand
 

@@ -42,18 +42,18 @@ Most disasters are drawn by the storyteller as ordinary events, in the same pool
 | ----------------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | Cold snap, 1.5–3.5 days                               | while the season's temperature is above 0 and below 15 °C                                    |
 | Heat wave, 1.5–3.5 days                               | while the season's temperature is 20 °C or more, never during a cold snap or volcanic winter |
-| Toxic fallout, 2.5–10.5 days                          | from day 60, at most every 90 days; live on [stored food](/guides/first-colony/food)          |
-| Volcanic winter, 7.5–40 days                          | from day 60, rarely, at most every 140 days; live on [stored food](/guides/first-colony/food) |
+| Toxic fallout, 2.5–10.5 days                          | from day 60, at most every 90 days                                                           |
+| Volcanic winter, 7.5–40 days                          | from day 60, rarely, at most every 140 days                                                  |
 | Solar flare, eclipse, flashstorm, psychic drone       | any time, for hours to a day ([what cuts the power](/guides/first-colony/power))             |
 | Seasonal flooding (Odyssey)                           | on a tile with a river, in spring, above −7 °C                                               |
-| Drought (Odyssey), 6–10 days                          | on grassland, at most every 40 days, after four days without rain; every plant but hydroponic crops and cave plants grows at 30 % of its speed until rain ends it ([crops](/guides/first-colony/crops)) |
+| Drought (Odyssey), 6–10 days                          | on grassland, at most every 40 days, after four days without rain, until rain ends it        |
 | Volcanic ash (Odyssey), 2–4 days, and volcanic debris | on a lava field, from day 15                                                                 |
 | Lava (Odyssey)                                        | on a lava field                                                                              |
 | Acidic smog (Biotech), 1–2 days                       | from day 15, the more often the more polluted the tiles around you ([pollution](/guides/biotech/pollution)) |
 
 Community builder and Peaceful turn off the extreme weather among these ([which events](/guides/first-colony/difficulty#your-colonists)).
 
-Your tile settles most of these before you place a wall, so read it on the [planet tool](/tools/globe) first. Toxic fallout and volcanic winter can come anywhere from day 60 and last longest, so keep food stored ahead of them.
+Your tile settles most of these before you place a wall, so read it on the [planet tool](/tools/globe) first. Toxic fallout and volcanic winter can come anywhere from day 60 and last longest; what each disaster does to your colonists, crops and food, and how to sit it out, is on [temperature and weather](/guides/first-colony/temperature#heat-waves-and-cold-snaps).
 
 ## Every other danger
 
@@ -70,7 +70,7 @@ Your tile settles most of these before you place a wall, so read it on the [plan
 
 **Small threats:** a single mad animal (a wild animal within the threat's strength), and with Anomaly a ghoul or a few shamblers.
 
-**Diseases** come as their own events: flu, plague, malaria, sleeping sickness, gut worms, muscle parasites, fibrous and sensory mechanites and organ decay, with Royalty paralytic abasia and blood rot; animals catch flu and plague. Which ones your biome brings is on the [landing site](/guides/first-colony/landing-site); keep medicine stored for them.
+**Diseases** come as their own events, and animals catch flu and plague too. Which ones kill and how to win against them is on [wounds and disease](/guides/raids/wounds-and-disease#who-wins-the-immunity-race), which ones your biome brings on the [landing site](/guides/first-colony/landing-site).
 
 ## Manhunter packs
 

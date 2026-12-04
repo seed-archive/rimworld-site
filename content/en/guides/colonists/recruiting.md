@@ -57,7 +57,7 @@ Those are 8 days after your last new colonist, on Adventure story and harder; ri
 
 ## When does a rescued stranger join?
 
-A downed stranger with no faction, carried to a bed and tended, decides when he stands up: he joins half the time on a mild day, and **always** if he stands up in cold or heat outside his safe range (deadly weather, not merely uncomfortable), toxic fallout or (Biotech) acidic smog. His answer is fixed when he arrives, so reloading never changes it; the weather does. Refugee pods bring a stranger with no faction two times in five; the rest belong to a faction, and you can only send them home for goodwill or capture them.
+A downed stranger with no faction, carried to a bed and tended, decides when he stands up: he joins half the time on a mild day, and **always** if he stands up in cold or heat outside his [safe range](/guides/first-colony/temperature#how-warm-does-a-colonist-need-to-be) (deadly weather, not merely uncomfortable), toxic fallout or (Biotech) acidic smog. His answer is fixed when he arrives, so reloading never changes it; the weather does. Refugee pods bring a stranger with no faction two times in five; the rest belong to a faction, and you can only send them home for goodwill or capture them.
 
 ## Refugees, chased joiners and quest sites
 

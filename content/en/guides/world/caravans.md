@@ -23,7 +23,7 @@ Winter counts from 5 °C down and is complete at 0 °C. A road halves the cost o
 
 **Mounts.** A [horse](/database/people/animals#Horse) or a [thrumbo](/database/people/animals#Thrumbo) carries its rider 1.6 times as fast, an [alpha thrumbo](/database/people/animals#AlphaThrumbo) (Odyssey) twice, a [dromedary](/database/people/animals#Dromedary), [donkey](/database/people/animals#Donkey), [elephant](/database/people/animals#Elephant) or [mastodon](/database/people/animals#Mastodon) (Odyssey) 1.3 times, though the two thrumbos carry no packs; the caravan moves at the average of its people's mounts ([one animal a person](/guides/colonists/taming#which-animal-for-which-job)). Load, mounts and road multiply: three people on three horses, half-loaded, on a road over flat ground cross about 43 tiles a day, five times a loaded walker off the road.
 
-**A precept** (Ideology and Odyssey): an ideoligion with Nomadic: desired makes its colonists' caravans 30 % faster, and one such colonist in a caravan is enough.
+**A precept** (Ideology and Odyssey): an [ideoligion](/guides/ideology/ideoligion) with Nomadic: desired makes its colonists' caravans 30 % faster, and one such colonist in a caravan is enough.
 
 ## How much to carry, and on what
 

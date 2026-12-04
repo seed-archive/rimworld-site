@@ -1,6 +1,6 @@
 # RimWorld mole people: a colony that lives and fights in the dark
 
-**Can a colony live under a mountain, eat fungus and fight better in the dark?** Yes, with Ideology. Take the darkness meme with its precept "we fight better in the dark", dig in under the rock, and grow nutrifungus, which needs no light at all. What you cannot have as well is blind colonists: the blindsight meme and the darkness meme exclude each other, so a mole colony sees.
+**Can a colony live under a mountain, eat fungus and fight better in the dark?** Yes, with Ideology. Take the darkness [meme](/guides/ideology/ideoligion#what-an-ideoligion-is-made-of) with its precept "we fight better in the dark", dig in under the rock, and grow nutrifungus, which needs no light at all. What you cannot have as well is blind colonists: the blindsight meme and the darkness meme exclude each other, so a mole colony sees.
 
 ## What the dark gives your fighters
 
