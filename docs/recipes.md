@@ -60,9 +60,12 @@ sorted by the item's name.
   - its work as the game shows it on a bill, the work amount over `WORK_SHOWN_PER` rounded up;
   - "Makes a quality item", linking the crafting guide, for a thing made with a quality (`quality` in the data);
   - a DLC tag for a recipe outside the base game (`pages.database.craft.pack.<pack>`).
-- **Ingredients**: one a line after its icon, each with its amount; things that stand for one another joined by
-  "or"; a stuff ingredient as "Any metallic, woody or stony" (`anyStuff`) with its count; a cooking ingredient
-  counted in nutrition ("Nutrition from meat or vegetables", the amount on the badge).
+- **Ingredients**: one a line after its icon, each with its amount on the badge. An ingredient that can be any of
+  several things, the things that stand for one another (any meat, any vegetables) or the materials the player
+  chooses ("Any metallic", "Any woody", `anyStuff`, one choice a stuff category), is the shared "one of" block
+  (`OneOf` of `@seed-archive/ui/one-of`, captioned `archive.crafting.oneOf`), each choice with its tile and amount;
+  a cooking one is captioned "In nutrition" (`inNutrition`) above it. A single cooking ingredient reads "Nutrition
+  from …" (`nutrition`).
 - **Amounts** stand on the tile's badge (the portal's rule): `Thing` (`components/database/Craft.tsx`) passes every
   amount, a count, a stuff count, a batch or a nutrition, to `SlotTile`'s `amount`. A page without icons has no
   tile, and there the amount stands before the name.
