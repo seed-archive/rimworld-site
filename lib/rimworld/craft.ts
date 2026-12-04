@@ -22,7 +22,10 @@ import sourcesFile from "@/lib/rimworld/sources.json";
 
 // `[product, count, ingredients, work, benches, research, skill, nutrition, pack]`;
 // an ingredient is one id or several joined by `|` (any of them), its count in
-// units, or in nutrition when `nutrition` is true.
+// units, or in nutrition when `nutrition` is true. The product is a thing
+// (`thing:<def>`), or a butchering bill itself (`recipe:<def>`), whose yield
+// comes by the body. The skill is `[work skill, minimum level]`, the level 0
+// when the recipe asks for none.
 export type RecipeRow = [
   string,
   number,
@@ -34,7 +37,13 @@ export type RecipeRow = [
   boolean,
   string,
 ];
-export type RecipeItem = { label: string; pack: string; category: string };
+// `quality`: the thing is made with a quality, rolled from the maker's skill.
+export type RecipeItem = {
+  label: string;
+  pack: string;
+  category: string;
+  quality?: boolean;
+};
 
 // What a page sends the browser: its rows and only the names and pictures
 // they need.
@@ -88,18 +97,148 @@ const SOURCES: {
   labels: Record<string, string>;
 } = sourcesFile;
 
+// `stations`: every station a recipe names, by its def, in the game's
+// Architect menu order (its tabs, then each building's order in its tab), as
+// the RimWorld generator read it.
 type Stored = {
   rows: RecipeRow[];
+  stations: string[];
   items: Record<string, RecipeItem>;
   research: Record<string, string>;
 };
 
 export const RECIPES = recipes as unknown as Stored;
 
+// Tools → Recipes (the portal's docs/crafting.md → The recipe tool): two
+// pages, cooking for the stations that make food, crafting for every other;
+// each value is the page's address under `/tools/recipes`, in menu order.
+export enum RecipePage {
+  CRAFTING = "crafting",
+  COOKING = "cooking",
+}
+
+// The stations of the cooking page (our own choice, the archive's standard
+// for RimWorld): the campfire, the stoves, the butcher spot and table, the
+// brewery. The drug lab stays on crafting.
+const COOKING_STATIONS = [
+  "Campfire",
+  "FueledStove",
+  "ElectricStove",
+  "ButcherSpot",
+  "TableButcher",
+  "Brewery",
+];
+
+// The page a station stands on.
+export const pageOfStation = (def: string): RecipePage =>
+  COOKING_STATIONS.includes(def) ? RecipePage.COOKING : RecipePage.CRAFTING;
+
+// A page's stations, in the game's order.
+export const stationsOn = (page: RecipePage) =>
+  RECIPES.stations.filter((def) => pageOfStation(def) === page);
+
+// A station's name in the address: its English name, lower case, dashes.
+export const stationSlug = (def: string) =>
+  (RECIPES.items[`thing:${def}`]?.label ?? def)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+// The station an address names on a page, by its slug or, for an old
+// address, its def; the page's first when it names none or an unknown one.
+export function stationOf(page: RecipePage, asked: string | null): string {
+  const stations = stationsOn(page);
+  return (
+    stations.find((def) => stationSlug(def) === asked || def === asked) ??
+    stations[0]
+  );
+}
+
+// A product's key in the address (`want`): its def, without its kind; an old
+// address's `thing:<def>` reads the same.
+export const wantOf = (product: string) => product.replace(/^[a-z]+:/, "");
+
+// A recipe page's form: the station picked (its def) and the item wanted
+// (its key), or none.
+export type RecipeForm = { station: string; want: string | null };
+
+const makes = (rows: RecipeRow[], station: string, want: string | null) =>
+  rows.some((r) => r[4].includes(station) && wantOf(r[0]) === want);
+
+// The form an address names: its station (`stationOf`), and the item it
+// wants when that station makes it; an unknown item is ignored.
+export function formOf(
+  page: RecipePage,
+  rows: RecipeRow[],
+  station: string | null,
+  want: string | null,
+): RecipeForm {
+  const def = stationOf(page, station);
+  const key = want ? wantOf(want) : null;
+  return { station: def, want: makes(rows, def, key) ? key : null };
+}
+
+// The form after another station is picked: the item stays only when that
+// station makes it too.
+export const withStation = (
+  rows: RecipeRow[],
+  form: RecipeForm,
+  station: string,
+): RecipeForm => ({
+  station,
+  want: makes(rows, station, form.want) ? form.want : null,
+});
+
+// The address of a form: the station by its name, the item by its key.
+export function addressOf(form: RecipeForm): URLSearchParams {
+  const params = new URLSearchParams({ station: stationSlug(form.station) });
+  if (form.want) {
+    params.set("want", form.want);
+  }
+  return params;
+}
+
+// Clear: the item goes, the station stays.
+export const cleared = (form: RecipeForm): RecipeForm => ({
+  station: form.station,
+  want: null,
+});
+
 // Tools → Recipes, opened on a recipe's first station with its product picked
-// (the portal's docs/crafting.md: `?station=<station>&want=<item>`).
+// (the portal's docs/crafting.md: `?station=<station's name>&want=<def>`).
 export const recipeHref = (row: RecipeRow) =>
-  `/tools/recipes?${new URLSearchParams({ station: row[4][0], want: row[0] })}`;
+  `/tools/recipes/${pageOfStation(row[4][0])}?${addressOf({
+    station: row[4][0],
+    want: wantOf(row[0]),
+  })}`;
+
+// Where an old address of `/tools/recipes` (`?station=<def>`,
+// `?want=thing:<def>`, or both) now opens: the station's page, or the page
+// of the first recipe that makes the wanted thing; null when it names
+// neither.
+export function oldRecipeHref(
+  station: string | null,
+  want: string | null,
+): string | null {
+  const def =
+    station && RECIPES.stations.includes(station) ? station : undefined;
+  const key = want ? wantOf(want) : undefined;
+  const made = key
+    ? RECIPES.rows.find(
+        (r) => wantOf(r[0]) === key && (!def || r[4].includes(def)),
+      )
+    : undefined;
+  if (made && !def) {
+    return recipeHref(made);
+  }
+  if (!def) {
+    return null;
+  }
+  return `/tools/recipes/${pageOfStation(def)}?${addressOf({
+    station: def,
+    want: made ? key! : null,
+  })}`;
+}
 
 // The shared recipe tree's book (`@seed-archive/ui/crafting`) from a page's
 // data: each recipe's products, ingredients (any of them; nutrition for a
@@ -131,7 +270,8 @@ export function craftingBook(data: RecipeData): Book {
     })),
     at: r[4].map((b) => `thing:${b}`),
     ...(r[5] ? { unlock: [`research:${r[5]}`] } : {}),
-    ...(r[6]
+    // Only a minimum level is a condition; the work skill alone is a note.
+    ...(r[6] && Number(r[6][1]) > 0
       ? { skill: { item: String(r[6][0]), level: Number(r[6][1]) } }
       : {}),
     work: r[3],
@@ -142,11 +282,6 @@ export function craftingBook(data: RecipeData): Book {
 // The recipe of a page's book that makes this thing (by its def), if any.
 export const recipeOf = (book: RecipeData, def: string) =>
   book.rows.find((r) => r[0] === `thing:${def}`) ?? null;
-
-// Every station some recipe names, by its def.
-export const stationsOf = (rows: RecipeRow[]) => [
-  ...new Set(rows.flatMap((r) => r[4])),
-];
 
 // The things' icons, one sprite a page that the RimWorld generator draws from
 // the game's own textures (`public/icons/<page>.webp`, its tiles by the

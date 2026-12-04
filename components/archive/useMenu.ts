@@ -18,20 +18,31 @@ export function useMenu(lang: string): MenuItem[] {
       href: `/${lang}${page.href}`,
       line: page.line,
     });
+    // An item's children in menu order: a page of its own where it stands,
+    // a group where its first page stands.
     return MENU.map((item) => {
       const groups = groupsOf(item.href);
       const key = item.href.replace("/", ".");
+      const children = item.pages.flatMap((page): MenuItem[] => {
+        if (!page.group) {
+          return [entry(page)];
+        }
+        const g = groups.find((one) => one.group === page.group)!;
+        return g.pages[0] === page
+          ? [
+              {
+                label: intl.formatMessage({ id: `archive.group.${g.group}` }),
+                href: `/${lang}${g.href}`,
+                line: `pages${key}.group.${g.group}`,
+                children: g.pages.map(entry),
+              },
+            ]
+          : [];
+      });
       return {
         label: intl.formatMessage({ id: item.id }),
         href: `/${lang}${item.href}`,
-        children: groups.length
-          ? groups.map((g) => ({
-              label: intl.formatMessage({ id: `archive.group.${g.group}` }),
-              href: `/${lang}${g.href}`,
-              line: `pages${key}.group.${g.group}`,
-              children: g.pages.map(entry),
-            }))
-          : item.pages.map(entry),
+        children,
       };
     });
   }, [intl, lang]);

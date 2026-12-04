@@ -7,7 +7,40 @@
       1000,
       ["Brewery"],
       null,
+      ["Cooking", 0],
+      false,
+      "Core"
+    ],
+    [
+      "recipe:ButcherCorpseFlesh",
+      1,
+      [["cat:Corpses", 1]],
+      450,
+      ["ButcherSpot", "TableButcher"],
       null,
+      ["Cooking", 0],
+      false,
+      "Core"
+    ],
+    [
+      "recipe:ButcherCorpseMechanoid",
+      1,
+      [["cat:Corpses", 1]],
+      300,
+      ["TableMachining"],
+      null,
+      ["Crafting", 0],
+      false,
+      "Core"
+    ],
+    [
+      "recipe:SmashCorpseMechanoid",
+      1,
+      [["cat:Corpses", 1]],
+      450,
+      ["CraftingSpot"],
+      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -21,7 +54,7 @@
       450,
       ["ButcherSpot", "TableButcher"],
       null,
-      null,
+      ["Cooking", 0],
       true,
       "Core"
     ],
@@ -35,7 +68,7 @@
       700,
       ["ElectricStove", "FueledStove", "Campfire"],
       "Pemmican",
-      null,
+      ["Cooking", 0],
       true,
       "Core"
     ],
@@ -49,7 +82,7 @@
       2800,
       ["ElectricStove", "FueledStove", "Campfire"],
       "Pemmican",
-      null,
+      ["Cooking", 0],
       true,
       "Core"
     ],
@@ -60,7 +93,7 @@
       300,
       ["ElectricStove", "FueledStove", "Campfire"],
       null,
-      null,
+      ["Cooking", 0],
       true,
       "Core"
     ],
@@ -71,7 +104,7 @@
       1200,
       ["ElectricStove", "FueledStove", "Campfire"],
       null,
-      null,
+      ["Cooking", 0],
       true,
       "Core"
     ],
@@ -314,7 +347,7 @@
       900,
       ["ElectricTailoringBench", "HandTailoringBench"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -325,7 +358,7 @@
       1600,
       ["TableStonecutter"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -336,7 +369,7 @@
       1600,
       ["TableStonecutter"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -347,7 +380,7 @@
       1600,
       ["TableStonecutter"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -358,7 +391,7 @@
       1600,
       ["TableStonecutter"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -369,7 +402,7 @@
       1600,
       ["TableStonecutter"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -380,7 +413,7 @@
       450,
       ["ElectricStove", "FueledStove", "Campfire"],
       null,
-      null,
+      ["Cooking", 0],
       true,
       "Biotech"
     ],
@@ -391,7 +424,7 @@
       1800,
       ["ElectricStove", "FueledStove", "Campfire"],
       null,
-      null,
+      ["Cooking", 0],
       true,
       "Biotech"
     ],
@@ -739,7 +772,7 @@
       1600,
       ["TableStonecutter"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Odyssey"
     ],
@@ -753,7 +786,7 @@
       600,
       ["DrugLab"],
       "GoJuiceProduction",
-      null,
+      ["Intellectual", 0],
       false,
       "Core"
     ],
@@ -764,7 +797,7 @@
       600,
       ["DrugLab"],
       "PenoxycylineProduction",
-      null,
+      ["Intellectual", 0],
       false,
       "Core"
     ],
@@ -775,7 +808,7 @@
       250,
       ["DrugLab"],
       "PsychiteRefining",
-      null,
+      ["Intellectual", 0],
       false,
       "Core"
     ],
@@ -797,7 +830,7 @@
       350,
       ["DrugLab"],
       "PsychiteRefining",
-      null,
+      ["Intellectual", 0],
       false,
       "Core"
     ],
@@ -808,7 +841,7 @@
       450,
       ["CraftingSpot", "DrugLab"],
       null,
-      null,
+      ["Cooking", 0],
       false,
       "Core"
     ],
@@ -819,7 +852,7 @@
       900,
       ["DrugLab"],
       "WakeUpProduction",
-      null,
+      ["Intellectual", 0],
       false,
       "Core"
     ],
@@ -830,7 +863,7 @@
       18000,
       ["TableSculpting"],
       null,
-      null,
+      ["Artistic", 0],
       false,
       "Core"
     ],
@@ -841,7 +874,7 @@
       30000,
       ["TableSculpting"],
       null,
-      null,
+      ["Artistic", 0],
       false,
       "Core"
     ],
@@ -852,7 +885,7 @@
       105000,
       ["TableSculpting"],
       null,
-      null,
+      ["Artistic", 0],
       false,
       "Core"
     ],
@@ -957,7 +990,7 @@
       1800,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "ComplexClothing",
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -968,7 +1001,7 @@
       1800,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "ComplexClothing",
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -996,7 +1029,7 @@
       1200,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "ComplexClothing",
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1007,7 +1040,7 @@
       3000,
       ["ElectricTailoringBench", "HandTailoringBench", "CraftingSpot"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1024,7 +1057,7 @@
         "HandTailoringBench"
       ],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1035,7 +1068,7 @@
       3200,
       ["TableMachining", "ElectricSmithy", "FueledSmithy"],
       "Smithing",
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1089,7 +1122,7 @@
       6000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1105,7 +1138,7 @@
         "HandTailoringBench"
       ],
       "ComplexClothing",
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1152,7 +1185,7 @@
         "CraftingSpot"
       ],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1163,7 +1196,7 @@
       8000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1174,7 +1207,7 @@
       1600,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "ComplexClothing",
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1185,7 +1218,7 @@
       1600,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "ComplexClothing",
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1196,7 +1229,7 @@
       2700,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "ComplexClothing",
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1207,7 +1240,7 @@
       10000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "ComplexClothing",
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1218,7 +1251,7 @@
       7000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "ComplexClothing",
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1315,7 +1348,7 @@
       16000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1326,7 +1359,7 @@
       5000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1563,7 +1596,7 @@
       1200,
       ["ElectricSmithy", "FueledSmithy", "CraftingSpot"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1574,7 +1607,7 @@
       1800,
       ["ElectricSmithy", "FueledSmithy", "CraftingSpot"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1806,7 +1839,7 @@
       12000,
       ["TableMachining"],
       "Machining",
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1820,7 +1853,7 @@
       6000,
       ["TableMachining"],
       "Machining",
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -1834,7 +1867,7 @@
       24000,
       ["TableMachining"],
       "MicroelectronicsBasics",
-      null,
+      ["Crafting", 0],
       false,
       "Core"
     ],
@@ -2332,7 +2365,7 @@
       6000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "NobleApparel",
-      null,
+      ["Crafting", 0],
       false,
       "Royalty"
     ],
@@ -2343,7 +2376,7 @@
       12000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "NobleApparel",
-      null,
+      ["Crafting", 0],
       false,
       "Royalty"
     ],
@@ -2354,7 +2387,7 @@
       12000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "NobleApparel",
-      null,
+      ["Crafting", 0],
       false,
       "Royalty"
     ],
@@ -2365,7 +2398,7 @@
       20000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "RoyalApparel",
-      null,
+      ["Crafting", 0],
       false,
       "Royalty"
     ],
@@ -2376,7 +2409,7 @@
       6000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "NobleApparel",
-      null,
+      ["Crafting", 0],
       false,
       "Royalty"
     ],
@@ -2387,7 +2420,7 @@
       6000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "NobleApparel",
-      null,
+      ["Crafting", 0],
       false,
       "Royalty"
     ],
@@ -2398,7 +2431,7 @@
       8000,
       ["ElectricSmithy", "FueledSmithy"],
       "RoyalApparel",
-      null,
+      ["Crafting", 0],
       false,
       "Royalty"
     ],
@@ -2409,7 +2442,7 @@
       12000,
       ["ElectricSmithy", "FueledSmithy"],
       "RoyalApparel",
-      null,
+      ["Crafting", 0],
       false,
       "Royalty"
     ],
@@ -2420,7 +2453,7 @@
       4000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "NobleApparel",
-      null,
+      ["Crafting", 0],
       false,
       "Royalty"
     ],
@@ -2641,7 +2674,7 @@
       30000,
       ["TableSculpting"],
       null,
-      null,
+      ["Artistic", 0],
       false,
       "Ideology"
     ],
@@ -2652,7 +2685,7 @@
       1400,
       ["ElectricTailoringBench", "HandTailoringBench"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Ideology"
     ],
@@ -2663,7 +2696,7 @@
       1800,
       ["ElectricTailoringBench", "HandTailoringBench"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Ideology"
     ],
@@ -2674,7 +2707,7 @@
       2000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Ideology"
     ],
@@ -2685,7 +2718,7 @@
       2000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Ideology"
     ],
@@ -2696,7 +2729,7 @@
       1800,
       ["ElectricTailoringBench", "HandTailoringBench"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Ideology"
     ],
@@ -2707,7 +2740,7 @@
       1500,
       ["ElectricTailoringBench", "HandTailoringBench"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Ideology"
     ],
@@ -2718,7 +2751,7 @@
       1400,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "ComplexClothing",
-      null,
+      ["Crafting", 0],
       false,
       "Ideology"
     ],
@@ -2729,7 +2762,7 @@
       1800,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "ComplexClothing",
-      null,
+      ["Crafting", 0],
       false,
       "Ideology"
     ],
@@ -2740,7 +2773,7 @@
       1200,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "ComplexClothing",
-      null,
+      ["Crafting", 0],
       false,
       "Ideology"
     ],
@@ -2751,7 +2784,7 @@
       7000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Ideology"
     ],
@@ -2762,7 +2795,7 @@
       4000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Ideology"
     ],
@@ -2773,7 +2806,7 @@
       1200,
       ["ElectricSmithy", "FueledSmithy"],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Ideology"
     ],
@@ -2789,7 +2822,7 @@
         "HandTailoringBench"
       ],
       null,
-      null,
+      ["Crafting", 0],
       false,
       "Ideology"
     ],
@@ -2916,7 +2949,7 @@
       3000,
       ["SubcoreEncoder"],
       "BasicMechtech",
-      null,
+      ["Crafting", 0],
       false,
       "Biotech"
     ],
@@ -2941,7 +2974,7 @@
       2000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "ComplexClothing",
-      null,
+      ["Crafting", 0],
       false,
       "Biotech"
     ],
@@ -2952,7 +2985,7 @@
       1280,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "ComplexClothing",
-      null,
+      ["Crafting", 0],
       false,
       "Biotech"
     ],
@@ -2963,7 +2996,7 @@
       1280,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "ComplexClothing",
-      null,
+      ["Crafting", 0],
       false,
       "Biotech"
     ],
@@ -2974,7 +3007,7 @@
       6400,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "",
-      null,
+      ["Crafting", 0],
       false,
       "Biotech"
     ],
@@ -2991,7 +3024,7 @@
         "CraftingSpot"
       ],
       "",
-      null,
+      ["Crafting", 0],
       false,
       "Biotech"
     ],
@@ -3002,7 +3035,7 @@
       2000,
       ["TableMachining", "ElectricSmithy", "FueledSmithy"],
       "Smithing",
-      null,
+      ["Crafting", 0],
       false,
       "Biotech"
     ],
@@ -3090,7 +3123,7 @@
       6000,
       ["TableMachining"],
       "Machining",
-      null,
+      ["Crafting", 0],
       false,
       "Biotech"
     ],
@@ -3201,7 +3234,7 @@
       24000,
       ["TableMachining"],
       "ToxGas",
-      null,
+      ["Crafting", 0],
       false,
       "Biotech"
     ],
@@ -3212,7 +3245,7 @@
       9000,
       ["CraftingSpot", "BioferriteShaper"],
       "GhoulEnhancements",
-      null,
+      ["Crafting", 0],
       false,
       "Anomaly"
     ],
@@ -3223,7 +3256,7 @@
       6000,
       ["CraftingSpot", "BioferriteShaper"],
       "GhoulEnhancements",
-      null,
+      ["Crafting", 0],
       false,
       "Anomaly"
     ],
@@ -3291,7 +3324,7 @@
       24000,
       ["TableSculpting", "TableSculpting"],
       "VoidSculptures",
-      null,
+      ["Artistic", 0],
       false,
       "Anomaly"
     ],
@@ -3345,7 +3378,7 @@
       720,
       ["SerumCentrifuge"],
       "SerumSynthesis",
-      null,
+      ["Crafting", 0],
       false,
       "Anomaly"
     ],
@@ -3401,7 +3434,7 @@
       840,
       ["SerumCentrifuge"],
       "GhoulResurrection",
-      null,
+      ["Crafting", 0],
       false,
       "Anomaly"
     ],
@@ -3412,7 +3445,7 @@
       3000,
       ["CraftingSpot", "BioferriteShaper"],
       "BioferriteExtraction",
-      null,
+      ["Crafting", 0],
       false,
       "Anomaly"
     ],
@@ -3426,7 +3459,7 @@
       2000,
       ["CraftingSpot", "BioferriteShaper"],
       "BioferriteExtraction",
-      null,
+      ["Crafting", 0],
       false,
       "Anomaly"
     ],
@@ -3522,7 +3555,7 @@
       5000,
       ["ElectricTailoringBench", "HandTailoringBench"],
       "ComplexClothing",
-      null,
+      ["Crafting", 0],
       false,
       "Anomaly"
     ],
@@ -3645,7 +3678,7 @@
       15000,
       ["TableMachining", "TableMachining"],
       "OrbitalTech",
-      null,
+      ["Crafting", 0],
       false,
       "Odyssey"
     ],
@@ -3675,7 +3708,7 @@
       48000,
       ["TableMachining"],
       "OrbitalTech",
-      null,
+      ["Crafting", 0],
       false,
       "Odyssey"
     ],
@@ -3690,7 +3723,7 @@
       20000,
       ["TableMachining"],
       "OrbitalTech",
-      null,
+      ["Crafting", 0],
       false,
       "Odyssey"
     ],
@@ -3740,6 +3773,33 @@
       "Biotech"
     ]
   ],
+  "stations": [
+    "CraftingSpot",
+    "ButcherSpot",
+    "TableButcher",
+    "FueledStove",
+    "ElectricStove",
+    "TableStonecutter",
+    "Brewery",
+    "ElectricSmelter",
+    "HandTailoringBench",
+    "ElectricTailoringBench",
+    "FueledSmithy",
+    "ElectricSmithy",
+    "TableMachining",
+    "FabricationBench",
+    "TableSculpting",
+    "DrugLab",
+    "BiofuelRefinery",
+    "Campfire",
+    "MechGestator",
+    "LargeMechGestator",
+    "SubcoreEncoder",
+    "SubcoreSoftscanner",
+    "SubcoreRipscanner",
+    "BioferriteShaper",
+    "SerumCentrifuge"
+  ],
   "items": {
     "thing:RawHops": {
       "label": "hops",
@@ -3756,6 +3816,42 @@
       "pack": "Core",
       "category": "Manufactured"
     },
+    "cat:Corpses": { "label": "corpses", "pack": "Core", "category": "" },
+    "thing:ButcherSpot": {
+      "label": "butcher spot",
+      "pack": "Core",
+      "category": ""
+    },
+    "thing:TableButcher": {
+      "label": "butcher table",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "recipe:ButcherCorpseFlesh": {
+      "label": "butcher creature",
+      "pack": "Core",
+      "category": ""
+    },
+    "thing:TableMachining": {
+      "label": "machining table",
+      "pack": "Core",
+      "category": "BuildingsProduction"
+    },
+    "recipe:ButcherCorpseMechanoid": {
+      "label": "shred mechanoid",
+      "pack": "Core",
+      "category": ""
+    },
+    "thing:CraftingSpot": {
+      "label": "crafting spot",
+      "pack": "Core",
+      "category": ""
+    },
+    "recipe:SmashCorpseMechanoid": {
+      "label": "smash mechanoid",
+      "pack": "Core",
+      "category": ""
+    },
     "cat:MeatRaw": { "label": "meat", "pack": "Core", "category": "" },
     "cat:AnimalProductRaw": {
       "label": "animal products",
@@ -3767,16 +3863,6 @@
       "label": "vegetarian",
       "pack": "Core",
       "category": ""
-    },
-    "thing:ButcherSpot": {
-      "label": "butcher spot",
-      "pack": "Core",
-      "category": ""
-    },
-    "thing:TableButcher": {
-      "label": "butcher table",
-      "pack": "Core",
-      "category": "BuildingsProduction"
     },
     "thing:Kibble": { "label": "kibble", "pack": "Core", "category": "Foods" },
     "thing:ElectricStove": {
@@ -4171,11 +4257,6 @@
       "pack": "Core",
       "category": "PlantMatter"
     },
-    "thing:CraftingSpot": {
-      "label": "crafting spot",
-      "pack": "Core",
-      "category": ""
-    },
     "thing:SmokeleafJoint": {
       "label": "smokeleaf joint",
       "pack": "Core",
@@ -4193,17 +4274,20 @@
     "thing:SculptureSmall": {
       "label": "small sculpture",
       "pack": "Core",
-      "category": "BuildingsArt"
+      "category": "BuildingsArt",
+      "quality": true
     },
     "thing:SculptureLarge": {
       "label": "large sculpture",
       "pack": "Core",
-      "category": "BuildingsArt"
+      "category": "BuildingsArt",
+      "quality": true
     },
     "thing:SculptureGrand": {
       "label": "grand sculpture",
       "pack": "Core",
-      "category": "BuildingsArt"
+      "category": "BuildingsArt",
+      "quality": true
     },
     "thing:MedicineHerbal": {
       "label": "herbal medicine",
@@ -4215,11 +4299,6 @@
       "label": "medicine",
       "pack": "Core",
       "category": "Medicine"
-    },
-    "thing:TableMachining": {
-      "label": "machining table",
-      "pack": "Core",
-      "category": "BuildingsProduction"
     },
     "thing:Shell_HighExplosive": {
       "label": "high-explosive shell",
@@ -4249,39 +4328,46 @@
     "thing:Apparel_ShieldBelt": {
       "label": "shield belt",
       "pack": "Core",
-      "category": "ApparelUtility"
+      "category": "ApparelUtility",
+      "quality": true
     },
     "stuff:Fabric": { "label": "fabric", "pack": "Core", "category": "" },
     "stuff:Leathery": { "label": "leathery", "pack": "Core", "category": "" },
     "thing:Apparel_CowboyHat": {
       "label": "cowboy hat",
       "pack": "Core",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_BowlerHat": {
       "label": "bowler hat",
       "pack": "Core",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_TribalHeaddress": {
       "label": "tribal headdress",
       "pack": "Core",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_Tuque": {
       "label": "tuque",
       "pack": "Core",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_WarMask": {
       "label": "war mask",
       "pack": "Core",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_WarVeil": {
       "label": "veil",
       "pack": "Core",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:ElectricSmithy": {
       "label": "electric smithy",
@@ -4296,37 +4382,44 @@
     "thing:Apparel_SimpleHelmet": {
       "label": "simple helmet",
       "pack": "Core",
-      "category": "ArmorHeadgear"
+      "category": "ArmorHeadgear",
+      "quality": true
     },
     "thing:Apparel_AdvancedHelmet": {
       "label": "flak helmet",
       "pack": "Core",
-      "category": "ArmorHeadgear"
+      "category": "ArmorHeadgear",
+      "quality": true
     },
     "thing:Apparel_PowerArmorHelmet": {
       "label": "marine helmet",
       "pack": "Core",
-      "category": "ArmorHeadgear"
+      "category": "ArmorHeadgear",
+      "quality": true
     },
     "thing:Apparel_ArmorHelmetRecon": {
       "label": "recon helmet",
       "pack": "Core",
-      "category": "ArmorHeadgear"
+      "category": "ArmorHeadgear",
+      "quality": true
     },
     "thing:Apparel_HatHood": {
       "label": "hood",
       "pack": "Core",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_ClothMask": {
       "label": "face mask",
       "pack": "Core",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_SmokepopBelt": {
       "label": "smokepop pack",
       "pack": "Core",
-      "category": "ApparelUtility"
+      "category": "ApparelUtility",
+      "quality": true
     },
     "thing:Apparel_FirefoampopPack": {
       "label": "firefoam pop pack",
@@ -4336,57 +4429,68 @@
     "thing:Apparel_TribalA": {
       "label": "tribalwear",
       "pack": "Core",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_Parka": {
       "label": "parka",
       "pack": "Core",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_Pants": {
       "label": "pants",
       "pack": "Core",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_BasicShirt": {
       "label": "T-shirt",
       "pack": "Core",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_CollarShirt": {
       "label": "button-down shirt",
       "pack": "Core",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_Duster": {
       "label": "duster",
       "pack": "Core",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_Jacket": {
       "label": "jacket",
       "pack": "Core",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_PlateArmor": {
       "label": "plate armor",
       "pack": "Core",
-      "category": "ApparelArmor"
+      "category": "ApparelArmor",
+      "quality": true
     },
     "thing:Apparel_FlakVest": {
       "label": "flak vest",
       "pack": "Core",
-      "category": "ApparelArmor"
+      "category": "ApparelArmor",
+      "quality": true
     },
     "thing:Apparel_FlakPants": {
       "label": "flak pants",
       "pack": "Core",
-      "category": "ApparelArmor"
+      "category": "ApparelArmor",
+      "quality": true
     },
     "thing:Apparel_FlakJacket": {
       "label": "flak jacket",
       "pack": "Core",
-      "category": "ApparelArmor"
+      "category": "ApparelArmor",
+      "quality": true
     },
     "thing:Uranium": {
       "label": "uranium",
@@ -4396,22 +4500,26 @@
     "thing:Apparel_PowerArmor": {
       "label": "marine armor",
       "pack": "Core",
-      "category": "ApparelArmor"
+      "category": "ApparelArmor",
+      "quality": true
     },
     "thing:Apparel_ArmorRecon": {
       "label": "recon armor",
       "pack": "Core",
-      "category": "ApparelArmor"
+      "category": "ApparelArmor",
+      "quality": true
     },
     "thing:Apparel_Cape": {
       "label": "cape",
       "pack": "Core",
-      "category": "ApparelNoble"
+      "category": "ApparelNoble",
+      "quality": true
     },
     "thing:Apparel_Robe": {
       "label": "robe",
       "pack": "Core",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:BionicEye": {
       "label": "bionic eye",
@@ -4481,22 +4589,26 @@
     "thing:MeleeWeapon_BreachAxe": {
       "label": "breach axe",
       "pack": "Core",
-      "category": "WeaponsMelee"
+      "category": "WeaponsMelee",
+      "quality": true
     },
     "thing:MeleeWeapon_Mace": {
       "label": "mace",
       "pack": "Core",
-      "category": "WeaponsMelee"
+      "category": "WeaponsMelee",
+      "quality": true
     },
     "thing:MeleeWeapon_Gladius": {
       "label": "gladius",
       "pack": "Core",
-      "category": "WeaponsMelee"
+      "category": "WeaponsMelee",
+      "quality": true
     },
     "thing:MeleeWeapon_LongSword": {
       "label": "longsword",
       "pack": "Core",
-      "category": "WeaponsMelee"
+      "category": "WeaponsMelee",
+      "quality": true
     },
     "thing:MeleeWeapon_Club": {
       "label": "club",
@@ -4506,37 +4618,44 @@
     "thing:MeleeWeapon_Knife": {
       "label": "knife",
       "pack": "Core",
-      "category": "WeaponsMelee"
+      "category": "WeaponsMelee",
+      "quality": true
     },
     "thing:MeleeWeapon_Ikwa": {
       "label": "ikwa",
       "pack": "Core",
-      "category": "WeaponsMelee"
+      "category": "WeaponsMelee",
+      "quality": true
     },
     "thing:MeleeWeapon_Spear": {
       "label": "spear",
       "pack": "Core",
-      "category": "WeaponsMelee"
+      "category": "WeaponsMelee",
+      "quality": true
     },
     "thing:Gun_Revolver": {
       "label": "revolver",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Gun_Autopistol": {
       "label": "autopistol",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Gun_MachinePistol": {
       "label": "machine pistol",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Gun_IncendiaryLauncher": {
       "label": "incendiary launcher",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Gun_SmokeLauncher": {
       "label": "smoke launcher",
@@ -4546,47 +4665,56 @@
     "thing:Gun_EmpLauncher": {
       "label": "EMP launcher",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Gun_BoltActionRifle": {
       "label": "bolt-action rifle",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Gun_PumpShotgun": {
       "label": "pump shotgun",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Gun_ChainShotgun": {
       "label": "chain shotgun",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Gun_HeavySMG": {
       "label": "heavy SMG",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Gun_LMG": {
       "label": "LMG",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Gun_AssaultRifle": {
       "label": "assault rifle",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Gun_SniperRifle": {
       "label": "sniper rifle",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Gun_Minigun": {
       "label": "minigun",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Weapon_GrenadeFrag": {
       "label": "frag grenades",
@@ -4606,32 +4734,38 @@
     "thing:Bow_Short": {
       "label": "short bow",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Pila": {
       "label": "pila",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Bow_Recurve": {
       "label": "recurve bow",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Bow_Great": {
       "label": "greatbow",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Gun_ChargeRifle": {
       "label": "charge rifle",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Gun_ChargeLance": {
       "label": "charge lance",
       "pack": "Core",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Neurocalculator": {
       "label": "neurocalculator",
@@ -4761,22 +4895,26 @@
     "thing:Harp": {
       "label": "harp",
       "pack": "Royalty",
-      "category": "BuildingsJoy"
+      "category": "BuildingsJoy",
+      "quality": true
     },
     "thing:Harpsichord": {
       "label": "harpsichord",
       "pack": "Royalty",
-      "category": "BuildingsJoy"
+      "category": "BuildingsJoy",
+      "quality": true
     },
     "thing:Piano": {
       "label": "piano",
       "pack": "Royalty",
-      "category": "BuildingsJoy"
+      "category": "BuildingsJoy",
+      "quality": true
     },
     "thing:Apparel_PackJump": {
       "label": "jump pack",
       "pack": "Royalty",
-      "category": "ApparelUtility"
+      "category": "ApparelUtility",
+      "quality": true
     },
     "thing:BroadshieldCore": {
       "label": "shield core",
@@ -4791,102 +4929,122 @@
     "thing:Apparel_ShirtRuffle": {
       "label": "formal shirt",
       "pack": "Royalty",
-      "category": "ApparelNoble"
+      "category": "ApparelNoble",
+      "quality": true
     },
     "thing:Apparel_Corset": {
       "label": "corset",
       "pack": "Royalty",
-      "category": "ApparelNoble"
+      "category": "ApparelNoble",
+      "quality": true
     },
     "thing:Apparel_VestRoyal": {
       "label": "formal vest",
       "pack": "Royalty",
-      "category": "ApparelNoble"
+      "category": "ApparelNoble",
+      "quality": true
     },
     "thing:Apparel_RobeRoyal": {
       "label": "prestige robe",
       "pack": "Royalty",
-      "category": "ApparelNoble"
+      "category": "ApparelNoble",
+      "quality": true
     },
     "thing:Apparel_HatLadies": {
       "label": "ladies hat",
       "pack": "Royalty",
-      "category": "HeadgearNoble"
+      "category": "HeadgearNoble",
+      "quality": true
     },
     "thing:Apparel_HatTop": {
       "label": "top hat",
       "pack": "Royalty",
-      "category": "HeadgearNoble"
+      "category": "HeadgearNoble",
+      "quality": true
     },
     "thing:Apparel_Coronet": {
       "label": "coronet",
       "pack": "Royalty",
-      "category": "HeadgearNoble"
+      "category": "HeadgearNoble",
+      "quality": true
     },
     "thing:Apparel_Crown": {
       "label": "crown",
       "pack": "Royalty",
-      "category": "HeadgearNoble"
+      "category": "HeadgearNoble",
+      "quality": true
     },
     "thing:Apparel_Beret": {
       "label": "beret",
       "pack": "Royalty",
-      "category": "HeadgearNoble"
+      "category": "HeadgearNoble",
+      "quality": true
     },
     "thing:Apparel_ArmorReconPrestige": {
       "label": "prestige recon armor",
       "pack": "Royalty",
-      "category": "ApparelArmor"
+      "category": "ApparelArmor",
+      "quality": true
     },
     "thing:Apparel_ArmorHelmetReconPrestige": {
       "label": "prestige recon helmet",
       "pack": "Royalty",
-      "category": "ArmorHeadgear"
+      "category": "ArmorHeadgear",
+      "quality": true
     },
     "thing:Apparel_ArmorMarinePrestige": {
       "label": "prestige marine armor",
       "pack": "Royalty",
-      "category": "ApparelArmor"
+      "category": "ApparelArmor",
+      "quality": true
     },
     "thing:Apparel_ArmorMarineHelmetPrestige": {
       "label": "prestige marine helmet",
       "pack": "Royalty",
-      "category": "ArmorHeadgear"
+      "category": "ArmorHeadgear",
+      "quality": true
     },
     "thing:Apparel_ArmorCataphract": {
       "label": "cataphract armor",
       "pack": "Royalty",
-      "category": "ApparelArmor"
+      "category": "ApparelArmor",
+      "quality": true
     },
     "thing:Apparel_ArmorHelmetCataphract": {
       "label": "cataphract helmet",
       "pack": "Royalty",
-      "category": "ArmorHeadgear"
+      "category": "ArmorHeadgear",
+      "quality": true
     },
     "thing:Apparel_ArmorCataphractPrestige": {
       "label": "prestige cataphract armor",
       "pack": "Royalty",
-      "category": "ApparelArmor"
+      "category": "ApparelArmor",
+      "quality": true
     },
     "thing:Apparel_ArmorHelmetCataphractPrestige": {
       "label": "prestige cataphract helmet",
       "pack": "Royalty",
-      "category": "ArmorHeadgear"
+      "category": "ArmorHeadgear",
+      "quality": true
     },
     "thing:Apparel_ArmorLocust": {
       "label": "locust armor",
       "pack": "Royalty",
-      "category": "ApparelArmor"
+      "category": "ApparelArmor",
+      "quality": true
     },
     "thing:Apparel_ArmorMarineGrenadier": {
       "label": "grenadier armor",
       "pack": "Royalty",
-      "category": "ApparelArmor"
+      "category": "ApparelArmor",
+      "quality": true
     },
     "thing:Apparel_ArmorCataphractPhoenix": {
       "label": "phoenix armor",
       "pack": "Royalty",
-      "category": "ApparelArmor"
+      "category": "ApparelArmor",
+      "quality": true
     },
     "thing:Apparel_Gunlink": {
       "label": "gunlink",
@@ -4896,82 +5054,98 @@
     "thing:MeleeWeapon_Axe": {
       "label": "axe",
       "pack": "Royalty",
-      "category": "WeaponsMelee"
+      "category": "WeaponsMelee",
+      "quality": true
     },
     "thing:MeleeWeapon_Warhammer": {
       "label": "warhammer",
       "pack": "Royalty",
-      "category": "WeaponsMelee"
+      "category": "WeaponsMelee",
+      "quality": true
     },
     "thing:SculptureTerror": {
       "label": "terror sculpture",
       "pack": "Ideology",
-      "category": "BuildingsArt"
+      "category": "BuildingsArt",
+      "quality": true
     },
     "thing:Apparel_Headwrap": {
       "label": "headwrap",
       "pack": "Ideology",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_Broadwrap": {
       "label": "broadwrap",
       "pack": "Ideology",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_VisageMask": {
       "label": "visage mask",
       "pack": "Ideology",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_Slicecap": {
       "label": "slicecap",
       "pack": "Ideology",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_Collar": {
       "label": "slave collar",
       "pack": "Ideology",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_AuthorityCap": {
       "label": "authority cap",
       "pack": "Ideology",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_Tailcap": {
       "label": "tailcap",
       "pack": "Ideology",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_Shadecone": {
       "label": "shadecone",
       "pack": "Ideology",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_Flophat": {
       "label": "flophat",
       "pack": "Ideology",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_BodyStrap": {
       "label": "slave body strap",
       "pack": "Ideology",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_Burka": {
       "label": "burka",
       "pack": "Ideology",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_TortureCrown": {
       "label": "torture crown",
       "pack": "Ideology",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_Blindfold": {
       "label": "blindfold",
       "pack": "Ideology",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:DetoxifierLung": {
       "label": "detoxifier lung",
@@ -5026,62 +5200,74 @@
     "thing:Apparel_KidRomper": {
       "label": "kid romper",
       "pack": "Biotech",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_KidShirt": {
       "label": "kid shirt",
       "pack": "Biotech",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_KidPants": {
       "label": "kid pants",
       "pack": "Biotech",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_KidParka": {
       "label": "kid parka",
       "pack": "Biotech",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_KidTribal": {
       "label": "kid tribalwear",
       "pack": "Biotech",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_KidHelmet": {
       "label": "kid helmet",
       "pack": "Biotech",
-      "category": "ArmorHeadgear"
+      "category": "ArmorHeadgear",
+      "quality": true
     },
     "thing:Apparel_AirwireHeadset": {
       "label": "airwire headset",
       "pack": "Biotech",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_ArrayHeadset": {
       "label": "array headset",
       "pack": "Biotech",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_IntegratorHeadset": {
       "label": "integrator headset",
       "pack": "Biotech",
-      "category": "ArmorHeadgear"
+      "category": "ArmorHeadgear",
+      "quality": true
     },
     "thing:Apparel_ArmorHelmetMechCommander": {
       "label": "mechcommander helmet",
       "pack": "Biotech",
-      "category": "ArmorHeadgear"
+      "category": "ArmorHeadgear",
+      "quality": true
     },
     "thing:Apparel_ArmorHelmetMechlordHelmet": {
       "label": "mechlord helmet",
       "pack": "Biotech",
-      "category": "ArmorHeadgear"
+      "category": "ArmorHeadgear",
+      "quality": true
     },
     "thing:Apparel_GasMask": {
       "label": "gas mask",
       "pack": "Biotech",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_PackControl": {
       "label": "control pack",
@@ -5101,22 +5287,26 @@
     "thing:Apparel_MechlordSuit": {
       "label": "mechlord suit",
       "pack": "Biotech",
-      "category": "ApparelArmor"
+      "category": "ApparelArmor",
+      "quality": true
     },
     "thing:Apparel_Bandolier": {
       "label": "heavy bandolier",
       "pack": "Biotech",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_Sash": {
       "label": "sash",
       "pack": "Biotech",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Gun_ToxbombLauncher": {
       "label": "toxbomb launcher",
       "pack": "Biotech",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Weapon_GrenadeTox": {
       "label": "tox grenades",
@@ -5176,7 +5366,8 @@
     "thing:VoidSculpture": {
       "label": "void sculpture",
       "pack": "Anomaly",
-      "category": "BuildingsArt"
+      "category": "BuildingsArt",
+      "quality": true
     },
     "thing:ShardAnimalPulser": {
       "label": "shard animal pulser",
@@ -5236,12 +5427,14 @@
     "thing:Apparel_CultistMask": {
       "label": "ritual mask",
       "pack": "Anomaly",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_CeremonialCultistMask": {
       "label": "ceremonial hood",
       "pack": "Anomaly",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_DisruptorFlarePack": {
       "label": "disruptor flare pack",
@@ -5276,12 +5469,14 @@
     "thing:Apparel_LabCoat": {
       "label": "lab coat",
       "pack": "Anomaly",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Gun_HellcatRifle": {
       "label": "hellcat rifle",
       "pack": "Anomaly",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Gun_Incinerator": {
       "label": "incinerator",
@@ -5291,7 +5486,8 @@
     "thing:NerveSpiker": {
       "label": "nerve spiker",
       "pack": "Anomaly",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:BloodWarmer": {
       "label": "blood warmer",
@@ -5311,7 +5507,8 @@
     "thing:Statue": {
       "label": "statue",
       "pack": "Odyssey",
-      "category": "BuildingsArt"
+      "category": "BuildingsArt",
+      "quality": true
     },
     "thing:GravlitePanel": {
       "label": "gravlite panel",
@@ -5321,7 +5518,8 @@
     "thing:Apparel_VacsuitHelmet": {
       "label": "vacsuit helmet",
       "pack": "Odyssey",
-      "category": "ArmorHeadgear"
+      "category": "ArmorHeadgear",
+      "quality": true
     },
     "thing:Apparel_PackHunter": {
       "label": "hunter pack",
@@ -5331,17 +5529,20 @@
     "thing:Apparel_Vacsuit": {
       "label": "vacsuit",
       "pack": "Odyssey",
-      "category": "ApparelArmor"
+      "category": "ApparelArmor",
+      "quality": true
     },
     "thing:Apparel_VacsuitChildren": {
       "label": "kid vacsuit",
       "pack": "Odyssey",
-      "category": "ApparelArmor"
+      "category": "ApparelArmor",
+      "quality": true
     },
     "thing:Gun_BeamRepeater": {
       "label": "beam repeater",
       "pack": "Odyssey",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Human": { "label": "human", "pack": "Core", "category": "" },
     "thing:SubcoreSoftscanner": {
@@ -5357,14 +5558,21 @@
     "thing:TextBook": {
       "label": "textbook",
       "pack": "Core",
-      "category": "Books"
+      "category": "Books",
+      "quality": true
     },
     "thing:Schematic": {
       "label": "schematic",
       "pack": "Core",
-      "category": "Books"
+      "category": "Books",
+      "quality": true
     },
-    "thing:Novel": { "label": "novel", "pack": "Core", "category": "Books" },
+    "thing:Novel": {
+      "label": "novel",
+      "pack": "Core",
+      "category": "Books",
+      "quality": true
+    },
     "thing:Beer": { "label": "beer", "pack": "Core", "category": "Drugs" },
     "thing:Ambrosia": {
       "label": "ambrosia",
@@ -5389,92 +5597,110 @@
     "thing:Bed": {
       "label": "bed",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:DoubleBed": {
       "label": "double bed",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:RoyalBed": {
       "label": "royal bed",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:HospitalBed": {
       "label": "hospital bed",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:Bedroll": {
       "label": "bedroll",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:BedrollDouble": {
       "label": "double bedroll",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:AnimalSleepingBox": {
       "label": "animal sleeping box",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:AnimalBed": {
       "label": "animal bed",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:Stool": {
       "label": "stool",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:DiningChair": {
       "label": "dining chair",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:Armchair": {
       "label": "armchair",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:Couch": {
       "label": "couch",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:EndTable": {
       "label": "end table",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:Table1x2c": {
       "label": "table (1x2)",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:Table2x2c": {
       "label": "table (2x2)",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:Table2x4c": {
       "label": "table (2x4)",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:Table3x3c": {
       "label": "table (3x3)",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:PlantPot": {
       "label": "plant pot",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:StandingLamp": {
       "label": "standing lamp",
@@ -5519,7 +5745,8 @@
     "thing:Dresser": {
       "label": "dresser",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:HorseshoesPin": {
       "label": "horseshoes pin",
@@ -5534,22 +5761,26 @@
     "thing:GameOfUrBoard": {
       "label": "Game-of-Ur board",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:ChessTable": {
       "label": "chess table",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:PokerTable": {
       "label": "poker table",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:BilliardsTable": {
       "label": "billiards table",
       "pack": "Core",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:TubeTelevision": {
       "label": "tube television",
@@ -6144,7 +6375,8 @@
     "thing:Apparel_PsychicFoilHelmet": {
       "label": "psychic foil helmet",
       "pack": "Core",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_PsychicShockLance": {
       "label": "psychic shock lance",
@@ -6780,12 +7012,14 @@
     "thing:Throne": {
       "label": "meditation throne",
       "pack": "Royalty",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:GrandThrone": {
       "label": "grand meditation throne",
       "pack": "Royalty",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:UnstablePowerCell": {
       "label": "unstable power cell",
@@ -6820,32 +7054,38 @@
     "thing:Apparel_PsyfocusHelmet": {
       "label": "eltex helmet",
       "pack": "Royalty",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_EltexSkullcap": {
       "label": "eltex skullcap",
       "pack": "Royalty",
-      "category": "Headgear"
+      "category": "Headgear",
+      "quality": true
     },
     "thing:Apparel_PsyfocusShirt": {
       "label": "eltex shirt",
       "pack": "Royalty",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_PsyfocusVest": {
       "label": "eltex vest",
       "pack": "Royalty",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_PsyfocusRobe": {
       "label": "eltex robe",
       "pack": "Royalty",
-      "category": "ApparelMisc"
+      "category": "ApparelMisc",
+      "quality": true
     },
     "thing:Apparel_CrownStellic": {
       "label": "stellic crown",
       "pack": "Royalty",
-      "category": "HeadgearNoble"
+      "category": "HeadgearNoble",
+      "quality": true
     },
     "thing:MonumentMarker": {
       "label": "monument marker",
@@ -6875,32 +7115,38 @@
     "thing:MeleeWeapon_MonoSwordBladelink": {
       "label": "persona monosword",
       "pack": "Royalty",
-      "category": "WeaponsMeleeBladelink"
+      "category": "WeaponsMeleeBladelink",
+      "quality": true
     },
     "thing:MeleeWeapon_ZeusHammerBladelink": {
       "label": "persona zeushammer",
       "pack": "Royalty",
-      "category": "WeaponsMeleeBladelink"
+      "category": "WeaponsMeleeBladelink",
+      "quality": true
     },
     "thing:MeleeWeapon_PlasmaSwordBladelink": {
       "label": "persona plasmasword",
       "pack": "Royalty",
-      "category": "WeaponsMeleeBladelink"
+      "category": "WeaponsMeleeBladelink",
+      "quality": true
     },
     "thing:MeleeWeapon_MonoSword": {
       "label": "monosword",
       "pack": "Royalty",
-      "category": "WeaponsMelee"
+      "category": "WeaponsMelee",
+      "quality": true
     },
     "thing:MeleeWeapon_Zeushammer": {
       "label": "zeushammer",
       "pack": "Royalty",
-      "category": "WeaponsMelee"
+      "category": "WeaponsMelee",
+      "quality": true
     },
     "thing:MeleeWeapon_PlasmaSword": {
       "label": "plasmasword",
       "pack": "Royalty",
-      "category": "WeaponsMelee"
+      "category": "WeaponsMelee",
+      "quality": true
     },
     "thing:OrbitalTargeterMechCluster": {
       "label": "orbital mech cluster targeter",
@@ -6910,7 +7156,8 @@
     "thing:MeleeWeapon_PsyfocusStaff": {
       "label": "eltex staff",
       "pack": "Royalty",
-      "category": "WeaponsMelee"
+      "category": "WeaponsMelee",
+      "quality": true
     },
     "thing:SleepAccelerator": {
       "label": "sleep accelerator",
@@ -6975,7 +7222,8 @@
     "thing:GibbetCage": {
       "label": "gibbet cage",
       "pack": "Ideology",
-      "category": "BuildingsMisc"
+      "category": "BuildingsMisc",
+      "quality": true
     },
     "thing:LightBall": {
       "label": "lightball",
@@ -6995,32 +7243,38 @@
     "thing:Pew": {
       "label": "pew",
       "pack": "Ideology",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:KneelSheet": {
       "label": "kneel sheet",
       "pack": "Ideology",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:KneelPillow": {
       "label": "kneel pillow",
       "pack": "Ideology",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:PlantPot_Bonsai": {
       "label": "bonsai pot",
       "pack": "Ideology",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:SlabBed": {
       "label": "slab bed",
       "pack": "Ideology",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:SlabDoubleBed": {
       "label": "slab double bed",
       "pack": "Ideology",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:Skullspike": {
       "label": "skullspike",
@@ -7210,7 +7464,8 @@
     "thing:DeathrestCasket": {
       "label": "deathrest casket",
       "pack": "Biotech",
-      "category": "BuildingsMisc"
+      "category": "BuildingsMisc",
+      "quality": true
     },
     "thing:Hemopump": {
       "label": "hemopump",
@@ -7255,7 +7510,8 @@
     "thing:Crib": {
       "label": "crib",
       "pack": "Biotech",
-      "category": "BuildingsFurniture"
+      "category": "BuildingsFurniture",
+      "quality": true
     },
     "thing:Blackboard": {
       "label": "blackboard",
@@ -7430,7 +7686,8 @@
     "thing:Flamebow": {
       "label": "flamebow",
       "pack": "Biotech",
-      "category": "WeaponsRanged"
+      "category": "WeaponsRanged",
+      "quality": true
     },
     "thing:Gun_HellsphereCannon": {
       "label": "hellsphere cannon",
@@ -7467,7 +7724,12 @@
       "pack": "Biotech",
       "category": "WeaponsRanged"
     },
-    "thing:Tome": { "label": "tome", "pack": "Anomaly", "category": "Books" },
+    "thing:Tome": {
+      "label": "tome",
+      "pack": "Anomaly",
+      "category": "Books",
+      "quality": true
+    },
     "thing:UnfinishedHealthItemGhoul": {
       "label": "unfinished ghoul prosthetic",
       "pack": "Anomaly",
@@ -7481,22 +7743,26 @@
     "thing:DirtCubeSculpture": {
       "label": "dirt cube sculpture",
       "pack": "Anomaly",
-      "category": "BuildingsArt"
+      "category": "BuildingsArt",
+      "quality": true
     },
     "thing:StoneCubeSculpture": {
       "label": "stone cube sculpture",
       "pack": "Anomaly",
-      "category": "BuildingsArt"
+      "category": "BuildingsArt",
+      "quality": true
     },
     "thing:SandCubeSculpture": {
       "label": "sand cube sculpture",
       "pack": "Anomaly",
-      "category": "BuildingsArt"
+      "category": "BuildingsArt",
+      "quality": true
     },
     "thing:ScrapCubeSculpture": {
       "label": "scrap cube sculpture",
       "pack": "Anomaly",
-      "category": "BuildingsArt"
+      "category": "BuildingsArt",
+      "quality": true
     },
     "thing:ElectricInhibitor": {
       "label": "electric inhibitor",
@@ -7958,67 +8224,80 @@
     "thing:Gun_Revolver_Unique": {
       "label": "unique revolver",
       "pack": "Odyssey",
-      "category": "WeaponsUnique"
+      "category": "WeaponsUnique",
+      "quality": true
     },
     "thing:Gun_BoltActionRifle_Unique": {
       "label": "unique bolt-action rifle",
       "pack": "Odyssey",
-      "category": "WeaponsUnique"
+      "category": "WeaponsUnique",
+      "quality": true
     },
     "thing:Gun_ChainShotgun_Unique": {
       "label": "unique chain shotgun",
       "pack": "Odyssey",
-      "category": "WeaponsUnique"
+      "category": "WeaponsUnique",
+      "quality": true
     },
     "thing:Gun_HeavySMG_Unique": {
       "label": "unique heavy SMG",
       "pack": "Odyssey",
-      "category": "WeaponsUnique"
+      "category": "WeaponsUnique",
+      "quality": true
     },
     "thing:Gun_LMG_Unique": {
       "label": "unique LMG",
       "pack": "Odyssey",
-      "category": "WeaponsUnique"
+      "category": "WeaponsUnique",
+      "quality": true
     },
     "thing:Gun_AssaultRifle_Unique": {
       "label": "unique assault rifle",
       "pack": "Odyssey",
-      "category": "WeaponsUnique"
+      "category": "WeaponsUnique",
+      "quality": true
     },
     "thing:Gun_SniperRifle_Unique": {
       "label": "unique sniper rifle",
       "pack": "Odyssey",
-      "category": "WeaponsUnique"
+      "category": "WeaponsUnique",
+      "quality": true
     },
     "thing:Gun_Minigun_Unique": {
       "label": "unique minigun",
       "pack": "Odyssey",
-      "category": "WeaponsUnique"
+      "category": "WeaponsUnique",
+      "quality": true
     },
     "thing:Bow_Great_Unique": {
       "label": "unique greatbow",
       "pack": "Odyssey",
-      "category": "WeaponsUnique"
+      "category": "WeaponsUnique",
+      "quality": true
     },
     "thing:Gun_ChargeRifle_Unique": {
       "label": "unique charge rifle",
       "pack": "Odyssey",
-      "category": "WeaponsUnique"
+      "category": "WeaponsUnique",
+      "quality": true
     },
     "thing:Gun_ChargeLance_Unique": {
       "label": "unique charge lance",
       "pack": "Odyssey",
-      "category": "WeaponsUnique"
+      "category": "WeaponsUnique",
+      "quality": true
     },
     "thing:Gun_HellcatRifle_Unique": {
       "label": "unique hellcat rifle",
       "pack": "Odyssey",
-      "category": "WeaponsUnique"
+      "category": "WeaponsUnique",
+      "quality": true
     },
     "thing:Gun_BeamRepeater_Unique": {
       "label": "unique beam repeater",
       "pack": "Odyssey",
-      "category": "WeaponsUnique"
+      "category": "WeaponsUnique",
+      "quality": true
     },
     "thing:Apparel_CerebrexNode": {
       "label": "cerebrex node",
@@ -8801,6 +9080,10 @@
     }
   },
   "groups": {
+    "cat:Corpses": [],
+    "recipe:ButcherCorpseFlesh": [],
+    "recipe:ButcherCorpseMechanoid": [],
+    "recipe:SmashCorpseMechanoid": [],
     "cat:MeatRaw": [
       "thing:Meat_Twisted",
       "thing:Fish_Salmon",
