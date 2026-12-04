@@ -139,6 +139,7 @@ export const MENU: MenuItem[] = [
       markdownPage("guides", "challenges", "extreme-biomes", "extremeBiomes"),
       markdownPage("guides", "challenges", "weapon-rules", "weaponRules"),
       markdownPage("guides", "challenges", "other-rules", "otherRules"),
+      markdownPage("guides", "challenges", "mole-people", "molePeople"),
       // Where the game's code does something other than its own cards say,
       // as No Man's Sky's game-bugs page (the owner, 2026-12-01).
       markdownPage("guides", "game", "game-bugs", "gameBugs"),
