@@ -14,6 +14,8 @@ The quest arrives once your colony is worth 150 000, with Cassandra, Phoebe or R
 | 2    | 350 000 | the rough outlanders                | the major archotech structure on your second map | the rough outlanders take it; you start again                           |
 | 3    | 350 000 | the rough tribe                     | the grand archotech structure on your third map  | the archonexus appears 10 to 40 tiles away                              |
 
+<!-- widget:archonexusMoves -->
+
 The wealth the quest asks for is your colony wealth as the game counts it, with every building at its full value. Raids count your buildings at only half ([what counts](/guides/raids/colony-wealth#what-counts)). So the same 350 000 is cheaper to defend the more of it stands in walls, floors, furniture and art: a colony of five healthy colonists on Strive to survive, after its own day 40, with two thirds of its 350 000 in buildings meets raids about a third weaker than one holding it all in stockpiles. Build your way to each threshold, and hoard silver only for what you will carry or give away.
 
 ## How do I win over the rough outlanders and the rough tribe?

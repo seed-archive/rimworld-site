@@ -17,6 +17,7 @@ import {
   recipeHref,
   type RecipeData,
   type RecipeRow,
+  wantOf,
 } from "@/lib/rimworld/craft";
 import { BASE_PATH } from "@/lib/site";
 
@@ -305,7 +306,8 @@ export function QualityTable(props: {
 type Entry = { ids: string[]; row: RecipeRow | null };
 
 // A generic group by DLC: each thing once, with how to get it; things that
-// come from the same places share a row.
+// come from the same places share a row. Each thing's id is its def, for
+// guides to link.
 export function GroupTable({ book }: { book: RecipeData }) {
   // One row a made thing, though several recipes may make it.
   const made = [...new Map(book.rows.map((row) => [row[0], row])).values()];
@@ -327,7 +329,9 @@ export function GroupTable({ book }: { book: RecipeData }) {
                   <TableRow key={entries.indexOf(e)}>
                     <TableCell>
                       {e.ids.map((id) => (
-                        <Thing key={id} id={id} />
+                        <div key={id} id={wantOf(id)}>
+                          <Thing id={id} />
+                        </div>
                       ))}
                     </TableCell>
                     <ObtainCell ids={e.ids} row={e.row} />

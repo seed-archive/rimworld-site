@@ -6,6 +6,8 @@
 
 The sites come only while you own a grav engine. Each new one is drawn evenly from the kinds you have unlocked and not yet been given; a kind unlocks once enough gravcore sites are open or won (failed ones do not count). When every kind has been given and the mechhive with them, they start again from the full list, without the mechhive, until you finish the mechhive: once its core falls, no gravcore site comes again.
 
+<!-- widget:gravcoreChain -->
+
 | Site                       | Unlocks after | Where                                                                                                        |
 | -------------------------- | ------------- | ------------------------------------------------------------------------------------------------------------ |
 | Mechanoid relay            | —             | 10–60 tiles, on a landmark: lava field, glowforest, glacial plain, extreme desert, tropical swamp, ice sheet |

@@ -33,6 +33,8 @@ The stellarch lands by Imperial shuttle with his four guards. The guards join yo
 
 From the moment you accept, raids come on a cycle of a day on and half a day off: one or two each cycle on Strive to survive, half that on Community builder, a tenth more on Blood and dust and a fifth more on Losing is fun. His 12 days are 8 cycles, so 8 to 16 raids on Strive, on top of your storyteller's own. Each raid is 1.4 times as strong as the one your storyteller would send you that day, and never smaller than the raid a colony of five on Strive to survive gets at about 68,000 wealth after day 40, wealth as the storyteller counts it, with buildings at half ([how raids grow with wealth](/guides/raids/colony-wealth)). At 100,000 of that wealth the same colony of five meets raids the size it would otherwise see at about 137,000. The raiders are not only pirates: each raid comes from whichever of your enemies the game picks, as any raid does ([which raids come](/guides/raids/threats)). On the Peaceful setting there are none at all.
 
+<!-- widget:royalAscentTimeline -->
+
 Every raid scales with what you own when it starts, so the cheapest defence is to accept at the wealth you already have, not after another month of building: [what raises your wealth](/guides/raids/colony-wealth) shows which of your goods count.
 
 ## How do I keep him content?

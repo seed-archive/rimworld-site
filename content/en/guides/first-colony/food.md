@@ -31,6 +31,8 @@ A season that does not last the whole year needs the winter's food grown and sto
 
 Only what your colony can make day after day counts here. Every meal below is cooked from what you grow, raise and hunt.
 
+<!-- widget:meals -->
+
 | Meal                                 | Takes                                 | Gives | Cook needs                 | Work (as the bill shows it) | Mood          |
 | ------------------------------------ | ------------------------------------- | ----- | -------------------------- | --------------------------- | ------------- |
 | Simple meal                          | 0.5 of any raw food                   | 0.9   | campfire or stove          | 5                           | —             |

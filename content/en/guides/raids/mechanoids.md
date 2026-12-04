@@ -20,6 +20,8 @@ So the first mechanoids you meet may land before the first raid: a ship part or 
 
 Every mechanoid carries its armour in its body and never runs: a raid of mechanoids fights to the last. Read the raid by who is in it:
 
+<!-- widget:mechRaiders -->
+
 | Mechanoid                                                 | Sharp armour | Speed (a colonist: 4.6) | Its weapon, range                                   | What to do                                                        |
 | --------------------------------------------------------- | ------------ | ----------------------- | --------------------------------------------------- | ----------------------------------------------------------------- |
 | [Scyther](/database/people/mechanoids#Mech_Scyther)       | 40 %         | 4.7                     | blades                                              | a blocker at the door; it reaches your line first                 |
@@ -38,6 +40,8 @@ Every mechanoid carries its armour in its body and never runs: a raid of mechano
 **Mech clusters** (Royalty) land asleep. Half of them carry a countdown that wakes them, half carry proximity sensors that wake them when you walk close, and their mechs wake when hit. From about 1,000 raid points two in five carry a shield against bullets and two in five one against mortars. Scout it from outside the sensors, then strike before the countdown ends, with mortars or long guns from your own side, and let the mechs come to your line.
 
 **The bosses** each want their own answer. All three carry 75 % sharp armour, so bring charge weapons; all three shrug off most of an EMP (the diabolus 60 % of it, the war queen 70 %, the apocriton 80 %).
+
+<!-- widget:mechBosses -->
 
 - The **diabolus** fires a hellsphere cannon only 18.9 cells and bursts fire around itself within 5.9 cells every 45 seconds. Fight it from beyond 19 cells: an assault rifle reaches 30.9, a charge lance 32.9.
 - The **war queen** has no gun of her own but carries 600 steel and builds war urchins from it, 25 steel each, up to 24. She walks at 1.6, a third of a colonist's pace; kill her before the swarm grows.

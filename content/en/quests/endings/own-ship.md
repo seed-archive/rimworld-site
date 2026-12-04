@@ -44,6 +44,8 @@ Once you hold the core, guard it. A computer core that raiders destroy gives the
 
 The smallest ship is one of each part and three engines, all joined edge to edge, so that a path of touching ship parts links every piece. Every part must stand under open sky on ground that takes heavy buildings, and each casket's head must rest against a structural beam. Stone, soil, sand, gravel, ice and any built floor take them; marshy soil, soft sand, mud, shallow water and a plain bridge do not.
 
+<!-- widget:smallestShip -->
+
 | Part                        | Cost                                                       | Work        | Construction | Hit points |
 | --------------------------- | ---------------------------------------------------------- | ----------- | ------------ | ---------- |
 | Structural beam (2×6)       | 200 steel, 40 plasteel, 3 components, 1 advanced component | 8 000       | 5            | 400        |

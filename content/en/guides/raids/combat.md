@@ -34,6 +34,8 @@ The raiders know this too. When a raider with a gun stops to shoot, he prefers a
 
 An ordinary raider walks to the nearest colonist he can reach, along the cheapest open path. He cannot open your doors and cannot walk through your walls, so if your base is walled all round with one gap, the path through that gap is the only path he has. A killbox is that gap with your guns waiting at its end: a long, open corridor of ground, bare of cover, that ends in your sandbags.
 
+<!-- widget:killbox -->
+
 A raider who is not fighting looks around him before he walks on: a building he can see within five cells may be wrecked even on his way to you, so keep generators, coolers and spare turrets five cells or more off the raiders' path. Farther off it matters more: a raider with no enemy in his sights picks a random building of yours anywhere he can reach and goes to wreck it before he walks on to your colonists, passing over walls, doors, sandbags and traps all but always. Every bench, cooler or power line you leave outside your walls splits the raid and pulls it off the path you built for it. If you close every way in, he does not wait at the wall either: he wrecks what he can reach, and comes for walls and doors themselves only as a last resort, so leave the gap open and he keeps walking.
 
 A smart raid reads your turrets. Raids are rarely smart: a smart attack is one plan among several the raid draws from, about one raid in nine at 500 [raid points](/guides/raids/colony-wealth), and from 1,000 points one in six for a tribe and one in ten for pirates and outlanders, who can also lay sieges. Raiders on a smart attack, smart breachers and all sappers see every cell within a turret's range and four cells more that the turret can see, and count each such cell as about 28 extra cells of walking for every turret that covers it: they go round whenever the way round is cheaper. Against them a killbox works only if every way in is covered, or if the turrets stand where they cannot be seen from the approach.
@@ -79,6 +81,8 @@ So build the walls the raiders reach in stone, keep wood and cloth out of the ki
 ## How do I hold a door in melee?
 
 Put your best melee colonist one cell inside a corridor one cell wide, just behind the opening, never in the doorway itself. In the corridor only the raider directly in front of him can reach him; in the doorway three can, from the front and both corners. Raiders come to him one at a time.
+
+<!-- widget:doorBlocker -->
 
 A gunman who is aiming or firing cannot dodge a blade: his dodge is zero while his gun is busy, so the fighter who reaches him strikes at his full hit chance. Close the distance while they are shooting, not while they are running. At Melee 6 a healthy adult hits 68 % of his blows, at Melee 10 80 %; a [brawler](/database/people/traits#Brawler) hits as though four levels better, 80 % at Melee 6 and 84 % at Melee 10, so the trait matters most in a weak fighter's hands.
 
