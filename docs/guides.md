@@ -29,6 +29,30 @@ checks every line.
 - Guide groups: first colony, raids, colonists, the game, the world, challenges, and one a DLC (Royalty, Ideology,
   Biotech, Anomaly, Odyssey). Quest groups: endings, loot, visitors.
 
+## Charts
+
+A guide or quest page places a chart with a line of its own in its Markdown, `<!-- widget:KEY -->`, under the
+section the chart serves and after the sentence that says what to read off it. Markdown keeps the comment as it is;
+`components/guides/MarkdownGuide.tsx` cuts the page's HTML at the marks (`splitAtWidgets` in
+`lib/rimworld/guide-charts.ts`) and puts `components/guides/GuideChart.tsx` in place of each. A key with no chart
+draws nothing. The page stays static: the data is read on the server, and only the chart itself is drawn in the
+browser.
+
+- **The data** is `lib/rimworld/guide-charts.json`, written by the RimWorld generator from the game's definitions
+  and code, never by hand: one entry a key, with its `kind` and `format` (as `@seed-archive/ui/chart-spec`'s
+  `ChartSpec` takes them), its row `labels` (a number, printed in the page's language, or a message id), its
+  `series` (a message id and one value a row), its `marks` (a value and a message id, for a bar chart whose labels
+  stand above), `labelPosition`, and `title`, `label`, `axis` and an optional `row` as message ids.
+- **The words** are messages under `archive.guideChart.<KEY>.<id>` in `lib/i18n/<lang>.json`; `row` (for example
+  `Level {value}`) prints a number row.
+- **The drawing** is `ChartBlock` of `@seed-archive/ui/chart`, with a switch between the chart and its table; the
+  table stays in the HTML under it, for search and for a reader with no JavaScript. Marks are added to the table as
+  rows of their own.
+- **The charts**: `colonyWealth` (raids/colony-wealth), `combatHitChance` (raids/combat), `cropTemperature`
+  (first-colony/crops), `craftingQuality` (colonists/crafting), `caravanSpeed` (world/caravans), `goodwillScale`
+  (world/relations), `psycastHeat` (royalty/psycasts), `tradePrice` (world/trade), `endingDays`
+  (quests/endings/every-ending).
+
 ## Languages
 
 Every address names its language (`/rimworld/<lang>/…`, D20): `en`, `ru`, `es`, `de`, of which only `PUBLISHED`
@@ -38,4 +62,6 @@ other → 404 (`next.config.ts`). Short strings are react-intl messages (`lib/i1
 ## Tests
 
 `test/guides.test.ts`: every menu page has its labels and text; every link in the guides and quests leads to a page
-the menu names, and every anchor to a heading on it.
+the menu names, and every anchor to a heading on it. `test/guide-charts.test.ts`: every mark in `content/` has its
+chart, every chart stands on a page, has a value for every row and every word in the English messages, and a page is
+cut at its marks in order.

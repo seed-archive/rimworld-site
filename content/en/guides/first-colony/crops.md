@@ -10,6 +10,10 @@ A crop grows only from a quarter to four fifths of the day, about 6:00 to 19:00,
 - **Temperature.** Full speed from 6 to 42 °C; below 6 the rate falls in a straight line to nothing at 0 °C, above 42 to nothing at 58 °C. No crop in the game has other limits.
 - **Light.** A crop starts to grow at 51 % light and grows fully at 100 %, which daylight gives outdoors and a sun lamp indoors. Roses, daylilies and tinctoria start at 30 %; nutrifungus needs no light at all and dies in it.
 
+The chart shows the temperature factor at each temperature: read your field's temperature off it, and a crop at 3 °C grows at half speed.
+
+<!-- widget:cropTemperature -->
+
 ## Which food crop for which ground
 
 How much each staple loses or gains, as its growth rate:

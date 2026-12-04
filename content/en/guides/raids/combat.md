@@ -6,6 +6,10 @@
 
 Distance decides more than anything else. Give a healthy colonist of yours Shooting 10 and an ordinary assault rifle, and in clear weather he hits a standing raider with 53 % of his shots at 5 cells, 50 % at 10, 36 % at 20 and 25 % at 30. Accuracy is a chance per cell that compounds over the distance, so the farther you fire, the wider the gap between your best shot and your worst. Put your best shooters on the longest lines, and keep a poor one close behind cover or hand him a melee weapon.
 
+The chart gives that shooter's chance with each main class of gun, cell by cell, and with the assault rifle against a raider behind sandbags or at a wall corner: find the range you fight at and read which gun still hits there.
+
+<!-- widget:combatHitChance -->
+
 Bad weather cuts every shot for both sides whenever the shooter or his target stands under open sky: rain or snow to 80 %, fog to half; with Odyssey a torrential rain to 75 % and a blizzard to 70 %, and with Anomaly a blood rain to half. A man lying on the ground is missed half the time from 4.5 cells or more. Each gun's own figures at each range are in the [weapons database](/database/gear/weapons); which one to give whom is the [next page](/guides/raids/weapons-and-armour).
 
 A hit is not yet damage. Mechanoids wear their armour in their bodies: 40 % sharp armour on a scyther or lancer, 72 % on a centipede. An assault rifle loses about a sixth of its damage to a scyther and about two fifths to a centipede, a charge rifle about a quarter to the centipede ([how to beat them](/guides/raids/mechanoids#how-to-beat-them)).

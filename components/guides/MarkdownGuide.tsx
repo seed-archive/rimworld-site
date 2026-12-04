@@ -1,3 +1,5 @@
+import { Fragment } from "react";
+
 import Box from "@mui/material/Box";
 import Container from "@mui/material/Container";
 import Typography from "@mui/material/Typography";
@@ -5,13 +7,15 @@ import { PageTrail } from "@seed-archive/ui/page-trail";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { ArchiveFooter } from "@/components/archive/ArchiveFooter";
+import { GuideChart } from "@/components/guides/GuideChart";
 import type { Guide } from "@/lib/content";
 import { serverFormat } from "@/lib/i18n/server";
+import { splitAtWidgets } from "@/lib/rimworld/guide-charts";
 
 // A guide written in Markdown (`lib/content.ts`): the header, Home › its
 // section › its group › the page, its h1 and its body, styled as the other
 // sites' guides: h2 as section headings, links in the theme's colour, tables
-// framed.
+// framed. Each `<!-- widget:KEY -->` in the text is replaced by its chart.
 export function MarkdownGuide(props: {
   guide: Guide;
   crumb: string;
@@ -20,6 +24,7 @@ export function MarkdownGuide(props: {
   group: { id: string; href: string };
 }) {
   const { lang, section, group } = props;
+  const { texts, keys } = splitAtWidgets(props.guide.html);
   return (
     <>
       <ArchiveBar />
@@ -41,7 +46,6 @@ export function MarkdownGuide(props: {
           {props.guide.title}
         </Typography>
         <Box
-          dangerouslySetInnerHTML={{ __html: props.guide.html }}
           sx={{
             typography: "body1",
             "& h2": { typography: "h5", mt: 5, mb: 1 },
@@ -59,7 +63,18 @@ export function MarkdownGuide(props: {
               verticalAlign: "top",
             },
           }}
-        />
+        >
+          {texts.map((html, at) => (
+            <Fragment key={at}>
+              <div dangerouslySetInnerHTML={{ __html: html }} />
+              {at < keys.length ? (
+                <Box sx={{ mb: 3 }}>
+                  <GuideChart name={keys[at]} lang={lang} />
+                </Box>
+              ) : null}
+            </Fragment>
+          ))}
+        </Box>
       </Container>
       <ArchiveFooter />
     </>
