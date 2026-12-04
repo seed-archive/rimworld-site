@@ -54,6 +54,16 @@ description steps), movement difficulty with winter's addition, diseases' freque
 mutators. Its Terrain and Planet tabs open above it as the game's do. Water tiles have no colony map and no stones.
 Picking a tile writes it into the address and opens the way to the colony map ([colony-map.md](colony-map.md)).
 
+## How close it is to the game
+
+Under the settings, the shared block `components/rimworld/GameMatch` lists every layer of the surface and of
+Odyssey's orbit (`GLOBE_LAYERS` in `lib/rimworld/map-status.ts`) with its status (`MatchStatus`: `TESTED` matches the
+game's own saves, `PORTED` computed as the game does but not yet compared, `LOOK` drawn our own way, `OPEN` not on
+the map yet) and the game version they were checked on (`GAME_VERSION`). The rows and statuses follow the RimWorld
+generator's own list of layers; a row changes only when that list does. Under the list, `pages.match.firstWorld`
+says the planet is the first world of a fresh game run: the game keeps some noise from the first world it makes, so
+a second world made in the same run can differ. Messages: `pages.match.*`.
+
 ## Limits
 
 - The generator gives settlements and roads for every set of DLC (`FACTION_SETS`, all 32), Tested against saves of

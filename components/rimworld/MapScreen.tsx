@@ -5,8 +5,10 @@ import { useForm, useWatch } from "react-hook-form";
 import dynamic from "next/dynamic";
 import Link from "@/components/LocaleLink";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import Alert from "@mui/material/Alert";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
+import Container from "@mui/material/Container";
 import FormControlLabel from "@mui/material/FormControlLabel";
 import Paper from "@mui/material/Paper";
 import Stack from "@mui/material/Stack";
@@ -18,7 +20,9 @@ import { MapClient, type World } from "@seed-archive/map/client";
 import type { Marker, Overlay } from "@seed-archive/map/viewer";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
+import { GameMatch } from "@/components/rimworld/GameMatch";
 import { MapFields } from "@/components/rimworld/SettingsFields";
+import { COLONY_LAYERS, uncheckedTile } from "@/lib/rimworld/map-status";
 import {
   CHUNKS_LAYER,
   DEFENCE_LAYER,
@@ -125,6 +129,8 @@ export function MapScreen() {
   const [worlds, setWorlds] = useState<World[]>([]);
   const [markers, setMarkers] = useState<Marker[]>([]);
   const [biome, setBiome] = useState<number | null>(null);
+  // The tile's feature lines, one array a line (the globe's tile features).
+  const [features, setFeatures] = useState<string[][]>([]);
   const palette = useMemo(() => rgba(TERRAIN_PALETTE), []);
 
   useEffect(() => {
@@ -156,11 +162,18 @@ export function MapScreen() {
     // The map is drawn once its set's data is in: the viewer mounts on the
     // world, so it never asks for tiles before.
     (loadedSets.current[dlc] ??= loadSet(client, dlc))
-      .then(() => Promise.all([client.worlds(key), client.places(key, 0)]))
-      .then(([w, raw]) => {
+      .then(() =>
+        Promise.all([
+          client.worlds(key),
+          client.places(key, 0),
+          client.call<string>("globeTileFeatures", [key, coverage, tile]),
+        ]),
+      )
+      .then(([w, raw, f]) => {
         if (!live) {
           return;
         }
+        setFeatures(f ? f.split("\n").map((l) => l.split("\t")) : []);
         const out: Marker[] = [];
         for (let i = 0; i + 3 <= raw.length; i += 3) {
           const [kind, x, y] = raw.slice(i, i + 3);
@@ -215,10 +228,14 @@ export function MapScreen() {
     [t],
   );
 
+  const unchecked = uncheckedTile(features);
+
+  // The map fills a screen of its own; the block on how close it is to the
+  // game follows under it.
   return (
-    <Box sx={{ height: "100dvh", display: "flex", flexDirection: "column" }}>
+    <Box>
       <ArchiveBar />
-      <Box component="main" sx={{ flexGrow: 1, position: "relative" }}>
+      <Box component="main" sx={{ height: "100dvh", position: "relative" }}>
         <Typography variant="h1" sx={{ position: "absolute", left: -10000 }}>
           <FormattedMessage id="pages.map.title" />
         </Typography>
@@ -277,6 +294,25 @@ export function MapScreen() {
                 )}
               </Typography>
             </Box>
+            {tile !== null &&
+            (unchecked.road || unchecked.mutators.length > 0) ? (
+              <Alert severity="warning">
+                <FormattedMessage id="pages.map.unchecked.title" />
+                {unchecked.road ? (
+                  <Typography variant="body2" sx={{ mt: 0.5 }}>
+                    <FormattedMessage id="pages.map.unchecked.road" />
+                  </Typography>
+                ) : null}
+                {unchecked.mutators.map((label) => (
+                  <Typography key={label} variant="body2" sx={{ mt: 0.5 }}>
+                    <FormattedMessage
+                      id="pages.map.unchecked.mutator"
+                      values={{ feature: label }}
+                    />
+                  </Typography>
+                ))}
+              </Alert>
+            ) : null}
             <MapFields control={control} dev={dev} size={settings.size} />
             <FormControlLabel
               control={
@@ -346,6 +382,9 @@ export function MapScreen() {
           </Stack>
         </Paper>
       </Box>
+      <Container maxWidth="lg" sx={{ pb: 3 }}>
+        <GameMatch layers={COLONY_LAYERS} />
+      </Container>
     </Box>
   );
 }

@@ -27,6 +27,8 @@ import { Clouds } from "@seed-archive/globe-atmosphere/clouds";
 import { Glow } from "@seed-archive/globe-atmosphere/glow";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
+import { GameMatch } from "@/components/rimworld/GameMatch";
+import { GLOBE_LAYERS } from "@/lib/rimworld/map-status";
 import {
   CARD,
   CARD_WIDTH,
@@ -1161,6 +1163,10 @@ export function GlobeScreen() {
             />
           </Stack>
         </Box>
+        <GameMatch
+          layers={GLOBE_LAYERS}
+          note={<FormattedMessage id="pages.match.firstWorld" />}
+        />
       </Container>
     </>
   );

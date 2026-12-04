@@ -139,6 +139,10 @@ export function craftingBook(data: RecipeData): Book {
   return { recipes, items };
 }
 
+// The recipe of a page's book that makes this thing (by its def), if any.
+export const recipeOf = (book: RecipeData, def: string) =>
+  book.rows.find((r) => r[0] === `thing:${def}`) ?? null;
+
 // Every station some recipe names, by its def.
 export const stationsOf = (rows: RecipeRow[]) => [
   ...new Set(rows.flatMap((r) => r[4])),
@@ -166,7 +170,7 @@ const ICON_PAGES: Record<
 };
 
 // Each page's things by their first thing category (`ThingCategoryDef`); a mech
-// has none and is found by its key.
+// has none and stands on no generic page.
 export const GROUPS: Record<string, string[]> = {
   weapons: [
     "WeaponsRanged",
@@ -203,7 +207,8 @@ export const GROUPS: Record<string, string[]> = {
   ],
   art: ["BuildingsArt", "BuildingsJoy"],
 };
-// The generic pages, in the menu's order (weapons and armour have their own).
+// The generic pages, in the menu's order (weapons, armour and mechanoids have
+// their own).
 export const GENERIC_GROUPS = [
   "ammo",
   "apparel",
@@ -212,7 +217,6 @@ export const GENERIC_GROUPS = [
   "drugs",
   "food",
   "materials",
-  "mechanoids",
   "art",
 ];
 
@@ -220,9 +224,6 @@ const isMech = (id: string) => id.startsWith("thing:Mech_");
 
 // Whether a thing belongs to a group's page.
 function inGroup(group: string, id: string): boolean {
-  if (group === "mechanoids") {
-    return isMech(id);
-  }
   const cats = GROUPS[group] ?? [];
   return !isMech(id) && cats.includes(RECIPES.items[id]?.category ?? "");
 }

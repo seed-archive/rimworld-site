@@ -18,7 +18,7 @@ import {
 } from "@/components/database/Craft";
 import { DatabasePage } from "@/components/database/DatabasePage";
 import Link from "@/components/LocaleLink";
-import type { RecipeData } from "@/lib/rimworld/craft";
+import { type RecipeData, recipeOf } from "@/lib/rimworld/craft";
 
 // One weapon as the RimWorld generator writes it (`lib/rimworld/weapons.json`).
 export type Weapon = {
@@ -72,8 +72,6 @@ const TECH_ORDER = [
 ];
 const byTech = (a: Weapon, b: Weapon) =>
   TECH_ORDER.indexOf(a.tech ?? "") - TECH_ORDER.indexOf(b.tech ?? "");
-const recipe = (book: RecipeData, def: string) =>
-  book.rows.find((r) => r[0] === `thing:${def}`) ?? null;
 
 // The database's weapons (the owner, 2026-11-27: what quality does first, then
 // a section a DLC, each weapon with its recipe): ranged and melee tables.
@@ -147,7 +145,7 @@ export function WeaponsPage(props: {
                               </TableCell>
                               <ObtainCell
                                 ids={[`thing:${w.def}`]}
-                                row={recipe(props.book, w.def)}
+                                row={recipeOf(props.book, w.def)}
                               />
                             </TableRow>
                           ))}
@@ -190,7 +188,7 @@ export function WeaponsPage(props: {
                               </TableCell>
                               <ObtainCell
                                 ids={[`thing:${w.def}`]}
-                                row={recipe(props.book, w.def)}
+                                row={recipeOf(props.book, w.def)}
                               />
                             </TableRow>
                           ))}

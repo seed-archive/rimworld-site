@@ -54,13 +54,16 @@
       "utility": "Utility",
       "implants": "Implants",
       "drugs": "Drugs and medicine",
+      "diseases": "Diseases and wounds",
       "food": "Food",
       "materials": "Materials",
       "mechanoids": "Mechanoids",
+      "entities": "Entities and insects",
       "art": "Art and recreation",
       "animals": "Animals",
       "plants": "Plants",
-      "research": "Research"
+      "research": "Research",
+      "buildings": "Buildings and defences"
     },
     "group": {
       "gear": "Gear",
@@ -307,8 +310,13 @@
       "group": {
         "gear": "What a colonist carries and wears.",
         "body": "What goes into a colonist's body, from implants to drugs and medicine.",
-        "colony": "What the colony makes and eats, and every research project.",
-        "people": "Who lives in the colony and who comes for it, with genes, traits, animals and mechanoids."
+        "colony": "What the colony makes, eats and builds, and every research project.",
+        "people": "Who lives in the colony and who comes for it, with genes, traits, animals, mechanoids, entities and insects."
+      },
+      "filter": {
+        "text": "Name",
+        "pack": "DLC",
+        "any": "Any"
       },
       "armourLine": "Every vest, suit and helmet with its protection, the body parts it covers and how to get it.",
       "weaponsLine": "Every gun and melee weapon with its damage, armour piercing, range, damage a second and how to get it.",
@@ -697,7 +705,10 @@
       "drugsLine": "Every pill, joint, brew and healing kit, and where each is made or found.",
       "foodLine": "Every meal and prepared dish, and where each is cooked or found.",
       "materialsLine": "Components, stone blocks, chemfuel and the other goods, and where each is made or found.",
-      "mechanoidsLine": "Every mech a mechanitor can gestate in Biotech, and where each is made or found.",
+      "mechanoidsLine": "Every mech, hostile or your own, with its health, armour, speed, attacks and drops, and the gestation recipe of those you can make.",
+      "diseasesLine": "Every disease's daily worsening and immunity, what tending does and what kills, and how much each wound bleeds and gets infected.",
+      "buildingsLine": "Walls, doors, beds, turrets, traps, cover, generators, heaters and coolers with their cost, hit points, beauty, work and power.",
+      "entitiesLine": "Every Anomaly entity and every insect with its health, armour, speed, attacks and what it leaves when killed.",
       "artLine": "Sculptures, game tables and the other joy buildings, and where each is made.",
       "ammo": {
         "meta": "RimWorld grenades and mortar shells: every one and how to get it — Seed Archive",
@@ -735,9 +746,119 @@
         "lead": "Components, stone blocks, chemfuel, leathers, textiles and the other materials, by DLC, with a link to the recipe of each one you can make, or where it is found."
       },
       "mechanoids": {
-        "meta": "RimWorld mechanoids to gestate: every one and how to get it — Seed Archive",
+        "meta": "RimWorld mechanoids: health, armour, attacks and drops of every mech — Seed Archive",
         "title": "Mechanoids",
-        "lead": "Every mechanoid, by DLC, with a link to the recipe of each one a mechanitor can gestate (Biotech)."
+        "lead": "Every mechanoid in RimWorld and its DLCs, the ones that raid you and the ones a mechanitor gestates (Biotech), by DLC. Health multiplies the hit points of every body part; armour is against sharp, blunt and heat; the guns are those its kind is given in a raid. What a corpse gives shredded or smashed is at full efficiency. The last column links the gestation recipe of every mech you can make, or says where the others come from."
+      },
+      "creatures": {
+        "head": {
+          "name": "Name",
+          "health": "Health",
+          "body": "Body size",
+          "armour": "Armour: sharp / blunt / heat",
+          "speed": "Move speed",
+          "melee": "Melee",
+          "guns": "Guns",
+          "drops": "Drops"
+        },
+        "speed": "{speed} c/s",
+        "attack": "{label}: {power} {kind} every {cooldown} s",
+        "gun": "{label}: {damage} × {burst}, range {range}",
+        "range": "{low}–{high}",
+        "leaving": "{amount} {label}",
+        "leavingHostile": "{amount} {label} if it was hostile",
+        "meat": "{amount, number} meat",
+        "butchered": {
+          "mechanoid": "Shredded or smashed: {list}",
+          "insect": "Butchered: {list}",
+          "entity": "Butchered: {list}"
+        },
+        "killed": "Where it dies: {list}",
+        "damage": {
+          "Bite": "bite",
+          "Blunt": "blunt",
+          "Cut": "cut",
+          "Demolish": "demolish",
+          "Scratch": "scratch",
+          "Stab": "stab"
+        }
+      },
+      "entities": {
+        "meta": "RimWorld entities and insects: health, armour, attacks and drops — Seed Archive",
+        "title": "Entities and insects",
+        "lead": "Every Anomaly entity and every insect in RimWorld and its DLCs, with health (it multiplies the hit points of every body part), body size, armour against sharp, blunt and heat, move speed, every melee attack, and what it leaves: butchered at full efficiency, and where it dies.",
+        "group": {
+          "entity": "Anomaly's entities",
+          "insect": "Insects"
+        }
+      },
+      "diseases": {
+        "meta": "RimWorld diseases and wounds: severity, immunity, tending, bleeding and infection — Seed Archive",
+        "title": "Diseases and wounds",
+        "lead": "Every disease and deadly condition in RimWorld and its DLCs, and every kind of wound. Severity is shown as a share: the disease kills when it reaches its lethal severity. A disease you race with your immunity worsens a set amount a day until you are immune, then fades; tending adds its own change a day while the tend holds, scaled by the tend's quality (the table gives it at full quality). Immunity grows faster while he rests in bed, more in a hospital bed, and slower when he is hungry, tired or old; the days here are for normal immunity. If he is immune before the disease kills him, he lives.",
+        "group": {
+          "immunity": "Diseases you race with immunity",
+          "chronic": "Chronic diseases",
+          "disease": "Other diseases",
+          "condition": "Other deadly conditions"
+        },
+        "head": {
+          "disease": "Disease",
+          "worsens": "Severity a day",
+          "immunity": "Immunity a day",
+          "race": "The race, untended",
+          "tended": "A tend, at full quality",
+          "lethal": "Kills",
+          "wound": "Wound",
+          "bleed": "Bleeding a day, a point of damage",
+          "infection": "May get infected",
+          "pain": "Pain, a point of damage",
+          "scars": "May scar"
+        },
+        "perDay": "{value} a day",
+        "range": "{low}–{high}",
+        "factor": "× {low}–{high}, drawn for each case",
+        "lasts": "gone in {days} days",
+        "recovers": "once immune, {value}",
+        "immuneIn": "immune in {days, number} days",
+        "deadIn": "dead in {days} days",
+        "tendHolds": "a tend holds {hours, plural, one {# hour} other {# hours}}",
+        "lethalAt": "at {severity}",
+        "notLethal": "no",
+        "animals": "{label} (animals)",
+        "wounds": "Wounds",
+        "woundsLead": "Each wound bleeds and hurts by its damage: on a colonist, a 10-damage gunshot bleeds ten times the figure here, more or less by the body part it hit. A tended wound stops bleeding. A fresh wound that may get infected rolls its chance once; a good tend and a clean room lower the odds that the infection then takes hold.",
+        "yes": "yes",
+        "no": "no"
+      },
+      "buildings": {
+        "meta": "RimWorld buildings and defences: cost, hit points, beauty, work and power — Seed Archive",
+        "title": "Buildings and defences",
+        "lead": "Walls, doors, beds, cover, traps, turrets, generators, heaters and coolers in RimWorld and its DLCs, with what each costs, and its hit points, beauty and work to build at normal quality. For a building made of a material, each runs from the material that gives the least to the one that gives the most. Power is what it uses, or for a generator the most it makes.",
+        "group": {
+          "wall": "Walls",
+          "door": "Doors",
+          "bed": "Beds",
+          "cover": "Cover",
+          "trap": "Traps",
+          "turret": "Turrets",
+          "power": "Generators",
+          "temperature": "Heaters and coolers"
+        },
+        "head": {
+          "building": "Building",
+          "cost": "Cost",
+          "hitPoints": "Hit points",
+          "beauty": "Beauty",
+          "work": "Work to build",
+          "power": "Power",
+          "research": "Research"
+        },
+        "range": "{low}–{high}",
+        "stuff": "{count} {categories}",
+        "costItem": "{count} {label}",
+        "uses": "uses {watts, number} W",
+        "makes": "makes up to {watts, number} W"
       },
       "art": {
         "meta": "RimWorld art and recreation: every item and how to get it — Seed Archive",
@@ -1296,6 +1417,47 @@
         "5": "Solid ice"
       }
     },
+    "match": {
+      "title": "How close this is to the game",
+      "version": "Checked against RimWorld {version}, with all five DLC.",
+      "status": {
+        "TESTED": "Matches the game's saves",
+        "PORTED": "Computed as the game does, not yet compared",
+        "LOOK": "Drawn our own way",
+        "OPEN": "Not on the map yet"
+      },
+      "layers": {
+        "globeGrid": "The tiles and their numbers, at every coverage",
+        "globeClimate": "Biome, hills, elevation, rainfall, swampiness and temperature",
+        "globeRivers": "Where the rivers and lakes run",
+        "globeRoads": "Ancient sites and roads, and the factions' roads",
+        "globePollution": "Pollution",
+        "globeFactions": "Factions, settlements and their leaders",
+        "globeLandmarks": "Landmarks and tile features",
+        "globeNames": "Named seas, islands and mountain ranges",
+        "globeTileLabels": "The tile pane's details: habitats, groves, minerals, growing period, stones",
+        "globeHills": "Hill and landmark pictures on the ground",
+        "globeRiverLines": "The shape of the river lines",
+        "globeColours": "The ground's colours",
+        "orbitStationsHalf": "Odyssey's orbital stations at 50% coverage",
+        "orbitStationsOther": "Odyssey's orbital stations at other coverages",
+        "orbitSwitch": "When the view switches between surface and orbit",
+        "mapGround": "Elevation and fertility",
+        "mapRock": "Terrain, rock, roofs, ore and caves",
+        "mapFeaturesTested": "Mountains, caves, rivers, coasts, bays, fjords, cliffs, valleys, lava flows, mixed biomes",
+        "mapFeaturesPorted": "Lakes, ponds, dunes, wetlands, chasms, cave lakes and the other tile features",
+        "mapRivers": "The river's cells",
+        "mapRuins": "Ancient ruins and where each Ancient Danger stands",
+        "mapGeysers": "Steam geysers",
+        "mapChunks": "Rock chunks",
+        "mapSnow": "Snow at landing",
+        "mapLargeSizes": "Maps of 325 cells and larger",
+        "mapDefence": "Defensible spots",
+        "mapRoads": "Roads across the map",
+        "mapLife": "Plants, animals, pollution and your landing spot"
+      },
+      "firstWorld": "The planet is the first world of a fresh game run. A second world made without restarting the game can differ."
+    },
     "map": {
       "title": "Colony map",
       "lead": "The map of your tile as RimWorld builds it: terrain, rock and ore, the ancient ruins, steam geysers, and where each Ancient Danger stands (amber). An Ancient Danger's insides change every time the game starts, so only its place is drawn.",
@@ -1313,6 +1475,11 @@
       "removePin": "Remove pin",
       "length": "{n, plural, one {# cell} other {# cells}}",
       "places": { "geyser": "Steam geyser", "temple": "Ancient Danger" },
+      "unchecked": {
+        "title": "This tile's map is not yet checked against the game.",
+        "road": "A road crosses this tile: the game lays it across the map, which is not drawn here yet, and what comes after it may differ.",
+        "mutator": "This tile's {feature} is shaped as the game shapes it, but not yet compared with the game's own maps."
+      },
       "terrain": {
         "1": "Deep water",
         "2": "Shallow water",

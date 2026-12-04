@@ -1,0 +1,1066 @@
+{
+  "creatures": [
+    {
+      "def": "Megascarab",
+      "label": "megascarab",
+      "pack": "Core",
+      "kind": "insect",
+      "body": 0.2,
+      "health": 0.4,
+      "armour": [0.72, 0.18, 0],
+      "speed": 3.75,
+      "melee": [
+        { "label": "mandibles", "power": 5, "cooldown": 2, "kind": "Bite" },
+        { "label": "head", "power": 4, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [],
+      "killed": [],
+      "meat": 31,
+      "meatLabel": "insect meat",
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Spelopede",
+      "label": "spelopede",
+      "pack": "Core",
+      "kind": "insect",
+      "body": 0.8,
+      "health": 1.7,
+      "armour": [0.18, 0.18, 0],
+      "speed": 3.65,
+      "melee": [
+        { "label": "head claw", "power": 7, "cooldown": 2, "kind": "Cut" },
+        { "label": "head", "power": 6, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [],
+      "killed": [],
+      "meat": 112,
+      "meatLabel": "insect meat",
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Megaspider",
+      "label": "megaspider",
+      "pack": "Core",
+      "kind": "insect",
+      "body": 1.2,
+      "health": 2.5,
+      "armour": [0.27, 0.18, 0],
+      "speed": 3.6,
+      "melee": [
+        { "label": "head claw", "power": 12, "cooldown": 2.6, "kind": "Cut" },
+        { "label": "head", "power": 7, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [],
+      "killed": [],
+      "meat": 168,
+      "meatLabel": "insect meat",
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_CentipedeBlaster",
+      "label": "centipede blaster",
+      "pack": "Core",
+      "kind": "mechanoid",
+      "body": 3,
+      "health": 4.32,
+      "armour": [0.72, 0.22, 2],
+      "speed": 1.9,
+      "melee": [
+        { "label": "head", "power": 17, "cooldown": 2.6, "kind": "Blunt" }
+      ],
+      "guns": [
+        {
+          "label": "heavy charge blaster",
+          "damage": 15,
+          "burst": 24,
+          "range": 26.9
+        }
+      ],
+      "butchered": [
+        { "label": "steel", "min": 30, "max": 30, "hostileOnly": false },
+        { "label": "plasteel", "min": 10, "max": 10, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_CentipedeGunner",
+      "label": "centipede gunner",
+      "pack": "Core",
+      "kind": "mechanoid",
+      "body": 3,
+      "health": 4.32,
+      "armour": [0.72, 0.22, 2],
+      "speed": 1.9,
+      "melee": [
+        { "label": "head", "power": 17, "cooldown": 2.6, "kind": "Blunt" }
+      ],
+      "guns": [
+        { "label": "minigun", "damage": 10, "burst": 25, "range": 30.9 },
+        { "label": "unique minigun", "damage": 10, "burst": 25, "range": 30.9 }
+      ],
+      "butchered": [
+        { "label": "steel", "min": 30, "max": 30, "hostileOnly": false },
+        { "label": "plasteel", "min": 10, "max": 10, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_CentipedeBurner",
+      "label": "centipede burner",
+      "pack": "Core",
+      "kind": "mechanoid",
+      "body": 3,
+      "health": 4.32,
+      "armour": [0.72, 0.22, 2],
+      "speed": 1.9,
+      "melee": [
+        { "label": "head", "power": 17, "cooldown": 2.6, "kind": "Blunt" }
+      ],
+      "guns": [
+        { "label": "inferno cannon", "damage": null, "burst": 1, "range": 26.9 }
+      ],
+      "butchered": [
+        { "label": "steel", "min": 30, "max": 30, "hostileOnly": false },
+        { "label": "plasteel", "min": 10, "max": 10, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Lancer",
+      "label": "lancer",
+      "pack": "Core",
+      "kind": "mechanoid",
+      "body": 1,
+      "health": 0.72,
+      "armour": [0.4, 0.2, 2],
+      "speed": 4.7,
+      "melee": [
+        { "label": "fist", "power": 12, "cooldown": 2, "kind": "Blunt" },
+        { "label": "head", "power": 8.5, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [
+        { "label": "charge lance", "damage": 30, "burst": 1, "range": 32.9 },
+        {
+          "label": "unique charge lance",
+          "damage": 30,
+          "burst": 1,
+          "range": 32.9
+        }
+      ],
+      "butchered": [
+        { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Scyther",
+      "label": "scyther",
+      "pack": "Core",
+      "kind": "mechanoid",
+      "body": 1,
+      "health": 1.32,
+      "armour": [0.4, 0.2, 2],
+      "speed": 4.7,
+      "melee": [
+        { "label": "blade", "power": 20, "cooldown": 2, "kind": "Cut" },
+        { "label": "head", "power": 9, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [
+        { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Pikeman",
+      "label": "pikeman",
+      "pack": "Core",
+      "kind": "mechanoid",
+      "body": 1,
+      "health": 0.85,
+      "armour": [0.4, 0.2, 2],
+      "speed": 2.5,
+      "melee": [
+        { "label": "leg", "power": 12, "cooldown": 2, "kind": "Blunt" },
+        { "label": "head", "power": 8.5, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [
+        { "label": "needle gun", "damage": 15, "burst": 1, "range": 44.9 }
+      ],
+      "butchered": [
+        { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Termite",
+      "label": "termite",
+      "pack": "Core",
+      "kind": "mechanoid",
+      "body": 1.6,
+      "health": 2.16,
+      "armour": [0.56, 0.22, 2],
+      "speed": 2.1,
+      "melee": [
+        { "label": "head", "power": 17, "cooldown": 2.6, "kind": "Blunt" }
+      ],
+      "guns": [
+        { "label": "thump cannon", "damage": 9, "burst": 1, "range": 24.9 }
+      ],
+      "butchered": [
+        { "label": "steel", "min": 30, "max": 30, "hostileOnly": false },
+        { "label": "plasteel", "min": 10, "max": 10, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Tunneler",
+      "label": "tunneler",
+      "pack": "Biotech",
+      "kind": "mechanoid",
+      "body": 3.5,
+      "health": 1.5,
+      "armour": [0.8, 0.4, 2],
+      "speed": 1.9,
+      "melee": [
+        {
+          "label": "power claw",
+          "power": 22,
+          "cooldown": 2.9,
+          "kind": "Scratch"
+        }
+      ],
+      "guns": [],
+      "butchered": [
+        { "label": "steel", "min": 20, "max": 20, "hostileOnly": false },
+        { "label": "plasteel", "min": 10, "max": 10, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Militor",
+      "label": "militor",
+      "pack": "Biotech",
+      "kind": "mechanoid",
+      "body": 0.7,
+      "health": 1,
+      "armour": [0.2, 0.1, 2],
+      "speed": 3.8,
+      "melee": [
+        { "label": "head", "power": 6, "cooldown": 2.6, "kind": "Blunt" }
+      ],
+      "guns": [
+        { "label": "mini-shotgun", "damage": 10, "burst": 1, "range": 12.9 }
+      ],
+      "butchered": [
+        { "label": "steel", "min": 10, "max": 10, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Lifter",
+      "label": "lifter",
+      "pack": "Biotech",
+      "kind": "mechanoid",
+      "body": 0.7,
+      "health": 1,
+      "armour": [0.2, 0.1, 2],
+      "speed": 2.8,
+      "melee": [
+        { "label": "head", "power": 6, "cooldown": 2.6, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [
+        { "label": "steel", "min": 10, "max": 10, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Constructoid",
+      "label": "constructoid",
+      "pack": "Biotech",
+      "kind": "mechanoid",
+      "body": 0.7,
+      "health": 1,
+      "armour": [0.2, 0.1, 2],
+      "speed": 3.4,
+      "melee": [
+        { "label": "head", "power": 6, "cooldown": 2.6, "kind": "Blunt" },
+        { "label": "torso", "power": 10, "cooldown": 2.9, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [
+        { "label": "steel", "min": 10, "max": 10, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Fabricor",
+      "label": "fabricor",
+      "pack": "Biotech",
+      "kind": "mechanoid",
+      "body": 0.7,
+      "health": 1,
+      "armour": [0.2, 0.1, 2],
+      "speed": 3.4,
+      "melee": [
+        { "label": "head", "power": 6, "cooldown": 2.6, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [
+        { "label": "steel", "min": 10, "max": 10, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Agrihand",
+      "label": "agrihand",
+      "pack": "Biotech",
+      "kind": "mechanoid",
+      "body": 0.7,
+      "health": 1,
+      "armour": [0.2, 0.1, 2],
+      "speed": 3.4,
+      "melee": [
+        { "label": "head", "power": 6, "cooldown": 2.6, "kind": "Blunt" },
+        { "label": "blade", "power": 8, "cooldown": 2, "kind": "Cut" }
+      ],
+      "guns": [],
+      "butchered": [
+        { "label": "steel", "min": 10, "max": 10, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Cleansweeper",
+      "label": "cleansweeper",
+      "pack": "Biotech",
+      "kind": "mechanoid",
+      "body": 0.3,
+      "health": 1,
+      "armour": [0.2, 0.1, 2],
+      "speed": 3.4,
+      "melee": [
+        { "label": "head", "power": 6, "cooldown": 2.6, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [
+        { "label": "steel", "min": 10, "max": 10, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_WarUrchin",
+      "label": "war urchin",
+      "pack": "Biotech",
+      "kind": "mechanoid",
+      "body": 0.7,
+      "health": 1.3,
+      "armour": [0.2, 0.1, 2],
+      "speed": 4.2,
+      "melee": [
+        { "label": "head", "power": 6, "cooldown": 2.6, "kind": "Blunt" }
+      ],
+      "guns": [{ "label": "spiner", "damage": 12, "burst": 1, "range": 6.9 }],
+      "butchered": [
+        { "label": "steel", "min": 10, "max": 10, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Paramedic",
+      "label": "paramedic",
+      "pack": "Biotech",
+      "kind": "mechanoid",
+      "body": 0.7,
+      "health": 1,
+      "armour": [0.2, 0.1, 2],
+      "speed": 3.8,
+      "melee": [
+        { "label": "head", "power": 6, "cooldown": 2.6, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [
+        { "label": "steel", "min": 10, "max": 10, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Legionary",
+      "label": "legionary",
+      "pack": "Biotech",
+      "kind": "mechanoid",
+      "body": 1,
+      "health": 0.72,
+      "armour": [0.4, 0.2, 2],
+      "speed": 4.3,
+      "melee": [
+        { "label": "fist", "power": 12, "cooldown": 2, "kind": "Blunt" },
+        { "label": "head", "power": 8.5, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [
+        { "label": "needle launcher", "damage": 15, "burst": 1, "range": 24.9 }
+      ],
+      "butchered": [
+        { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Tesseron",
+      "label": "tesseron",
+      "pack": "Biotech",
+      "kind": "mechanoid",
+      "body": 1,
+      "health": 0.72,
+      "armour": [0.4, 0.2, 2],
+      "speed": 4.7,
+      "melee": [
+        { "label": "fist", "power": 12, "cooldown": 2, "kind": "Blunt" },
+        { "label": "head", "power": 8.5, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [
+        { "label": "beam graser", "damage": null, "burst": 5, "range": 24.9 }
+      ],
+      "butchered": [
+        { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Scorcher",
+      "label": "scorcher",
+      "pack": "Biotech",
+      "kind": "mechanoid",
+      "body": 1,
+      "health": 0.7,
+      "armour": [0.4, 0.2, 2],
+      "speed": 4.5,
+      "melee": [
+        { "label": "leg", "power": 12, "cooldown": 2, "kind": "Blunt" },
+        { "label": "head", "power": 8.5, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [
+        {
+          "label": "mini-flameblaster",
+          "damage": null,
+          "burst": 10,
+          "range": 4.9
+        }
+      ],
+      "butchered": [
+        { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Apocriton",
+      "label": "apocriton",
+      "pack": "Biotech",
+      "kind": "mechanoid",
+      "body": 1,
+      "health": 5.2,
+      "armour": [0.75, 0.4, 2],
+      "speed": 3.2,
+      "melee": [
+        { "label": "head", "power": 9, "cooldown": 2.6, "kind": "Blunt" }
+      ],
+      "guns": [
+        { "label": "toxic needle gun", "damage": 25, "burst": 1, "range": 44.9 }
+      ],
+      "butchered": [
+        { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
+      ],
+      "killed": [
+        {
+          "label": "nano structuring chip",
+          "min": 1,
+          "max": 1,
+          "hostileOnly": true
+        }
+      ],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Centurion",
+      "label": "centurion",
+      "pack": "Biotech",
+      "kind": "mechanoid",
+      "body": 3.6,
+      "health": 3,
+      "armour": [0.75, 0.25, 2],
+      "speed": 1.6,
+      "melee": [
+        { "label": "head", "power": 12, "cooldown": 2, "kind": "Demolish" }
+      ],
+      "guns": [],
+      "butchered": [
+        { "label": "steel", "min": 50, "max": 50, "hostileOnly": false },
+        { "label": "plasteel", "min": 20, "max": 20, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Warqueen",
+      "label": "war queen",
+      "pack": "Biotech",
+      "kind": "mechanoid",
+      "body": 4,
+      "health": 5.2,
+      "armour": [0.75, 0.25, 2],
+      "speed": 1.6,
+      "melee": [
+        { "label": "head", "power": 4, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [
+        { "label": "steel", "min": 50, "max": 50, "hostileOnly": false },
+        { "label": "plasteel", "min": 20, "max": 20, "hostileOnly": false }
+      ],
+      "killed": [
+        { "label": "powerfocus chip", "min": 1, "max": 1, "hostileOnly": true }
+      ],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Diabolus",
+      "label": "diabolus",
+      "pack": "Biotech",
+      "kind": "mechanoid",
+      "body": 4,
+      "health": 4.5,
+      "armour": [0.75, 0.25, 2],
+      "speed": 2.4,
+      "melee": [
+        { "label": "head", "power": 18, "cooldown": 2.6, "kind": "Blunt" }
+      ],
+      "guns": [
+        {
+          "label": "hellsphere cannon",
+          "damage": null,
+          "burst": 1,
+          "range": 18.9
+        }
+      ],
+      "butchered": [
+        { "label": "steel", "min": 50, "max": 50, "hostileOnly": false },
+        { "label": "plasteel", "min": 20, "max": 20, "hostileOnly": false }
+      ],
+      "killed": [
+        { "label": "signal chip", "min": 1, "max": 1, "hostileOnly": true }
+      ],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Nociosphere",
+      "label": "nociosphere",
+      "pack": "Anomaly",
+      "kind": "entity",
+      "body": 3.6,
+      "health": 10,
+      "armour": [1, 1, 2],
+      "speed": 0,
+      "melee": [],
+      "guns": [],
+      "butchered": [],
+      "killed": [
+        { "label": "shard", "min": 2, "max": 2, "hostileOnly": false },
+        { "label": "steel", "min": 200, "max": 200, "hostileOnly": false },
+        { "label": "plasteel", "min": 100, "max": 100, "hostileOnly": false },
+        {
+          "label": "steel slag chunk",
+          "min": 4,
+          "max": 4,
+          "hostileOnly": false
+        },
+        { "label": "bioferrite", "min": 35, "max": 35, "hostileOnly": false }
+      ],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Metalhorror",
+      "label": "metalhorror",
+      "pack": "Anomaly",
+      "kind": "entity",
+      "body": 1,
+      "health": 0.6,
+      "armour": [0.5, 0.5, 0],
+      "speed": 5.5,
+      "melee": [
+        { "label": "blade", "power": 20, "cooldown": 2, "kind": "Cut" },
+        { "label": "head", "power": 9, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [],
+      "killed": [
+        { "label": "bioferrite", "min": 10, "max": 20, "hostileOnly": false },
+        { "label": "shard", "min": 0, "max": 1, "hostileOnly": false }
+      ],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Revenant",
+      "label": "revenant",
+      "pack": "Anomaly",
+      "kind": "entity",
+      "body": 1,
+      "health": 10,
+      "armour": [0, 0, 0],
+      "speed": 3.2,
+      "melee": [
+        { "label": "head", "power": 3, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Sightstealer",
+      "label": "sightstealer",
+      "pack": "Anomaly",
+      "kind": "entity",
+      "body": 0.8,
+      "health": 0.75,
+      "armour": [0, 0, 0],
+      "speed": 4.83,
+      "melee": [
+        { "label": "claw", "power": 7, "cooldown": 2, "kind": "Scratch" },
+        { "label": "head", "power": 3, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [],
+      "killed": [],
+      "meat": 56,
+      "meatLabel": "twisted meat",
+      "leather": 22,
+      "leatherLabel": "dread leather"
+    },
+    {
+      "def": "Noctol",
+      "label": "noctol",
+      "pack": "Anomaly",
+      "kind": "entity",
+      "body": 1,
+      "health": 1.5,
+      "armour": [0.28, 0.18, 0],
+      "speed": 8,
+      "melee": [
+        { "label": "claw", "power": 12.3, "cooldown": 1.25, "kind": "Scratch" },
+        { "label": "teeth", "power": 15, "cooldown": 2, "kind": "Bite" },
+        { "label": "head", "power": 9, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [],
+      "killed": [],
+      "meat": 70,
+      "meatLabel": "twisted meat",
+      "leather": 25,
+      "leatherLabel": "dread leather"
+    },
+    {
+      "def": "FleshmassNucleus",
+      "label": "fleshmass nucleus",
+      "pack": "Anomaly",
+      "kind": "entity",
+      "body": 1,
+      "health": 1,
+      "armour": [1, 1, 2],
+      "speed": 0,
+      "melee": [],
+      "guns": [],
+      "butchered": [],
+      "killed": [
+        {
+          "label": "twisted meat",
+          "min": 100,
+          "max": 200,
+          "hostileOnly": false
+        },
+        { "label": "shard", "min": 2, "max": 2, "hostileOnly": false }
+      ],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Gorehulk",
+      "label": "gorehulk",
+      "pack": "Anomaly",
+      "kind": "entity",
+      "body": 2,
+      "health": 1.25,
+      "armour": [0, 0, 0],
+      "speed": 3.25,
+      "melee": [
+        { "label": "flesh club", "power": 3, "cooldown": 1.5, "kind": "Blunt" },
+        { "label": "head", "power": 3, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [],
+      "killed": [],
+      "meat": 140,
+      "meatLabel": "twisted meat",
+      "leather": 40,
+      "leatherLabel": "human leather"
+    },
+    {
+      "def": "Devourer",
+      "label": "devourer",
+      "pack": "Anomaly",
+      "kind": "entity",
+      "body": 4,
+      "health": 7.2,
+      "armour": [0.5, 0.3, 0.2],
+      "speed": 3.5,
+      "melee": [
+        { "label": "fin", "power": 8, "cooldown": 2, "kind": "Blunt" },
+        { "label": "teeth", "power": 15, "cooldown": 2.5, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [],
+      "killed": [],
+      "meat": 280,
+      "meatLabel": "twisted meat",
+      "leather": 80,
+      "leatherLabel": "dread leather"
+    },
+    {
+      "def": "Chimera",
+      "label": "chimera",
+      "pack": "Anomaly",
+      "kind": "entity",
+      "body": 2.15,
+      "health": 3,
+      "armour": [0, 0, 0],
+      "speed": 3.6,
+      "melee": [
+        { "label": "claw", "power": 17, "cooldown": 2, "kind": "Scratch" },
+        { "label": "teeth", "power": 23.6, "cooldown": 2.6, "kind": "Bite" },
+        { "label": "head", "power": 11, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [],
+      "killed": [],
+      "meat": 151,
+      "meatLabel": "twisted meat",
+      "leather": 43,
+      "leatherLabel": "dread leather"
+    },
+    {
+      "def": "Bulbfreak",
+      "label": "bulbfreak",
+      "pack": "Anomaly",
+      "kind": "entity",
+      "body": 3.5,
+      "health": 0.3,
+      "armour": [0, 0, 0],
+      "speed": 3.8,
+      "melee": [
+        { "label": "tentacle", "power": 7, "cooldown": 2, "kind": "Blunt" },
+        { "label": "head", "power": 3, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [],
+      "killed": [],
+      "meat": 245,
+      "meatLabel": "twisted meat",
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Toughspike",
+      "label": "toughspike",
+      "pack": "Anomaly",
+      "kind": "entity",
+      "body": 1,
+      "health": 1,
+      "armour": [0.2, 0.16, 0],
+      "speed": 4.3,
+      "melee": [
+        { "label": "spike", "power": 7, "cooldown": 2, "kind": "Stab" },
+        { "label": "head", "power": 3, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [],
+      "killed": [],
+      "meat": 70,
+      "meatLabel": "twisted meat",
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Trispike",
+      "label": "trispike",
+      "pack": "Anomaly",
+      "kind": "entity",
+      "body": 1,
+      "health": 0.3,
+      "armour": [0, 0, 0],
+      "speed": 4.3,
+      "melee": [
+        { "label": "spike", "power": 7, "cooldown": 2, "kind": "Stab" },
+        { "label": "head", "power": 3, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [],
+      "killed": [],
+      "meat": 70,
+      "meatLabel": "twisted meat",
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Fingerspike",
+      "label": "fingerspike",
+      "pack": "Anomaly",
+      "kind": "entity",
+      "body": 0.6,
+      "health": 0.5,
+      "armour": [0, 0, 0],
+      "speed": 5.1,
+      "melee": [
+        { "label": "spike", "power": 7, "cooldown": 2, "kind": "Stab" },
+        { "label": "head", "power": 3, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [],
+      "killed": [],
+      "meat": 42,
+      "meatLabel": "twisted meat",
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Dreadmeld",
+      "label": "dreadmeld",
+      "pack": "Anomaly",
+      "kind": "entity",
+      "body": 5,
+      "health": 10,
+      "armour": [0, 0, 0],
+      "speed": 1.5,
+      "melee": [
+        { "label": "spike", "power": 14, "cooldown": 2, "kind": "Stab" },
+        { "label": "head", "power": 3, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [],
+      "killed": [
+        { "label": "shard", "min": 3, "max": 3, "hostileOnly": false },
+        { "label": "bioferrite", "min": 30, "max": 30, "hostileOnly": false }
+      ],
+      "meat": 350,
+      "meatLabel": "twisted meat",
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Larva",
+      "label": "larva",
+      "pack": "Odyssey",
+      "kind": "insect",
+      "body": 0.2,
+      "health": 0.25,
+      "armour": [0, 0, 0],
+      "speed": 2,
+      "melee": [
+        { "label": "mandibles", "power": 5, "cooldown": 2, "kind": "Bite" },
+        { "label": "head", "power": 4, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [],
+      "killed": [],
+      "meat": 31,
+      "meatLabel": "insect meat",
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "HiveQueen",
+      "label": "hive queen",
+      "pack": "Odyssey",
+      "kind": "insect",
+      "body": 4.5,
+      "health": 9.8,
+      "armour": [0.22, 0.27, 0],
+      "speed": 3.4,
+      "melee": [
+        { "label": "head claw", "power": 30, "cooldown": 2.6, "kind": "Cut" },
+        { "label": "head", "power": 14, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [
+        {
+          "label": "insect jelly",
+          "min": 150,
+          "max": 150,
+          "hostileOnly": false
+        }
+      ],
+      "killed": [],
+      "meat": 630,
+      "meatLabel": "insect meat",
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Locust",
+      "label": "locust",
+      "pack": "Odyssey",
+      "kind": "insect",
+      "body": 0.6,
+      "health": 0.7,
+      "armour": [0, 0, 0],
+      "speed": 3,
+      "melee": [
+        { "label": "mandibles", "power": 6, "cooldown": 2, "kind": "Bite" },
+        { "label": "head", "power": 4, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [],
+      "butchered": [],
+      "killed": [],
+      "meat": 84,
+      "meatLabel": "insect meat",
+      "leather": 0,
+      "leatherLabel": null
+    },
+    {
+      "def": "Mech_Cyclops",
+      "label": "cyclops",
+      "pack": "Odyssey",
+      "kind": "mechanoid",
+      "body": 1,
+      "health": 0.9,
+      "armour": [0.4, 0.2, 2],
+      "speed": 4.5,
+      "melee": [
+        { "label": "leg", "power": 12, "cooldown": 2, "kind": "Blunt" },
+        { "label": "head", "power": 8.5, "cooldown": 2, "kind": "Blunt" }
+      ],
+      "guns": [
+        {
+          "label": "unique beam repeater",
+          "damage": 5,
+          "burst": 30,
+          "range": 21.9
+        },
+        { "label": "beam repeater", "damage": 5, "burst": 30, "range": 21.9 }
+      ],
+      "butchered": [
+        { "label": "steel", "min": 15, "max": 15, "hostileOnly": false }
+      ],
+      "killed": [],
+      "meat": 0,
+      "meatLabel": null,
+      "leather": 0,
+      "leatherLabel": null
+    }
+  ]
+}

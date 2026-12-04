@@ -1,0 +1,54 @@
+"use client";
+
+import { FormattedMessage } from "react-intl";
+
+import {
+  CraftingScope,
+  ObtainCell,
+  PackSections,
+  Thing,
+} from "@/components/database/Craft";
+import { type Creature, CreatureTable } from "@/components/database/Creatures";
+import { DatabasePage } from "@/components/database/DatabasePage";
+import { NameFilters, useNameFilter } from "@/components/database/Filters";
+import { type RecipeData, recipeOf } from "@/lib/rimworld/craft";
+
+export interface IMechanoidsPageProps {
+  mechs: Creature[];
+  book: RecipeData;
+}
+
+// The database's mechanoids: every mech, hostile or a mechanitor's, a section
+// a DLC, each with its toughness, attacks and drops, and how to get it (the
+// gestation recipe of a mech a mechanitor makes, else where it comes from).
+export function MechanoidsPage({ mechs, book }: IMechanoidsPageProps) {
+  const { control, shown, packs } = useNameFilter(mechs);
+  return (
+    <DatabasePage page="mechanoids" crumb="archive.db.mechanoids">
+      <NameFilters control={control} packs={packs} />
+      <CraftingScope data={book}>
+        <PackSections
+          items={[...shown].sort((a, b) => a.label.localeCompare(b.label))}
+          packOf={(m) => m.pack}
+          render={(rows) => (
+            <CreatureTable
+              creatures={rows}
+              name={(m) => <Thing id={`thing:${m.def}`}>{m.label}</Thing>}
+              extra={{
+                head: (
+                  <FormattedMessage id="pages.database.craft.head.obtain" />
+                ),
+                cell: (m) => (
+                  <ObtainCell
+                    ids={[`thing:${m.def}`]}
+                    row={recipeOf(book, m.def)}
+                  />
+                ),
+              }}
+            />
+          )}
+        />
+      </CraftingScope>
+    </DatabasePage>
+  );
+}

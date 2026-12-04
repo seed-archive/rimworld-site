@@ -1,0 +1,862 @@
+{
+  "buildings": [
+    {
+      "def": "SleepingSpot",
+      "label": "sleeping spot",
+      "pack": "Core",
+      "kind": "bed",
+      "cost": [],
+      "stuff": null,
+      "hitPoints": [100, 100],
+      "beauty": [0, 0],
+      "work": [0, 0],
+      "power": null,
+      "research": null
+    },
+    {
+      "def": "DoubleSleepingSpot",
+      "label": "double sleeping spot",
+      "pack": "Core",
+      "kind": "bed",
+      "cost": [],
+      "stuff": null,
+      "hitPoints": [100, 100],
+      "beauty": [0, 0],
+      "work": [0, 0],
+      "power": null,
+      "research": null
+    },
+    {
+      "def": "Bed",
+      "label": "bed",
+      "pack": "Core",
+      "kind": "bed",
+      "cost": [],
+      "stuff": { "count": 45, "categories": ["metallic", "woody", "stony"] },
+      "hitPoints": [70, 392],
+      "beauty": [0, 24],
+      "work": [10, 83],
+      "power": null,
+      "research": "complex furniture"
+    },
+    {
+      "def": "DoubleBed",
+      "label": "double bed",
+      "pack": "Core",
+      "kind": "bed",
+      "cost": [],
+      "stuff": { "count": 85, "categories": ["metallic", "woody", "stony"] },
+      "hitPoints": [100, 560],
+      "beauty": [1, 28],
+      "work": [18, 153],
+      "power": null,
+      "research": "complex furniture"
+    },
+    {
+      "def": "RoyalBed",
+      "label": "royal bed",
+      "pack": "Core",
+      "kind": "bed",
+      "cost": [{ "label": "gold", "count": 50 }],
+      "stuff": { "count": 100, "categories": ["metallic", "woody", "stony"] },
+      "hitPoints": [100, 560],
+      "beauty": [19, 320],
+      "work": [584, 5003],
+      "power": null,
+      "research": "complex furniture"
+    },
+    {
+      "def": "HospitalBed",
+      "label": "hospital bed",
+      "pack": "Core",
+      "kind": "bed",
+      "cost": [
+        { "label": "steel", "count": 80 },
+        { "label": "component", "count": 5 }
+      ],
+      "stuff": { "count": 40, "categories": ["metallic"] },
+      "hitPoints": [75, 420],
+      "beauty": [0, 20],
+      "work": [42, 257],
+      "power": null,
+      "research": "hospital bed"
+    },
+    {
+      "def": "Bedroll",
+      "label": "bedroll",
+      "pack": "Core",
+      "kind": "bed",
+      "cost": [],
+      "stuff": { "count": 40, "categories": ["fabric", "leathery"] },
+      "hitPoints": [45, 180],
+      "beauty": [0, 5],
+      "work": [10, 10],
+      "power": null,
+      "research": null
+    },
+    {
+      "def": "BedrollDouble",
+      "label": "double bedroll",
+      "pack": "Core",
+      "kind": "bed",
+      "cost": [],
+      "stuff": { "count": 85, "categories": ["fabric", "leathery"] },
+      "hitPoints": [60, 240],
+      "beauty": [0, 5],
+      "work": [19, 19],
+      "power": null,
+      "research": null
+    },
+    {
+      "def": "AnimalSleepingSpot",
+      "label": "animal sleeping spot",
+      "pack": "Core",
+      "kind": "bed",
+      "cost": [],
+      "stuff": null,
+      "hitPoints": [100, 100],
+      "beauty": [0, 0],
+      "work": [0, 0],
+      "power": null,
+      "research": null
+    },
+    {
+      "def": "AnimalSleepingBox",
+      "label": "animal sleeping box",
+      "pack": "Core",
+      "kind": "bed",
+      "cost": [],
+      "stuff": { "count": 25, "categories": ["metallic", "woody", "stony"] },
+      "hitPoints": [38, 210],
+      "beauty": [0, 20],
+      "work": [3, 21],
+      "power": null,
+      "research": null
+    },
+    {
+      "def": "AnimalBed",
+      "label": "animal bed",
+      "pack": "Core",
+      "kind": "bed",
+      "cost": [],
+      "stuff": { "count": 40, "categories": ["fabric", "leathery"] },
+      "hitPoints": [84, 336],
+      "beauty": [0, 5],
+      "work": [7, 7],
+      "power": null,
+      "research": null
+    },
+    {
+      "def": "WoodFiredGenerator",
+      "label": "wood-fired generator",
+      "pack": "Core",
+      "kind": "power",
+      "cost": [
+        { "label": "steel", "count": 100 },
+        { "label": "component", "count": 2 }
+      ],
+      "stuff": null,
+      "hitPoints": [300, 300],
+      "beauty": [-20, -20],
+      "work": [42, 42],
+      "power": -1000,
+      "research": "electricity"
+    },
+    {
+      "def": "ChemfuelPoweredGenerator",
+      "label": "chemfuel powered generator",
+      "pack": "Core",
+      "kind": "power",
+      "cost": [
+        { "label": "steel", "count": 100 },
+        { "label": "component", "count": 3 }
+      ],
+      "stuff": null,
+      "hitPoints": [300, 300],
+      "beauty": [-20, -20],
+      "work": [42, 42],
+      "power": -1000,
+      "research": "electricity"
+    },
+    {
+      "def": "WindTurbine",
+      "label": "wind turbine",
+      "pack": "Core",
+      "kind": "power",
+      "cost": [
+        { "label": "steel", "count": 100 },
+        { "label": "component", "count": 2 }
+      ],
+      "stuff": null,
+      "hitPoints": [150, 150],
+      "beauty": [-12, -12],
+      "work": [55, 55],
+      "power": -2300,
+      "research": "electricity"
+    },
+    {
+      "def": "SolarGenerator",
+      "label": "solar generator",
+      "pack": "Core",
+      "kind": "power",
+      "cost": [
+        { "label": "steel", "count": 100 },
+        { "label": "component", "count": 3 }
+      ],
+      "stuff": null,
+      "hitPoints": [300, 300],
+      "beauty": [0, 0],
+      "work": [42, 42],
+      "power": -1700,
+      "research": "solar panel"
+    },
+    {
+      "def": "GeothermalGenerator",
+      "label": "geothermal generator",
+      "pack": "Core",
+      "kind": "power",
+      "cost": [
+        { "label": "steel", "count": 340 },
+        { "label": "component", "count": 8 }
+      ],
+      "stuff": null,
+      "hitPoints": [500, 500],
+      "beauty": [-30, -30],
+      "work": [200, 200],
+      "power": -3600,
+      "research": "geothermal power"
+    },
+    {
+      "def": "WatermillGenerator",
+      "label": "watermill generator",
+      "pack": "Core",
+      "kind": "power",
+      "cost": [
+        { "label": "wood", "count": 280 },
+        { "label": "steel", "count": 80 },
+        { "label": "component", "count": 3 }
+      ],
+      "stuff": null,
+      "hitPoints": [400, 400],
+      "beauty": [-20, -20],
+      "work": [67, 67],
+      "power": -1100,
+      "research": "watermill generator"
+    },
+    {
+      "def": "Sandbags",
+      "label": "sandbags",
+      "pack": "Core",
+      "kind": "cover",
+      "cost": [],
+      "stuff": { "count": 5, "categories": ["fabric", "leathery"] },
+      "hitPoints": [180, 720],
+      "beauty": [-10, -5],
+      "work": [3, 3],
+      "power": null,
+      "research": null
+    },
+    {
+      "def": "Barricade",
+      "label": "barricade",
+      "pack": "Core",
+      "kind": "cover",
+      "cost": [],
+      "stuff": { "count": 5, "categories": ["metallic", "woody", "stony"] },
+      "hitPoints": [150, 840],
+      "beauty": [-3, 17],
+      "work": [4, 35],
+      "power": null,
+      "research": null
+    },
+    {
+      "def": "TrapSpike",
+      "label": "spike trap",
+      "pack": "Core",
+      "kind": "trap",
+      "cost": [],
+      "stuff": { "count": 45, "categories": ["metallic", "woody", "stony"] },
+      "hitPoints": [20, 112],
+      "beauty": [-18, 2],
+      "work": [38, 323],
+      "power": null,
+      "research": null
+    },
+    {
+      "def": "TrapIED_HighExplosive",
+      "label": "IED trap",
+      "pack": "Core",
+      "kind": "trap",
+      "cost": [{ "label": "high-explosive shell", "count": 2 }],
+      "stuff": null,
+      "hitPoints": [40, 40],
+      "beauty": [-4, -4],
+      "work": [24, 24],
+      "power": null,
+      "research": "IEDs"
+    },
+    {
+      "def": "TrapIED_Incendiary",
+      "label": "IED incendiary trap",
+      "pack": "Core",
+      "kind": "trap",
+      "cost": [{ "label": "incendiary shell", "count": 2 }],
+      "stuff": null,
+      "hitPoints": [40, 40],
+      "beauty": [-4, -4],
+      "work": [24, 24],
+      "power": null,
+      "research": "IEDs"
+    },
+    {
+      "def": "TrapIED_EMP",
+      "label": "IED EMP trap",
+      "pack": "Core",
+      "kind": "trap",
+      "cost": [{ "label": "EMP shell", "count": 2 }],
+      "stuff": null,
+      "hitPoints": [40, 40],
+      "beauty": [-4, -4],
+      "work": [24, 24],
+      "power": null,
+      "research": "IEDs"
+    },
+    {
+      "def": "TrapIED_Smoke",
+      "label": "IED smoke trap",
+      "pack": "Core",
+      "kind": "trap",
+      "cost": [{ "label": "smoke shell", "count": 2 }],
+      "stuff": null,
+      "hitPoints": [40, 40],
+      "beauty": [-4, -4],
+      "work": [24, 24],
+      "power": null,
+      "research": "IEDs"
+    },
+    {
+      "def": "TrapIED_Firefoam",
+      "label": "IED firefoam trap",
+      "pack": "Core",
+      "kind": "trap",
+      "cost": [{ "label": "firefoam shell", "count": 2 }],
+      "stuff": null,
+      "hitPoints": [40, 40],
+      "beauty": [-4, -4],
+      "work": [24, 24],
+      "power": null,
+      "research": "IEDs"
+    },
+    {
+      "def": "TrapIED_AntigrainWarhead",
+      "label": "IED antigrain warhead trap",
+      "pack": "Core",
+      "kind": "trap",
+      "cost": [{ "label": "antigrain warhead", "count": 1 }],
+      "stuff": null,
+      "hitPoints": [40, 40],
+      "beauty": [-4, -4],
+      "work": [24, 24],
+      "power": null,
+      "research": "IEDs"
+    },
+    {
+      "def": "Turret_MiniTurret",
+      "label": "mini-turret",
+      "pack": "Core",
+      "kind": "turret",
+      "cost": [
+        { "label": "steel", "count": 70 },
+        { "label": "component", "count": 3 }
+      ],
+      "stuff": { "count": 30, "categories": ["metallic"] },
+      "hitPoints": [50, 280],
+      "beauty": [-20, 0],
+      "work": [27, 165],
+      "power": 80,
+      "research": "gun turrets"
+    },
+    {
+      "def": "Turret_Autocannon",
+      "label": "autocannon turret",
+      "pack": "Core",
+      "kind": "turret",
+      "cost": [
+        { "label": "steel", "count": 350 },
+        { "label": "plasteel", "count": 40 },
+        { "label": "component", "count": 6 }
+      ],
+      "stuff": null,
+      "hitPoints": [380, 380],
+      "beauty": [-20, -20],
+      "work": [250, 250],
+      "power": 150,
+      "research": "autocannon turret"
+    },
+    {
+      "def": "Turret_Sniper",
+      "label": "uranium slug turret",
+      "pack": "Core",
+      "kind": "turret",
+      "cost": [
+        { "label": "steel", "count": 300 },
+        { "label": "plasteel", "count": 30 },
+        { "label": "uranium", "count": 60 },
+        { "label": "component", "count": 6 }
+      ],
+      "stuff": null,
+      "hitPoints": [380, 380],
+      "beauty": [-20, -20],
+      "work": [250, 250],
+      "power": 150,
+      "research": "uranium slug turret"
+    },
+    {
+      "def": "Turret_Mortar",
+      "label": "mortar",
+      "pack": "Core",
+      "kind": "turret",
+      "cost": [
+        { "label": "steel", "count": 150 },
+        { "label": "component", "count": 6 }
+      ],
+      "stuff": { "count": 75, "categories": ["metallic"] },
+      "hitPoints": [90, 504],
+      "beauty": [-20, 0],
+      "work": [30, 184],
+      "power": null,
+      "research": "mortars"
+    },
+    {
+      "def": "Turret_FoamTurret",
+      "label": "foam turret",
+      "pack": "Core",
+      "kind": "turret",
+      "cost": [
+        { "label": "steel", "count": 70 },
+        { "label": "component", "count": 3 },
+        { "label": "chemfuel", "count": 140 }
+      ],
+      "stuff": { "count": 30, "categories": ["metallic"] },
+      "hitPoints": [50, 280],
+      "beauty": [-20, 0],
+      "work": [27, 165],
+      "power": 80,
+      "research": "foam turret"
+    },
+    {
+      "def": "Turret_RocketswarmLauncher",
+      "label": "rocketswarm launcher",
+      "pack": "Core",
+      "kind": "turret",
+      "cost": [
+        { "label": "plasteel", "count": 20 },
+        { "label": "steel", "count": 200 },
+        { "label": "component", "count": 2 },
+        { "label": "chemfuel", "count": 180 }
+      ],
+      "stuff": null,
+      "hitPoints": [200, 200],
+      "beauty": [-20, -20],
+      "work": [167, 167],
+      "power": 150,
+      "research": "rocketswarm launcher"
+    },
+    {
+      "def": "Ship_Reactor",
+      "label": "ship reactor",
+      "pack": "Core",
+      "kind": "power",
+      "cost": [
+        { "label": "steel", "count": 350 },
+        { "label": "plasteel", "count": 280 },
+        { "label": "uranium", "count": 70 },
+        { "label": "advanced component", "count": 8 }
+      ],
+      "stuff": null,
+      "hitPoints": [500, 500],
+      "beauty": [0, 0],
+      "work": [1084, 1084],
+      "power": -1000,
+      "research": "starship reactor"
+    },
+    {
+      "def": "Door",
+      "label": "door",
+      "pack": "Core",
+      "kind": "door",
+      "cost": [],
+      "stuff": { "count": 25, "categories": ["metallic", "woody", "stony"] },
+      "hitPoints": [80, 448],
+      "beauty": [0, 20],
+      "work": [10, 88],
+      "power": null,
+      "research": null
+    },
+    {
+      "def": "Autodoor",
+      "label": "autodoor",
+      "pack": "Core",
+      "kind": "door",
+      "cost": [
+        { "label": "steel", "count": 40 },
+        { "label": "component", "count": 2 }
+      ],
+      "stuff": { "count": 25, "categories": ["metallic", "woody", "stony"] },
+      "hitPoints": [80, 448],
+      "beauty": [0, 20],
+      "work": [13, 113],
+      "power": 50,
+      "research": "autodoor"
+    },
+    {
+      "def": "AnimalFlap",
+      "label": "animal flap",
+      "pack": "Core",
+      "kind": "door",
+      "cost": [],
+      "stuff": { "count": 25, "categories": ["fabric", "leathery"] },
+      "hitPoints": [12, 48],
+      "beauty": [0, 5],
+      "work": [15, 15],
+      "power": null,
+      "research": null
+    },
+    {
+      "def": "OrnateDoor",
+      "label": "ornate door",
+      "pack": "Core",
+      "kind": "door",
+      "cost": [{ "label": "gold", "count": 50 }],
+      "stuff": { "count": 75, "categories": ["metallic", "woody", "stony"] },
+      "hitPoints": [125, 700],
+      "beauty": [8, 140],
+      "work": [175, 1503],
+      "power": null,
+      "research": "complex furniture"
+    },
+    {
+      "def": "Wall",
+      "label": "wall",
+      "pack": "Core",
+      "kind": "wall",
+      "cost": [],
+      "stuff": { "count": 5, "categories": ["metallic", "woody", "stony"] },
+      "hitPoints": [150, 840],
+      "beauty": [0, 20],
+      "work": [2, 16],
+      "power": null,
+      "research": null
+    },
+    {
+      "def": "FenceGate",
+      "label": "fence gate",
+      "pack": "Core",
+      "kind": "door",
+      "cost": [],
+      "stuff": { "count": 25, "categories": ["metallic", "woody", "stony"] },
+      "hitPoints": [10, 56],
+      "beauty": [0, 20],
+      "work": [6, 53],
+      "power": null,
+      "research": null
+    },
+    {
+      "def": "Campfire",
+      "label": "campfire",
+      "pack": "Core",
+      "kind": "temperature",
+      "cost": [{ "label": "wood", "count": 20 }],
+      "stuff": null,
+      "hitPoints": [80, 80],
+      "beauty": [0, 0],
+      "work": [4, 4],
+      "power": null,
+      "research": null
+    },
+    {
+      "def": "PassiveCooler",
+      "label": "passive cooler",
+      "pack": "Core",
+      "kind": "temperature",
+      "cost": [{ "label": "wood", "count": 50 }],
+      "stuff": null,
+      "hitPoints": [80, 80],
+      "beauty": [0, 0],
+      "work": [4, 4],
+      "power": null,
+      "research": "passive cooler"
+    },
+    {
+      "def": "Heater",
+      "label": "heater",
+      "pack": "Core",
+      "kind": "temperature",
+      "cost": [
+        { "label": "steel", "count": 50 },
+        { "label": "component", "count": 1 }
+      ],
+      "stuff": null,
+      "hitPoints": [100, 100],
+      "beauty": [0, 0],
+      "work": [17, 17],
+      "power": 175,
+      "research": "electricity"
+    },
+    {
+      "def": "Cooler",
+      "label": "cooler",
+      "pack": "Core",
+      "kind": "temperature",
+      "cost": [
+        { "label": "steel", "count": 90 },
+        { "label": "component", "count": 3 }
+      ],
+      "stuff": null,
+      "hitPoints": [100, 100],
+      "beauty": [0, 0],
+      "work": [27, 27],
+      "power": 200,
+      "research": "air conditioning"
+    },
+    {
+      "def": "Vent",
+      "label": "vent",
+      "pack": "Core",
+      "kind": "temperature",
+      "cost": [{ "label": "steel", "count": 30 }],
+      "stuff": null,
+      "hitPoints": [100, 100],
+      "beauty": [0, 0],
+      "work": [7, 7],
+      "power": null,
+      "research": "complex furniture"
+    },
+    {
+      "def": "SlabBed",
+      "label": "slab bed",
+      "pack": "Ideology",
+      "kind": "bed",
+      "cost": [],
+      "stuff": { "count": 30, "categories": ["metallic", "woody", "stony"] },
+      "hitPoints": [70, 392],
+      "beauty": [0, 20],
+      "work": [5, 43],
+      "power": null,
+      "research": "complex furniture"
+    },
+    {
+      "def": "SlabDoubleBed",
+      "label": "slab double bed",
+      "pack": "Ideology",
+      "kind": "bed",
+      "cost": [],
+      "stuff": { "count": 85, "categories": ["metallic", "woody", "stony"] },
+      "hitPoints": [100, 560],
+      "beauty": [0, 20],
+      "work": [9, 78],
+      "power": null,
+      "research": "complex furniture"
+    },
+    {
+      "def": "DeathrestCasket",
+      "label": "deathrest casket",
+      "pack": "Biotech",
+      "kind": "bed",
+      "cost": [
+        { "label": "steel", "count": 100 },
+        { "label": "component", "count": 3 }
+      ],
+      "stuff": null,
+      "hitPoints": [200, 200],
+      "beauty": [5, 5],
+      "work": [42, 42],
+      "power": 100,
+      "research": "deathrest"
+    },
+    {
+      "def": "BabySleepingSpot",
+      "label": "baby sleeping spot",
+      "pack": "Biotech",
+      "kind": "bed",
+      "cost": [],
+      "stuff": null,
+      "hitPoints": [100, 100],
+      "beauty": [0, 0],
+      "work": [0, 0],
+      "power": null,
+      "research": null
+    },
+    {
+      "def": "Crib",
+      "label": "crib",
+      "pack": "Biotech",
+      "kind": "bed",
+      "cost": [],
+      "stuff": { "count": 25, "categories": ["metallic", "woody", "stony"] },
+      "hitPoints": [35, 196],
+      "beauty": [0, 24],
+      "work": [5, 43],
+      "power": null,
+      "research": null
+    },
+    {
+      "def": "ToxifierGenerator",
+      "label": "toxifier generator",
+      "pack": "Biotech",
+      "kind": "power",
+      "cost": [
+        { "label": "steel", "count": 125 },
+        { "label": "component", "count": 3 }
+      ],
+      "stuff": null,
+      "hitPoints": [300, 300],
+      "beauty": [0, 0],
+      "work": [134, 134],
+      "power": -1400,
+      "research": "toxifier generator"
+    },
+    {
+      "def": "TrapIED_ToxGas",
+      "label": "IED tox trap",
+      "pack": "Biotech",
+      "kind": "trap",
+      "cost": [{ "label": "tox shell", "count": 2 }],
+      "stuff": null,
+      "hitPoints": [40, 40],
+      "beauty": [-4, -4],
+      "work": [24, 24],
+      "power": null,
+      "research": "IEDs"
+    },
+    {
+      "def": "SecurityDoor",
+      "label": "security door",
+      "pack": "Anomaly",
+      "kind": "door",
+      "cost": [
+        { "label": "plasteel", "count": 50 },
+        { "label": "component", "count": 2 }
+      ],
+      "stuff": null,
+      "hitPoints": [800, 800],
+      "beauty": [0, 0],
+      "work": [100, 100],
+      "power": 50,
+      "research": "security door"
+    },
+    {
+      "def": "AtmosphericHeater",
+      "label": "atmospheric heater",
+      "pack": "Anomaly",
+      "kind": "temperature",
+      "cost": [
+        { "label": "shard", "count": 2 },
+        { "label": "bioferrite", "count": 150 },
+        { "label": "steel", "count": 150 },
+        { "label": "component", "count": 8 }
+      ],
+      "stuff": null,
+      "hitPoints": [300, 300],
+      "beauty": [-40, -40],
+      "work": [200, 200],
+      "power": 1500,
+      "research": "atmospheric heater"
+    },
+    {
+      "def": "TrapIED_Deadlife",
+      "label": "IED deadlife trap",
+      "pack": "Anomaly",
+      "kind": "trap",
+      "cost": [{ "label": "deadlife shell", "count": 2 }],
+      "stuff": null,
+      "hitPoints": [40, 40],
+      "beauty": [-4, -4],
+      "work": [24, 24],
+      "power": null,
+      "research": "IEDs"
+    },
+    {
+      "def": "BioferriteGenerator",
+      "label": "bioferrite generator",
+      "pack": "Anomaly",
+      "kind": "power",
+      "cost": [
+        { "label": "shard", "count": 1 },
+        { "label": "component", "count": 4 },
+        { "label": "bioferrite", "count": 100 },
+        { "label": "steel", "count": 50 }
+      ],
+      "stuff": null,
+      "hitPoints": [400, 400],
+      "beauty": [-40, -40],
+      "work": [200, 200],
+      "power": -4000,
+      "research": "bioferrite generator"
+    },
+    {
+      "def": "Electroharvester",
+      "label": "electroharvester",
+      "pack": "Anomaly",
+      "kind": "power",
+      "cost": [
+        { "label": "component", "count": 1 },
+        { "label": "bioferrite", "count": 25 },
+        { "label": "steel", "count": 50 }
+      ],
+      "stuff": null,
+      "hitPoints": [250, 250],
+      "beauty": [-10, -10],
+      "work": [67, 67],
+      "power": -2000,
+      "research": "electroharvester"
+    },
+    {
+      "def": "GravshipHull",
+      "label": "gravship hull",
+      "pack": "Odyssey",
+      "kind": "wall",
+      "cost": [],
+      "stuff": { "count": 7, "categories": ["metallic"] },
+      "hitPoints": [210, 1176],
+      "beauty": [0, 20],
+      "work": [5, 28],
+      "power": null,
+      "research": "basic gravtech"
+    },
+    {
+      "def": "GravcorePowerCell",
+      "label": "gravcore power cell",
+      "pack": "Odyssey",
+      "kind": "power",
+      "cost": [
+        { "label": "gravcore", "count": 1 },
+        { "label": "gravlite panel", "count": 50 },
+        { "label": "advanced component", "count": 2 },
+        { "label": "steel", "count": 60 }
+      ],
+      "stuff": null,
+      "hitPoints": [200, 200],
+      "beauty": [-5, -5],
+      "work": [67, 67],
+      "power": -1200,
+      "research": "advanced gravtech"
+    },
+    {
+      "def": "HunterDroneTrap",
+      "label": "hunter trap",
+      "pack": "Odyssey",
+      "kind": "trap",
+      "cost": [
+        { "label": "steel", "count": 40 },
+        { "label": "chemfuel", "count": 40 }
+      ],
+      "stuff": null,
+      "hitPoints": [50, 50],
+      "beauty": [-15, -15],
+      "work": [60, 60],
+      "power": null,
+      "research": "hunter drone"
+    }
+  ]
+}
