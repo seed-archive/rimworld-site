@@ -1,5 +1,6 @@
 "use client";
 
+import TableCell from "@mui/material/TableCell";
 import { FormattedMessage } from "react-intl";
 
 import {
@@ -8,19 +9,21 @@ import {
   PackSections,
   Thing,
 } from "@/components/database/Craft";
-import { type Creature, CreatureTable } from "@/components/database/Creatures";
+import { CreatureTable } from "@/components/database/Creatures";
 import { DatabasePage } from "@/components/database/DatabasePage";
 import { NameFilters, useNameFilter } from "@/components/database/Filters";
 import { type RecipeData, recipeOf } from "@/lib/rimworld/craft";
+import type { Creature } from "@/lib/rimworld/creatures";
 
 export interface IMechanoidsPageProps {
   mechs: Creature[];
   book: RecipeData;
 }
 
-// The database's mechanoids: every mech, hostile or a mechanitor's, a section
-// a DLC, each with its toughness, attacks and drops, and how to get it (the
-// gestation recipe of a mech a mechanitor makes, else where it comes from).
+// The database's mechanoids: every mech, hostile or a mechanitor's, and
+// Odyssey's drones, a section a DLC, each with its toughness, attacks, combat
+// power, drops and bandwidth, and how to get it (the gestation recipe of a
+// mech a mechanitor makes, else where it comes from).
 export function MechanoidsPage({ mechs, book }: IMechanoidsPageProps) {
   const { control, shown, packs } = useNameFilter(mechs);
   return (
@@ -34,17 +37,29 @@ export function MechanoidsPage({ mechs, book }: IMechanoidsPageProps) {
             <CreatureTable
               creatures={rows}
               name={(m) => <Thing id={`thing:${m.def}`}>{m.label}</Thing>}
-              extra={{
-                head: (
-                  <FormattedMessage id="pages.database.craft.head.obtain" />
-                ),
-                cell: (m) => (
-                  <ObtainCell
-                    ids={[`thing:${m.def}`]}
-                    row={recipeOf(book, m.def)}
-                  />
-                ),
-              }}
+              extras={[
+                {
+                  key: "bandwidth",
+                  head: (
+                    <FormattedMessage id="pages.database.mechanoids.bandwidth" />
+                  ),
+                  cell: (m) => (
+                    <TableCell align="right">{m.bandwidth}</TableCell>
+                  ),
+                },
+                {
+                  key: "obtain",
+                  head: (
+                    <FormattedMessage id="pages.database.craft.head.obtain" />
+                  ),
+                  cell: (m) => (
+                    <ObtainCell
+                      ids={[`thing:${m.def}`]}
+                      row={recipeOf(book, m.def)}
+                    />
+                  ),
+                },
+              ]}
             />
           )}
         />

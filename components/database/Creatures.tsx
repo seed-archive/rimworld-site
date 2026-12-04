@@ -1,6 +1,6 @@
 "use client";
 
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import Table from "@mui/material/Table";
 import TableBody from "@mui/material/TableBody";
 import TableCell from "@mui/material/TableCell";
@@ -9,48 +9,7 @@ import TableHead from "@mui/material/TableHead";
 import TableRow from "@mui/material/TableRow";
 import { FormattedMessage, type IntlShape, useIntl } from "react-intl";
 
-// The mechanoids, insects and Anomaly entities as the RimWorld generator
-// writes them (`lib/rimworld/creatures.json`), each keyed by the game's def.
-type Attack = { label: string; power: number; cooldown: number; kind: string };
-type Gun = {
-  label: string;
-  damage: number | null;
-  burst: number;
-  range: number | null;
-};
-type Leaving = {
-  label: string;
-  min: number;
-  max: number;
-  hostileOnly: boolean;
-};
-export enum CreatureKind {
-  mechanoid = "mechanoid",
-  insect = "insect",
-  entity = "entity",
-}
-export type Creature = {
-  def: string;
-  label: string;
-  pack: string;
-  kind: CreatureKind;
-  body: number;
-  health: number;
-  // Sharp, blunt, heat.
-  armour: number[];
-  speed: number;
-  melee: Attack[];
-  guns: Gun[];
-  // What butchering (shredding or smashing a mechanoid) gives at full
-  // efficiency, and what it leaves where it dies.
-  butchered: Leaving[];
-  killed: Leaving[];
-  meat: number;
-  meatLabel: string | null;
-  leather: number;
-  leatherLabel: string | null;
-};
-export type CreaturesData = { creatures: Creature[] };
+import type { Creature, Leaving } from "@/lib/rimworld/creatures";
 
 // The columns after the name, in order.
 const HEADS = [
@@ -60,6 +19,7 @@ const HEADS = [
   "speed",
   "melee",
   "guns",
+  "combat",
   "drops",
 ] as const;
 
@@ -118,12 +78,21 @@ export interface ICreatureTableProps {
   creatures: Creature[];
   // The name cell of a row (with its picture).
   name: (c: Creature) => ReactNode;
-  // A last column, its head and its cell (how to get a mechanoid).
-  extra?: { head: ReactNode; cell: (c: Creature) => ReactNode };
+  // Last columns, each with its key, head and cell (a whole `TableCell`): a
+  // mechanoid's bandwidth and how to get it, an entity's holding.
+  extras?: {
+    key: string;
+    head: ReactNode;
+    cell: (c: Creature) => ReactNode;
+  }[];
 }
 
 // The creatures' table: their toughness, speed, attacks and what they drop.
-export function CreatureTable({ creatures, name, extra }: ICreatureTableProps) {
+export function CreatureTable({
+  creatures,
+  name,
+  extras = [],
+}: ICreatureTableProps) {
   const intl = useIntl();
   const n = (v: number) => intl.formatNumber(v, { maximumFractionDigits: 2 });
   const pct = (v: number) => intl.formatNumber(v, { style: "percent" });
@@ -140,7 +109,9 @@ export function CreatureTable({ creatures, name, extra }: ICreatureTableProps) {
                 <FormattedMessage id={`pages.database.creatures.head.${h}`} />
               </TableCell>
             ))}
-            {extra ? <TableCell>{extra.head}</TableCell> : null}
+            {extras.map((x) => (
+              <TableCell key={x.key}>{x.head}</TableCell>
+            ))}
           </TableRow>
         </TableHead>
         <TableBody>
@@ -176,10 +147,13 @@ export function CreatureTable({ creatures, name, extra }: ICreatureTableProps) {
                   ))}
                 </TableCell>
                 <TableCell>
-                  {c.guns.map((g) => (
-                    <div key={g.label}>
+                  {[
+                    ...c.guns.map((g) => ({ g, id: "gun" })),
+                    ...c.turrets.map((g) => ({ g, id: "turret" })),
+                  ].map(({ g, id }) => (
+                    <div key={`${id}-${g.label}`}>
                       <FormattedMessage
-                        id="pages.database.creatures.gun"
+                        id={`pages.database.creatures.${id}`}
                         values={{
                           label: g.label,
                           damage: g.damage === null ? "—" : n(g.damage),
@@ -189,6 +163,9 @@ export function CreatureTable({ creatures, name, extra }: ICreatureTableProps) {
                       />
                     </div>
                   ))}
+                </TableCell>
+                <TableCell align="right">
+                  {c.combat === null ? null : n(c.combat)}
                 </TableCell>
                 <TableCell>
                   {butchered.length > 0 && (
@@ -212,7 +189,9 @@ export function CreatureTable({ creatures, name, extra }: ICreatureTableProps) {
                     </div>
                   )}
                 </TableCell>
-                {extra ? extra.cell(c) : null}
+                {extras.map((x) => (
+                  <Fragment key={x.key}>{x.cell(c)}</Fragment>
+                ))}
               </TableRow>
             );
           })}
