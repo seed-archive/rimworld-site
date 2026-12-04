@@ -59,7 +59,7 @@ Will plays no part in recruiting. It is what your warden wears down to **enslave
 
 ## When does a rescued stranger join?
 
-A downed stranger with no faction, carried to a bed and tended, decides when he stands up: he joins half the time on a mild day, and **always** if he stands up in cold or heat outside his safe range (deadly weather, not merely uncomfortable), toxic fallout or (Biotech) noxious haze. His answer is fixed when he arrives, so reloading never changes it; the weather does. Refugee pods bring a stranger with no faction two times in five; the rest belong to a faction, and you can only send them home for goodwill or capture them.
+A downed stranger with no faction, carried to a bed and tended, decides when he stands up: he joins half the time on a mild day, and **always** if he stands up in cold or heat outside his safe range (deadly weather, not merely uncomfortable), toxic fallout or (Biotech) acidic smog. His answer is fixed when he arrives, so reloading never changes it; the weather does. Refugee pods bring a stranger with no faction two times in five; the rest belong to a faction, and you can only send them home for goodwill or capture them.
 
 ## Refugees, chased joiners and quest sites
 
