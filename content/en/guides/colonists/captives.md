@@ -36,6 +36,8 @@ When a break starts, every other prison cell with any floor within **20 cells** 
 
 The breaks come just as often; what the layout decides is how many come out. With many captives, build blocks of single cells and keep 20 cells of anything — rock, field, corridor — between the nearest floors of two blocks.
 
+<!-- widget:prisonLayouts -->
+
 ## What do escaping prisoners do?
 
 They run for the edge of the map. They first gather in the nearest open room outside the prison, then make for a random point on the map's edge that they can reach. Every door opens for them, locked or not, so a door stops a prisoner only before the break, never during it. On the way they take any combat drugs they carry and pick up every weapon they pass, and the violent ones fight whoever comes near.

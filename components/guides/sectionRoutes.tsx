@@ -78,6 +78,7 @@ export function pageRoute(item: string) {
           guide={await readGuide(slug, lang, `${item}/${group}`)}
           crumb={page.id}
           lang={lang}
+          href={page.href}
           section={{ id: itemOf(item).id, href: item }}
           group={{ id: `archive.group.${group}`, href: `${item}/${group}` }}
         />

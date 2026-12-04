@@ -6,6 +6,8 @@
 
 An animal does one job well, and the job decides the animal. Numbers are for an adult, fed, with all five DLC.
 
+<!-- widget:tamingJobs -->
+
 | Job                | Take                                                                                                                                                 | Why                                                                                                                        |
 | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | Hauling and rescue | husky, Labrador                                                                                                                                      | the only small animals of advanced trainability, which haul and rescue need; wildness 0, so they tame easily and stay tame |

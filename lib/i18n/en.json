@@ -208,6 +208,201 @@
         "farthest": "Farthest edge"
       }
     },
+    "guideDiagram": {
+      "example": "An example layout that follows the page's rules, not one the game builds.",
+      "killbox": {
+        "caption": "A killbox seen from above: the raiders' only way in leads through one gap and down a corridor of bare ground to your sandbags.",
+        "legend": {
+          "path": "The raiders' path",
+          "wall": "Your walls",
+          "trap": "Spike traps in the forced path, never side by side",
+          "killZone": "Open ground, bare of cover",
+          "sandbag": "Sandbags",
+          "shooter": "Your shooters",
+          "building": "A generator, five cells or more off the path"
+        }
+      },
+      "doorBlocker": {
+        "caption": "Holding a door in melee, seen from above: the same blocker one cell inside a corridor one cell wide, and in the doorway itself.",
+        "panel": {
+          "inside": "One cell inside the corridor: one raider reaches him",
+          "doorway": "In the doorway: three raiders reach him"
+        },
+        "legend": {
+          "wall": "Walls",
+          "floor": "Corridor, one cell wide",
+          "melee": "Your melee blocker",
+          "shooter": "Your shooters, within five cells behind him",
+          "raiderReach": "A raider who can strike him",
+          "raider": "A raider who must wait his turn"
+        }
+      },
+      "hiveZone": {
+        "caption": "Where a random infestation can come, seen from above: cells under overhead mountain within 30 cells of your buildings, at −17 °C or warmer; light cuts a cell's chance to under a fifth.",
+        "legend": {
+          "building": "Your buildings",
+          "range": "30 cells from your buildings",
+          "mountain": "Overhead mountain (thick rock roof)",
+          "hive": "Where a hive can appear",
+          "lit": "A lit room: under a fifth of the chance"
+        }
+      },
+      "prisonLayouts": {
+        "caption": "Five prisoners, one door each, in three layouts: the breaks come just as often in each, every 12 awake days; the layout decides how many come out.",
+        "panel": {
+          "one": "One cell of five: 5 prisoners out per break",
+          "sideBySide": "Five single cells side by side: 3 out per break on average",
+          "apart": "Five single cells, each more than 20 cells from the others: 1 out per break"
+        },
+        "farther": "> 20 cells",
+        "legend": {
+          "wall": "Walls",
+          "door": "One door per cell",
+          "prisoner": "A prisoner"
+        }
+      },
+      "firstHall": {
+        "caption": "The first shelter seen from above: one hall 7 cells across inside for a Lost Tribe of five; its walls at 5 wood each and its one door at 25 come to 180 wood.",
+        "legend": {
+          "floor": "Under the roof: 7 × 7 cells",
+          "wall": "Wall, 5 wood",
+          "door": "Door, 25 wood",
+          "bed": "A bedroll or a bed for each of five"
+        }
+      },
+      "smallestShip": {
+        "caption": "The smallest ship seen from above: one of each part and three engines, every part touching the next, the casket's head against the structural beam, all under open sky on ground that takes heavy buildings.",
+        "legend": {
+          "beam": "Structural beam, 2 × 6",
+          "casket": "Cryptosleep casket, 1 × 2 (the dot is its head)",
+          "core": "Computer core, 2 × 2",
+          "reactor": "Reactor, 6 × 7",
+          "engine": "Engine, 3 × 4, three of them",
+          "sensor": "Sensor cluster, 2 × 2"
+        }
+      },
+      "gravcoreChain": {
+        "caption": "How the gravcore sites unlock: each kind opens once enough gravcore sites are open or won; failed ones do not count.",
+        "engine": {
+          "title": "Inspect a grav engine",
+          "detail": "The first site comes between day 5 and day 8, or at once if you inspect it later; then one every 15 to 30 days, never more than three open at once."
+        },
+        "start": {
+          "title": "From the start",
+          "detail": "Mechanoid relay, ancient stockpile"
+        },
+        "one": {
+          "title": "After 1 site",
+          "detail": "Ancient reactor, frozen terraformer"
+        },
+        "two": {
+          "title": "After 2 sites",
+          "detail": "Crashed mechanoid platform"
+        },
+        "three": {
+          "title": "After 3 sites",
+          "detail": "Insect lair, orbital ancient platform"
+        },
+        "five": {
+          "title": "After 5 sites",
+          "detail": "Orbital mechanoid platform"
+        },
+        "seven": {
+          "title": "After 7 sites: the mechhive",
+          "detail": "Once its core falls, no gravcore site comes again."
+        }
+      },
+      "archonexusMoves": {
+        "caption": "The Archonexus in three moves: each asks 350 000 wealth and one faction as your ally or destroyed; every move resets your research and your relations, and you take 5 colonists, 5 animals and 7 items.",
+        "offer": {
+          "title": "Your colony is worth 150 000",
+          "detail": "The quest arrives and never expires; you can accept only at 350 000."
+        },
+        "first": {
+          "title": "Move 1",
+          "detail": "350 000 wealth and the civil outlanders your ally or destroyed. They take your colony, and you start again where you choose."
+        },
+        "second": {
+          "title": "Move 2",
+          "detail": "350 000 wealth, the rough outlanders your ally or destroyed, and the major archotech structure on your second map studied."
+        },
+        "third": {
+          "title": "Move 3",
+          "detail": "350 000 wealth, the rough tribe your ally or destroyed, and the grand archotech structure on your third map studied. The archonexus appears 10 to 40 tiles away."
+        },
+        "core": {
+          "title": "Invoke the core",
+          "detail": "Go there by caravan, past its ring of sleeping mechanoids if violent quests are on; the game ends with the credits."
+        }
+      },
+      "monolithTimeline": {
+        "caption": "The void monolith from the first investigation to the choice: only one clock runs on its own, the second stage landing 1 to 2 days after you activate the second structure.",
+        "investigate": {
+          "title": "Investigate it",
+          "detail": "Sightstealers arrive 12 to 36 hours later."
+        },
+        "attune": {
+          "title": "Attune it",
+          "detail": "Once your entity codex holds 7 basic entries."
+        },
+        "awaken": {
+          "title": "Awaken it",
+          "detail": "Once the codex holds 12 advanced entries: day 45 at the soonest."
+        },
+        "firstStage": {
+          "title": "First stage, a few minutes later",
+          "detail": "2 void structures land, each guarded by metalhorrors; a fleshbeast attack digs up away from them."
+        },
+        "firstWaves": {
+          "title": "Activate each structure",
+          "detail": "A twisted wave as strong as a raid comes about a quarter of an hour later."
+        },
+        "secondStage": {
+          "title": "Second stage, 1 to 2 days after the second activation",
+          "detail": "The map goes fully dark, and an unlit cell hurts; 3 more structures land, each guarded."
+        },
+        "secondWaves": {
+          "title": "Activate each of the three",
+          "detail": "A twisted wave a quarter stronger than a raid follows each."
+        },
+        "gleam": {
+          "title": "About 4 hours after the fifth",
+          "detail": "The monolith gleams, guarded by metalhorrors too."
+        },
+        "choice": {
+          "title": "Touch the gleaming monolith",
+          "detail": "The colonist who touches it chooses: disrupt the link or embrace the void."
+        }
+      },
+      "royalAscentTimeline": {
+        "caption": "Royal Ascent from the offer to the credits: one clock, the High Stellarch's 12-day stay, runs once you accept.",
+        "offer": {
+          "title": "Day 35: the offer",
+          "detail": "It comes if the Empire is not hostile and you have a free colonist, and it never expires."
+        },
+        "accept": {
+          "title": "Accept",
+          "detail": "Once a colonist of yours is archon and every titled guest has a bedroom fit for his title."
+        },
+        "stay": {
+          "title": "His 12-day stay",
+          "detail": "8 cycles of a day of raids and half a day without: one or two raids a cycle on Strive to survive, each 1.4 times as strong as your storyteller's raid that day."
+        },
+        "shuttle": {
+          "title": "Day 12: the shuttle",
+          "detail": "It lands for him and waits 3 days."
+        },
+        "board": {
+          "title": "Board",
+          "detail": "Load him and at least one colonist, and the credits roll; never send him alone."
+        },
+        "cycles": "His 12 days, day by day",
+        "legend": {
+          "raid": "A day of raids",
+          "quiet": "Half a day without"
+        }
+      }
+    },
     "crafting": {
       "amount": "{unit, select, kg {{n} kg} kgs {{n} kg/s} nutrition {{n} nutrition} other {×{n}}}",
       "oneOf": "one of",

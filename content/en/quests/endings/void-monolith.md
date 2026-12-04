@@ -38,6 +38,8 @@ The awakening is one long fight on your home map, in two stages, under a darknes
 | Each time you activate one of those                 | a twisted wave a quarter stronger than a raid                                                                                                                                                                                 |
 | About 4 hours after the fifth                       | the monolith gleams, with metalhorrors guarding it too                                                                                                                                                                        |
 
+<!-- widget:monolithTimeline -->
+
 Six waves in all, worth almost seven of your raids, plus six guards. Every wave is sized by your raid strength at the moment it arrives, not when the awakening began, so wealth you add during the fight makes every later wave bigger ([what raises it](/guides/raids/colony-wealth#what-raises-each-line)).
 
 A twisted wave is one of three, drawn at random each time: [devourers with gorehulks](/guides/anomaly/entities#gorehulks-chimeras-and-devourers), shamblers with gorehulks, or sightstealers with noctols. All three walk in from the edge of the map, so the killbox you built for raids serves; [Anomaly's entities](/guides/anomaly/entities) has what kills each of them.

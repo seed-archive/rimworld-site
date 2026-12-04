@@ -6,6 +6,8 @@ A **baseliner** is the plain human of the base game: no genes, eats at the norma
 
 ## The xenotypes at a glance
 
+<!-- widget:xenotypes -->
+
 | Xenotype           | Good at                                                                                               | Bad at                                                                                      | Hunger | Children inherit it | Where you meet them                                                                                                       |
 | ------------------ | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------ | ------------------- | ------------------------------------------------------------------------------------------------------------------------- |
 | Hussar             | great shooting and melee, superfast healing, unstoppable, little pain, heat and cold                  | awful plants, animals, social, art; hyper-aggressive; psychically deaf; **needs go-juice**  | ×0.8   | no                  | the Empire (15 % of its people), most other factions at 5 %                                                               |

@@ -11,10 +11,20 @@ import {
   splitAtWidgets,
   WIDGET_MARK,
 } from "@/lib/rimworld/guide-charts";
+import { isGuideDiagram } from "@/lib/rimworld/guide-diagrams";
+import {
+  GUIDE_THINGS,
+  HEAD_ICONS,
+  ICON_SHEETS,
+  THING_PAGES,
+  ThingPage,
+} from "@/lib/rimworld/guide-things";
+import { MENU } from "@/lib/menu";
 
-// The guides' charts (docs/guides.md → Charts): every mark in the Markdown has
-// its chart, every chart its rows, values and words, and every chart stands on
-// a page.
+// The guides' widgets (docs/guides.md → Charts, Things): every mark in the
+// Markdown has its chart or its row of things; every chart its rows, values
+// and words; every thing its icon and its database row; every chart and row
+// stands on a page; and the quest pages' head icons exist.
 
 const CONTENT = path.join(process.cwd(), "content");
 const messages = flattenMessages(en);
@@ -39,11 +49,92 @@ const marks = (await markdownFiles(CONTENT)).flatMap(([file, text]) =>
 );
 const charts = Object.entries(GUIDE_CHARTS);
 
-describe("guide charts", () => {
-  it.each(marks)("%s: the mark %s has its chart", (_, key) => {
-    expect(GUIDE_CHARTS[key]).toBeDefined();
+describe("guide widgets", () => {
+  // A mark draws a chart, a row of things or a diagram: exactly one of them,
+  // never nothing.
+  it.each(marks)("%s: the mark %s has one widget", (_, key) => {
+    const widgets = [
+      key in GUIDE_CHARTS,
+      key in GUIDE_THINGS,
+      isGuideDiagram(key),
+    ].filter(Boolean);
+    expect(widgets).toHaveLength(1);
+  });
+});
+
+describe("guide things", () => {
+  const lists = Object.entries(GUIDE_THINGS);
+  const items = lists.flatMap(([key, list]) =>
+    list.defs.map((def) => [key, def, list.page] as const),
+  );
+
+  it.each(lists)("%s stands on a page", (key) => {
+    const used = marks.some((mark) => mark[1] === key);
+    expect(used).toBe(true);
   });
 
+  // Each thing has its icon in its page's sheet and a row on that database
+  // page, whose id is the def.
+  it.each(items)("%s: %s has its icon", (_, def, page) => {
+    const tile = ICON_SHEETS[THING_PAGES[page].sheet].tiles[def];
+    expect(tile).toBeTypeOf("number");
+  });
+
+  it.each(items)("%s: %s has its database row", (_, def, page) => {
+    const label = THING_PAGES[page].labels[def];
+    expect(label).toBeTypeOf("string");
+  });
+
+  // A def with a row elsewhere is not a row of this page: a mech is no
+  // animal, and the implants page holds no meal.
+  it.each([
+    [ThingPage.ANIMALS, "Mech_Scyther"],
+    [ThingPage.IMPLANTS, "MealSimple"],
+    [ThingPage.FOOD, "BionicEye"],
+  ])("%s has no row for %s", (page, def) => {
+    const label = THING_PAGES[page].labels[def];
+    expect(label).toBeUndefined();
+  });
+
+  // Each row under the section it serves (rimworld-site#145).
+  it.each([
+    ["meals", "guides/first-colony/food.md"],
+    ["mechRaiders", "guides/raids/mechanoids.md"],
+    ["mechBosses", "guides/raids/mechanoids.md"],
+    ["bionicsHead", "guides/colonists/bionics.md"],
+    ["bionicsTorso", "guides/colonists/bionics.md"],
+    ["tamingJobs", "guides/colonists/taming.md"],
+    ["hiveInsects", "guides/raids/infestations.md"],
+    ["xenotypes", "guides/biotech/xenotypes.md"],
+  ])("%s stands on %s", (key, page) => {
+    const file = path.join("en", page);
+    const used = marks.some((mark) => mark[0] === file && mark[1] === key);
+    expect(used).toBe(true);
+  });
+
+  const heads = Object.entries(HEAD_ICONS);
+  const pages = MENU.flatMap((item) => item.pages.map((p) => p.href));
+
+  it.each(heads)("the head icon of %s has its tile", (_, icon) => {
+    const tile = ICON_SHEETS[icon.sheet].tiles[icon.def];
+    expect(tile).toBeTypeOf("number");
+  });
+
+  it.each(heads)("the head icon of %s is a menu page's", (href) => {
+    expect(pages).toContain(href);
+  });
+
+  it.each([
+    "/quests/visitors/sanguophage-meeting",
+    "/quests/visitors/sanguophage-ship",
+    "/quests/visitors/hunted-noble",
+    "/quests/visitors/deserter",
+  ])("%s has a head icon", (href) => {
+    expect(HEAD_ICONS[href]).toBeDefined();
+  });
+});
+
+describe("guide charts", () => {
   it.each(charts)("%s stands on a page", (key) => {
     const used = marks.some((mark) => mark[1] === key);
     expect(used).toBe(true);

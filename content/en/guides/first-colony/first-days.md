@@ -12,6 +12,8 @@ Less than it looks. A Lost Tribe's 400 pemmican hold about 12 days of food for o
 
 One room with a roof, not a house. Every wall takes 5 wood and every door 25, so doors are the dear part: one room 7 cells across inside costs 180 wood, five small bedrooms side by side cost 400, and five wooden beds another 225. A Lost Tribe lands with 500 wood, and grassland has few trees to cut more from, so the first room is a hall for everyone. A roof collapses where a cell of it lies more than 6 cells from a wall or pillar, so a hall more than 12 cells wide inside needs a column in the middle.
 
+<!-- widget:firstHall -->
+
 Sleeping together costs mood: a plain barracks gives each sleeper −5 to −7 every night, and it only stops hurting once the room is very impressive. You can afford it in the first weeks, because a colony worth under 15,000 gives everyone +30 mood for low expectations ([what moves mood](/guides/colonists/mood#expectations-the-poorer-the-colony-the-happier)). Split the hall into bedrooms when you have the wood or stone: a plain bedroom of one's own costs nothing, a nice one adds mood.
 
 ## Why beds before anything fancy?

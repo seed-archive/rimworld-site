@@ -39,6 +39,8 @@ Anomaly's twisted obelisk grows four more, of flesh, that no surgery installs: a
 
 ### Eyes, ears, nose and jaw
 
+<!-- widget:bionicsHead -->
+
 | Part                      | DLC     | Efficiency | What else                             | How to get it                                                                        |
 | ------------------------- | ------- | ---------- | ------------------------------------- | ------------------------------------------------------------------------------------ |
 | Bionic eye                | Core    | 125 %      | —                                     | fabrication bench, [Bionics](/database/colony/research#Bionics) research             |
@@ -55,6 +57,8 @@ Anomaly's twisted obelisk grows four more, of flesh, that no surgery installs: a
 Fit bionic eyes first, on every fighter: they serve the shooter and the brawler alike. An ear or a jaw only repairs a loss, so leave them until someone loses one; the gastro-analyzer is worth it on your one cook.
 
 ### Arms and hands
+
+<!-- widget:bionicsArms -->
 
 | Part                  | DLC     | Efficiency | Attack                         | What else                            | How to get it                                                                    |
 | --------------------- | ------- | ---------- | ------------------------------ | ------------------------------------ | -------------------------------------------------------------------------------- |
@@ -75,6 +79,8 @@ Bionic arms first, on your builders, miners, growers and crafters; a drill arm o
 
 ### Legs, feet and spine
 
+<!-- widget:bionicsLegs -->
+
 | Part                 | DLC     | Efficiency | What else                                    | How to get it                              |
 | -------------------- | ------- | ---------- | -------------------------------------------- | ------------------------------------------ |
 | Bionic leg           | Core    | 125 %      | —                                            | fabrication bench, Bionics                 |
@@ -89,6 +95,8 @@ Bionic arms first, on your builders, miners, growers and crafters; a drill arm o
 Bionic legs before anything else on a fighter: a quarter more speed and dodge. A prosthetic leg (85 %) is the stopgap for a lost one; the bionic spine only repairs a broken back.
 
 ### Organs
+
+<!-- widget:bionicsOrgans -->
 
 | Part                             | DLC     | Efficiency | What else                                                                       | How to get it                                                                              |
 | -------------------------------- | ------- | ---------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
@@ -105,6 +113,8 @@ Bionic legs before anything else on a fighter: a quarter more speed and dodge. A
 Organs come last: a bionic heart adds only 5 % moving, a stomach or lung only its extra. Fit the nuclear stomach when food is short, the detoxifier lung in a polluted world, and skip the rest until an organ is lost. No artificial liver exists. Anomaly's ghouls take their own hearts and plates, and its obelisk can grow flesh organs and limbs on anyone.
 
 ### Brain implants
+
+<!-- widget:bionicsBrain -->
 
 | Implant               | DLC     | What it does                                                  | How to get it                                                                          |
 | --------------------- | ------- | ------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
@@ -123,6 +133,8 @@ Organs come last: a bionic heart adds only 5 % moving, a stomach or lung only it
 Of these, the painstopper is the one for a fighter (no pain, so no collapse from it) and the neurocalculator or learning assistant for your researcher; keep the joywire off anyone who must think, at 80 % consciousness. The psylink (Royalty) and the mechanitor's mechlink and its implants (Biotech) are items a colonist uses rather than surgeries.
 
 ### Torso implants
+
+<!-- widget:bionicsTorso -->
 
 | Implant          | DLC     | What it does                                                      | How to get it                                                                  |
 | ---------------- | ------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------------ |

@@ -311,7 +311,7 @@ export function GenesPage({ data }: { data: GenesData }) {
                 .filter((g): g is Gene => !!g);
               const sum = (i: 3 | 4 | 5) => own.reduce((s, g) => s + g[i], 0);
               return (
-                <TableRow key={name}>
+                <TableRow key={name} id={name}>
                   <TableCell>
                     <Picture sheet="genes" def={name}>
                       {xenotype}
