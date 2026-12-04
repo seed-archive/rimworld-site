@@ -29,6 +29,10 @@ Send a [caravan](/guides/world/caravans) to the camp. When it arrives, its best 
 | Backfire | −10 to −20 goodwill                                                                                                                                                                                                     | 33 %     | 10 %     | 2 %       |
 | Disaster | −40 to −50 goodwill and at least enough to make the faction hostile, and its fighters ambush your caravan, sized like a big threat against the caravan itself (its people and what they carry), not against your colony | 16 %     | 5 %      | 1 %       |
 
+The chart gives the odds at every Social level from 0 to 20: find your negotiator's Social and read how much of the bar is success and triumph against backfire and disaster.
+
+<!-- widget:peaceTalks -->
+
 A skill above 15 adds nothing more. A psychic reader implant (Royalty) adds as much as about seven levels of Social: with one, at normal psychic sensitivity, Social 8 already gives the Social 15 odds ([bionics](/guides/colonists/bionics#brain-implants)). With Ideology, the odds improve a little when your colony's leader is in the caravan and worsen a little when he is not. A success or a triumph with the Empire also gives the negotiator 1 to 4 [honour](/guides/royalty/empire#where-does-honour-come-from). Whatever the outcome, the negotiator comes back with a great deal of Social experience, and the quest counts as done. Do not send someone with almost no Social: at Social 0 a backfire or a disaster comes more often than a success or a triumph.
 
 ## What you need

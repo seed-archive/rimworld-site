@@ -51,6 +51,10 @@ When a slave's suppression is below 70 %, a warden goes to suppress him, at most
 
 A slave's rebellion starts on his own roll, and only while he is awake: a healthy slave at 50 % suppression and 50 % mood starts one every 45 days. Doors do not count for slaves, and the room counts only in the two ways below. Suppression counts most of all: full suppression makes the wait four times longer, none makes it five times shorter, which is why every section above is about holding it up. Mood moves it a little: ×1.25 at full mood, ÷1.5 at none.
 
+The chart draws one slave's wait at every suppression for three moods: read off the suppression you hold your slaves at, and see how steeply the wait falls below a third.
+
+<!-- widget:slaveRebellion -->
+
 The slave tab shows you the colony's interval for the slaves you have now; what it cannot show is what the next slave will do to it. The more slaves you keep, the longer each one waits, but the colony as a whole sees rebellions sooner:
 
 | Slaves on the map | At 50 % suppression: each | Any of them | At full suppression: each | Any of them |

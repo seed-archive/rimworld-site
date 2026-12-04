@@ -14,6 +14,10 @@ Every colonist has three thresholds, all set by one number, his break threshold:
 
 [Neurotic](/database/people/traits#Neurotic_1) breaks like nervous (43 / 24.6 / 6.1 %) and [very neurotic](/database/people/traits#Neurotic_2) at 49 / 28 / 7 %, but make up for it with +20 % and +40 % work speed; [too smart](/database/people/traits#TooSmart) breaks at 47 / 26.9 / 6.7 % and learns 75 % faster. The minor threshold never goes above 50 %. No gene, precept, apparel or building changes the thresholds; scaria and Anomaly's neurosis pulse, duplicate sickness and cube interest raise them.
 
+The chart sets every trait's three thresholds on one scale: read a colonist's minor threshold off it, and that is the mood to keep him above.
+
+<!-- widget:moodBreaks -->
+
 How fast it comes:
 
 - The colonist must spend at least **0.8 hours** under a threshold. After that a break comes on average in **12 hours** under the extreme one, **19 hours** under the major one, **4 days** under the minor one.

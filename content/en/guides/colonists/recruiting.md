@@ -34,6 +34,10 @@ Days to recruit, with the prisoner at half mood, no opinion of the warden, and a
 | 20 (a scavenger, a town guard) | 15       | 10.5     | 8.5       | 7         | 6         |
 | 48 (a tribal chief, a noble)   | 35       | 24.5     | 19        | 15.5      | 13.5      |
 
+The chart gives every Social level from 0 to 20: find your warden's Social and read the days for the prisoner's resistance; the curves flatten past Social 12, so a better warden matters most for the stubborn ones.
+
+<!-- widget:recruitDays -->
+
 Raiders differ widely: a tribal warrior starts at 5 to 9, a pirate 7 to 12, a scavenger 17 to 26, a tribal chief 16 to 26 if he carries a bow and 38 to 58 if he fights in melee. An [Empire title](/guides/royalty/empire#how-much-honour-does-each-title-cost) adds on top, from 10 for an acolyte to 200 for a stellarch, so a titled noble can hold out for months; take the cheap ones first.
 
 Two things you control speed it up. **His mood**: each session is worth 1.5 times as much at full mood and only a fifth at none, so a miserable prisoner can take up to five times as long; give him a bed, food and a lit cell. **His opinion of the warden**: it multiplies each session by up to 1.5 when he likes him, down to a half when he hates him. Every session's small talk adds to his opinion of that warden, so keep one warden on one prisoner instead of rotating. A warden [inspired](/guides/colonists/crafting#inspirations-what-good-mood-buys) to recruit recruits on his next session whatever the resistance. A sanguophage feeding on a prisoner raises his resistance again.

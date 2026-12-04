@@ -55,6 +55,10 @@ The two oldest site quests come from the storyteller from day 2, and repeat; the
 
 Both are built at your threat points cut down for a fight away from home, and the loot and rewards above go by that cut strength: a colony of five on Strive to survive worth about 175,000 meets a camp of 300, and no camp or stash is ever stronger than 1,250, which only the richest colonies on hard difficulties see (with a grav engine the cut is smaller: 600 and at most 2,500). A quest drawn as harder (two or three stars) multiplies the points by 1.5 or 2 first. Odyssey's traders, beggars and books offer both too, 20 to 60 tiles away and waiting 25 to 35 days; that camp pays only its loot. Take every bandit camp and item stash within reach: their defenders are well below a raid on your colony, and a camp pays a reward on top of its loot.
 
+The chart sets a camp's or stash's strength against a raid on your own colony: find your colony's raid points (the [raid size calculator](/tools/raid-size) gives them from your wealth) and read how far below them the site's defenders stay.
+
+<!-- widget:sitePoints -->
+
 ### What an item stash can hold
 
 The quest names the items before you go: they are made with it, so read the offer and judge the trip by them. The game fills the stash from one kind of reward; only a value above 5,500, which a stash never reaches after the cut, would be paid in gold, plasteel or uranium instead. Each item is worth at least 15 % of the stash, so a stash holds at most six things and usually a few dear ones, never a heap of cheap ones: the game strongly favours the dearest items that still fit, and never puts the same weapon, armour or implant in twice. Goods that stack (medicine, components, luciferium, hyperweave) are then piled up until the stash reaches its full value; a stash of single pieces can come out up to a tenth short of it. Gear comes at good to legendary quality, mostly excellent; the weapons and furniture of the "fine work" kind come masterwork or legendary.

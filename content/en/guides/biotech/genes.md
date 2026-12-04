@@ -14,6 +14,10 @@ A colonist's genes add up. Two genes of +1 make +2; a gene of +1 and one of −1
 
 A xenogerm cannot be assembled below −5. Beyond −5 and +5 the hunger stays at the end values, so a total of +7 eats no less than +5: the extra weaknesses buy nothing.
 
+The chart shows the same curve two steps past each end: each step toward −5 costs a quarter more food, each step toward +5 saves only a tenth, so a strength costs more food than a weakness gives back.
+
+<!-- widget:geneHunger -->
+
 ## Levels: the steps of one trait
 
 Many traits come as a family of genes, each a step: slow wound healing (+2), fast (−2), superfast (−3); slow runner (+3), fast (−3), very fast (−5); awful, poor, strong and great at each skill (+2, +1, −1, −3). The steps of one family never stack. A colonist carrying two has only one working, and the other counts for nothing in his totals: a **xenogene** beats a germline gene, and between two of the same kind the one the game lists first wins (the database lists genes in the game's order).

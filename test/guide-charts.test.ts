@@ -70,6 +70,62 @@ describe("guide charts", () => {
     expect(missing).toEqual([]);
   });
 
+  // Each chart under the section it serves (rimworld-site#145).
+  it.each([
+    ["storytellerDays", "guides/first-colony/storytellers.md"],
+    ["weaponDps", "guides/raids/weapons-and-armour.md"],
+    ["armourThrough", "guides/raids/weapons-and-armour.md"],
+    ["moodBreaks", "guides/colonists/mood.md"],
+    ["recruitDays", "guides/colonists/recruiting.md"],
+    ["slaveRebellion", "guides/ideology/slaves.md"],
+    ["geneHunger", "guides/biotech/genes.md"],
+    ["peaceTalks", "quests/visitors/peace-talks.md"],
+    ["sitePoints", "quests/loot/site-quests.md"],
+    ["shipDistance", "quests/endings/ship-to-the-stars.md"],
+  ])("%s stands on %s", (key, page) => {
+    const file = path.join("en", page);
+    const used = marks.some((mark) => mark[0] === file && mark[1] === key);
+    expect(used).toBe(true);
+  });
+
+  // A stacked chart is one whole: every row's shares add up to 1, within the
+  // generator's rounding of each value to four places.
+  it.each(charts.filter(([, chart]) => chart.kind === "stack"))(
+    "%s adds up to the whole in every row",
+    (_, chart) => {
+      const sums = chart.labels.map((_label, at) =>
+        chart.series.reduce((sum, series) => sum + series.values[at], 0),
+      );
+      for (const sum of sums) {
+        expect(sum).toBeCloseTo(1, 3);
+      }
+    },
+  );
+
+  // A value each page's text states, read off its chart.
+  const value = (key: string, series: string, row: number | string) => {
+    const chart = GUIDE_CHARTS[key];
+    const at = chart.labels.indexOf(row);
+    const line = chart.series.find((s) => s.label === series)!;
+    return line.values[at];
+  };
+
+  it.each([
+    ["storytellerDays", "phoebe", "bigThreat", 13],
+    ["weaponDps", "assaultRifle", 20, 3.96],
+    ["armourThrough", "assaultRifle", "flakVest", 0.37],
+    ["moodBreaks", "minor", "none", 0.35],
+    ["recruitDays", "low", 12, 4.5],
+    ["slaveRebellion", "moodHalf", 50, 45],
+    ["geneHunger", "hunger", -5, 2.25],
+    ["peaceTalks", "success", 8, 0.55],
+    ["sitePoints", "site", 1000, 300],
+    ["shipDistance", "farthest", 1, 800],
+  ] as const)("%s %s at %s is %s", (key, series, row, expected) => {
+    const actual = value(key, series, row);
+    expect(actual).toBeCloseTo(expected, 2);
+  });
+
   it("cuts a page at its marks, in order", () => {
     const html =
       "<p>a</p>\n<!-- widget:one -->\n<p>b</p>\n<!-- widget:two -->\n";
