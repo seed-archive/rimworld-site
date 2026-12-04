@@ -37,6 +37,8 @@ Each water body holds one common kind of fish from its biome's list, and a big o
 
 The common fish (salmon, bass, tilapia, cod, bluefish) give 0.25 nutrition each; the bigger uncommon ones (catfish, frostfish, dogfish, marlin, tuna, flounder) 0.5. Guppies give almost nothing to eat but sell for 25 each, piranhas for 40. Polluted water breeds toxfish instead, worthless and more poisonous, up to six catches in ten in badly polluted water ([pollution](/guides/biotech/pollution)).
 
+So fish the sea or the largest lake: it nearly always holds an uncommon kind, and a small lake rarely does. Even there the uncommon fish is one catch in twenty, about a twentieth more food, so choose water for its size and cleanness, not its fish. In a desert, fish the sea: fresh water there breeds guppies, which you sell rather than eat.
+
 ## What to cook
 
 Fish is raw meat. It rots like meat and poisons one raw meal in a hundred, so cook it: simple and fine meals, pemmican and kibble all take fish where they take meat ([what to cook](/guides/first-colony/food#what-to-cook)). A colonist eats about 1.6 nutrition a day, so a sea that yields six common fish a catch, 1.5 nutrition, feeds about one colonist per catch a day. Fishing is the food that needs no field: worth it on a coast or a big lake, and for a [gravship](/guides/odyssey/gravship) that lands by water.

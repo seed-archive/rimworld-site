@@ -4,7 +4,25 @@
 
 ## Where does the monolith come from, and when can I wake it?
 
-The monolith is Anomaly's, and it lies on your map from the start when you play the standard Anomaly game; with the ambient horror setting there is none, and so no ending. If your map has none, Cassandra, Phoebe and Randy bring one by a migration, on average within a few days. You raise it in three steps: investigate it, attune it once your entity codex holds 7 basic entries, and awaken it once it holds 12 advanced ones. You fill the codex by meeting entities, not by studying them, so which ones come and when is on [Anomaly's entities](/guides/anomaly/entities#how-often-they-come). A week of unnatural darkness blocks the last step until it lifts.
+The monolith is Anomaly's, and it lies on your map from the start when you play the standard Anomaly game; with the ambient horror setting there is none, and so no ending. If your map has none, Cassandra, Phoebe and Randy bring one by a migration, about four days on average. You raise it in three steps: investigate it, attune it once your entity codex holds 7 basic entries, and awaken it once it holds 12 advanced ones. You fill the codex by meeting entities, not by studying them, so which ones come and when is on [Anomaly's entities](/guides/anomaly/entities#how-often-they-come). A week of unnatural darkness blocks the last step until it lifts.
+
+## How fast can the codex fill?
+
+The first steps come quickly: the monolith itself, the sightstealers that arrive 12 to 36 hours after you investigate it and the harbinger trees that sprout once it stirs make three of the seven basic entries, and shamblers can come from the start. The rest wait for day 15: fleshbeasts, gorehulks, ghouls and the deathpall. Once the monolith stirs, 30 in 100 of your big and small threats are Anomaly's, 45 in 100 after you attune it.
+
+The twelve advanced entries are the long part, because Anomaly dates its threats:
+
+| From      | Advanced entries                                                                                                       |
+| --------- | ---------------------------------------------------------------------------------------------------------------------- |
+| any day   | the chimera and the devourer, once a colony of five on Strive to survive passes about 42,000 and 48,000 wealth as the storyteller counts it; the pit gate that attuning brings and the dreadmeld in the cave below it |
+| day 14    | blood rain                                                                                                             |
+| day 10    | the golden cube and the unnatural corpse, each from a rare mysterious cargo                                             |
+| day 30    | the revenant, the metalhorror                                                                                          |
+| day 45    | the nociosphere, the noctols and the noctolith of the unnatural darkness                                               |
+| day 50    | the three warped obelisks                                                                                              |
+| day 60    | the fleshmass heart and its nucleus                                                                                    |
+
+Only nine entries can come before day 45, so the awakening opens on day 45 at the soonest, and only if the rare ones, both mysterious cargoes and a revenant, come at their first chance; miss one and the twelfth waits for its next chance, the obelisks from day 50 or the fleshmass heart from day 60. Do not chase the codex: every entry is an entity that came to fight you, and the colony that meets them strong is the one that survives the awakening that follows.
 
 Each step lets more of the void in, and once you begin the awakening there is no going back. Leaving the monolith asleep costs you nothing but the ending: every step you do not take keeps more of your threats ordinary raids.
 
@@ -26,7 +44,7 @@ A twisted wave is one of three, drawn at random each time: [devourers with goreh
 
 ## How strong are the guards?
 
-Each structure's guard is a group of metalhorrors that holds its ground within about 35 cells of the structure and never comes to you. It is never weaker than the raid a colony of five on Strive to survive meets at about 72 800 wealth on day 60, so a poor colony meets guards stronger than its own raids; a richer one meets guards of three-quarters of its raid, down to half for a very rich colony. A guard is one metalhorror for every 300 of its strength, rounded down: one for the poorest colony and two at 100 000 wealth for that colony of five, with one more for each step of that size as your raids grow. [Metalhorrors](/guides/anomaly/entities#metalhorrors) burn more readily than any other entity, so fire does most of the work, and since a guard never leaves its post, you choose when to attack it.
+Each structure's guard is a group of metalhorrors that holds its ground within about 35 cells of the structure and never comes to you. It is never weaker than the raid a colony of five on Strive to survive meets at about 55,000 wealth after day 40, wealth as the storyteller counts it, with buildings at half ([how raids grow with wealth](/guides/raids/colony-wealth)); so a poor colony meets guards stronger than its own raids, and a richer one guards of three-quarters of its raid, down to half for a very rich colony. For that colony of five a guard is one metalhorror up to about 93,000 wealth, two from there, three from about 150,000, and five at about 260,000. [Metalhorrors](/guides/anomaly/entities#metalhorrors) burn more readily than any other entity, so fire does most of the work, and since a guard never leaves its post, you choose when to attack it.
 
 ## Does the darkness hurt?
 
@@ -36,7 +54,7 @@ Not at first: through the first stage the sky is black but nothing bites. From a
 
 Only one: the second stage lands 1 to 2 days after you activate the second structure of the first, whether you are ready or not. Nothing else waits for you, and nothing fails if you take a week.
 
-Use that. Each stage also sets gorehulks and noctols wandering your map, one more each hour until they reach a cap. While your raids are no stronger than a colony of five on Strive to survive gets at 89 800 wealth (day 60), that cap is one and a half such raids: about ten wanderers on the map at once. The cap falls to a fifth over the five days after a stage begins. So after each stage lands, kill the guards, wait out those five days behind your lights, and only then activate the structures, one at a time, finishing each wave before you start the next.
+Use that. Each stage also sets gorehulks and noctols wandering your map, one more each hour until they reach a cap. While your raids are no stronger than a colony of five on Strive to survive gets at about 68,000 of the storyteller's wealth after day 40, that cap is one and a half such raids: about ten wanderers on the map at once. The cap falls to a fifth over the five days after a stage begins. So after each stage lands, kill the guards, wait out those five days behind your lights, and only then activate the structures, one at a time, finishing each wave before you start the next.
 
 Two things argue against waiting long. Each structure kills plants around it in a circle that grows to 25 cells within a day and a half, so a structure near your fields costs you the harvest. And the days themselves raise your raid strength while you wait ([what time changes](/guides/raids/colony-wealth#what-time-changes)).
 
@@ -71,4 +89,4 @@ If you abandon or lose the monolith's map during the awakening, the quest ends, 
 
 ## Should I awaken it?
 
-Awaken it when your colony could beat about seven of its own raids in a row, in the dark, with no time to rebuild between some of them: a lit killbox, fire against the guards, and wealth you stop growing for the length of the fight. If you only want the ending, Disrupt is the safer world to keep playing in; if you want a colonist no other ending gives, embrace the void and keep your killbox. How fast a run can reach this point is on [the speedrun page](/guides/challenges/speedrun#the-long-endings); Odyssey's ending in orbit is next, at [the mechhive](/quests/endings/mechhive).
+Awaken it when your colony could beat about seven of its own raids in a row, in the dark, with no time to rebuild between some of them: a lit killbox, fire against the guards, and wealth you stop growing for the length of the fight. If you only want the ending, Disrupt is the safer world to keep playing in; if you want a colonist no other ending gives, embrace the void and keep your killbox. How this ending's clock compares with the others is on [every ending](/quests/endings/every-ending); Odyssey's ending in orbit is next, at [the mechhive](/quests/endings/mechhive).

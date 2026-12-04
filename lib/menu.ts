@@ -126,8 +126,13 @@ export const MENU: MenuItem[] = [
       markdownPage("guides", "odyssey", "gravship", "gravship"),
       markdownPage("guides", "odyssey", "fishing", "fishing"),
       // The threads beside the ordinary player's story, as Valheim's
-      // challenges (the owner, 2026-11-30): the speedrunner's and the
-      // hardcore player's own pages, last.
+      // challenges (the owner, 2026-11-30): the hardcore player's pages
+      // first, the speedrunner's pair last (the forum, 2026-12-04).
+      markdownPage("guides", "challenges", "hardcore", "hardcore"),
+      markdownPage("guides", "challenges", "extreme-biomes", "extremeBiomes"),
+      markdownPage("guides", "challenges", "weapon-rules", "weaponRules"),
+      markdownPage("guides", "challenges", "other-rules", "otherRules"),
+      markdownPage("guides", "challenges", "mole-people", "molePeople"),
       markdownPage("guides", "challenges", "speedrun", "speedrun"),
       markdownPage(
         "guides",
@@ -135,14 +140,6 @@ export const MENU: MenuItem[] = [
         "a-speedrunners-start",
         "speedrunnersStart",
       ),
-      markdownPage("guides", "challenges", "hardcore", "hardcore"),
-      markdownPage("guides", "challenges", "extreme-biomes", "extremeBiomes"),
-      markdownPage("guides", "challenges", "weapon-rules", "weaponRules"),
-      markdownPage("guides", "challenges", "other-rules", "otherRules"),
-      markdownPage("guides", "challenges", "mole-people", "molePeople"),
-      // Where the game's code does something other than its own cards say,
-      // as No Man's Sky's game-bugs page (the owner, 2026-12-01).
-      markdownPage("guides", "game", "game-bugs", "gameBugs"),
     ],
   },
   {
@@ -178,8 +175,9 @@ export const MENU: MenuItem[] = [
       markdownPage("quests", "loot", "site-quests", "siteQuests"),
       markdownPage("quests", "loot", "space-sites", "spaceSites"),
       markdownPage("quests", "loot", "alpha-thrumbo", "alphaThrumbo"),
-      markdownPage("quests", "visitors", "peace-talks", "peaceTalks"),
+      // The hunted noble first: it starts the archon clock.
       markdownPage("quests", "visitors", "hunted-noble", "huntedNoble"),
+      markdownPage("quests", "visitors", "peace-talks", "peaceTalks"),
       markdownPage("quests", "visitors", "deserter", "deserter"),
       markdownPage(
         "quests",
@@ -189,13 +187,14 @@ export const MENU: MenuItem[] = [
       ),
       markdownPage("quests", "visitors", "sanguophage-ship", "sanguophageShip"),
       markdownPage("quests", "endings", "every-ending", "endings"),
-      markdownPage("quests", "endings", "own-ship", "ownShip"),
       markdownPage("quests", "endings", "ship-to-the-stars", "shipToTheStars"),
       markdownPage("quests", "endings", "royal-ascent", "royalAscent"),
+      markdownPage("quests", "endings", "own-ship", "ownShip"),
       markdownPage("quests", "endings", "archonexus", "archonexus"),
       markdownPage("quests", "endings", "void-monolith", "voidMonolith"),
-      markdownPage("quests", "endings", "mechhive", "mechhive"),
+      // Gravcores are the road to the mechhive.
       markdownPage("quests", "endings", "gravcores", "gravcores"),
+      markdownPage("quests", "endings", "mechhive", "mechhive"),
     ],
   },
 ];

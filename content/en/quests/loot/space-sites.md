@@ -1,4 +1,4 @@
-# Orbital scanner sites: asteroids, platforms, wrecks and satellites
+# RimWorld orbital scanner sites: asteroids, platforms, wrecks and satellites
 
 **My orbital scanner found a signal: what will it be, and is it worth flying up?** You reach these sites by [gravship](/guides/odyssey/gravship#what-changes-in-orbit) (Odyssey); the scanner comes with [orbital technology](/database/colony/research#OrbitalTech). A powered scanner picks up a signal in about a day and tracks it for 8 to 10 days (the clock stops while it has no power); 18 days after a signal was picked up, the next can come. A quarter of the signals are asteroids with precious ore; the rest are an item stash, an abandoned platform, a wreck or a satellite, one in six each, and one in twelve a mechanoid platform. Each waits 45 to 60 days for you, 1 to 3 tiles out in orbit, and pays only with what lies on it.
 
@@ -17,10 +17,10 @@ The shares drop for a kind you were given recently, so a scanner rarely repeats 
 
 The sealed crates of the abandoned platform and the wreck are the high-value crates of the [site quests page](/quests/loot/site-quests#the-high-value-crate): a top item one time in four.
 
-So fly to every asteroid and satellite: the asteroid is free ore with no fight, and the satellite's container is a coin toss between an orbital targeter and a super-quality unique weapon. The abandoned platform is worth it for its sealed crates once you can handle sentries and turrets; the wreck always costs a fight with salvagers, so take it only for the steel and components. Leave the mechanoid platform until your fighters can take a cluster that grows with your wealth. Gravcores come from a separate chain; see the [gravcores page](/quests/endings/gravcores).
+So fly to every asteroid and satellite: the asteroid is free ore with no fight, and the satellite's container is a coin toss between an orbital targeter and a super-quality unique weapon. The abandoned platform is worth it for its sealed crates once you can handle sentries and turrets; the wreck always costs a fight with salvagers, so take it only for the steel and components. The mechanoid platform pays with one sealed crate in its loot room three times in four, the same high-value crate as above; its spacer crates are empty. Its cluster is three times a raid on your home while your raids are 100 points, about even at 500 and smaller from there (600 at 1,000, 1,200 at 2,000), so fly to it once your raids pass about 500 points, about 67,500 wealth for five colonists on Strive to survive, counting buildings at half as the storyteller does ([what counts](/guides/raids/colony-wealth#what-counts)), and not before. Gravcores come from a separate chain; see the [gravcores page](/quests/endings/gravcores).
 
 ## The orbital settlement
 
-A platform with gauss cannons at its corners is a faction's settlement in orbit, not a scanner site; you trade with it or raid it as any settlement.
+A platform with gauss cannons at its corners is a faction's settlement in orbit, not a scanner site. The cannons are what keep you out: no drop pod or shuttle may target it, and a gravship may fly there only with a signal jammer, which needs Advanced gravtech and costs a gravcore, 80 gravlite panels, 4 advanced components and 200 steel. They cannot be destroyed and never fire at people on the ground. Until you have a jammer, ignore it; once you have one, you trade with it or raid it as any settlement.
 
 Not every quest is a site to loot: some are a meeting with people, and the one that mends a faction's goodwill is the [peace talks](/quests/visitors/peace-talks).

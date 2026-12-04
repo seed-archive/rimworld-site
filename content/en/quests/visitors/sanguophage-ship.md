@@ -1,4 +1,4 @@
-# Sanguophage ship
+# RimWorld sanguophage ship: how to take the master alive and what he is worth
 
 **How do I capture the sanguophage from the crashed shuttle?** Shoot him down: the game never lets the master die outright when he falls, so a downed master is yours to carry off and force to give his xenogerm. Expect 2 to 5 thralls with him, and more by drop pod in a rich colony. The quest gives no reward of its own; the master is the reward.
 
@@ -8,7 +8,7 @@
 | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | DLC              | Biotech                                                                                                                                                                                                                                                    |
 | Recurs           | yes, at most once in 200 days                                                                                                                                                                                                                              |
-| First possible   | when your raids reach the size where raiders can come in drop pods: about 55,800 wealth for five colonists on Strive to survive, 28,200 for eight on Blood and dust ([what opens at which wealth](/guides/raids/colony-wealth#what-opens-at-which-wealth)) |
+| First possible   | when your raids reach 300 points, the size where raiders can drop into the middle of your base: about 42,000 wealth for five colonists on Strive to survive, 21,000 for eight on Blood and dust, counting buildings at half as the storyteller does ([what counts](/guides/raids/colony-wealth#what-counts)) |
 | The offer stands | 2 days                                                                                                                                                                                                                                                     |
 
 ## If you decline

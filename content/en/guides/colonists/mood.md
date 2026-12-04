@@ -1,6 +1,6 @@
-# RimWorld mood: mental breaks, the tortured artist, and what moves each trait's mood
+# RimWorld mood: mental breaks and what moves each trait's mood
 
-**Why do my colonists break, and how do I stop it, or cause it on purpose?** A colonist breaks when his mood stays under his break threshold, 35 % for most people, not from one bad event. The longer and deeper he stays under it, the worse the break; after it he feels relief, +40 mood for 3 days. A [tortured artist](/database/people/traits#TorturedArtist) turns that into a tool: every break his low mood causes has a 50 % chance of ending in inspired creativity, the road to legendary items.
+**Why do my colonists break, and how do I stop it?** A colonist breaks when his mood stays under his break threshold, 35 % for most people, not from one bad event. The longer and deeper he stays under it, the worse the break; after it he feels relief, +40 mood for 3 days. So the cure is a margin above that threshold, and the tables below show what builds it for each kind of colonist.
 
 ## When a colonist breaks
 
@@ -41,7 +41,13 @@ Breaks come from mood held low for hours, not from one bad event, so the cure is
 |                                           |                                                             | Ideoligion change (Ideology)                        |
 |                                           |                                                             | Slave rebellion (Ideology, slaves only)             |
 
-Most breaks last half a day to a day, and many end the moment the colonist falls asleep. What the colony looks like changes the odds:
+How long a break keeps a colonist out of work depends on its kind:
+
+- **Violent breaks** (tantrums that smash things, the slaughterer, the fire-starting spree): 3 to 5 hours; sadistic rage up to 12.
+- **Wanderings, binges, insulting sprees and berserk**: half a day to a day.
+- **Psychotic wandering** 28–36 hours, **murderous rage** 40 hours, **catatonia** 1.7–5 days in bed.
+
+Many of them end early the moment the colonist falls asleep. What the colony looks like changes the odds:
 
 - **Murderous rage and run wild** are rare in a small colony: a tenth as likely with 2 colonists, full from 7.
 - **Give up and leave** never happens with 7 colonists or fewer and is at full weight from 12.
@@ -66,6 +72,8 @@ Most breaks last half a day to a day, and many end the moment the colonist falls
 
 The Biotech mood genes do the same, a little more gently: very happy +10 (every highmate has it), happy +5, unhappy −5 (every impid), very unhappy −10. A tortured artist almost always gets a burning passion for Artistic with the trait, so his −8 buys a fast-learning artist.
 
+When you choose between two recruits, weigh these numbers against skill: a sanguine colonist carries +12 for life, the same as a lavish meal every single day, and an optimist +6. A sanguine or optimist recruit with a weaker skill usually serves you longer than a gifted pessimist or depressive who breaks on a bad week.
+
 ### Expectations: the poorer the colony, the happier
 
 Colonists expect more as the map grows rich, and the bonus they start with shrinks:
@@ -75,6 +83,8 @@ Colonists expect more as the map grows rich, and the bonus they start with shrin
 | Mood             | +30    | +24    | +18    | +12     | +6      | 0     |
 
 With Royalty a titled colonist expects more only if his title made him conceited, which for your colonists happens only with [abrasive](/database/people/traits#Abrasive), [greedy](/database/people/traits#Greedy) or [jealous](/database/people/traits#Jealous): then a baron expects −6 and a count or higher −12, issues decrees and demands food and recreation. With Ideology the leader and the moralist expect two steps more than the rest. How wealth also raises raids is in the [colony wealth guide](/guides/raids/colony-wealth).
+
+The first step costs the most for the least: a young colony loses 6 mood at 15 000 wealth, which a stockpile of steel and silver passes long before the rooms are good. Turn wealth into what your colonists feel (bedrooms, a dining room, recreation) rather than into a pile in the storeroom, which only lowers their bonus and raises the raids.
 
 ### The big events
 
@@ -102,6 +112,8 @@ With Royalty a titled colonist expects more only if his title made him conceited
 
 The relatives' grief is the one no trait escapes. Each repeat of the same thought counts for less: a second colonist's death does not hit as hard as the first.
 
+Most of this table you control. Bury or burn your dead the same day: an unburied colonist costs everyone 10 for as long as he lies there, and a corpse in sight 4 more. An execution costs every colonist 5 for 6 days wherever it happens, not only those who watch, so recruit or release a prisoner instead unless your ideoligion wants it; selling him costs 3 for 4 days. Put a table in every room where people eat (3 a meal saved), and burn or sell a dead man's clothes rather than wearing them (5 to 14 while worn).
+
 ### Trait by trait
 
 - **Psychopath**: shrugs off almost every death, execution, organ harvest, corpse and banishment, never bonds an animal, and his opinion of others never grows from talk. He still grieves his own family in full.
@@ -109,7 +121,7 @@ The relatives' grief is the one no trait escapes. Each repeat of the same though
 - **Cannibal**: +20 for raw and +15 for cooked human meat, where others get −20 and −15; does not mind corpses, butchering or human leather.
 - **Ascetic**: no thoughts about how food tastes, good or bad (raw food, kibble, paste, fine and lavish meals), and no table needed; happiest in a poor bedroom (+3 to +5), −5 in one that is somewhat impressive or better; ignores titles and their demands.
 - **Greedy**: −8 to −4 until his bedroom is slightly impressive (impressiveness 50). **Jealous**: −8 while anyone's room beats his by a tenth.
-- **Night owl**: +16 awake at night (23:00–6:00), −10 awake in the afternoon (11:00–18:00); does not mind darkness. **Undergrounder**: +4 under a rock roof, +3 under a built one, −3 outdoors; does not mind darkness.
+- **Night owl**: +16 awake at night (from 23:00 until 6:00), −10 awake in the day (from 11:00 until 18:00); does not mind darkness. **Undergrounder**: +4 under a rock roof, +3 under a built one, −3 outdoors; does not mind darkness.
 - **Nudist**: +20 with nothing on his torso or legs, −3 clothed.
 - **Masochist**: pain lifts his mood (+5 to +20) instead of lowering it. **Wimp**: always feels pain (−5 to −20), even where his ideoligion idealises it.
 - **Pyromaniac**: +8 for using a flame weapon, +2 for carrying one, up to +8 near fires. **Brawler**: −10 while carrying a ranged weapon.

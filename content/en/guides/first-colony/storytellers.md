@@ -6,7 +6,7 @@ A big threat is a raid, a manhunter pack, a mass animal insanity, an infestation
 
 ## The first days
 
-Cassandra and Phoebe open every colony with the same script: one small threat on day 3.4 and a tiny raid on day 5.4 whose raiders do not flee (on Peaceful both are ordinary events instead). Their timetable of big threats starts on day 11 with Cassandra and day 13 with Phoebe, and until day 20 every big threat they send is a raid, never an infestation or a mad herd. Mechanoid raids wait until day 45 with every storyteller ([and then for wealth](/guides/raids/colony-wealth#what-opens-at-which-wealth)).
+Cassandra and Phoebe open every colony with the same fixed script in the first week, a small threat and a lone raider ([what comes on days 3 to 6](/guides/first-colony/first-days#what-comes-on-days-3-to-6)). Their timetable of big threats starts on day 11 with Cassandra and day 13 with Phoebe, and until day 20 every big threat they send is a raid, never an infestation or a mad herd. Mechanoid raids wait until day 45 with every storyteller ([and then for wealth](/guides/raids/colony-wealth#what-opens-at-which-wealth)).
 
 Randy has no script. His first event can come on day 1 and can be a big threat. Its strength still comes from your colony, and a new colony is worth very little to a raid, so his early big threats are small ones; what he takes away is the warning.
 
@@ -18,9 +18,11 @@ Randy has no script. His first event can come on day 1 and can be a big threat. 
 | Small threats                                           | at most 1 a stretch, fading out as raids grow stronger         | the same                                                        | any day, at random                                                   |
 | Strength of a threat                                    | your colony's raid points                                      | the same                                                        | your colony's raid points × 0.5 to 1.5, rolled each time             |
 | Diseases                                                | from day 9                                                     | from day 12                                                     | from the start                                                       |
-| Help sent by your allies when you are in serious danger | up to about 15 a year                                          | the same                                                        | up to about 10 a year                                                |
+| Allies who come to your fight unasked                   | about 1 % a fight-hour                                         | the same                                                        | about two thirds of that                                             |
 
 A year in RimWorld is 60 days. The strength row is the one to read first: Phoebe's raids are as strong as Cassandra's, worked out from the same colony the same way; she gives you a longer gap between them, one big threat each 16 days against Cassandra's one or two each 10.6. Each stretch is drawn on its own, and a raid's strength comes from your colony, not from the time since the last one, so neither saves her bad events for later. And both let their small threats fade as raids grow: a rich colony on either of them meets only big ones.
+
+The allies' row needs a faction that is already your ally and a heavy fight: enemies on your map worth more than 400 raid points, or a smaller but real fight in which a colonist was just hurt. Then each hour of it gives about a 1 % chance (less with few allies among the factions) that the ally walks in with soldiers as strong as the raid it answers. Over a long raid that is a few per cent: never plan on it, and call for military aid on the comms console instead ([what it costs](/guides/world/relations#what-lowers-goodwill)).
 
 ## What Randy really changes
 

@@ -59,11 +59,17 @@ const nextConfig: NextConfig = {
         ].map((r) => ({ ...r, permanent: false }))
       : [];
     // Pages that moved inside the section (the portal's docs/crafting.md: the
-    // recipes went from the Database to Tools).
+    // recipes went from the Database to Tools; the game-bugs page folded into
+    // the Anomaly entities guide, the forum of 2026-12-04).
     const moved = [
       {
         source: `/:lang(${langs})/database/colony/recipes`,
         destination: "/:lang/tools/recipes",
+        permanent: true,
+      },
+      {
+        source: `/:lang(${langs})/guides/game/game-bugs`,
+        destination: "/:lang/guides/anomaly/entities",
         permanent: true,
       },
     ];

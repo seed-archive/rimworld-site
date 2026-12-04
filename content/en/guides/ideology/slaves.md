@@ -2,9 +2,24 @@
 
 **How do I keep slaves working and not rebelling?** Keep their suppression high. It falls by itself, a fifth a day while it is high, and you hold it up three ways: a warden with good Social who suppresses them, a slave collar or body strap, and terror, the fear a slave feels on seeing a skullspike or a terror sculpture. Two skullspikes in a slave's daily view stop his suppression from falling at all.
 
-You make a slave from a prisoner by breaking his will, usually faster than recruiting him ([will](/guides/colonists/recruiting#will-ideology-for-slaves-not-colonists)), or buy one from a trader. How often slaves rebel, and what makes a rebellion likelier, is [below](#how-often-slaves-rebel); suppression is the number that matters most.
+A slave does every kind of work but five: he cannot be a warden, hunt, make art, research, or study Anomaly's entities. Put slaves on hauling, cleaning, mining, growing, cooking and building, and keep the free colonists for those five. How often slaves rebel, and what makes a rebellion likelier, is [below](#how-often-slaves-rebel); suppression is the number that matters most.
 
-A slave does every kind of work but five: he cannot be a warden, hunt, make art, research, or study Anomaly's entities. Put slaves on hauling, cleaning, mining, growing, cooking and building, and keep the free colonists for those five.
+## Making a slave
+
+Your warden enslaves a prisoner by wearing down his **will**, in the same sessions he would use to recruit him. Each session takes off his negotiation ability, the same number that lowers resistance, but the prisoner's mood and his opinion of the warden play no part; at 0 the next session enslaves him. Will plays no part in recruiting.
+
+| Prisoner                                                         | Will at capture |
+| ---------------------------------------------------------------- | --------------- |
+| Villagers, drifters, refugees                                    | 0 to 1          |
+| Most raiders: tribal warriors and archers, scavengers, pirates   | 1 to 3          |
+| Mercenaries, tribal hunters and berserkers                       | 2 to 4          |
+| Chiefs, elite mercenaries, pirate bosses, town councilmen        | 3 to 5          |
+| Empire nobles, by title                                          | 5 to 19         |
+| Anyone enslaved before                                           | 2.5             |
+
+A raider's resistance starts at 5 to 27 ([how long recruiting takes](/guides/colonists/recruiting#how-long-does-a-prisoner-take-to-recruit)), his will at 1 to 4, and his bad mood slows only the first, so enslaving a raider takes a fraction of the sessions recruiting him would. Enslave the fighter you want working tomorrow; recruit the one you want to trust with a gun.
+
+A slave set back to prisoner starts a new resistance (10 to 17 for a bought one) and can then be recruited like any other. Freeing a slave makes him a colonist only if he was your colonist before; one you enslaved out of another faction walks off the map, and so does a bought one, since a trader's slave still belongs to the faction he was taken from. With Ideology three people in four on a slaver's list come as slaves, at 60 % of the price; the rest join you as colonists the moment you pay.
 
 ## How fast suppression falls
 
@@ -45,6 +60,8 @@ The slave tab shows you the colony's interval for the slaves you have now; what 
 | 5                 | 90                        | 18          | 360                       | 72          |
 | 10                | 150                       | 15          | 600                       | 60          |
 | 20                | 225                       | 11          | 900                       | 45          |
+
+So suppression decides how many slaves you can hold, not their number alone: twenty slaves held at full suppression rebel every 45 days, less often than two left at 50 %. At 50 % five slaves already rebel every 18 days; keep more than five only when terror and a warden hold them near full.
 
 Three things cut the wait hard: a weapon he holds, or one he could pick up within 6.9 cells in the same indoor room, when he is capable of violence (÷4); a room touching the map edge (÷1.7); and a map with no free colonist up and about (÷20, so never leave slaves alone with a caravan gone). A downed slave never rebels.
 

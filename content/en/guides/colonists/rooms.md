@@ -1,6 +1,6 @@
 # RimWorld room impressiveness: what raises it and what it gives
 
-**How do I make a room impressive, and is it worth it?** A room's impressiveness comes from four things: what it is worth, how beautiful it is, how much open floor it has, and how clean it is. It reaches 100 at about 1,500 silver of wealth, 3 beauty a cell, 90 open cells and no dirt, and the weakest of the four drags the score down. Every colonist who sleeps, eats or relaxes in a better room gains up to 8 mood, and Royalty's nobles will not hold a title without rooms of 40 to 160.
+**How do I make a room impressive, and is it worth it?** A room's impressiveness comes from four things: what it is worth, how beautiful it is, how much open floor it has, and how clean it is. It reaches 100 at about 1,500 silver of wealth, 3 beauty a cell, 90 open cells and no dirt, and the weakest of the four drags the score down. Every colonist who sleeps, eats or relaxes in a better room gains up to 8 mood, and Royalty's nobles demand rooms of their own.
 
 ## What the score is made of
 
@@ -11,7 +11,7 @@
 | Space       | 1.4 for every cell you can stand on, 0.5 for one you can only walk through             | about 90 open cells |
 | Cleanliness | dirt only: a clean room loses nothing, a filthy one loses a lot                        | no dirt             |
 
-Each factor grows slowly past its mark: doubling a room's wealth adds about 70 to its share, not 100. The score is the average of the four, pulled a third of the way toward the weakest, so one bad factor costs more than one good factor gains. And a small room is capped by its size: a cramped cell hung with gold still reads poorly.
+Each factor grows slowly past its mark: doubling a room's wealth from 1,500 to 3,000 raises the score by only about 11, or up to 35 when wealth is the weakest factor. The score is the average of the four, pulled a third of the way toward the weakest, so one bad factor costs more than one good factor gains. And a small room is capped by its size: a cramped cell hung with gold still reads poorly.
 
 The cheapest way up is the factor you lack. A big, bare room needs a few beautiful things, a sculpture or a fine floor; a rich small room needs walls moved out. Keep it clean: a cleaner's hour does more for a dining room than another statue.
 
@@ -32,9 +32,7 @@ The cheapest way up is the factor you lack. A big, bare room needs a few beautif
 
 A shared barracks costs mood until it is very impressive, so give each colonist a bedroom of his own as soon as you can: a decent bedroom alone moves him from −3 to +2. The dining room and the rec room pay every colonist who eats or relaxes there, so they are the best rooms to spend beauty on ([what else moves mood](/guides/colonists/mood#what-moves-mood-and-for-whom)).
 
-## Rooms for nobles (Royalty)
-
-A titled colonist demands a bedroom of 40 to 80 and, from knight up, a throne room of 60 to 160, and suffers without them; the full list by title is on [the Empire page](/guides/royalty/empire#what-rooms-does-each-title-demand). The same score decides them: a grand throne room of 160 needs all four factors well past their marks, so start with space, 80 m², and fill it with wealth and beauty.
+With Royalty a titled colonist wants a bedroom and a throne room scored the same way; without them he keeps his title but loses mood, and he cannot take the next title until its throne room is ready ([what each title demands](/guides/royalty/empire#what-rooms-does-each-title-demand)).
 
 ## The psychic harmonizer (Royalty)
 

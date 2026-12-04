@@ -10,7 +10,7 @@ That freedom is the reason to choose it over [Ship to the Stars](/quests/endings
 
 ## What do I research?
 
-Starflight basics comes after [advanced fabrication](/database/colony/research#AdvancedFabrication), and every ship project after it needs a hi-tech research bench with a [multi-analyzer](/database/colony/research#MultiAnalyzer) linked to it. Those projects are long, so give the bench a room of its own: a clean laboratory kept between 9 and 35 °C, with full bookcases, researches about a third faster than the bench alone, while the same bench in a cold, dirty storeroom works at well under half its speed. The ship's cryptosleep caskets must touch a structural beam with their heads, up to 16 around one beam. Wall them in: a casket broken in a raid explodes in flame, and its sleeper falls out downed and wounded in the fire.
+Starflight basics comes after [advanced fabrication](/database/colony/research#AdvancedFabrication), and every ship project after it needs a hi-tech research bench with a [multi-analyzer](/database/colony/research#MultiAnalyzer) linked to it. Those projects are long, so give the bench a room of its own: a clean laboratory kept between 9 and 35 °C, with full bookcases, researches a fifth faster than the bench alone, and about two fifths faster once the room is sterile, while the same bench in a dirty storeroom below 9 °C works at about half its speed. The ship's cryptosleep caskets must touch a structural beam with their heads, up to 16 around one beam. Wall them in: a casket broken in a raid explodes in flame, and its sleeper falls out downed and wounded in the fire.
 
 | Project                                                                | Research | Unlocks             | Also needs, unshown in the tree                                                         |
 | ---------------------------------------------------------------------- | -------- | ------------------- | --------------------------------------------------------------------------------------- |
@@ -65,17 +65,18 @@ Building the ship does not make raids much worse. Its materials are worth about 
 
 Pressing startup on the reactor wakes it, and it runs after 14 days, a day sooner than the game's own warning says. Only while it starts up does the reactor call raiders: once it runs, the raids stop and the ship can wait as long as you like before you launch. Nothing puts a reactor back to sleep, so the only way to end the startup early is to lose the reactor.
 
-During those 14 days your storyteller's own big threats on that map stop, and a fixed timetable replaces them: on Strive to survive, one or two raids in every day and a half (the table below gives every difficulty), the second sometimes an hour after the first. Each raid is your colony's own raid size, never less than 500 points; that floor is the raid five healthy colonists on Strive to survive meet at about 68 000 wealth after day 40, so a richer colony gets its usual raids, only far more of them. Small threats and other events go on as usual. The timetable is the same for Cassandra, Phoebe and Randy, so Phoebe's long quiet spells do not help here.
+During those 14 days your storyteller's own big threats on that map stop, and a fixed timetable replaces them: on Strive to survive, one or two raids in every day and a half (the table below gives every difficulty), the second sometimes an hour after the first. The timetable counts its cycles from the day the map was made, not from the startup, so the first raid can come within hours of pressing the button. Each raid is your colony's own raid size, never less than 500 points; that floor is the raid five healthy colonists on Strive to survive meet at about 68,000 wealth after day 40, wealth as the storyteller counts it, with buildings at half ([how raids grow with wealth](/guides/raids/colony-wealth)). So a richer colony gets its usual raids, only far more of them. Small threats and other events go on as usual. The timetable is the same for Cassandra, Phoebe and Randy, so Phoebe's long quiet spells do not help here, and it is the same at the ready-made ship of [Ship to the Stars](/quests/endings/ship-to-the-stars#what-happens-when-i-start-the-reactor), where only the size of the raids is counted differently.
 
 | Difficulty        | Raids in the 14 days, on average |
 | ----------------- | -------------------------------- |
+| Peaceful          | none                             |
 | Community builder | about 7                          |
 | Adventure story   | about 11                         |
 | Strive to survive | about 14                         |
 | Blood and dust    | about 15                         |
 | Losing is fun     | about 17                         |
 
-On Strive to survive, Cassandra would send about two big threats in the same fortnight, so the startup is seven times her usual pace. On Peaceful no raid comes at all. Each is an ordinary enemy raid at your colony's raid size, so expect the raids your wealth already brings ([what opens at which wealth](/guides/raids/colony-wealth#what-opens-at-which-wealth)).
+On Strive to survive, Cassandra would send about two big threats of every kind in the same fortnight, so the startup brings about seven times her usual pace, all of it raids. Each is an ordinary enemy raid at your colony's raid size, so expect the raids your wealth already brings ([what opens at which wealth](/guides/raids/colony-wealth#what-opens-at-which-wealth)).
 
 Start the reactor with your defences finished, your food and medicine for two weeks stocked, and your colonists healthy: the 14 days are a siege, not a wait.
 

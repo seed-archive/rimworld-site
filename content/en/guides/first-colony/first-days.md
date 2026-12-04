@@ -2,11 +2,11 @@
 
 **What do I build first, and when does the first raid come?** A roof, beds and a cook fire, in that order, while someone keeps food coming: a Lost Tribe's pemmican feeds its five for about two and a half days. Cassandra and Phoebe send a lone raider on day 5.4 and the first real raids from day 11 or 13, and on Strive to survive those early raids are one or two people strong.
 
-The numbers below are for Strive to survive with Cassandra or Phoebe, five colonists for a Lost Tribe and three for Crashlanded, on Odyssey's grassland (without Odyssey, the temperate forest is the nearest), unless a line says otherwise.
+The numbers below are for the [difficulty](/guides/first-colony/difficulty) Strive to survive with Cassandra or Phoebe, five colonists for a Lost Tribe and three for Crashlanded, on Odyssey's grassland (without Odyssey, the temperate forest is the nearest), unless a line says otherwise.
 
 ## How long does the food you land with last?
 
-Less than it looks. A Lost Tribe's 400 pemmican hold about 12 days of food for one adult, which is two and a half days for five, and the tribe lands hungry. Crashlanded's 50 survival meals last three colonists about nine days, plus a day for the seven lying near the pods. So on a tribal start, someone forages berries and hunts from the first hour, and the first field goes in on day one; on a crashlanded start you have a week to get a farm going. How big that farm must be is on [the food page](/guides/first-colony/food).
+Less than it looks. A Lost Tribe's 400 pemmican hold about 12 days of food for one adult, which is two and a half days for five, and the tribe lands hungry. Crashlanded's 50 survival meals last three colonists about nine days, and seven more lie scattered across the map, about another day and a third once someone fetches them. So on a tribal start, someone forages berries and hunts from the first hour, and the first field goes in on day one; on a crashlanded start you have a week to get a farm going. How big that farm must be is on [the food page](/guides/first-colony/food).
 
 ## What is the first shelter?
 
@@ -42,11 +42,11 @@ Crashlanded starts with all of these but the bows and smithing, so its first res
 
 No. Nothing a new colony needs to survive runs on power: you cook on a campfire, light with torches and heat with fire. A tribe has no power until electricity in any case.
 
-Crashlanded can build generators from day one, but power the first heater and a few lamps only when the cold or the dark starts to cost you. Then build a wind turbine, not a wood-fired generator: it needs no fuel, while the wood generator eats 22 wood a day that a grassland cannot keep up for long. Keep its wind path clear, since each thing standing in it costs a fifth of its power.
+Crashlanded can build generators from day one, but power the first heater and a few lamps only when the cold or the dark starts to cost you, and then with a wind turbine rather than a wood burner ([which generator](/guides/first-colony/power#what-each-generator-costs-you)).
 
 ## What comes on days 3 to 6?
 
-Cassandra and Phoebe open with a fixed script ([the storyteller's first days](/guides/first-colony/storytellers#the-first-days)); here is what each step means for you.
+Cassandra and Phoebe open every colony with the same fixed script, counted in days from landing; their timetable of big threats starts only after it ([the storyteller's first days](/guides/first-colony/storytellers#the-first-days)). On Peaceful the small threat and the lone raider are replaced by ordinary events. Here is each step and what it means for you.
 
 - **2.5 days after landing**, friendly visitors. Usually a trader is among them: the cloth or medicine you lack, never steel.
 - **3.4 days**, a small threat. In your first week it is almost always a single small wild animal gone mad, a [squirrel](/database/people/animals#Squirrel), a [hare](/database/people/animals#Hare) or a [raccoon](/database/people/animals#Raccoon), never one of your own animals and never a [muffalo](/database/people/animals#Muffalo). Shoot it with a bow or let two colonists beat it down. With Anomaly it is sometimes a few shamblers instead.

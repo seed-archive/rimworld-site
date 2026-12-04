@@ -40,19 +40,21 @@ So put rice in your best soil and in every hydroponics basin: in a basin it grow
 
 Raw value is before you turn it into beer, joints, flake or clothes, which is where these crops pay. Devilstrand takes 41 calendar days to grow, but its cloth is worth 5.5 a unit, the most of any crop; psychoid and devilstrand also grow on polluted ground.
 
+So sow cotton first: it needs no skill and clothes the colony. Add healroot as soon as a grower reaches Plants 8, since it is the only medicine you can grow. Then hops or smokeleaf for the money and the mood, and devilstrand once a grower has Plants 10 and the research: its cloth is the best armour a tailor can make from a field.
+
 ## When it grows: the season
 
 A tile grows food in the twelfths of the year whose average temperature lies from 6 to 42 °C; the [planet tool](/tools/globe) gives that period for every tile ("Growing period" in its Terrain tab), and the [landing site guide](/guides/first-colony/landing-site#the-growing-season) what it means for your stores. A crop that cannot finish before the cold stops at 0 °C and dies in a frost between −10 and −18 °C, so in a short season sow fast crops: rice (5.5 days) and strawberries (8.4) finish where corn (20.5) does not. Hydroponics under a roof with heaters grows all year anywhere.
 
 ## Blight: what it takes and how to stop it
 
-Crop blight strikes your home map at most once in 30 days. It picks one of your sown crops and blights every plant of that same crop in the same field or room around it: everything within 8 tiles at a small colony's threat level, out to 22 tiles once your raids are big. A blighted plant takes damage once a day and passes the blight to one more crop within 4 tiles, of any kind, every 17 hours at first and every 2 hours once it is a day old.
+Crop blight strikes your home map at most once in 30 days. It picks one of your sown crops and blights every plant of that same crop in the same field or room around it: in a young colony everything within about 5 tiles and some plants out to 7 (raids under 100 points); once your raids are worth 500 points, within 8 tiles and some to 11; from 2,000 points, within 16 and some to 22 ([your colony's points](/tools/raid-size)). A blighted plant takes damage once a day and passes the blight to one more crop within 4 tiles, of any kind, every 17 hours at first and every 2 hours once it is a day old.
 
 So cut every blighted plant the day the letter comes: the blight dies with its plant, and a field left alone is lost within days. Split big fields by crop and leave a gap of 5 tiles between fields, so the blight that jumps 4 tiles stops at the gap. Some crops never blight: devilstrand, nutrifungus, psilocap, timbershroom and willowgill, and so does any crop that also grows wild in your biome.
 
 ## Wild plants grow back
 
-Bushes, grass and trees you cut or that burn grow back by themselves: the bare ground is re-seeded on a clock of 13 days in a tropical swamp, grassland or rainforest, 20 in a temperate forest, 25 in a boreal one and 35 in a desert, and the sparser the biome's plants, the more of those turns pass with nothing. A cleared forest returns within a few seasons; a desert's few bushes, once eaten, barely come back. Ground under a roof stays bare, except under a cave's rock roof, where cave plants creep back over some 130 days.
+Bushes, grass and trees you cut or that burn grow back by themselves: the bare ground is re-seeded on a clock of 13 days in a tropical swamp, grassland or glowforest, 15 in a rainforest or temperate swamp, 20 in a temperate forest, 25 in a boreal one and 35 in a desert, and the sparser the biome's plants, the more of those turns pass with nothing. A cleared forest returns within a few seasons; a desert's few bushes, once eaten, barely come back. Ground under a roof stays bare, except under a cave's rock roof, where cave plants creep back over some 130 days.
 
 ## The special trees
 
@@ -62,4 +64,4 @@ Some plants do more than grow:
 - the **archean tree** (Odyssey) turns the ground within 6.9 tiles into rich soil, a cell every 20 seconds, and makes air in a vacuum: plant it where you want a farm;
 - the **anima tree** (Royalty) gives psylinks and spreads anima grass, the **gauranlen tree** (Ideology) grows dryads for the colonist connected to it, and the **harbinger tree** (Anomaly) is a void meditation focus.
 
-Your colonists never cut any of these down by themselves. The glowing fungi (agarilux, bryolux, glowstool) light a cave without power. Every plant, its harvest and its limits are on the [plants page](/database/colony/plants); what to cook from your harvest is on the [food page](/guides/first-colony/food).
+Your colonists never cut any of these down by themselves. Each of the working ones wants room: a polux tree stops cleaning while any building stands within 7.9 tiles, a gauranlen tree's bond weakens every day for each building within 7.9 tiles, more the closer it stands, and an anima tree loses meditation strength for artificial structures within 27.9 tiles. So plant them away from the base, and plant the archean tree in the middle of the field you want to enrich. The glowing fungi (agarilux, bryolux, glowstool) light a cave without power. Every plant, its harvest and its limits are on the [plants page](/database/colony/plants); what to cook from your harvest is on the [food page](/guides/first-colony/food).

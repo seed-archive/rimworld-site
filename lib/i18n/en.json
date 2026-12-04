@@ -66,7 +66,7 @@
       "gear": "Gear",
       "body": "Body and medicine",
       "colony": "Colony",
-      "people": "People and mechanoids",
+      "people": "People and creatures",
       "first-colony": "Your first colony",
       "raids": "Raids and what kills you",
       "colonists": "Your colonists",
@@ -77,13 +77,12 @@
       "anomaly": "Anomaly",
       "odyssey": "Odyssey",
       "challenges": "Challenges",
-      "game": "The game itself",
       "loot": "Places to loot",
       "visitors": "Visitors and talks",
       "endings": "Endings"
     },
     "tools": "Tools",
-    "globe": "Planet",
+    "globe": "Globe",
     "map": "Colony map",
     "threats": "Raid size calculator",
     "doll": "Colonist calculator",
@@ -122,7 +121,6 @@
     "weaponRules": "No guns, no melee, no killing",
     "otherRules": "Other rules you set yourself",
     "molePeople": "Mole people",
-    "gameBugs": "Game bugs",
     "endings": "Every ending",
     "xenotypes": "Xenotypes",
     "easiestStart": "The easiest start",
@@ -246,11 +244,11 @@
     "ghouls": "RimWorld ghouls: enhancements, traits and how to arm one — Seed Archive",
     "fishing": "RimWorld fishing: where to fish, every fish, and what it feeds — Seed Archive",
     "threatsGuide": "RimWorld threats: raids, disasters and every danger — Seed Archive",
-    "colonyWealth": "RimWorld colony wealth and raids — Seed Archive",
+    "colonyWealth": "RimWorld colony wealth and raids: what counts and what each wealth brings — Seed Archive",
     "mechanoids": "RimWorld mechanoids: raids, clusters and bossgroups — Seed Archive",
     "infestations": "RimWorld infestations: where hives come from — Seed Archive",
     "anomaly": "RimWorld Anomaly entities: how each kills, how to hold it — Seed Archive",
-    "mood": "RimWorld mood: mental breaks and what moves each trait — Seed Archive",
+    "mood": "RimWorld mood: mental breaks and what moves each trait's mood — Seed Archive",
     "xenotypes": "RimWorld xenotypes: strengths and weaknesses of each — Seed Archive",
     "genesGuide": "RimWorld genes: costs, combining and passing them on — Seed Archive",
     "bionics": "RimWorld bionics: every replaceable part and what it is worth — Seed Archive",
@@ -281,18 +279,17 @@
     "weaponRules": "RimWorld melee only, no guns and pacifist runs — Seed Archive",
     "otherRules": "RimWorld challenge rules: no bionics, vegan, tribal, nomad — Seed Archive",
     "molePeople": "RimWorld mole people: a colony that fights in the dark — Seed Archive",
-    "gameBugs": "RimWorld game bugs: where the game does not do what it says — Seed Archive",
     "ancientDanger": "RimWorld Ancient Danger: guards, cryptosleep caskets and loot odds — Seed Archive",
     "ruins": "RimWorld ancient ruins: cryptosleep caskets, safes and what guards them — Seed Archive",
     "ancientComplex": "RimWorld ancient complex: threats, crates and the mechanitor complex — Seed Archive",
-    "siteQuests": "RimWorld site quests worth farming — Seed Archive",
-    "spaceSites": "RimWorld orbital scanner sites — Seed Archive",
+    "siteQuests": "RimWorld site quests: which ones are worth farming — Seed Archive",
+    "spaceSites": "RimWorld orbital scanner sites: what each holds in space — Seed Archive",
     "alphaThrumbo": "RimWorld alpha thrumbo: where the quest comes from and how to tame it — Seed Archive",
-    "peaceTalks": "Peace talks in RimWorld — Seed Archive",
+    "peaceTalks": "RimWorld peace talks: whom to send and what can go wrong — Seed Archive",
     "huntedNoble": "RimWorld hunted noble: the day-8 quest for your first novice — Seed Archive",
     "deserter": "RimWorld imperial deserter: take him or not — Seed Archive",
-    "sanguophageMeeting": "Sanguophage meeting in RimWorld — Seed Archive",
-    "sanguophageShip": "Sanguophage ship in RimWorld — Seed Archive",
+    "sanguophageMeeting": "RimWorld sanguophage meeting: what it pays and what it costs — Seed Archive",
+    "sanguophageShip": "RimWorld sanguophage ship: how to take the master alive and what he is worth — Seed Archive",
     "endings": "RimWorld endings: every way to win and what you keep — Seed Archive",
     "gravcores": "RimWorld gravcores: every site that holds one — Seed Archive"
   },
@@ -301,9 +298,9 @@
       "title": "Database",
       "group": {
         "gear": "What a colonist carries and wears.",
-        "body": "What goes into a colonist's body: implants, drugs and medicine.",
+        "body": "What goes into a colonist's body, from implants to drugs and medicine.",
         "colony": "What the colony makes and eats, and every research project.",
-        "people": "Who lives in the colony: genes, traits, animals and mechanoids."
+        "people": "Who lives in the colony and who comes for it, with genes, traits, animals and mechanoids."
       },
       "armourLine": "Every vest, suit and helmet with its protection, the body parts it covers and how to get it.",
       "weaponsLine": "Every gun and melee weapon with its damage, armour piercing, range, damage a second and how to get it.",
@@ -870,8 +867,8 @@
     },
     "home": {
       "title": "RimWorld seeds",
-      "lead": "RimWorld planets and maps computed from their seeds. The section is being built.",
-      "toGlobe": "A first look: the <link>test planet</link>."
+      "lead": "Guides to every stage of a RimWorld colony, and tools that compute your planet and your map from their seeds.",
+      "toGlobe": "Open the <link>globe</link> of your own seed."
     },
     "tools": {
       "title": "Tools",
@@ -894,7 +891,7 @@
       "globe": "The world as RimWorld generates it, set up as in a new game, with any tile read as the game shows it.",
       "map": "The map of the tile you picked, in every size the game offers, with its ruins, geysers, snow and rock chunks.",
       "threats": "Your colony's raid points, and the wealth at which drop pods, sieges, infestations and mechanoids begin.",
-      "doll": "Dress a pawn and give him bionics to see his market value, damage, armour by body part, speed, work, comfort and pain."
+      "doll": "Dress a colonist and give him bionics to see his market value, damage, armour by body part, speed, work, comfort and pain."
     },
     "doll": {
       "title": "Colonist calculator",
@@ -1010,8 +1007,7 @@
         "biotech": "Genes, xenotypes, mechanitors and their mechanoids, and pollution. Biotech also adds children and the mechanoid bosses a mechanitor calls.",
         "anomaly": "The monolith's entities, how to hold them, and the obelisks. Anomaly adds a share of horrors to every storyteller's threats, growing as the monolith wakes.",
         "odyssey": "The gravship: building it, flying it, and how far it reaches; and fishing. Odyssey also adds orbit, landmarks and the gravcore sites.",
-        "challenges": "Other ways to play: the fastest ending, and the rules you set yourself.",
-        "game": "Where the game's own code does something other than it says."
+        "challenges": "Other ways to play: the rules you set yourself, and the fastest ending."
       },
       "speedrun": "Which ending comes first, with every ending's fixed waits in days, the day-20 ship and the day-35 ascent.",
       "firstDays": "From landing to the first raid, with shelter, food, power and the research that pays first.",
@@ -1030,7 +1026,6 @@
       "weaponRules": "What comes for a colony that fights only one way or not at all, and how it holds.",
       "otherRules": "No bionics, vegan, tribal, nomad and one colonist, and what each rule takes away in numbers.",
       "molePeople": "A colony under the rock that grows fungus without light and shoots better in the dark.",
-      "gameBugs": "Where the game does not do what it says, what each case changes for you and how to play around it.",
       "storytellers": "Cassandra, Phoebe and Randy compared by when each sends threats and how strong.",
       "difficulty": "Every setting of every level, from raid strength and harvests to research, moods and diseases.",
       "colonyWealth": "What counts toward your wealth, at which wealth drop pods, infestations, sieges and sappers begin, and what to do with a raid's loot.",
@@ -1150,8 +1145,8 @@
       "loading": "Loading…"
     },
     "globe": {
-      "title": "Test planet",
-      "lead": "Tiles, biomes, hills, rivers, temperature and rainfall as RimWorld generates them; for a world without DLC or with one of Royalty, Biotech, Anomaly and Odyssey, also its settlements and roads.",
+      "title": "Globe",
+      "lead": "Tiles, biomes, hills, rivers, temperature and rainfall as RimWorld generates them, with the settlements and roads of every faction for whichever DLC you own.",
       "show": "Show",
       "town": "{town}, {faction}",
       "ownArt": "Our own pictures instead of RimWorld's",
@@ -1290,8 +1285,8 @@
       }
     },
     "map": {
-      "title": "Test colony map",
-      "lead": "RimWorld's own map generation as the generator ports it: terrain, rock and ore, the ancient ruins, steam geysers, and where each Ancient Danger stands (amber). A temple's insides change every time the game starts, so only its place is drawn.",
+      "title": "Colony map",
+      "lead": "The map of your tile as RimWorld builds it: terrain, rock and ore, the ancient ruins, steam geysers, and where each Ancient Danger stands (amber). An Ancient Danger's insides change every time the game starts, so only its place is drawn.",
       "templeNote": "Its walls, loot and caskets change every time the game starts; only its place comes from the seed.",
       "noTile": "Pick a tile on the planet first.",
       "where": "Seed {seed}, tile {tile}, {biome}",

@@ -7,11 +7,11 @@
 |                  |                                                                                                                                          |
 | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
 | DLC              | Royalty                                                                                                                                  |
-| Recurs           | never: it comes once, on day 8 exactly, or not at all                                                                                    |
-| Who sends it     | Cassandra, Phoebe and Randy, to a colony of three or more with no novice yet; not on ice sheet, sea ice, extreme desert or glacial plain |
+| Recurs           | never: it comes once, 8 days after your colony first counts three colonists (day 8 for a start of three), or not at all                 |
+| Who sends it     | Cassandra, Phoebe and Randy, to a colony with no novice yet; not on ice sheet, sea ice, extreme desert or glacial plain                  |
 | The offer stands | 2 days                                                                                                                                   |
 
-The game asks only on that one day: if it cannot make the quest then, because you have two colonists, someone is already a novice or higher, or the Empire is hostile, the noble never comes in that colony.
+A start of fewer than three colonists only delays it: the clock starts when the third one joins. But the game asks only on that one day: if it cannot make the quest then, because someone is already a novice or higher, or you have turned off honour rewards from the Empire in the reward settings, the noble never comes in that colony.
 
 ## If you decline or ignore it
 

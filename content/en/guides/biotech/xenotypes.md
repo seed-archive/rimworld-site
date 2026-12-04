@@ -35,4 +35,6 @@ Recruit by the job you lack. Hussars are the best fighters a colony can get, as 
 - **Fire** (sanguophages): flames hurt them four times as much, and they may break down near a fire.
 - **Delicate** (genies, highmates): they take 15 % more damage from every blow; keep them out of fights.
 
+Most of these are cheap for a colonist who stays out of the fighting: nearsighted, delicate and the sun cost a crafter, a doctor or a miner nothing. Two can rule a recruit out. A dependency kills him in 60 days without the drug, so take a hussar or a waster only once you make or can buy go-juice or psychite. And violence disabled leaves a highmate out of every raid, which a colony of three or four cannot spare.
+
 A xenotype is only the set of genes a person is born or implanted with. To give a hussar's or a genie's genes to your own colonists by xenogerm, read the [genes guide](/guides/biotech/genes).

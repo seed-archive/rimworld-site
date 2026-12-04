@@ -16,13 +16,15 @@
 
 A geyser is the best deal on the map: the most power of any generator, for nothing once it is built. Wind comes close to it in a strong wind but swings with the weather: rain, snow, storms and windy days make the wind half again as strong, while fog and the gray pall halve it. Solar gives nothing at night, so both need batteries to carry you through. The two fuel burners are the steadiest and the hungriest: a wood-fired generator burns 22 logs every day.
 
+So make your first generator a wind turbine, not a wood-fired one: the same 100 steel and 2 components, no fuel, and 2,300 W times the wind against the burner's steady 1,000. The 22 logs a day come to about 660 a month, some two dozen full-grown poplars, which a grassland or a desert cannot keep up for long; save the wood burner for a forest tile, or for a backup that runs only when the wind drops.
+
 ## Power that runs on nothing
 
 Three things make power with no fuel and no special place. None can be built from scratch; each comes from somewhere else, and each is worth carrying from colony to colony.
 
 - **Vanometric power cell**, 1,000 W. A quest reward, an exotic trader's stock, or loot from an [ancient complex](/quests/loot/ancient-complex) or a high-value crate. It never runs out and never breaks: the best thing to put a colony's critical machines on.
 - **Unstable power cell** (Royalty), 400 W. One of the good parts a [mech cluster](/guides/raids/mechanoids) can carry. Once the cluster is beaten you can take it home, but treat it as a bomb: damaged to half its hit points, it explodes with a radius of 10 cells. Keep it alone, away from walls an attack would hit.
-- **Gravcore power cell** (Odyssey), 1,200 W. Built from a gravcore, 50 gravlite panels and two spacer components once you have [Advanced gravtech](/database/colony/research#AdvancedGravtech), but it works only on gravship substructure: on the ground it gives nothing. On a [gravship](/guides/odyssey/gravship) it is the ship's own power plant.
+- **Gravcore power cell** (Odyssey), 1,200 W. Built from a gravcore, 50 gravlite panels, two spacer components and 60 steel once you have [Advanced gravtech](/database/colony/research#AdvancedGravtech), but it works only on gravship substructure: on the ground it gives nothing. On a [gravship](/guides/odyssey/gravship) it is the ship's own power plant.
 
 The infinite chemreactor is not one of them: it uses 300 W and makes chemfuel, which a chemfuel generator then burns.
 
@@ -32,9 +34,10 @@ A battery holds 600 watt-days, but half of every watt you put in is lost on the 
 
 ## What cuts the power
 
-- **A solar flare** shuts down every electrical device on the planet for 4 to 12 hours, never more than once in 15 days. Nothing protects against it, not even the cells above. Keep a cooler or a heater's job covered by something that needs no power: a passive cooler, a campfire, a fueled stove.
+- **A solar flare** shuts down every electrical device on the planet for 3.6 to 12 hours, never more than once in 15 days. Nothing protects against it, not even the cells above. Keep a cooler or a heater's job covered by something that needs no power: a passive cooler, a campfire, a fueled stove.
 - **Ice on the river** (Odyssey): once the water under a watermill freezes, it stops within half an hour and starts again as soon as the ice melts, so a winter tile needs a second source for the cold months.
 - **A short circuit** drains every battery on a net and sets off a flame explosion with a radius of up to 15 cells, larger the more is stored. It can only start in an ordinary power conduit: hidden and waterproof conduits never short. Lay hidden or waterproof conduit wherever batteries share the net, and a short circuit can never start.
+- **Rain** sets a small fire at a battery holding charge, or at a working heater, sun lamp, television, comms console, stove or electric workbench, when it stands under open sky; the conduit makes no difference. Roof every battery and powered device, and rain can never reach them.
 - **An eclipse** dims the sky for about a day, and solar output falls with it.
 
 The surest supply is a geyser or a vanometric cell for what must never stop, wind and solar with batteries for the rest, and a fuel burner in reserve for the calm nights. A colony that has to burn fuel pays for it in wood, chemfuel or [pollution](/guides/biotech/pollution), and the next thing to fix is the [food](/guides/first-colony/food) the generators keep cold.

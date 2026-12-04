@@ -20,13 +20,30 @@ The toxipotato is the one food that grows on polluted soil, in 4.9 days, 7 a pla
 
 ## Where pollution comes from and where it goes
 
-Pollution comes from wastepacks dissolving and from the [toxifier generator](/guides/first-colony/power), which pollutes 6 cells around it every 3 days. A wastepack dissolves in about 8 days outdoors, twice as fast in rain and half as fast indoors, and each one pollutes 6 cells. Hit one and it bursts into tox gas.
+Pollution comes from wastepacks dissolving and from the [toxifier generator](/guides/first-colony/power), which pollutes 6 cells around it every 3 days. A wastepack dissolves in about 8 days outdoors, twice as fast in rain and half as fast indoors, and each one pollutes 6 cells. At 0 °C or below it never dissolves at all. Hit one and it bursts into tox gas.
 
-Clearing pollution by hand bags every 6 cells into a wastepack; a pollution pump, 75 steel and a component, pumps a cell every 6 hours and fills a wastepack every 6 cells. So clearing only moves pollution into bags. Two things destroy it: a wastepack atomizer, which takes a nanostructuring chip from the [apocriton](/guides/raids/mechanoids#boss-groups-biotech) and destroys a wastepack every 12 hours, and a polux tree, which cleans the soil around it slowly as long as no building stands near.
+Clearing pollution by hand bags every 6 cells into a wastepack; a pollution pump, 75 steel and a component, pumps a cell every 6 hours and fills a wastepack every 6 cells. So clearing only moves pollution into bags. Two things destroy it: a wastepack atomizer, which takes a nanostructuring chip from the [apocriton](/guides/biotech/mechanitor#calling-boss-groups) and destroys a wastepack every 12 hours, and a polux tree, which cleans the soil around it slowly as long as no building stands near.
+
+So store your bags in a freezer: a room kept below 0 °C holds them for as long as you like, with no pollution and no goodwill lost. Once your mechanitor has the apocriton's chip, build the atomizer and let it eat the stock, two bags a day.
 
 ## Dumping wastepacks on a faction
 
-Bags you cannot destroy can be sent away, by drop pod or caravan, and left to dissolve on someone else's land. It costs goodwill with the town that suffers it: a full point for each wastepack dissolving on its own tile, half that one tile away, a fifth at two to four tiles, falling to a twentieth beyond 16. A faction that turns hostile may answer: the chance is the goodwill lost divided by 100, and the answer is either a raid at one and a half times your strength or drop pods of its own wastepacks onto your colony. Dump far from towns, on empty tiles more than 16 away, and the cost is a twentieth of a point a pack; dump on an enemy you mean to fight anyway, and you have only his answer to fear ([what moves goodwill](/guides/world/relations)).
+Bags you cannot destroy can be sent away, by drop pod or caravan, and left to dissolve on someone else's land. A wastepack left anywhere but your home map pollutes where it dissolves, and a town of another faction near that tile blames you. The same goes for wastepacks lost from a caravan or a pod, and for a map you leave dirtier than you found it: every 6 polluted cells count as one wastepack. On your own home map they cost no goodwill. In orbit (Odyssey) the nearest Traders Guild station takes the loss.
+
+| Where the wastepacks dissolve | Goodwill lost per wastepack |
+| ----------------------------- | --------------------------- |
+| On the town's tile            | 1                           |
+| 1 tile away                   | 0.5                         |
+| 2 to 4 tiles                  | 0.2                         |
+| 5 to 7 tiles                  | 0.1                         |
+| 8 to 16 tiles                 | 0.066                       |
+| Farther                       | 0.05                        |
+
+The loss is summed over the wastepacks that dissolve on one tile at the same moment and rounded, but it is never less than 1. Bags rarely dissolve at the same moment, so in practice every bag or stack costs at least a full point, however far from any town you drop it: distance saves you nothing below one point a pack, and there is no distance at which no town is blamed. Ten packs dissolving together four tiles from a town cost 2; a hundred on its tile cost 100.
+
+A faction that is hostile afterwards may strike back, with a chance of one percent per goodwill lost: within one to three days it drops 40 to 500 wastepacks on your colony by pods, more the richer you are, or raids you at one and a half times your usual raid strength.
+
+So dump only on an enemy you mean to fight anyway, and only when you are ready for his answer; with a friend or a neutral, every bag costs a point of goodwill ([what moves goodwill](/guides/world/relations)). Freezing or atomizing costs nothing.
 
 The trade also runs the other way. A friendly industrial faction may ask you to take 90 to 1,000 of its wastepacks, more as your raids grow. Accept and they land in one pod an hour later, and the reward comes at once: items worth what any quest of that size pays, and no goodwill at all. Take it only if you have somewhere to put the bags, since they are now yours to bury or to dump in turn.
 

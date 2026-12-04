@@ -52,7 +52,7 @@ So for legendary gear, build one crafter: two flames in Crafting and an Artistic
 
 ## The production specialist (Ideology)
 
-The role adds one quality level to all he makes and +50 % construction and labour speed. It needs the Human primacy meme in your ideoligion and a colonist with Crafting or Construction at 6 or more, and the role bars him from cooking, plants, mining, animals and dumb labour, which suits a crafter who only crafts. There is no limit on how many colonists hold it, so every crafter who qualifies can have the +1; no mode of ideoligion lifts the meme requirement. His production command gives everyone within ten cells +40 % construction and +20 % labour speed for a short while, a help on a big build but never a quality bonus. On its own, +1 turns a masterwork into a legendary (9.5 % at skill 20); with an inspiration it is the surest way in the game (97.5 %).
+The role adds one quality level to all he makes and +50 % construction and labour speed. It needs the Human primacy meme in your ideoligion and a colonist with Crafting or Construction at 6 or more, and the role bars him from cooking, plants, mining, animals and dumb labour, which suits a crafter who only crafts. There is no limit on how many colonists hold it, so every crafter who qualifies can have the +1; no mode of ideoligion lifts the meme requirement. His production command gives every colonist within ten cells of him +40 % construction and +20 % labour speed, for a full day, a help on a big build but never a quality bonus. On its own, +1 turns a masterwork into a legendary (9.5 % at skill 20); with an inspiration it is the surest way in the game (97.5 %).
 
 ## Inspirations: what good mood buys
 

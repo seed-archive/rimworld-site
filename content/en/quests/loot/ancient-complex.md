@@ -1,4 +1,4 @@
-# The ancient complex: threats, crates and the mechanitor complex
+# RimWorld ancient complex: threats, crates and the mechanitor complex
 
 **An ancient complex was found nearby: what is inside, and is it worth the raids?** An ancient complex (Ideology) is a walled block of 30 to 50 cells whose rooms hide threats bought with your colony's [raid points](/guides/raids/colony-wealth): [sleeping mechanoids](/guides/raids/mechanoids#how-they-come) or insects, ambushes, cryptosleep pods, [infestations](/guides/raids/infestations#where-hives-appear), fuel nodes that blow up and security crates that wake something when opened. Up to one room in two holds a hermetic crate. Once you arrive by caravan or shuttle, the clock runs: after about 4 days a raid of one and a half times your usual raid comes every 18 to 24 hours until you leave. Land by gravship and there is no clock.
 
@@ -46,18 +46,12 @@ A security crate is richer:
 | 4.2 %       | 1–2 serums (Anomaly)                                            |
 | 1.7 %       | a shield belt, jump pack or similar                             |
 
+So go for the security crates. One in twelve holds a top archotech or ultratech item, against one hermetic crate in two hundred, and a third of them hold advanced components or glitterworld medicine. Each wakes a threat when opened, so open it only in a room you have already cleared, with your fighters at the door.
+
 The relic hunt's complexes pay relic information instead of the loot table above, with plainer crates.
 
 ## The mechanitor complex
 
 Built for mechanoids only: recharge, gestator, generator and band node rooms, sleeping mechanoids, drop-pod ambushes, fuel nodes. It has no reward crates. In the room nearest its centre lies one cryptosleep pod with a dead mechanitor carrying a **mechlink**: install it and a colonist becomes a mechanitor without waiting for a crashed mechanitor. Take it whenever it comes if you have no mechanitor yet: the mechlink is the whole point.
 
-## Against the Ancient Danger
-
-|            | [Ancient Danger](/quests/loot/ancient-danger)   | Ancient complex                                                             |
-| ---------- | ----------------------------------------------- | --------------------------------------------------------------------------- |
-| Where      | on your own map                                 | a trip                                                                      |
-| Its guards | rolled with the map, not grown with your wealth | bought with your threat points                                              |
-| The clock  | none                                            | raids every 18 to 24 hours after about 4 days; none if you land by gravship |
-
-The other sites quests send you to, and which of them are worth farming, are on the [site quests page](/quests/loot/site-quests).
+Unlike a complex, an [Ancient Danger](/quests/loot/ancient-danger) sits on your own map, with guards rolled with the map and no clock. The other sites quests send you to, and which of them are worth farming, are on the [site quests page](/quests/loot/site-quests).

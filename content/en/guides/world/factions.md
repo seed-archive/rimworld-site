@@ -19,6 +19,8 @@
 | Mechanoids                                                         | base game | hostile | never                               | never                                 | from day 45                           | [their own page](/guides/raids/mechanoids)                                                                                          |
 | Insects                                                            | base game | hostile | never                               | never                                 | never raid; they come as infestations | [their own page](/guides/raids/infestations)                                                                                        |
 
+Make the civil outlanders your first friend: they start neutral, never drift toward hostility, trade almost everything from their towns, and once allied send caravans and soldiers on call. The gentle tribe is the second; the rough factions cost you gifts forever, since they drift back toward −80.
+
 A few factions you never pick: the ancients in their complexes, Anomaly's Horax cult and entities, Odyssey's salvagers, and the groups quests make for one visit (refugees, beggars, pilgrims, [sanguophages](/quests/visitors/sanguophage-meeting)).
 
 What raises and lowers a faction's goodwill, and what an ally does for you, is on the [relations page](/guides/world/relations); who sells what is on the [trade page](/guides/world/trade).
@@ -39,6 +41,8 @@ Keep the default list unless you want a different mix of enemies: an extra pirat
 
 Every faction with a town has a leader, and he matters in four ways. The comms console talks to him, so while you hold him prisoner or he lies downed on your map, you cannot call his faction. [Peace talks](/quests/visitors/peace-talks) need him free. He gives quests, even while his faction is hostile, though rarely. Released healthy, he is worth 40 goodwill more than any other prisoner. Kill him and a successor takes his place; the faction loses nothing else.
 
+So a leader is worth more freed than dead. When one lies downed in a raid of a faction already hostile to you, capture him, heal him and let him go: 52 goodwill or more, the biggest single step toward peace short of peace talks. Never capture the leader of a friend: taking any of its people turns it hostile at once.
+
 ## Do factions fight each other?
 
 Not on the world map. How the factions feel about each other is set when the world is made and **never changes**: nothing you do moves it, and no faction takes, destroys or founds a town in play. The civil outlanders, the gentle tribes, the Empire and, with Odyssey, the Traders Guild are at peace with each other; the rough outlanders and fierce tribes are hostile to everyone, even others of their own kind; pirates, savage and cannibal tribes, the mechanoids and the Horax cult are hostile to everyone; insects and Anomaly's entities are hostile to everyone but each other. No two factions start as allies.
@@ -47,20 +51,22 @@ Hostile factions fight only when they meet on a map, yours included, so raiders 
 
 Only you destroy towns. Clear a town's map of its defenders and it becomes a ruin; every faction hostile to its owner gains 20 goodwill with you. Destroy a faction's last town and it is defeated: it never raids again, for good.
 
+Use both. When two hostile groups land on your map together, hold back and let them fight before you join. And a pirate town is the best one to raze: pirates are hostile to everyone, so its ruin earns 20 goodwill with every faction that can change its mind.
+
 ## The factions in space (Odyssey)
 
-**The Traders Guild** has no town on the ground. Its stations sit in orbit, about nine of them on a half-covered planet ([where, on the test planet](/tools/globe)). It sends no caravans and no visitors; it trades only from its orbital ships, and with Odyssey every orbital trader except the Empire's belongs to it. An ally may call one by comms. When it turns hostile, its ships leave and none come back, so you lose orbital trade with everyone but the Empire. Its raids drop in by pods, on the ground and in orbit.
+**The Traders Guild** has no town on the ground. Its stations sit in orbit, about nine of them on a half-covered planet ([where, on the globe](/tools/globe)). It sends no caravans and no visitors; it trades only from its orbital ships, and with Odyssey every orbital trader except the Empire's belongs to it. An ally may call one by comms. When it turns hostile, its ships leave and none come back, so you lose orbital trade with everyone but the Empire. Its raids drop in by pods, on the ground and in orbit.
 
 **The salvagers** are a hidden faction, enemies for good: they meet you only in space, in raids on your orbit maps, around orbital wrecks and in the fugitive quest.
 
 **Reaching a Guild station** takes a gravship with a signal jammer; pods and shuttles cannot target it, and no caravan forms in orbit. Landing a gravship on a station, or on any foreign town, counts as an attack and turns its faction hostile at once.
 
-**What moves the Guild's goodwill** is mostly what moves any faction's ([relations](/guides/world/relations)): trade with its ships and gifts on their trade screen raise it, and so do released prisoners. Two things are special to space. Landing on a station is an attack. Wastepacks that dissolve on an orbit map that is not your home count against the nearest Guild station ([toxic waste](/guides/world/relations#toxic-waste)).
+**What moves the Guild's goodwill** is mostly what moves any faction's ([relations](/guides/world/relations)): trade with its ships and gifts on their trade screen raise it, and so do released prisoners. Two things are special to space. Landing on a station is an attack. Wastepacks that dissolve on an orbit map that is not your home count against the nearest Guild station ([dumping wastepacks](/guides/biotech/pollution#dumping-wastepacks-on-a-faction)).
 
 **Can you win a hostile Guild back?** Yes, but not with gifts. Every way to hand it a gift is closed: its ships stay away while it is hostile, its stations cannot take pods, caravans or gravship gifts, and the game's own hostility letter leaves out the advice to send gifts. Its goodwill does drift back on its own, but only to −50, still hostile. What works:
 
 - **[Peace talks](/quests/visitors/peace-talks).** The Guild can offer them like any faction; a success gives 60 to 70, a triumph 100 to 110.
-- **Its released people.** Prisoners from its raids, freed and leaving healthy: 12 each.
+- **Its released people.** Prisoners from its raids, freed and leaving healthy: 12 each, up to 22 if you tended him often.
 - **Destroying a town of its enemy.** The Guild is hostile to pirates, savage tribes and the rough factions: 20 for each of their towns you destroy.
 - **A quest its leader gives** while hostile, rewarded in goodwill; these come rarely.
 - **The [void monolith or mechhive endings](/quests/endings/every-ending)**: 50 with every faction that can change its mind.
