@@ -13,6 +13,9 @@ its pages stand under it, `/database/<group>/<page>`.
 
 - Pages with a component of their own: weapons, unique weapons, armour (gear); research, plants (colony); genes,
   traits, animals (people).
+- The research page's Techprints column: for a project that needs techprints (Royalty), their count, each one's
+  market value (`techprintPrice`) and the faction categories that hold them (`techprintHolders`, named by
+  `pages.database.research.holders.<tag>`; a new tag in the data needs its message).
 - The crafting groups without one (ammo, apparel, utility, implants, drugs, food, materials, art, mechanoids) share
   one route, `app/[lang]/database/[group]/[slug]/page.tsx` (`GroupPage`): the group's things by DLC.
 

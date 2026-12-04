@@ -550,7 +550,7 @@
       "research": {
         "title": "Research",
         "meta": "RimWorld research: every project's cost, prerequisites and what it unlocks — Seed Archive",
-        "lead": "Every research project in RimWorld and its DLCs, by tech level and from the cheapest up, with what it costs a colony and what it costs a tribal start, the bench and the multi-analyzer it needs, the projects that come first, the techprints Royalty asks for, and everything it opens: buildings, floors, things to make, bills, crops and rituals. Search by what you want to build to find the project that opens it. Anomaly's projects are studied from entities, not at a bench.",
+        "lead": "Every research project in RimWorld and its DLCs, by tech level and from the cheapest up, with what it costs a colony and what it costs a tribal start, the bench and the multi-analyzer it needs, the projects that come first, the techprints Royalty asks for with what each is worth and which factions hold them, and everything it opens: buildings, floors, things to make, bills, crops and rituals. Search by what you want to build to find the project that opens it. Anomaly's projects are studied from entities, not at a bench.",
         "filter": {
           "text": "Name, or what it opens",
           "pack": "DLC",
@@ -574,6 +574,11 @@
           "prerequisites": "After",
           "techprints": "Techprints",
           "unlocks": "Opens"
+        },
+        "techprintCell": "{count} × {price, number} silver, from {holders}",
+        "holders": {
+          "Empire": "the Empire",
+          "Outlander": "outlanders"
         },
         "unlock": {
           "build": "<b>Build:</b> {list}",
