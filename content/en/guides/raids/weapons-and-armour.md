@@ -25,6 +25,10 @@ The figures below are what a colonist with Shooting 10 deals to a standing raide
 | charge rifle                                                    | [pulse-charged munitions](/database/colony/research#ChargedShot)    | 6.9     | 6.3      | 4.5          | out of range |
 | [charge lance](/database/gear/weapons#Gun_ChargeLance)          | pulse-charged munitions                                             | 4.1     | 4.0      | 3.2          | 2.2          |
 
+The chart draws the main guns of each stage cell by cell, out to the sniper rifle's reach: find the distance you fight at and read which gun deals the most there; a line that drops to nothing is a gun out of range.
+
+<!-- widget:weaponDps -->
+
 Read it by where your fights happen. A raider who walks round your wall into a doorway is at 5 cells or less, and there the shotguns and the heavy SMG deal more than any rifle. A raider crossing open ground toward your line is at 20 or 30, and there the assault rifle, the minigun and the charge rifle pull ahead while the short guns fall silent. The sniper rifle deals little at any range; what it buys is reach, 45 cells, the longest of any hand weapon, shared only with the [needle gun](/database/gear/weapons#Gun_Needle), so it hits raiders who cannot yet answer.
 
 The shooter matters as much as the gun. The same assault rifle at 20 cells deals 2.4 a second at Shooting 5, 4.0 at 10, 5.0 at 15 and 6.0 at 20, so your best gun belongs in your best shooter's hands, and an assault rifle in a poor shooter's hands does little more than a revolver in a fair one's. What a particular colonist deals, with his skill, traits and implants, is in the [colonist calculator](/tools/colonist).
@@ -58,6 +62,10 @@ Which raiders arrive armoured is set by who they are, not by the raid's size dir
 | flak vest (100 %)                                                                   | 37 %                       | 51 %         | 59 %         |
 | marine armour (106 %)                                                               | 33 %                       | 47 %         | 54 %         |
 | [cataphract armour](/database/gear/armour#Apparel_ArmorCataphract) (120 %, Royalty) | 24 %                       | 36 %         | 44 %         |
+
+The chart adds the mechanoids' own armour: find the armour you face or wear and read how much of each weapon's damage still reaches the body.
+
+<!-- widget:armourThrough -->
 
 Two choices follow. For your own colonists, a flak vest or better makes rifles and bows lose almost two thirds of their damage on the chest. For the enemy, piercing is worth more than raw damage once he wears armour: at 20 cells into a flak vest, an assault rifle deals 1.5 a second and a charge rifle 2.3, half again as much, though in the open they differ by an eighth. The gear tab's armour percentage ignores piercing entirely; the table is what it hides. Every piece's ratings, by material and quality, are in the [armour database](/database/gear/armour).
 

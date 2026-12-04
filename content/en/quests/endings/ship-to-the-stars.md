@@ -17,6 +17,10 @@ So keep your settlement and at least one free colonist on day 20, and the ship i
 
 The ship lies 180 to 800 tiles from one of your settlements, but the size of the planet decides where in that range: on the default half-covered planet it is usually 300 to 530 tiles out, about 420 in the middle; on a 30 % planet 190 to 320, about 250. The [globe](/tools/globe) shows your own world, so you can see how far 420 tiles reach from your home before you pack. Nobody waits for you there: the map is an ordinary one of its tile with the ship near the middle and no enemy camp, though with Ideology it can hold the same ancient turrets, dormant mechs and ruins as any map.
 
+The game picks the ship's tile in tries: the first looks no nearer than 400 to 600 tiles, and only when your landmass reaches no such tile does the next try look nearer. The chart shows each try's ring: on a large continent read the first row, on a small island the last.
+
+<!-- widget:shipDistance -->
+
 When your first caravan arrives, the ship's map becomes a second colony of yours, and the ship is already your building. From then on you run two maps, and the home one keeps its own storyteller and its own raids.
 
 ## What is the fastest way to the ship?

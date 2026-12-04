@@ -100,6 +100,112 @@
         "royalAscent": "Royal Ascent",
         "mechhive": "The mechhive site offered (Odyssey)",
         "day": "Earliest day"
+      },
+      "storytellerDays": {
+        "title": "The earliest day each kind of threat can come, by storyteller",
+        "label": "Day",
+        "axis": "Threat",
+        "smallThreat": "The first small threat",
+        "raid": "The first raid",
+        "bigThreat": "The first big threat of the timetable",
+        "otherBigThreat": "A big threat other than a raid",
+        "disease": "Diseases",
+        "mechanoids": "Mechanoid raids",
+        "cassandra": "Cassandra",
+        "phoebe": "Phoebe",
+        "randy": "Randy"
+      },
+      "weaponDps": {
+        "title": "Damage a second by distance: Shooting 10, normal quality, a standing target in the open, before armour",
+        "label": "Damage a second",
+        "axis": "Distance, cells",
+        "greatbow": "Greatbow",
+        "shotgun": "Pump shotgun",
+        "heavySmg": "Heavy SMG",
+        "assaultRifle": "Assault rifle",
+        "minigun": "Minigun",
+        "sniper": "Sniper rifle",
+        "chargeRifle": "Charge rifle"
+      },
+      "armourThrough": {
+        "title": "Share of a hit's damage that gets through one layer, normal quality",
+        "label": "Damage through",
+        "axis": "Armour",
+        "duster": "Devilstrand duster",
+        "plate": "Steel plate armour",
+        "flakVest": "Flak vest",
+        "marine": "Marine armour",
+        "cataphract": "Cataphract armour (Royalty)",
+        "lancer": "Lancer or scyther",
+        "centipede": "Centipede",
+        "assaultRifle": "Assault rifle or short bow",
+        "chargeRifle": "Charge rifle",
+        "chargeLance": "Charge lance"
+      },
+      "moodBreaks": {
+        "title": "Mood below which each break can come, by trait",
+        "label": "Mood",
+        "axis": "Trait",
+        "ironWilled": "Iron-willed",
+        "steadfast": "Steadfast",
+        "none": "None of these",
+        "nervous": "Nervous",
+        "neurotic": "Neurotic",
+        "tooSmart": "Too smart",
+        "veryNeurotic": "Very neurotic",
+        "volatile": "Volatile",
+        "minor": "Minor break",
+        "major": "Major break",
+        "extreme": "Extreme break"
+      },
+      "recruitDays": {
+        "title": "Days to recruit by the warden's Social: prisoner at half mood, no opinion of the warden",
+        "label": "Days",
+        "axis": "Warden's Social skill",
+        "low": "Resistance 10 (a pirate, a villager)",
+        "middle": "Resistance 20 (a scavenger, a town guard)",
+        "high": "Resistance 48 (a tribal chief, a noble)"
+      },
+      "slaveRebellion": {
+        "title": "Days on average before one slave starts a rebellion, by his suppression",
+        "label": "Days",
+        "axis": "Suppression, %",
+        "moodNone": "Mood 0 %",
+        "moodHalf": "Mood 50 %",
+        "moodFull": "Mood 100 %"
+      },
+      "geneHunger": {
+        "title": "Hunger by the genes' total metabolism",
+        "label": "Hunger, share of normal",
+        "axis": "Metabolism",
+        "hunger": "Hunger"
+      },
+      "peaceTalks": {
+        "title": "Peace talks' outcomes by the negotiator's Social, healthy negotiator",
+        "label": "Chance",
+        "axis": "Negotiator's Social skill",
+        "disaster": "Disaster",
+        "backfire": "Backfire",
+        "flounder": "Flounder",
+        "success": "Success",
+        "triumph": "Triumph"
+      },
+      "sitePoints": {
+        "title": "A camp's or stash's strength against your raids' strength",
+        "label": "Raid points",
+        "axis": "Your colony's raid points",
+        "home": "A raid on your colony",
+        "site": "The site",
+        "siteGrav": "The site, with a grav engine (Odyssey)"
+      },
+      "shipDistance": {
+        "title": "How far the ship can lie from your settlement, by the game's try",
+        "label": "Tiles",
+        "axis": "Try",
+        "row": "Try {value}",
+        "nearestLow": "Nearest edge, at its lowest",
+        "nearestHigh": "Nearest edge, at its highest",
+        "farthest": "Farthest edge"
       }
     },
     "crafting": {

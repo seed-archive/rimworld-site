@@ -10,6 +10,10 @@ Cassandra and Phoebe open every colony with the same fixed script in the first w
 
 Randy has no script. His first event can come on day 1 and can be a big threat. Its strength still comes from your colony, and a new colony is worth very little to a raid, so his early big threats are small ones; what he takes away is the warning.
 
+The chart puts the three side by side: find the day your colony is on and read which threats can already reach you with each storyteller.
+
+<!-- widget:storytellerDays -->
+
 ## The timetable
 
 |                                                         | Cassandra                                                      | Phoebe                                                          | Randy                                                                |
