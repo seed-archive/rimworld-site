@@ -56,7 +56,7 @@ The panel's growing period counts only the twelfths of the year whose average te
 - **Rivers.** On the map a creek is 4 cells wide and a river 6, shallow all across; the large ones have a chest-deep middle with shallow fords, and all of it can be waded. In most biomes the bank is as fertile as rich soil (1.4); in tundra it is gravel, in swamps mud, in extreme desert sand. A **watermill**, after its [research](/database/colony/research#WatermillGenerator), gives 1,100 W on any moving water, a creek included; two mills sharing the same water give 30 % each. With Odyssey, rivers and fresh shallows freeze to walkable ice below −7 °C and thaw above 2 °C.
 - **Fish** (Odyssey): a small pond keeps only a token stock; a full one needs a body of water the size of a huge river, a lake or the sea.
 - **Coast.** The ocean takes a strip along the map's edge, about a tenth of the width deep water, a tenth shallows and a tenth beach. The map is not enlarged for it.
-- **Roads.** A friendly or neutral group that walks in starts at a road's end three times in four, a hostile one once in five; raids are not more frequent for it. Roads lay bridges over the water they cross; with Ideology an ancient asphalt road brings rusted vehicles.
+- **Roads.** A friendly or neutral group that walks in starts at a road's end three times in four, a hostile one once in five; raids are not more frequent for it. Roads lay bridges over the water they cross; with Ideology an ancient asphalt road brings rusted vehicles. Whether to land by asphalt to be near the traders is on [the roads page](/guides/world/roads).
 
 ## Steam geysers
 
