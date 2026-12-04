@@ -10,6 +10,10 @@ A psylink starts at level 1 and goes to 6. Three things raise it: a psylink neur
 
 The heat limit grows with the psylink: 30 at level 1, then 40, 50, 60, 70 and 80 at level 6, times the caster's psychic sensitivity, plus what his gear adds; it cools by about half a point a second, a little faster at higher levels. While the limit is on, a psycast that would push him over it cannot be cast. So the limit is how many hot psycasts fit into one fight: a level-6 caster at 80 fits one berserk pulse or skipshield at 65 and one stun beside it, while a level-1 caster can stun twice and must wait.
 
+The chart sets each level's limit against the heat of a stun, a berserk and a berserk pulse: count how many of your casts fit under your caster's bar.
+
+<!-- widget:psycastHeat -->
+
 You can switch the limit off on the caster's heat bar, and then heat past it does damage: a psychic breakdown that takes a quarter of his consciousness and grows with every two hours he stays overloaded, and at twice the limit a psychic shock that leaves him at 10 % consciousness for three hours. Leave the limit on unless one more cast saves the fight.
 
 ## Psyfocus: what meditation buys

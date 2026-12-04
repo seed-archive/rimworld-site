@@ -17,6 +17,10 @@ Four things, and your colonists' own legs are not among them. A caravan walks at
 | Flat ground in full winter                  | 3        | 6           |
 | Mountains, or a swamp or bog                | 2.3      | 4.5         |
 
+The chart puts summer, full winter and a road side by side for each ground: read the ground your route crosses most and the season you leave in.
+
+<!-- widget:caravanSpeed -->
+
 Winter counts from 5 °C down and is complete at 0 °C. A road halves the cost of every step it joins, and a dirt path is as fast as a highway ([roads on the landing page](/guides/first-colony/landing-site#water-coast-and-roads)), so a detour of twice the length along a road costs you nothing and often saves days. Route through roads first, then flat ground, and never through a swamp in winter: no tile takes a caravan more than half a day, but a swamp on large hills in winter takes all of it. The [globe](/tools/globe) shows your seed's roads, biomes and hills, so you can plan the route before you leave.
 
 **The load.** An empty caravan walks up to twice as fast as a full one, in proportion to the share of its capacity it uses. Each colonist carries 35 kg, and past the limit the caravan does not move at all ([what a caravan can carry](#how-much-to-carry-and-on-what)). A caravan at half its capacity walks one and a half times as fast as a full one, so for a long walk take more pack animals rather than more goods.

@@ -12,6 +12,10 @@ The game prices everything at its market value, the number on its info card. A t
 | 10                  | 119 %      | 69 %        | 14 %            | 76 %               |
 | 20                  | 98 %       | 78 %        | 16 %            | 86 %               |
 
+The chart runs the same prices through every Social level: read your negotiator's level to see what each deal costs him.
+
+<!-- widget:tradePrice -->
+
 Silver trades one for one. So a master talker buys at about market value, and every deal with a poor one loses wealth; what that wealth does to your raids is on the [colony wealth page](/guides/raids/colony-wealth). The weapons a raid leaves you are worth almost nothing at a trader: a 500-silver rifle sells for 60 to 80. A sculpture keeps a larger share of its value than anything else you make, so put your idle artists to work and sell art, not guns.
 
 ## What every trader buys

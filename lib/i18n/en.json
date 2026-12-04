@@ -7,6 +7,101 @@
       "chart": "Chart",
       "table": "Table"
     },
+    "guideChart": {
+      "colonyWealth": {
+        "title": "Raid points against colony wealth, day 60, no losses",
+        "label": "Raid points",
+        "axis": "Total wealth (40 % items, 50 % buildings, 10 % creatures)",
+        "five": "5 colonists, Strive to survive",
+        "eight": "8 colonists, Blood and dust",
+        "drop": "Drop pods into the base; mechanoids",
+        "infestation": "Infestation; ship parts; mech cluster",
+        "siege": "Siege",
+        "sappers": "Sappers and breachers"
+      },
+      "combatHitChance": {
+        "title": "Hit chance by distance: Shooting 10, clear weather, a standing target",
+        "label": "Chance to hit",
+        "axis": "Distance, cells",
+        "autopistol": "Autopistol",
+        "shotgun": "Pump shotgun",
+        "assaultRifle": "Assault rifle",
+        "boltAction": "Bolt-action rifle",
+        "sniper": "Sniper rifle",
+        "lmg": "LMG",
+        "sandbags": "Assault rifle, target behind sandbags",
+        "wall": "Assault rifle, target at a wall corner"
+      },
+      "cropTemperature": {
+        "title": "Crop growth speed by temperature",
+        "label": "Growth speed",
+        "axis": "Temperature, °C",
+        "growth": "Every crop"
+      },
+      "craftingQuality": {
+        "title": "Quality odds by skill, with no boost",
+        "label": "Chance",
+        "axis": "Skill of the maker",
+        "awful": "Awful",
+        "poor": "Poor",
+        "normal": "Normal",
+        "good": "Good",
+        "excellent": "Excellent",
+        "masterwork": "Masterwork"
+      },
+      "caravanSpeed": {
+        "title": "Tiles a calendar day for a loaded caravan on foot",
+        "label": "Tiles a day",
+        "axis": "Ground",
+        "forest": "Flat forest, shrubland, desert, tundra",
+        "smallHills": "The same on small hills",
+        "largeHills": "The same on large hills",
+        "mountains": "The same in mountains",
+        "rainforest": "Flat tropical rainforest",
+        "swamp": "Flat swamp or bog",
+        "summer": "Off road, no winter",
+        "winter": "Off road, full winter",
+        "road": "On a road, no winter"
+      },
+      "goodwillScale": {
+        "title": "Where each relation can stand on the goodwill scale",
+        "label": "Goodwill",
+        "axis": "Relation",
+        "hostile": "Hostile",
+        "neutral": "Neutral",
+        "ally": "Ally",
+        "from": "Lowest goodwill",
+        "to": "Highest goodwill"
+      },
+      "psycastHeat": {
+        "title": "Neural heat limit by psylink level, psychic sensitivity 100 %",
+        "label": "Neural heat",
+        "axis": "Psylink level",
+        "row": "Level {value}",
+        "limit": "Heat limit",
+        "stun": "Stun",
+        "berserk": "Berserk",
+        "berserkPulse": "Berserk pulse"
+      },
+      "tradePrice": {
+        "title": "Trade prices by the negotiator Social skill",
+        "label": "Share of market value",
+        "axis": "Negotiator Social skill",
+        "buy": "You buy at",
+        "sell": "You sell most goods at",
+        "weapons": "You sell weapons at",
+        "sculptures": "You sell sculptures at"
+      },
+      "endingDays": {
+        "title": "The earliest day of the endings that wait on fixed dates",
+        "label": "Day",
+        "axis": "Ending",
+        "shipToTheStars": "Ship to the Stars, before the trip to the ship",
+        "royalAscent": "Royal Ascent",
+        "mechhive": "The mechhive site offered (Odyssey)",
+        "day": "Earliest day"
+      }
+    },
     "crafting": {
       "amount": "{unit, select, kg {{n} kg} kgs {{n} kg/s} nutrition {{n} nutrition} other {×{n}}}",
       "oneOf": "one of",

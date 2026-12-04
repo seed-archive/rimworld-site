@@ -23,6 +23,10 @@ The chances, by skill and boost:
 | 17    | 42.7 %                        | 4.8 %                | 4.8 %                      | 42.7 %                   | 93.0 %               |
 | 20    | 60.1 %                        | 9.5 %                | 9.5 %                      | 60.1 %                   | 97.5 %               |
 
+The chart stacks the chance of each quality at every skill level with no boost: find your crafter's level and read how much of the bar is excellent and masterwork.
+
+<!-- widget:craftingQuality -->
+
 The middle result, as often beaten as not: normal from level 4 to 9, good from 10 to 17, excellent from 18. Half of the masterwork rolls are rolled again, and most fail, which is why masterwork stays rare even at 20. How quality changes an item's numbers is in the [weapons](/database/gear/weapons) and [armour](/database/gear/armour) pages.
 
 ## Getting the skill to 20 and keeping it

@@ -72,6 +72,10 @@ Here is the total wealth at which each kind of threat can first be chosen, for t
 | Siege                                                                                   | 89,800                         | 47,800                      |
 | Sappers and breachers                                                                   | 123,800                        | 67,300                      |
 
+The chart draws both colonies' raid points as their wealth grows, with each threat's line across them: a threat opens where your colony's curve crosses its line.
+
+<!-- widget:colonyWealth -->
+
 Read the second column against the first: three more colonists and the harder difficulty bring every line down to about half the wealth, most of it the difficulty's 1.55. On any difficulty the order is the same: raiders in pods at your map's edge, then those who can drop into your base and mechanoids, then infestations and mech clusters, then sieges, and last sappers and breachers. With Anomaly its horrors open below all of these; at which wealth each comes is on the [Anomaly page](/guides/anomaly/entities). With Randy each threat's points are multiplied by a random 0.5 to 1.5, so a single raid can cross a line at less wealth than the table says, or wait for more.
 
 Mechanoids also wait for a date as well as a line: [when and how they come](/guides/raids/mechanoids#how-they-come).
