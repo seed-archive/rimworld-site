@@ -1,4 +1,4 @@
-# Peace talks
+# RimWorld peace talks: whom to send and what can go wrong
 
 **How do I make peace talks go well?** Send a negotiator with Social 8 or more: at Social 8 the talks end in success or triumph two times in three, and the higher his skill the rarer a backfire or a disaster. A success gives 60 to 70 goodwill, a triumph 100 to 110 and gifts, enough to turn even a faction at −100 to neutral.
 

@@ -23,4 +23,6 @@ Keep each relic in a reliquary, built from 300 metal or stone and 75 gold once y
 
 A relic in a reliquary also draws pilgrims, about once every 40 days: one to four of them, sometimes children, come to venerate it for a few hours. Keep them safe and treat them well, and half the time they send a gift worth 1,000 to 2,000 silver by drop pod five to ten days later.
 
+So take the hunt when you raid ancient complexes anyway: its missions are loot you wanted, and the relic comes as a bonus. If you would not otherwise leave home, skip it: a relic gives 2 to 4 mood for four days after a ritual, the +15 needs every relic of your ideoligion, and the last step is a fight against a raid of 500 points or more.
+
 Relics also travel with you: when the [Archonexus](/quests/endings/archonexus) moves your colony, your ideoligion's relics are among what you may take. The other Ideology mechanic a colony leans on is its slaves: [suppression and terror](/guides/ideology/slaves).

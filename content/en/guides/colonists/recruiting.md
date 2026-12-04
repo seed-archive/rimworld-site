@@ -38,6 +38,8 @@ Raiders differ widely: a tribal warrior starts at 5 to 9, a pirate 7 to 12, a sc
 
 Two things you control speed it up. **His mood**: each session is worth 1.5 times as much at full mood and only a fifth at none, so a miserable prisoner can take up to five times as long; give him a bed, food and a lit cell. **His opinion of the warden**: it multiplies each session by up to 1.5 when he likes him, down to a half when he hates him. Every session's small talk adds to his opinion of that warden, so keep one warden on one prisoner instead of rotating. A warden [inspired](/guides/colonists/crafting#inspirations-what-good-mood-buys) to recruit recruits on his next session whatever the resistance. A sanguophage feeding on a prisoner raises his resistance again.
 
+With Ideology your warden can wear down a prisoner's will instead and enslave him, usually faster than recruiting; will plays no part in recruiting ([making a slave](/guides/ideology/slaves#making-a-slave)).
+
 ## Who can never be recruited, and how many raiders live to be taken?
 
 On every preset difficulty some of the raiders you drag into your cells will never join, however long your warden talks; only Custom has a box to turn that off. You lose nothing on your own former colonists, wild men, a trader's chattel, refugees from a pod or wanderers: they can always be recruited. For raiders, the bigger your colony, the worse your odds twice over: more of them are born unwilling, and more of them die where they fall instead of lying there for you to carry in:
@@ -53,17 +55,13 @@ On every preset difficulty some of the raiders you drag into your cells will nev
 
 Those are 8 days after your last new colonist, on Adventure story and harder; right after a new colonist, a colony of fewer than 11 sits on the 11-colonist row, a quarter unwilling and four in five dead, and climbs back to its own row over those 8 days. The easiest difficulties spare more of them ([by how much](/guides/first-colony/difficulty#enemies-and-animals)). Prisoners count as half a colonist here and slaves three quarters, so a full prison makes the storyteller treat you as bigger than you are. So space your captures: recruit one, and catch the next once a week has passed.
 
-## Will (Ideology): for slaves, not colonists
-
-Will plays no part in recruiting. It is what your warden wears down to **enslave** a prisoner: the same sessions, the same negotiation ability, but mood and opinion do not count. Most raiders start at 1 to 3, villagers at 0 to 1, nobles at 5 to 19, and anyone enslaved before at 2.5, so enslaving is usually faster than recruiting. A slave set back to prisoner starts a new resistance (10 to 17 for a bought one) and can then be recruited like any other. Freeing a slave makes him a colonist only if he was your colonist before; one you enslaved out of another faction walks off the map, and so does a bought one, since a trader's slave still belongs to the faction he was taken from. With Ideology three people in four on a slaver's list come as slaves, at 60 % of the price; the rest join you as colonists the moment you pay. How to keep slaves from rebelling is on the [slaves page](/guides/ideology/slaves#how-often-slaves-rebel).
-
 ## When does a rescued stranger join?
 
 A downed stranger with no faction, carried to a bed and tended, decides when he stands up: he joins half the time on a mild day, and **always** if he stands up in cold or heat outside his safe range (deadly weather, not merely uncomfortable), toxic fallout or (Biotech) acidic smog. His answer is fixed when he arrives, so reloading never changes it; the weather does. Refugee pods bring a stranger with no faction two times in five; the rest belong to a faction, and you can only send them home for goodwill or capture them.
 
 ## Refugees, chased joiners and quest sites
 
-A refugee chased by raiders joins as soon as you accept, but a raid of a permanent enemy follows him from the same edge: at your usual raid strength three times in five, double it one time in four, triple it the rest. Accept only when you could beat a raid twice your usual size; about one time in seven it comes at three times.
+A refugee chased by raiders joins as soon as you accept, but a raid of a permanent enemy follows him from the same edge: at your usual [raid strength](/guides/raids/colony-wealth) three times in five, double it one time in four, triple it the rest. Accept only when you could beat a raid twice your usual size; about one time in seven it comes at three times.
 
 With Royalty a joiner may come with a secret instead: he joins at once, and only later admits what he was fleeing from. Within 5 days one of four threats arrives, as likely as each other: a raid of a permanent enemy, an infestation, a manhunter pack, or a hostile site 1 to 10 tiles away that harasses you until you go and destroy it. It hits harder than the chased refugee's raid: at your usual strength only two times in five, double it a third of the time, triple it a quarter. The offer comes only once your raids reach a modest size, and stands for a few hours, so decide before you know which threat it will be.
 

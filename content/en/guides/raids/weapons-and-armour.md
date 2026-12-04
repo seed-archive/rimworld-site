@@ -11,7 +11,7 @@ The figures below are what a colonist with Shooting 10 deals to a standing raide
 | Weapon                                                          | Research it needs                                                   | 5 cells | 12 cells | 20 cells     | 30 cells     |
 | --------------------------------------------------------------- | ------------------------------------------------------------------- | ------- | -------- | ------------ | ------------ |
 | [short bow](/database/gear/weapons#Bow_Short)                   | none                                                                | 2.3     | 1.7      | 1.1          | out of range |
-| [recurve bow](/database/gear/weapons#Bow_Recurve)               | [recurve bow](/database/colony/research#RecurveBow)                 | 2.8     | 2.4      | 1.7          | out of range |
+| [recurve bow](/database/gear/weapons#Bow_Recurve)               | [recurve bow](/database/colony/research#RecurveBow) (known at a tribal start) | 2.8     | 2.4      | 1.7          | out of range |
 | greatbow                                                        | [greatbow](/database/colony/research#Greatbow)                      | 2.9     | 2.9      | 2.1          | out of range |
 | [revolver](/database/gear/weapons#Gun_Revolver)                 | [gunsmithing](/database/colony/research#Gunsmithing)                | 4.3     | 3.3      | 2.2          | out of range |
 | [bolt-action rifle](/database/gear/weapons#Gun_BoltActionRifle) | gunsmithing                                                         | 3.3     | 3.1      | 2.6          | 2.0          |
@@ -31,7 +31,7 @@ The shooter matters as much as the gun. The same assault rifle at 20 cells deals
 
 ## The tribal start: which bow
 
-A tribe fights with bows, and the short bow, the one that needs no research, is the weakest of them at every range. Research the recurve bow first (it needs nothing), then the greatbow: at 12 cells it deals 2.9 a second against the short bow's 1.7, nearly twice as much, for 60 wood and a crafter at level 6, made at a crafting spot as well as a smithy. The [pila](/database/gear/weapons#Pila) hits hardest of all, 25 a throw, but it is slow, reaches only 19 cells, and needs a smithy.
+A tribe fights with bows, and the short bow is the weakest of them at every range. A tribal start already knows the recurve bow, so make it from the first day and research the greatbow next: at 12 cells the greatbow deals 2.9 a second against the short bow's 1.7, nearly twice as much, for 60 wood and a crafter at level 6, made at a crafting spot as well as a smithy. The [pila](/database/gear/weapons#Pila) hits hardest of all, 25 a throw, but it is slow, reaches only 19 cells, and needs a smithy.
 
 A greatbow is the end of the tribal line; even the revolver, the first gun gunsmithing gives, deals as much at 20 cells and half again at 5. So a tribe's real upgrade is the research toward machining and gunsmithing, or guns bought from traders ([who sells what](/guides/world/trade#who-sells-and-buys-what)).
 

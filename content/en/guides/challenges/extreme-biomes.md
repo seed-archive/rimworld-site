@@ -18,7 +18,7 @@ The three extreme biomes take away different things, and the difference decides 
 
 The wild animals are the most a map holds, before a harsh season thins them.
 
-On sea ice everything you build arrives with you or is bought: the walls, the steel for the first basin, the components. Pack the start for it, and choose a tile with a town within reach, because there are almost no neighbours on the ice. An ice sheet or extreme desert in hills is the gentler choice: its rock gives walls and steel, and its geysers give power.
+On sea ice everything you build arrives with you or is bought: the walls, the steel for the first basin, the components. Towns almost never stand on the ice, so do not count on one within walking reach: pack the start with everything the first basin needs, or plan transport pods to the nearest town, and look on the [globe](/tools/globe) for both before you land. An ice sheet or extreme desert in hills is the gentler choice: its rock gives walls and steel, and its geysers give power; the [colony map](/tools/map) shows a tile's hills, rock and geysers cell for cell.
 
 ## Food: the first thing to run out
 
@@ -47,8 +47,24 @@ Ice and soft sand also slow every walk: a colonist takes almost twice as long to
 
 ## What comes for you
 
-- **Insects.** Sea ice has no mountain, so random infestations never come there. On an ice sheet, hives need −17 °C or warmer under the rock, so every room you heat inside a mountain can open the door to them ([where hives appear](/guides/raids/infestations#where-hives-appear)).
+- **Insects.** Sea ice has no mountain, so random infestations never come there. On an ice sheet hives need the air under the rock warm enough, so every room you heat inside a mountain can open the door to them ([where hives appear](/guides/raids/infestations#where-hives-appear)).
 - **Disease** comes a little more than half as often as in a temperate forest, so a doctor and medicine stretch further. On the ice there is no malaria, sleeping sickness, gut worms or muscle parasites; in an extreme desert no malaria or sleeping sickness.
 - **What never comes.** The three biomes skip Royalty's two introduction quests and never grow the anima, polux or harbinger tree ([the biomes](/guides/first-colony/landing-site#the-biomes)); Ideology's Gauranlen pods never sprout on ice.
 
-So an extreme biome trades a richer start for fewer diseases and, on sea ice, no insects at all: a fair trade only once the basins and their power run. Tundra is the next step down, with soil, real herds and a short summer. A run that also forbids you a kind of weapon is on [weapon rules](/guides/challenges/weapon-rules).
+So an extreme biome trades a richer start for fewer diseases and, on sea ice, no insects at all: a fair trade only once the basins and their power run.
+
+## The other harsh biomes
+
+Four more biomes are hard without being on the list above. Odyssey's glacial plain is the game's fourth extreme biome; the other three have soil, but each takes something else away.
+
+|                                             | Tundra              | Glacial plain (Odyssey)                     | Lava field (Odyssey)                        | Scarlands (Odyssey)                                     |
+| ------------------------------------------- | ------------------- | ------------------------------------------- | ------------------------------------------- | ------------------------------------------------------- |
+| Ground                                      | soil                | ice, with patches of stony soil and soil    | volcanic rock on the low ground, soil above | ancient megastructure floor on the low ground, soil above |
+| Wild animals, share of a temperate forest's | 3/10                | 1/2                                         | 3/5                                         | 1/4, and half of them carry scaria                      |
+| Steam geysers                               | as in a forest      | none                                        | half as many again                          | as in a forest                                          |
+| Disease, against a temperate forest         | 6 in 10             | a little more than half                     | 3 in 4                                      | as often                                                |
+| What else                                   | herd migrations     | no roads                                    | volcanic ash and debris from day 15         | all water toxic                                         |
+
+Tundra is the gentle step down: soil, herds that cross the map, and a summer to farm in ([the growing season](/guides/first-colony/landing-site#the-growing-season)). A glacial plain farms only its soil patches and has no geyser to power a basin, so it is sea ice with soil in places: find those patches on the [colony map](/tools/map) before you land. A lava field holds more steam geysers than any other biome, so its power comes cheap. In the scarlands, keep your paths out of the toxic water, which poisons whoever wades through it, and do not plan to live by hunting: an animal with scaria cannot be tamed, is 50 points likelier to turn on the hunter who wounds it, and usually rots when it dies, so half the wild herd is worth little to your kitchen and dangerous to hunt.
+
+A run that also forbids you a kind of weapon is on [weapon rules](/guides/challenges/weapon-rules).

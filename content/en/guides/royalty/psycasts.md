@@ -1,6 +1,6 @@
 # RimWorld psycasts: every psycast by level, neural heat and psyfocus
 
-**Which psycasts are worth getting, and what do they cost?** A psycaster pays twice: neural heat, which cools on its own in seconds and caps how much he can cast in one fight, and psyfocus, which only meditation refills. Combat psycasts are cheap in psyfocus and hot; the words and the long skips cost no heat but a large share of psyfocus. Each psylink level, up to six, opens that level's psycasts.
+**Which psycasts are worth getting, and what do they cost?** A psylink is a link in a colonist's brain to the psychic field; with it he can cast psycasts, abilities powered by his mind. A psycaster pays twice: neural heat, which cools on its own in seconds and caps how much he can cast in one fight, and psyfocus, which only meditation refills. Combat psycasts are cheap in psyfocus and hot; the words and the long skips cost no heat but a large share of psyfocus. Each psylink level, up to six, opens that level's psycasts.
 
 ## How to get a psylink and raise it
 
@@ -15,6 +15,8 @@ You can switch the limit off on the caster's heat bar, and then heat past it doe
 ## Psyfocus: what meditation buys
 
 Psyfocus runs from 0 to 100 % and only meditation refills it, so the words and the long skips, which cost 30 to 80 % at once, are the psycasts that eat a psycaster's working time. A day of meditation gives 50 %, plus the strength of the focus he sits at. So where he meditates decides how many big psycasts he can afford.
+
+Psyfocus also drains on its own: 7.5 % a day above half, 5.5 % from a quarter to half, 3.5 % below a quarter. And the bar caps what he can cast: below 25 % only psycasts of levels 1 and 2, below 50 % up to level 4, the rest only from 50 %. So a psycaster who stops meditating falls from a full bar below half in about a week without casting anything, and his level-5 and level-6 psycasts go with it: let him meditate a little every day.
 
 ## Where to meditate
 
@@ -31,6 +33,8 @@ Each colonist can use only some kinds of focus. A tribal childhood opens natural
 | The anima tree (natural)          | 28 %, 36 % with stones | nothing built near; it suffers the most from buildings: five cost it 15 %                        |
 
 The natural foci are the ones that want the woods. A wall, a door, a bed, any machine of yours within 28 cells counts against them: five cost a large shrine 6 %, fifty cost it everything. Campfires, torches, sleeping spots and graves do not count, so a meditation camp in the forest can have a fire and a place to sleep. The animus stone is the stone carved with tribal runes; you cannot build it, only buy it from tribal traders or get it as a tribal faction's reward, which is why a large shrine, 300 wood, stone or metal, is the usual tribal focus.
+
+So build the focus your psycaster can use: a titled one meditates at his own throne, which his rooms pay for anyway; a tribal one at a large shrine in the woods, away from your walls; anyone else at a ring of masterwork sculptures, which also lifts the room it stands in.
 
 Three things raise the 50 % base: the psy-sensitive genes (+10 or +20 %), a psy-meditative persona weapon in his hands (+10 %), and wake-up while it lasts (+20 %). At the most, a psycaster gains about 144 % a day: a full bar in under a day, where a colonist with no focus needs two.
 

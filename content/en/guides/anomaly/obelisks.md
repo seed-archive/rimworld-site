@@ -38,4 +38,6 @@ Both organs are worth having on any colonist; the limbs are worth it on a fighte
 
 The warped obelisk sends whoever triggers it into its labyrinth, a sealed map of its own, and can be used again 15 to 80 days later. Active, it pulls colonists and everyone else nearby into the labyrinth one by one. The labyrinth is a maze of walled rooms around a room that holds an obelisk of its own: reach it, touch it, and the labyrinth closes, sending everyone inside home one by one. So whoever goes in must find that room; send a colonist who can fight his way through.
 
+Deactivate this one. The other two pay you in a copy or an organ; the warped obelisk's own deal is only a trip into a maze you must fight out of, and left on your map it can go active and pull everyone near into it. Suppress it until the third study note, then spend the two shards.
+
 The monolith's other entities, and how to hold them, are on [Anomaly's entities](/guides/anomaly/entities).

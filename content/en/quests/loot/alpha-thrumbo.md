@@ -1,6 +1,6 @@
 # RimWorld alpha thrumbo: where the quest comes from and how to tame it
 
-**How do I get and tame an alpha thrumbo?** You cannot wait for it: no storyteller ever sends the quest. It comes only from a trader who carries a quest, a book that carries one, or beggars you helped, and then only about one time in 25. Its herd waits on a landmark 40 to 120 tiles away for 25 to 35 days, and the alpha itself takes an Animals 14 handler about a hundred tries, unless he has a Taming inspiration: then it is one.
+**How do I get and tame an alpha thrumbo?** You cannot wait for it: no storyteller ever sends the quest. It comes only from a trader who carries a quest, a book that carries one, or beggars you helped, and then only about one time in 25. Its herd waits on a landmark 40 to 120 tiles away for 25 to 35 days, and the alpha itself takes an Animals 14 handler about 110 tries, unless he has a Taming inspiration: then it is one.
 
 ## The quest
 
@@ -28,9 +28,9 @@ The alpha is the strongest animal you can tame. It has twelve times a man's heal
 
 The alpha has the wildness of 0.99, so only a handler with Animals 14 or more may even try, and each try succeeds about 0.9 % of the time at Animals 14 and 1.3 % at 20 (twice that if his ideoligion venerates thrumbos). He may try once every half-day. A failed try turns the alpha manhunter one time in ten, and then half the time its herd with it: tame the ordinary thrumbos first, since a tamed one is yours and no longer joins it.
 
-That makes about a hundred tries, fifty days of camping, and some ten manhunting alphas on the way: not a plan. The plan is the **Taming inspiration**, which makes the next try certain: keep a handler of Animals 14 happy and wait for it, then travel. The thrumbos of the herd are easier, wildness 0.98: Animals 10 to try, 1.4 % a try at 10 and 2.6 % at 20, with the same rule that any harm turns them manhunter.
+At Animals 14 that makes about 110 tries, about 55 days of camping, and some eleven manhunting alphas on the way: not a plan. The plan is the **Taming inspiration**, which makes the next try certain: keep a handler of Animals 14 happy and wait for it, then travel. The thrumbos of the herd are easier, wildness 0.98: Animals 10 to try, 1.4 % a try at 10 and 2.6 % at 20, with the same rule that any harm turns them manhunter.
 
-Every try feeds the beast, 12 kibble or hay for an animal this big, so a hundred tries eat 1,200; with the inspiration one stack does.
+Every try feeds the beast, 12 kibble or hay for an animal this big, so 110 tries eat about 1,300; with the inspiration one stack does.
 
 ## What it gives
 
@@ -45,6 +45,8 @@ Every try feeds the beast, 12 kibble or hay for an animal this big, so a hundred
 | Butchered          | an alpha thrumbo horn (3,000) and 40 thrumbomane |         |
 
 The horn is a melee weapon and a trophy; thrumbomane is a leather that adds beauty to whatever it is made into. Both are worth less than the living animal, which carries a rider twice as fast as a caravan on foot.
+
+The ordinary thrumbos of the herd are worth keeping too. Ride one at 1.6 times a caravan's walking speed, or, if you tame a male and a female, breed them: a cow carries for 20 days, and each calf grows into another animal worth 4,000. Butcher only the spares: an adult gives a thrumbo horn worth 800 and 40 thrumbofur, a fraction of the 4,000 it is worth alive.
 
 ## What you need
 

@@ -6,13 +6,15 @@
 
 Goodwill runs from −100 to 100. A faction turns hostile at −75 and an ally at 75, but it changes back only at 0: a hostile faction you have won up to −20 is still hostile, and an ally that has slipped to 30 is still your ally. Pirates, savage tribes, cannibals, the mechanoids and the Horax cult are enemies for good and never change. The rough outlanders and fierce tribes start at −80 and drift back toward it on their own, about 10 points every 50 days, so with them you have to keep giving. How the factions feel about each other is another matter: that never changes, whatever you do ([who fights whom](/guides/world/factions#do-factions-fight-each-other)).
 
+That gap is goodwill you can spend. Once a faction reaches 75 it stays your ally all the way down to 0, so the 75 points above zero are yours to use. A call costs up to a quarter more than its price while the faction sits above its natural level, so that is about two calls for military aid (25 each) or three or four trade caravans (15 each) before it turns neutral. Win an ally, then spend it on calls for aid in your hardest raids, and top it up with gifts between them.
+
 With Ideology, ideoligions pull factions together or apart: sharing a primary ideoligion adds 10 to a faction's natural level, shared beliefs such as transhumanism or cannibalism 10 each, and clashing ones take 10 to 50; any faction dislikes a supremacist or raider ideoligion by 50.
 
 ## What raises goodwill
 
 | How                                                                         | How much                                                                                                                                                                                                                              |
 | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| A gift of silver or goods, by caravan, transport pod or on the trade screen | 1 for every 40 of value, less the higher goodwill already is (a quarter as much at 75), at most 200 a gift; goods are valued at what the faction would pay for them                                                                   |
+| A gift of silver or goods, by caravan, transport pod or on the trade screen | 1 for every 40 of value, less the higher goodwill already is (a quarter as much at 75), at most 200 a gift; silver counts in full, goods at what the faction would pay: most at 60 % of their value, sculptures 66 %, furniture 42 %, weapons only 12 % |
 | A prisoner of their own faction given as a gift                             | counted at twice his value                                                                                                                                                                                                            |
 | Releasing a prisoner healthy                                                | 12, plus 1 for each time you tended him (up to 10); 40 more if he is the faction's leader; paid only when he walks off your map with no bleeding wound and not in a mental break; a lost leg or a wound still healing does not matter |
 | A friendly visitor you tended who leaves healthy                            | 12 plus the tends                                                                                                                                                                                                                     |
@@ -38,27 +40,12 @@ Silver gifts are the fastest way up while goodwill is low, and every prisoner yo
 | Settling near its town                                                                                                               | every 15 days: 30 within 2 tiles, 20 at 3, 10 at 4, none from 5                                                                                                                                                                           |
 | Calling on an ally by comms                                                                                                          | a trade caravan 15 (it arrives in 2 days; again after 4), military aid 25 (soldiers arrive at once, as many as would raid a colony of five on Strive to survive worth 141,000 to 175,000; again after a day), Odyssey's orbital trader 30 |
 | Royalty psycasts on its people                                                                                                       | 15 for most, 25 word of joy, 35 flashstorm, 75 berserk and manhunter pulses                                                                                                                                                               |
-| Biotech: wastepacks dissolving near its town                                                                                         | by the number of wastepacks and how close ([toxic waste](#toxic-waste))                                                                                                                                                                   |
+| Biotech: wastepacks dissolving near its town                                                                                         | at least 1, more by the number of wastepacks and how close ([dumping wastepacks](/guides/biotech/pollution#dumping-wastepacks-on-a-faction))                                                                                              |
 | Failing a quest it gave                                                                                                              | 5, or 50 if its shuttle is destroyed                                                                                                                                                                                                      |
 
 Killing raiders of a faction that is already hostile costs nothing, and neither does killing someone's relative: the faction keeps no grudge for family, though your colonists do ([below](#your-relatives-among-the-raiders)). Enslaving a prisoner costs nothing either, outside the guest quests.
 
-Once a faction is your ally, every call for help costs goodwill, so top it up with gifts; the spare weapons from a raid ([what to do after one](/guides/raids/colony-wealth#after-a-raid)) make a good one. Keep your colony at least 5 tiles from its towns, never operate on its people, and keep its visitors out of your crossfire.
-
-## Toxic waste
-
-With Biotech, a wastepack left anywhere but your home map dissolves in about 8 days outdoors (16 indoors, 4 in the rain) and pollutes, and the nearest town of another faction blames you. The same goes for wastepacks lost from a caravan or a pod, and for a map you leave dirtier than you found it: every 6 polluted cells count as one wastepack. On your own home map they cost no goodwill.
-
-| Where the wastepacks dissolve | Goodwill lost per wastepack |
-| ----------------------------- | --------------------------- |
-| On the town's tile            | 1                           |
-| 1 tile away                   | 0.5                         |
-| 2 to 4 tiles                  | 0.2                         |
-| 5 to 7 tiles                  | 0.1                         |
-| 8 to 16 tiles                 | 0.066                       |
-| Farther                       | 0.05                        |
-
-The loss is summed over the wastepacks of one tile and rounded, at least 1: ten wastepacks four tiles from a town cost 2, a hundred on its tile cost 100. In orbit (Odyssey) the nearest Traders Guild station takes the loss. A faction that is hostile afterwards may strike back, with a chance of one percent per goodwill lost: within one to three days it drops 40 to 500 wastepacks on your colony by pods, more the richer you are, or raids you at one and a half times your usual raid strength. So dump far from every town, or keep the waste at home.
+Once a faction is your ally, every call for help costs goodwill, so top it up with gifts of silver, which count in full, or of art; a raid's spare weapons count at only 12 % of their value, so they make a poor gift. Keep your colony at least 5 tiles from its towns, never operate on its people, and keep its visitors out of your crossfire.
 
 ## Your relatives among the raiders
 

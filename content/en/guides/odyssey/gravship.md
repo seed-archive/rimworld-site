@@ -70,7 +70,7 @@ Orbit counts twenty times over: an orbit tile costs the range of twenty planet t
 | 6 large             | 96 tiles            | 4 tiles        | 960 chemfuel                    |
 | 4 small and 6 large | 136 tiles           | 6 tiles        | 1,360 chemfuel                  |
 
-Climbing to the orbit right above you costs the minimum 50; the distance is counted from there. A site 2 to 8 orbit tiles out, where the orbital gravcore platforms lie, takes 400 to 1,600 chemfuel and, past 2 tiles, more range than four small thrusters give; the mechhive, 3 to 15 orbit tiles away, is often beyond a single jump (6 orbit tiles at most), so you may have to hop: land on an empty orbit tile, wait out the cooldown, jump again. Bring large thrusters and large tanks before you aim at orbit.
+Climbing to the orbit right above you costs the minimum 50; the distance is counted from there. A site 2 to 8 orbit tiles out, where the orbital gravcore platforms lie, takes 400 to 1,600 chemfuel and, past 2 tiles, more range than four small thrusters give; the mechhive, usually 3 to 15 orbit tiles from one of your settlements, is often beyond a single jump (6 orbit tiles at most), so you may have to hop: land on an empty orbit tile, wait out the cooldown, jump again. Bring large thrusters and large tanks before you aim at orbit.
 
 Budget the trip back as well. An orbit tile spans about sixteen planet tiles, and the way down is priced from the ground straight under the site, so an orbital scanner's site, 1 to 3 orbit tiles out, leaves you about 16 to 47 planet tiles from home: 160 to 470 chemfuel to fly straight back, before optimizers.
 

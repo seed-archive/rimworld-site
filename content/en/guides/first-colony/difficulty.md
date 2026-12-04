@@ -6,9 +6,16 @@ The storyteller picks when a threat comes ([Cassandra, Phoebe or Randy](/guides/
 
 ## How strong the raids are
 
-The difficulty multiplies a colony's whole raid points: Community builder 0.3 times, Adventure story 0.6, Strive to survive 1, Blood and dust 1.55, Losing is fun 2.2. That counts only above a floor: a raid is never under 35 points, and between day 12 and day 35 the floor rises to a random 35 to 70 (35 to 45 on Peaceful and Community builder). So a young colony's first raids are about the same size on every difficulty, and the lone raider of day 5.4 is always 40 points. On Peaceful the storyteller sends no big threats at all. A harder difficulty brings every wealth line of the [colony wealth page](/guides/raids/colony-wealth#what-opens-at-which-wealth) down to less wealth; the [raid size calculator](/tools/raid-size) shows where your colony stands on yours.
+|                                                   | Peaceful           | Community builder | Adventure story | Strive to survive | Blood and dust | Losing is fun |
+| ------------------------------------------------- | ------------------ | ----------------- | --------------- | ----------------- | -------------- | ------------- |
+| Raid points                                       | no big threats     | ×0.3              | ×0.6            | ×1                | ×1.55          | ×2.2          |
+| Smallest raid, days 12 to 35                      | 35–45              | 35–45             | 35–70           | 35–70             | 35–70          | 35–70         |
+| How much a death or a quiet run moves your raids  | in full            | in full           | in full         | nine tenths       | seven tenths   | four tenths   |
+| How fast raids grow while you lose no one         | not at all         | a quarter         | three quarters  | full              | full           | full          |
 
-The difficulty also decides how much the storyteller answers your losses. A colony that loses no one sees its raids grow slowly with time, and a colonist killed sets them back ([what time changes](/guides/raids/colony-wealth#what-time-changes)). On Strive to survive that swing counts nine tenths, on Blood and dust seven tenths, on Losing is fun only four tenths: a death there buys you little respite, and a long run without losses makes raids grow less. On Community builder raids grow with time at a quarter of the speed, on Adventure story at three quarters, on Peaceful not at all.
+The difficulty multiplies a colony's whole raid points. That counts only above a floor: a raid is never under 35 points, and between day 12 and day 35 the floor rises to a random 35 to 70 (35 to 45 on Peaceful and Community builder). So a young colony's first raids are about the same size on every difficulty, and the lone raider of day 5.4 is always 40 points. On Peaceful the storyteller sends no big threats at all. A harder difficulty brings every wealth line of the [colony wealth page](/guides/raids/colony-wealth#what-opens-at-which-wealth) down to less wealth; the [raid size calculator](/tools/raid-size) shows where your colony stands on yours.
+
+The last two rows are the storyteller's answer to your losses. A colony that loses no one sees its raids grow slowly with time, and a colonist killed sets them back ([what time changes](/guides/raids/colony-wealth#what-time-changes)). On Losing is fun that swing counts only four tenths: a death there buys you little respite, and a long run without losses makes raids grow less.
 
 ## Harvests, research and trade
 
@@ -23,7 +30,7 @@ The difficulty also decides how much the storyteller answers your losses. A colo
 
 Quest rewards and the loot raiders bring are divided by the raid multiplier, so the easier difficulties pay far more for the same quest: Community builder three and a third times what Strive to survive pays. Studying an Anomaly entity takes both of its rows: the research row speeds every study, the knowledge row sets how much it teaches. On every difficulty but Peaceful and Community builder, a second colony — a new settlement or a gravship landing — finds only half the ore lumps your first map had (three quarters on Community builder).
 
-On Losing is fun plan for a quarter more fields than the [food page](/guides/first-colony/food#how-much-to-grow) gives for Strive to survive, and a tenth more research time.
+On Losing is fun plan for a quarter more fields than the [food page](/guides/first-colony/food#how-much-to-grow) gives for Strive to survive, and a tenth more research time. On Community builder you need a sixth fewer fields, and its quests pay over three times what they pay on Strive to survive: there a quest is your richest source of loot, worth taking even at some risk.
 
 ## Your colonists
 

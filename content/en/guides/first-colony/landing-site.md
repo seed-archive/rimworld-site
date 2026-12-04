@@ -19,9 +19,9 @@ These are ceilings: lumps sit only in natural rock, so a map with little rock ho
 
 Steel and compacted machinery make up 42 % of the lumps each; the rest are the rare ores, uranium, silver, gold, jade and plasteel. A steel lump gives about 1,400 steel on Adventure story and Strive to survive, a fifth less on Losing is fun and a fifth more on Community builder and Peaceful ([difficulty](/guides/first-colony/difficulty#harvests-research-and-trade)). A mountainous 250 map can hold about 39 steel lumps, some 55,000 steel; a flat one about 10. Odyssey's **mineral rich** tiles carry about three times the usual amount of the ore they name.
 
-**Insects that burrow out of the ground come from overhead mountain.** A random infestation needs a cell under thick rock roof within 30 cells of one of your buildings, at −17 °C or warmer (full chance from −7 °C). It favours cells deep under the rock, far from open sky; light cuts a cell's chance to under a fifth, and cold below −17 °C stops it. A flat tile has practically no overhead mountain, so random infestations practically never come there; a deep drill or Biotech's wastepacks can still wake insects on any tile ([insects](/guides/raids/infestations)). Caves, which a quarter of large-hill tiles and half of mountainous ones get, can hold hives from the start, with insects already on them (not on Peaceful).
+Overhead mountain also brings insects, and a flat tile, with practically none of it, practically never gets a random infestation ([where hives come from](/guides/raids/infestations)). Up to a quarter of large-hill tiles and half of mountainous ones also have caves, which can hold hives from the start. Overhead mountain is a shelter from drop pods too ([which raids skip the killbox](/guides/raids/combat#which-raids-skip-the-killbox)). Walking raiders and traders never enter from a map edge under the mountain (except on Odyssey's cavern tiles), so a mountainous map funnels them to its open edges.
 
-**A mountain base is a shelter from drop pods.** Pods never land under thick rock roof; they come down in the base's open cells, and people's pods punch through the roofs you built ([drop pods](/guides/raids/combat#which-raids-skip-the-killbox)). Only factions of industrial tech or higher drop at all: tribes always walk. Walking raiders and traders never enter from a map edge under the mountain (except on Odyssey's cavern tiles), so a mountainous map funnels them to its open edges.
+The [colony map](/tools/map) draws a tile's own map: its rock, overhead mountain, caves and ore, so you can see how much mountain a hill tile really holds before you land.
 
 ## The biomes
 
@@ -47,6 +47,8 @@ Steel and compacted machinery make up 42 % of the lumps each; the rest are the r
 
 **[Extreme biomes](/guides/challenges/extreme-biomes)** (ice sheet, sea ice, extreme desert, glacial plain) never grow Royalty's anima tree, Biotech's polux tree or Anomaly's harbinger tree, and skip Royalty's two introduction quests.
 
+For a first colony land in a temperate forest, a boreal forest or, with Odyssey, grassland: soil everywhere, wood or food to spare, and no rule of the biome working against you. Avoid the four extreme biomes, the scarlands with their scaria and poisoned water, and the glowforest's darkness until you have played a colony through; the tropics give the most wood but also the two likeliest diseases.
+
 ## The growing season
 
 The panel's growing period counts only the twelfths of the year whose average temperature lies between 6 and 42 °C, where crops grow at full speed. Crops still grow between 0 and 6 °C and between 42 and 58 °C, more slowly the nearer the edge; they stop at 0 °C, lose their leaves and die between −10 and −18 °C. No crop grows at night, before a quarter or after four fifths of the day. So a cold tile whose panel says "never" may still give a slow harvest in its mildest weeks, and a year-round season can still lose its fields to a cold snap.
@@ -56,7 +58,9 @@ The panel's growing period counts only the twelfths of the year whose average te
 - **Rivers.** On the map a creek is 4 cells wide and a river 6, shallow all across; the large ones have a chest-deep middle with shallow fords, and all of it can be waded. In most biomes the bank is as fertile as rich soil (1.4); in tundra it is gravel, in swamps mud, in extreme desert sand. A **watermill**, after its [research](/database/colony/research#WatermillGenerator), gives 1,100 W on any moving water, a creek included; two mills sharing the same water give 30 % each. With Odyssey, rivers and fresh shallows freeze to walkable ice below −7 °C and thaw above 2 °C.
 - **Fish** (Odyssey): a small pond keeps only a token stock; a full one needs a body of water the size of a huge river, a lake or the sea.
 - **Coast.** The ocean takes a strip along the map's edge, about a tenth of the width deep water, a tenth shallows and a tenth beach. The map is not enlarged for it.
-- **Roads.** A friendly or neutral group that walks in starts at a road's end three times in four, a hostile one once in five; raids are not more frequent for it. Roads lay bridges over the water they cross; with Ideology an ancient asphalt road brings rusted vehicles. Whether to land by asphalt to be near the traders is on [the roads page](/guides/world/roads).
+- **Roads.** A road the [planet tool](/tools/globe) shows across your tile comes onto your map: an ancient one as broken asphalt laid straight through whatever stood in its way, a faction's as packed dirt or flagstone bending round rock and water, with bridges over the water it crosses (and, with Ideology, rusted vehicles along the asphalt). A friendly or neutral group that walks in starts at a road's end three times in four, a hostile one once in five; raids are not more frequent for it. On the world map any road, dirt path or highway alike, halves what each step costs a caravan ([caravan speed](/guides/world/caravans#what-sets-a-caravans-speed)). Whether to land by asphalt to be near the traders is on [the roads page](/guides/world/roads).
+
+Always take a river or creek when the tile offers one: its banks are your best soil, and a watermill on it gives 1,100 W once researched, winter ice aside. A coast costs you ground: the ocean eats about a tenth of the map's width as deep water and another tenth as shallows, and the map does not grow to make up for it. A road is a convenience, not a reason to move: it tells you where your visitors will come from.
 
 ## Steam geysers
 
@@ -71,7 +75,7 @@ A [geothermal generator](/guides/first-colony/power) on a steam geyser gives 3,6
 | 300 × 300 | 6–9         | 9–14                 | 12–18                              |
 | 325 × 325 | 7–11        | 10–16                | 14–22                              |
 
-Grasslands and glacial plains get none, and so do icebergs, dunes and a tile under water. High geothermal activity is a rare tile feature that doubles the count, never found in grasslands or glacial plains; the [planet tool](/tools/globe) shows it among a tile's features. Each geyser needs a 9 × 9 patch of buildable ground clear of rock, more than 14 cells from the map's edge and 25 from the next geyser, so a map that is mostly mountain or water can fall short of its number.
+Grasslands and glacial plains get none, and so do icebergs, dunes and a tile under water. High geothermal activity is a rare tile feature that doubles the count, never found in grasslands or glacial plains; the [planet tool](/tools/globe) shows it among a tile's features. Each geyser needs a 9 × 9 patch of buildable ground clear of rock, more than 14 cells from the map's edge and 25 from the next geyser, so a map that is mostly mountain or water can fall short of its number. The [colony map](/tools/map) shows where a tile's geysers stand, so you can count them before you land.
 
 If you want a geyser beside every base, take a larger map or a tile with high geothermal activity; a lava field gives half again as many, at the price of its lava.
 

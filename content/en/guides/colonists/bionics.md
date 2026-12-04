@@ -9,12 +9,12 @@ Try any set on the [colonist calculator](/tools/colonist): it puts the parts on 
 - **A replacement** takes off the natural part and everything below it, and works at its own efficiency. Arms go on the shoulder, so a bionic arm replaces the whole arm with its hand and fingers, and counts once.
 - **An implant** goes on top of a natural part and adds something (an attack, a stat) without changing how the part works. It needs the part and everything above it natural: an elbow blade needs a natural arm, a hand talon a natural hand.
 - **Efficiency sets the capacity.** Two eyes give sight as three quarters the better eye and a quarter the other, so one bionic eye beside a natural one gives 118.75 %. Legs, arms, lungs and kidneys average their pair. A bionic spine only brings the spine back to 100 %; it never raises moving.
-- **What a capacity above 100 % buys.** Sight counts up to 200 % for shooting, each 25 % worth three Shooting levels. Manipulation above 100 % speeds up construction, mining, plant work, crafting and tending, but never shooting. Melee hit chance counts both up to 150 %, and dodge counts moving without a limit.
+- **What a capacity above 100 % buys.** Sight counts up to 200 % for shooting, each 25 % worth three Shooting levels. Manipulation above 100 % speeds up construction, mining, plant work, crafting and tending, but never shooting. Melee hit chance counts both up to 150 %; dodge counts moving without a limit and sight up to 140 %, so a melee fighter gains from bionic eyes too.
 - **Value.** A bionic adds about its item's price to the colonist's market value, 785 to 1 030; an archotech part 2 800.
 
 ## What to install first
 
-For a fighter, bionic legs and eyes first: two legs give 125 % moving, so a quarter more speed and four and a half levels of dodge; two eyes give three levels of shooting, archotech eyes six. For a worker, bionic arms: construction, mining, plant work, crafting and tending a quarter faster, and a drill arm or field hand for one job at more than twice the speed. A heart, lungs or stomach pay only for what they add besides efficiency: the detoxifier parts in a polluted world, a nuclear stomach to feed a colonist on a quarter of the food. A skin gland trades speed for armour on every part, the hands and feet included, which no clothing covers. Put a set together on the [colonist calculator](/tools/colonist) and compare.
+For a fighter, bionic legs and eyes first: two legs give 125 % moving, so a quarter more speed and four and a half levels of dodge; two eyes give three levels of shooting, archotech eyes six, and a melee fighter two levels of dodge from the same bionic eyes. For a worker, bionic arms: construction, mining, plant work, crafting and tending a quarter faster, and a drill arm or field hand for one job at more than twice the speed. A heart, lungs or stomach pay only for what they add besides efficiency: the detoxifier parts in a polluted world, a nuclear stomach to feed a colonist on a quarter of the food. A skin gland trades speed for armour on every part, the hands and feet included, which no clothing covers. Put a set together on the [colonist calculator](/tools/colonist) and compare.
 
 Buying a set takes patience: an outlander town stocks two to four kinds of bionic or prosthetic part, one of each; an exotic caravan three; an exotic trade ship three to five; a pirate merchant ship none about four times in ten. With Royalty, an Empire town has two or three kinds of its implants, one to three of each, and its caravans and ships one or two. So a full set of four bionics usually means several traders, or your own fabrication bench.
 
@@ -52,6 +52,8 @@ Anomaly's twisted obelisk grows four more, of flesh, that no surgery installs: a
 | Bionic tongue             | Core    | 100 %      | restores a lost tongue                | fabrication bench, Bionics                                                           |
 | Venom fangs (implant)     | Royalty | —          | a toxic bite, 15 damage               | machining table, [Venom synthesis](/database/colony/research#VenomSynthesis)         |
 
+Fit bionic eyes first, on every fighter: they serve the shooter and the brawler alike. An ear or a jaw only repairs a loss, so leave them until someone loses one; the gastro-analyzer is worth it on your one cook.
+
 ### Arms and hands
 
 | Part                  | DLC     | Efficiency | Attack                         | What else                            | How to get it                                                                    |
@@ -69,6 +71,8 @@ Anomaly's twisted obelisk grows four more, of flesh, that no surgery installs: a
 
 A colonist with a replaced arm loses that hand's fist and fights with the part's own attack instead.
 
+Bionic arms first, on your builders, miners, growers and crafters; a drill arm or field hand only on a colonist who does that one job all day. A prosthetic arm works at half a natural one, so fit it only to a colonist who has lost his; an elbow blade is the cheap melee bonus for a shooter who keeps his arms.
+
 ### Legs, feet and spine
 
 | Part                 | DLC     | Efficiency | What else                                    | How to get it                              |
@@ -81,6 +85,8 @@ A colonist with a replaced arm loses that hand's fist and fights with the part's
 | Wooden foot          | Core    | 80 %       | —                                            | made in the surgery                        |
 | Bionic spine         | Core    | 100 %      | restores a damaged spine                     | fabrication bench, Bionics                 |
 | Revenant vertebrae   | Anomaly | —          | psychic invisibility for 15 s once a day     | bioferrite shaper, from a revenant's spine |
+
+Bionic legs before anything else on a fighter: a quarter more speed and dodge. A prosthetic leg (85 %) is the stopgap for a lost one; the bionic spine only repairs a broken back.
 
 ### Organs
 
@@ -96,7 +102,7 @@ A colonist with a replaced arm loses that hand's fist and fights with the part's
 | Nuclear stomach                  | Royalty | 125 %      | eats a quarter as much, no food poisoning; a cancer once in 120 days on average | fabrication bench, Artificial metabolism                                                   |
 | Reprocessor stomach              | Royalty | 125 %      | eats three quarters as much                                                     | fabrication bench, Artificial metabolism                                                   |
 
-No artificial liver exists. Anomaly's ghouls take their own hearts and plates, and its obelisk can grow flesh organs and limbs on anyone.
+Organs come last: a bionic heart adds only 5 % moving, a stomach or lung only its extra. Fit the nuclear stomach when food is short, the detoxifier lung in a polluted world, and skip the rest until an organ is lost. No artificial liver exists. Anomaly's ghouls take their own hearts and plates, and its obelisk can grow flesh organs and limbs on anyone.
 
 ### Brain implants
 
@@ -114,7 +120,7 @@ No artificial liver exists. Anomaly's ghouls take their own hearts and plates, a
 | Mindscrew             | Royalty | pain +20 % and lowers his value: a prisoner tool              | machining table, [Brain wiring](/database/colony/research#BrainWiring)                 |
 | Pilot assistant       | Odyssey | piloting +45 %                                                | fabrication bench, [Advanced gravtech](/database/colony/research#AdvancedGravtech)     |
 
-The psylink (Royalty) and the mechanitor's mechlink and its implants (Biotech) are items a colonist uses rather than surgeries.
+Of these, the painstopper is the one for a fighter (no pain, so no collapse from it) and the neurocalculator or learning assistant for your researcher; keep the joywire off anyone who must think, at 80 % consciousness. The psylink (Royalty) and the mechanitor's mechlink and its implants (Biotech) are items a colonist uses rather than surgeries.
 
 ### Torso implants
 
@@ -130,7 +136,7 @@ The psylink (Royalty) and the mechanitor's mechlink and its implants (Biotech) a
 | Love enhancer    | Royalty | lovin' lifts both partners' mood half again                       | fabrication bench, Flesh shaping                                               |
 | Death acidifier  | Core    | dissolves his gear when he dies                                   | found on enemies only                                                          |
 
-A colonist takes one skin gland at most. The glands' armour is the only armour that covers the hands and feet, which no clothing covers.
+A colonist takes one skin gland at most. The glands' armour is the only armour that covers the hands and feet, which no clothing covers. For a melee blocker at the door take the stoneskin gland, whose −15 % moving hardly matters there; for a fighter who must move, the toughskin gland. The healing enhancer and coagulator are cheap insurance on anyone who fights.
 
 ## Which attack he uses in melee
 

@@ -27,7 +27,7 @@ Under an hour later the loyalty squad hunting him arrives from the spot he came 
 
 On acceptance an Empire outpost appears on the world, 7 to 27 tiles away and as near as the game can place it, with an item stash of two [psylink neuroformers](/database/body/implants#PsychicAmplifier). Each gives one psylink level to whoever uses it, with no title asked.
 
-The outpost is guarded far more lightly than the squad: its force is cut for the distance, to about half of your usual raid while your raids are small and to a fifth once they are large. Once you own a grav engine (Odyssey) the cut is milder, about three quarters down to two fifths.
+The outpost is guarded far more lightly than the squad: its force is cut for the distance, to about half of your usual raid while your raids are small, a fifth at 2,000 raid points (about 259,000 wealth for five colonists on Strive to survive, buildings at half) and an eighth at the top. Once you own a grav engine (Odyssey) the cut is milder, three quarters down to a quarter.
 
 ## Success and failure
 

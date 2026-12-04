@@ -17,7 +17,7 @@ The map is cut into blocks of 45 cells, and the ruins fill 30 to 50 % of it, blo
 | A shelf room with loot and a hermetic crate                                                                         | 0.8 %                                                        |
 | An orbital uplink                                                                                                   | 0.4 %                                                        |
 
-So a casket is in about 3.8 % of the rooms, half of them behind 100–150 points of sleeping mechanoids. A large ruins map is cut into rooms no smaller than 6 by 6, on the order of a hundred or two of them, so expect a handful of caskets, not dozens. Clear the map room by room and wake the mechanoids on your terms.
+So a casket is in about 3.8 % of the rooms, half of them behind 100–150 points of sleeping mechanoids. A large ruins map is cut into rooms no smaller than 6 by 6, on the order of a hundred or two of them, so expect a handful of caskets, not dozens. Clear the map room by room and wake the mechanoids on your terms. The [colony map](/tools/map) draws a tile's ruined walls and floors before you land.
 
 ## The caskets
 
@@ -35,6 +35,8 @@ Three rooms in four with sleeping mechanoids (80–125 points) hold an ancient s
 | 3.6 %  | a rare seed: polux, harbinger or archean                                                                                                                                                                                                                                                       |
 | 1.8 %  | a unique weapon                                                                                                                                                                                                                                                                                |
 
+Open a safe as soon as your fighters can kill 80 to 125 points of sleeping mechanoids, less than one scyther's 150: it pays a map half the time and gold a third, and one safe in eleven holds a rare item.
+
 ## The Scarlands and the glacial plain
 
 Two biomes bring ruins of their own on every map, without a ruins tile.
@@ -51,5 +53,7 @@ The hermetic crate of a shelf room with loot, on a ruins tile and in the Scarlan
 | 5 % each    | 1–3 advanced components, 1–3 glitterworld medicine, a rare seed, a sentience catalyst                                         |
 | 2.5 %       | a pack-hunter apparel                                                                                                         |
 | 2 %         | one top item, from the same list as an [Ancient Danger's top gear](/quests/loot/ancient-danger#the-loot) plus a beam repeater |
+
+So the Scarlands are no reason to land there for loot: a shelf room with a hermetic crate is about one room in 450, and caskets, safes and hives are each under one room in 200. A ruins tile holds a shelf room with loot in one room in 125 and a casket in one in 26.
 
 The spacer crates scattered through all these ruins are empty. The frozen terraformer in the ice is not a biome ruin but a gravcore site; see the [gravcores page](/quests/endings/gravcores). The ancient ruins a quest sends you to, with their threats and their clock, are the [ancient complex](/quests/loot/ancient-complex).

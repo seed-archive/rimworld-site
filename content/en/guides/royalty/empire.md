@@ -29,11 +29,13 @@ Four sources give honour, and quests give the most of it.
 
 The ceremony itself adds 1 to 3 more, carried toward the next title, by how well it goes (below).
 
+So the road to archon is the hunted noble's 8, then 57 more: about seven Empire quests at 8 each, or some 3,800 gold sold to the tribute collector, or a mix, less what the ceremonies add. Gold is the part you control: every 67 gold you hold back from the vault is a point you no longer wait for a quest to bring.
+
 ## What does a bestowing ceremony ask?
 
 When a colonist has the honour for his next title, the Empire offers a ceremony. A bestower lands by shuttle with six janissaries and two psylink neuroformers. You can accept only when the colonist is at home, no enemy is near, and his throne room already meets the demands of the title he is about to get, so build the room before the honour comes in. One ceremony may raise him several titles at once if the honour covers them, and then the room must fit the highest.
 
-The ceremony raises his psylink to the level of his new title, free. Its quality decides the bonus honour: one more at 30 %, two at 60 %, three at 90 %. Quality comes from the crowd and the room: 17 colonists watching give 0.6 and impressiveness 170 gives 0.4, so a full colony in a grand throne room earns the full three; there is no base quality, so a ceremony with three watchers in a plain room earns nothing extra. Once he stands at his spot the bestower waits half a day for you to start; miss it and he leaves, and the Empire offers the ceremony again later. Every janissary you kill costs 5 goodwill, and if the shuttle is destroyed the Empire turns hostile.
+The ceremony raises his psylink to the level of his new title, free. Its quality decides the bonus honour: one more at 30 %, two at 60 %, three at 90 %. Quality comes from the crowd and the room, with no base: watchers give 15 % for one, 35 % for five, 50 % for ten and 60 % for 17; the room's impressiveness gives 20 % at 50, 30 % at 100 and 40 % at 170. The throne room the title demands already does much of it. From knight up, its impressiveness of 60 or more and a single watcher pass 30 %, so every such ceremony earns at least one point. Two points take five watchers in a room of 100, or ten in a room of 50; three take ten watchers in a room of 170, or 17 in a room of 100. An acolyte's throne room asks no impressiveness, and there three watchers in a plain room earn nothing extra. So build the throne room past its demand and bring every colonist who can stand: each point saved is a quest you do not need. Once he stands at his spot the bestower waits half a day for you to start; miss it and he leaves, and the Empire offers the ceremony again later. Every janissary you kill costs 5 goodwill, and if the shuttle is destroyed the Empire turns hostile.
 
 ## What rooms does each title demand?
 
@@ -47,7 +49,9 @@ From acolyte up, your titled colonist wants a throne room with his own throne an
 | Baron   | a grand throne, 60 m², impressiveness 120, 2 braziers, 4 columns, 2 drapes, a harpsichord or piano | 30 m², impressiveness 70, an end table, a dresser, a drape |
 | Archon  | a grand throne, 80 m², impressiveness 160, 2 braziers, 6 columns, 2 drapes, a piano                | 30 m², impressiveness 80, an end table, a dresser, a drape |
 
-What a gap costs him: no throne room −8, a throne room short of its demands −8, no bedroom of his own −6, a bedroom short of its demands −6, and −4 each for missing [royal clothes](/database/gear/apparel) or, from praetor, clothes below normal quality. Build the archon's rooms once, to the full table, and every ceremony after acolyte finds them ready.
+What a gap costs him: no throne room −8, a throne room short of its demands −8, no bedroom of his own −6, a bedroom short of its demands −6, and −4 each for missing [royal clothes](/database/gear/apparel) or, from praetor, clothes below normal quality. He keeps his title without the rooms; what he loses is mood, and the next title, since no ceremony can be accepted until its throne room is ready.
+
+Impressiveness is the same score as any room's ([what raises it](/guides/colonists/rooms#what-the-score-is-made-of)), and 160 needs all four of its factors well past their marks. Start with space, the 80 m² the archon asks, then fill it with wealth and beauty. Build the archon's rooms once, to the full table, and every ceremony after acolyte finds them ready.
 
 ## Which permits to take?
 

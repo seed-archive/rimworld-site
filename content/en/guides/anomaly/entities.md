@@ -2,14 +2,6 @@
 
 **How do I stop Anomaly's entities killing my colonists?** Know which ones the monolith has let in, meet each with the one thing it fears — light, fire, a quick kill or a scalpel — and put the ones you down on a holding platform in a strong, lit room, where they pay you in bioferrite instead of escaping.
 
-## How often they come
-
-The void monolith decides how much of your trouble is Anomaly's. Each time the storyteller sends a big or small threat, it first rolls whether this one is an entity: **8 in 100** while the monolith lies fallen, **30 in 100** once you attune it, **45 in 100** from the moment it wakes. Those are the defaults on every difficulty; the game's start screen lets you move both. The monolith also sets which entities may come at all, so attuning and waking it is the real choice on this page, not your wealth.
-
-Every entity you meet, not study, fills the entity codex, and the codex is what lets you wake the monolith further ([what the monolith's ending asks](/quests/endings/every-ending#the-void-monolith)). Waking it early buys you the ending sooner and pays for it in entity attacks nearly every other threat.
-
-Entities never trade, never talk and never make peace, and they fight every faction but the insects ([how factions stand with each other](/guides/world/factions#do-factions-fight-each-other)).
-
 ## Which ones, and when
 
 The wealth below is for a colony of five on Strive to survive at day 60, its wealth split 40 % items, 50 % buildings and 10 % creatures; a richer, larger or older colony reaches each line sooner ([what opens at which wealth](/guides/raids/colony-wealth#what-opens-at-which-wealth)). The monolith comes first: an entity whose stage you have not reached never comes, whatever your wealth.
@@ -30,6 +22,14 @@ The wealth below is for a colony of five on Strive to survive at day 60, its wea
 
 Shamblers come to every colony. Attune the monolith and sightstealers come at once, and fleshbeasts and gorehulks from day 15 whatever your wealth: build doors, lights and a fire line before you attune it, and keep a chimera-proof killbox ready before you pass about 55,000 wealth with it attuned.
 
+## How often they come
+
+The void monolith decides how much of your trouble is Anomaly's. Each time the storyteller sends a big or small threat, it first rolls whether this one is an entity: **8 in 100** while the monolith lies fallen, **30 in 100** once you attune it, **45 in 100** from the moment it wakes. Those are the defaults on every difficulty; the game's start screen lets you move both. The monolith also sets which entities may come at all, so attuning and waking it is the real choice on this page, not your wealth.
+
+Every entity you meet, not study, fills the entity codex, and the codex is what lets you wake the monolith further ([what the monolith asks](/quests/endings/void-monolith#where-does-the-monolith-come-from-and-when-can-i-wake-it)). Waking it early buys you the ending sooner and pays for it in entity attacks nearly every other threat.
+
+Entities never trade, never talk and never make peace, and they fight every faction but the insects ([how factions stand with each other](/guides/world/factions#do-factions-fight-each-other)).
+
 ## Shamblers
 
 A shambler is a corpse that walks. It cannot open a door, keeps biting while it crawls, and dies of exhaustion on its own: a full swarm within 2.5 to 3.5 days, a small band of two to four within 10 to 18 hours, an assault within 4 to 10 hours. A swarm walks across your map to the far side and attacks anything alive within 20 cells of its way, so call your colonists in behind closed doors until it has passed; if it misses you, let it walk. Against an assault, shut the doors and let the clock kill most of it. A downed shambler dies one time in four, so expect to down more than the one you want to keep.
@@ -48,7 +48,7 @@ A pit gate is worse: the moment it opens, fleshbeasts pour out, sized by your ra
 
 A gorehulk throws spines from range and fights poorly up close: rush it with melee rather than trading shots across a field.
 
-A chimera is the strongest early melee entity: three times a man's toughness and the heaviest claws and bite before the late entities. Meet it with turrets and a killbox, as you would a raid of strong brawlers. Its first wound enrages it: three quarters faster, deaf to pain and never staggered, and every later hit renews the rage until it is downed or heals, so once you open fire on it, finish it.
+A chimera is the strongest early melee entity: three times a man's toughness and the heaviest claws and bite before the late entities. Meet it with turrets and a killbox, as you would a raid of strong brawlers. Its first wound enrages it for one minute: three quarters faster, deaf to pain and never staggered. Hits during that minute do not lengthen it, but the first hit after it ends starts another, until it is downed or heals. So hold your fire until it is in the killbox, then finish it.
 
 A devourer leaps and swallows a colonist whole, and digests a person in 30 seconds. Kill or down it inside that time and he comes out with a light acid burn; let it finish and he takes an acid burn five times the worst an early rescue costs. Fight devourers with every gun you have pointed at one, not spread across several.
 
@@ -76,9 +76,11 @@ The **golden cube** wins over everyone who handles it, and separation hurts them
 
 The **unnatural corpse** is the twin of one colonist. About 12 days after it arrives it begins to grow, then rises and walks to its twin, and kills him in 25 seconds or less once it reaches him. Hauling it away does not help: it turns up again on its own. Study it, and once your colonists know enough they can destroy it for good without any shard. Start the study the day it comes.
 
-**Harbinger trees** sprout as the monolith wakes, more with each stage: up to 3 on your map while it stirs, 6 once it wakes, 9 after that, one or two at a time on fertile open ground at least 20 cells from your buildings, each new one near the last. They eat corpses nearby and spread on what they eat, and a grown one cut down gives 15 bioferrite: keep corpses away from them and harvest them.
+**Harbinger trees** sprout as the monolith wakes, more with each stage: up to 3 on your map while it stirs, 6 once it wakes, 9 after that, one or two at a time on fertile open ground, near the last one. They prefer ground 20 cells or more from your buildings, but when none is left one can sprout 2 cells from a wall. They eat corpses nearby and spread on what they eat, and a grown one cut down gives 15 bioferrite: keep corpses away from them and harvest them.
 
 A **creep joiner** asks to join from day 10. Each brings a gift and a hidden cost. The commonest cost is that he leaves 9 to 30 days later; another is that he turns on you after the same wait. Refused, half of them leave and half turn hostile, so turn him away only with your guns ready.
+
+Some gifts are meant to rule out a cost: a dark scholar should never carry organ decay, and a joybringer should never be the disturbing kind. A bug in the game breaks this. The code meant to strike the barred cost from the draw removes an entry from the game's own list of costs instead, so a dark scholar can still arrive with organ decay and a joybringer can still be disturbing, at the same odds as any joiner. As a side effect, one other cost drops out of the draw until you restart the game. So treat a dark scholar or a joybringer like any creep joiner, and watch him until you know his cost.
 
 From day 50, with the monolith attuned, three warped obelisks can fall on your map: one copies colonists, one mutates them, one sends them into a labyrinth ([the obelisks](/guides/anomaly/obelisks)).
 
@@ -137,6 +139,8 @@ Every held entity grows bioferrite each day, by its size:
 | Nociosphere        | 7.2              |
 
 A bioferrite harvester beside the platforms collects it, up to 60 at a time, for a cost of 15 containment. Extracting it by hand at the platform instead gives four days' worth at once and then nothing for eight, a third of what the harvester gives.
+
+So for bioferrite, keep the captives that cost you no room strength at all, since they [never escape](#the-ones-that-never-escape). A nociosphere gives 7.2 a day, the most of any entity, but must be kept suppressed. A crippled bulbfreak gives 7 a day and asks for nothing; a crippled toughspike or trispike 2. Every other entity needs a room above its minimum, and they all pay about the same for it: one bioferrite a day for every 19 to 25 points of minimum strength, from the sightstealer to the metalhorror.
 
 Entity attacks also carry shards: one of the attackers drops one when it dies, about one attack in five at 38,800 wealth and one in three at 100,000, for the colony of five above. Fleshbeasts carry none.
 

@@ -2,7 +2,7 @@
 
 **How do I finish the Archonexus without starting from nothing three times?** Grow each colony to 350 000 wealth with most of it built rather than stored, settle the deciding faction beforehand (an ally, or wiped off the map, which counts the same and never wears off), and spend your seven item slots on the guns and gear that cannot be rebuilt, because worn clothes and armour travel free.
 
-The Archonexus is Ideology's ending and the only one that sends you back to the main menu; how it compares with the other seven is on [every ending](/quests/endings/every-ending#archonexus). This page is about getting through its three moves with the fewest losses.
+The Archonexus is Ideology's ending and the only one that sends you back to the main menu; how it compares with the other seven is on [every ending](/quests/endings/every-ending). This page is about getting through its three moves with the fewest losses.
 
 ## When does it come, and what does each move wait for?
 
@@ -22,7 +22,7 @@ Each faction counts if it is your ally, or if it has been **defeated**: every on
 
 An alliance does not last. Every move resets your relations with every faction to where a new game starts them: the civil outlanders to neutral, the rough outlanders and the rough tribe to deep hostility. So the rough outlanders' friendship counts only if you win it in your second colony, and the rough tribe's only in your third; befriending them earlier is silver thrown away. Gifts by [transport pod](/guides/world/caravans#transport-pods-and-shuttles) reach even a hostile rough town. Lifting a faction from neutral to ally costs about 5 550 silver in gifts, and a rough faction from where it starts about 8 750 (ours, from the game's gift rule, each gift worth less as goodwill rises); released prisoners and the other ways up are on [relations](/guides/world/relations#what-raises-goodwill).
 
-A defeat lasts for the rest of the game. It survives every move, a defeated faction never raids you again, and its goodwill can no longer drop. Each town you destroy also adds 20 goodwill with every faction hostile to its owner, and the civil outlanders are among them. A colony strong enough to storm every town of both rough factions can settle them in its first life and never pay for their friendship; one that is not should send gifts from the colony right before each move.
+A defeat lasts for the rest of the game. It survives every move, a defeated faction never raids you again, and its goodwill can no longer drop. Each town you destroy also adds 20 goodwill with every faction hostile to its owner. A colony strong enough to storm every town of both rough factions can settle them in its first life and never pay for their friendship; one that is not should send gifts from the colony right before each move.
 
 ## What should I take with me?
 
@@ -61,6 +61,6 @@ So send your single best researcher, and raise his research speed before you sta
 
 The third acceptance moves nothing: it reveals the archonexus 10 to 40 tiles away, and you go there by [caravan](/guides/world/caravans). If violent quests are on, sleeping mechanoids lie in a ring around the edge of the site, and they wake as soon as anyone comes within five cells of it. Their strength is set the moment you accept, at 60 % of the raid your colony would get that day; accept while your colony's raid strength is low (most wealth in buildings, every colonist healthy) and the guard is small for good. Mechanoid fights are on [mechanoids](/guides/raids/mechanoids).
 
-Any colonist who reaches the core can invoke it, and the game ends a few seconds later. The credits list every living colonist of yours on that map, so bring the colonists you want named; the colony itself is gone with the game ([every ending](/quests/endings/every-ending#archonexus)).
+Any colonist who reaches the core can invoke it, and the game ends a few seconds later. The credits list every living colonist of yours on that map, so bring the colonists you want named; the colony itself is gone with the game ([every ending](/quests/endings/every-ending)).
 
 The next ending asks for entities instead of wealth: [the void monolith](/quests/endings/void-monolith).

@@ -47,4 +47,6 @@ Plating and barbs both fit on one ghoul; a ghoul has one heart, so choose one of
 
 Of the serums, a ghoul takes juggernaut (melee damage ×1.5 and +0.5 tiles a second for 10 days), metalblood (half damage), voidsight and mind-numb, and nothing else.
 
-A ghoul is the cheapest front line Anomaly gives you: one shard makes a fighter that heals itself and never breaks. Make one from a tough colonist you can spare, put plating, barbs and an adrenal heart on it, and keep raw meat in its reach. Where the shards and bioferrite come from is on the [entities page](/guides/anomaly/entities).
+While metalblood works, from the heart or the serum, it halves every blow but makes fire and burns hurt four times as much. So a ghoul that fights beside your fire line, or against entities you burn, takes the adrenal heart, not the metalblood one.
+
+A ghoul is the cheapest front line Anomaly gives you: one shard makes a fighter that heals itself and never breaks. The infusion destroys a psylink and a mechlink, so never make a ghoul of your psycaster or your mechanitor. Make one from a tough colonist you can spare, put plating, barbs and an adrenal heart on it, and keep raw meat in its reach. Where the shards and bioferrite come from is on the [entities page](/guides/anomaly/entities).
