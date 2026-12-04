@@ -1,6 +1,6 @@
 # RimWorld relics: what they are, the relic hunt, and what they give
 
-**What is a relic, how do I find one, and is it worth it?** A relic is an object your ideoligion venerates, two or three of them for each ideoligion, lost somewhere in the world. You win one through the relic hunt, a long quest of up to five smaller missions that each give a clue, and then a raid on the relic's guarded site. Held in a reliquary, relics lift your rituals, and holding all of them gives every believer +15 mood for 15 days.
+**What is a relic, how do I find one, and is it worth it?** A relic is an object your [ideoligion](/guides/ideology/ideoligion) venerates, two or three of them for each ideoligion, lost somewhere in the world. You win one through the relic hunt, a long quest of up to five smaller missions that each give a clue, and then a raid on the relic's guarded site. Held in a reliquary, relics lift your rituals, and holding all of them gives every believer +15 mood for 15 days.
 
 ## The relic hunt
 

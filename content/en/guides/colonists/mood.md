@@ -130,6 +130,6 @@ Most of this table you control. Bury or burn your dead the same day: an unburied
 - **Recluse** (Biotech): +12 alone on the map, +6 with 2–4 people, −4 with 11–15, −8 with 16 or more.
 - **[Kind](/database/people/traits#Kind)**: never insults anyone, sometimes says kind words (+5 mood to the listener for 2 days), and ignores looks and annoying voices. **Abrasive**: insults 2.3 times as often.
 
-Ideology rewrites many of these through precepts: a cannibal ideoligion turns human meat into +2 to +6 and makes its absence hurt, vegetarian precepts punish any meat by −4 to −24, a required execution gives +10, a "rough living" precept removes the table, rain and sleeping-outside thoughts.
+Ideology rewrites many of these through [precepts](/guides/ideology/ideoligion#which-memes-cost-the-most-mood): a cannibal ideoligion turns human meat into +2 to +6 and makes its absence hurt, vegetarian precepts punish any meat by −4 to −24, a required execution gives +10, a "rough living" precept removes the table, rain and sleeping-outside thoughts.
 
 The cheapest boosts are the ones only some colonists need: an ascetic wants none of them, a greedy one wants his room. A colony that keeps its people happy can take in more of them, and the [recruiting guide](/guides/colonists/recruiting) shows the fastest way to get them.

@@ -48,7 +48,7 @@ Ice and soft sand also slow every walk: a colonist takes almost twice as long to
 ## What comes for you
 
 - **Insects.** Sea ice has no mountain, so random infestations never come there. On an ice sheet hives need the air under the rock warm enough, so every room you heat inside a mountain can open the door to them ([where hives appear](/guides/raids/infestations#where-hives-appear)).
-- **Disease** comes a little more than half as often as in a temperate forest, so a doctor and medicine stretch further. On the ice there is no malaria, sleeping sickness, gut worms or muscle parasites; in an extreme desert no malaria or sleeping sickness.
+- **Disease** comes a little more than half as often as in a temperate forest, so a doctor and medicine stretch further ([what a disease takes](/guides/raids/wounds-and-disease#who-wins-the-immunity-race)). On the ice there is no malaria, sleeping sickness, gut worms or muscle parasites; in an extreme desert no malaria or sleeping sickness.
 - **What never comes.** The three biomes skip Royalty's two introduction quests and never grow the anima, polux or harbinger tree ([the biomes](/guides/first-colony/landing-site#the-biomes)); Ideology's Gauranlen pods never sprout on ice.
 
 So an extreme biome trades a richer start for fewer diseases and, on sea ice, no insects at all: a fair trade only once the basins and their power run.

@@ -71,7 +71,7 @@ The nutrient paste dispenser makes its meals without either roll: paste is never
 
 ## Storing food
 
-Food rots at full speed from 10 °C up, slower as it cools, and **not at all below 0 °C**. A freezer only has to stay under zero; going colder only buys room for the heat that comes in each time the door opens.
+Food rots at full speed from 10 °C up, slower as it cools, and **not at all below 0 °C**. A freezer only has to stay under zero ([how many coolers it takes](/guides/first-colony/temperature#coolers-and-the-freezer)); going colder only buys room for the heat that comes in each time the door opens.
 
 At full rotting speed meals last 4 days and nutrient paste less than one, which is why a dispenser makes its paste only when someone eats. Pemmican lasts 70 days, hay 60, and packaged survival meals and kibble never rot; left outdoors they still wear away.
 

@@ -27,7 +27,7 @@ The middle result, as often beaten as not: normal from level 4 to 9, good from 1
 
 ## Getting the skill to 20 and keeping it
 
-A colonist learns **250 experience an hour** of crafting, however fast or slow he works: a slow bench does not slow learning. Passion multiplies it: none ×0.35, one flame ×1, two flames ×1.5. [Fast learner](/database/people/traits#FastLearner) and [too smart](/database/people/traits#TooSmart) add +75 %, Biotech's [fast-learning gene](/database/people/genes#Learning_Fast) +50 %, Royalty's [learning assistant](/guides/colonists/bionics#brain-implants) +20 %, Ideology's neural supercharge +25 %. After 4 000 experience in one day the rest of that day counts at a fifth, so long shifts stop paying after about ten hours with two flames.
+A colonist learns **250 experience an hour** of crafting, however fast or slow he works: a slow bench does not slow learning. [Passion](/guides/first-colony/words#your-people) multiplies it: none ×0.35, one flame ×1, two flames ×1.5. [Fast learner](/database/people/traits#FastLearner) and [too smart](/database/people/traits#TooSmart) add +75 %, Biotech's [fast-learning gene](/database/people/genes#Learning_Fast) +50 %, Royalty's [learning assistant](/guides/colonists/bionics#brain-implants) +20 %, Ideology's neural supercharge +25 %. After 4 000 experience in one day the rest of that day counts at a fifth, so long shifts stop paying after about ten hours with two flames.
 
 Above level 9 a skill fades every day, by the colonist's own level, not counting gene aptitudes:
 

@@ -8,7 +8,7 @@ Goodwill runs from −100 to 100. A faction turns hostile at −75 and an ally a
 
 That gap is goodwill you can spend. Once a faction reaches 75 it stays your ally all the way down to 0, so the 75 points above zero are yours to use. A call costs up to a quarter more than its price while the faction sits above its natural level, so that is about two calls for military aid (25 each) or three or four trade caravans (15 each) before it turns neutral. Win an ally, then spend it on calls for aid in your hardest raids, and top it up with gifts between them.
 
-With Ideology, ideoligions pull factions together or apart: sharing a primary ideoligion adds 10 to a faction's natural level, shared beliefs such as transhumanism or cannibalism 10 each, and clashing ones take 10 to 50; any faction dislikes a supremacist or raider ideoligion by 50.
+With Ideology, [ideoligions](/guides/ideology/ideoligion) pull factions together or apart: sharing a primary ideoligion adds 10 to a faction's natural level, shared beliefs such as transhumanism or cannibalism 10 each, and clashing ones take 10 to 50; any faction dislikes a supremacist or raider ideoligion by 50.
 
 ## What raises goodwill
 
