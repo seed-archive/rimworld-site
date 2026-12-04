@@ -18,7 +18,7 @@ import {
 } from "@/components/database/Craft";
 import { DatabasePage } from "@/components/database/DatabasePage";
 import type { Quality } from "@/components/database/WeaponsPage";
-import type { RecipeData } from "@/lib/rimworld/craft";
+import { type RecipeData, recipeOf } from "@/lib/rimworld/craft";
 
 // One armour piece as the RimWorld generator writes it (`lib/rimworld/armour.json`): armour at normal quality,
 // sharp, blunt, heat, from the worst to the best material it can be made of.
@@ -57,8 +57,6 @@ const TECH_ORDER = [
 const byTechThenSharp = (a: Armour, b: Armour) =>
   TECH_ORDER.indexOf(a.tech ?? "") - TECH_ORDER.indexOf(b.tech ?? "") ||
   a.armourMax[0] - b.armourMax[0];
-const recipe = (book: RecipeData, def: string) =>
-  book.rows.find((r) => r[0] === `thing:${def}`) ?? null;
 
 function ArmourTable({ rows, book }: { rows: Armour[]; book: RecipeData }) {
   const intl = useIntl();
@@ -87,7 +85,10 @@ function ArmourTable({ rows, book }: { rows: Armour[]; book: RecipeData }) {
                   {percent(a.armour[i], a.armourMax[i])}
                 </TableCell>
               ))}
-              <ObtainCell ids={[`thing:${a.def}`]} row={recipe(book, a.def)} />
+              <ObtainCell
+                ids={[`thing:${a.def}`]}
+                row={recipeOf(book, a.def)}
+              />
             </TableRow>
           ))}
         </TableBody>

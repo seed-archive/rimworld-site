@@ -38,6 +38,20 @@ map interface (`worlds`, `tile`, `overlay`, `places`, `point`).
   holds one visibility object for each combination of the switches (`SWITCHED`, keyed by `visibleKey`), so the
   viewer redraws only when a switch changes.
 
+## How close it is to the game
+
+- Under the map, the shared block `components/rimworld/GameMatch` lists every layer the map shows or leaves out
+  (`COLONY_LAYERS` in `lib/rimworld/map-status.ts`) with its status (`MatchStatus`): matches the game's own saves
+  (`TESTED`), computed as the game does but not yet compared (`PORTED`), drawn our own way (`LOOK`), not on the map
+  yet (`OPEN`), and the game version they were checked on (`GAME_VERSION`). Messages: `pages.match.*`. The rows and
+  statuses follow the RimWorld generator's own list of layers; a row changes only when that list does.
+- Once the set's data is in, the page also asks the worker for the tile's feature lines (`globeTileFeatures`, the
+  same lines the globe's tile pane reads; a mutator line ends with the mutator's def name). `uncheckedTile` reads
+  them: a `road` line, or a mutator whose def is in `PORTED_MUTATORS` (the lake, coast, cave, standalone and
+  terrain-only families, less their members already Tested). Either one puts a warning (`pages.map.unchecked.*`) in
+  the panel over the map: one line for the road (the game lays roads across the map, which this map does not draw,
+  and the steps after it may differ) and one a mutator, named by the game's label. A tile with neither shows none.
+
 ## Limits
 
 - Ruins, geysers, the landing pad and the monolith equal the game's on the generator's reference maps of the
