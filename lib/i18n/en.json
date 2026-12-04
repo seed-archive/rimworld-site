@@ -43,7 +43,10 @@
     "home": "Home",
     "database": "Database",
     "armour": "Armour",
-    "recipes": "Recipes",
+    "recipePage": {
+      "crafting": "Crafting",
+      "cooking": "Cooking"
+    },
     "weapons": "Weapons",
     "genes": "Genes",
     "traits": "Traits",
@@ -82,7 +85,8 @@
       "challenges": "Challenges",
       "loot": "Places to loot",
       "visitors": "Visitors and talks",
-      "endings": "Endings"
+      "endings": "Endings",
+      "recipes": "Recipes"
     },
     "tools": "Tools",
     "globe": "Globe",
@@ -234,6 +238,7 @@
     "guidesGroup": "RimWorld guides: {name} — Seed Archive",
     "databaseGroup": "RimWorld database: {name} — Seed Archive",
     "questsGroup": "RimWorld quests: {name} — Seed Archive",
+    "toolsGroup": "RimWorld tools: {name} — Seed Archive",
     "words": "RimWorld words: pawns, raid points, quadrums and more — Seed Archive",
     "easiestStart": "RimWorld easiest start: the Lost Tribe on grassland — Seed Archive",
     "landingSite": "RimWorld landing site: how to choose where to land — Seed Archive",
@@ -1060,19 +1065,46 @@
     },
     "tools": {
       "title": "Tools",
-      "recipesLine": "What each workbench, stove and fabricator makes, with every ingredient of every product.",
+      "group": {
+        "recipes": "What each RimWorld station makes and from what, on two pages, one for food and drink and one for everything else."
+      },
       "recipes": {
-        "title": "Recipes",
-        "meta": "RimWorld recipes by workbench: what each station makes and from what — Seed Archive",
-        "lead": "Every crafting, cooking and production recipe in RimWorld and its DLCs, by the station that makes it. Pick a station; an item's name leads to its own recipe.",
+        "craftingLine": "What every workbench, smithy, tailor and fabricator makes, ingredient by ingredient, with its research and skill.",
+        "cookingLine": "Meals, kibble, pemmican, beer and butchering at the campfire, the stoves, the butcher spot and table, and the brewery.",
+        "crafting": {
+          "title": "Crafting",
+          "meta": "RimWorld crafting recipes by workbench: what each station makes and from what — Seed Archive",
+          "lead": "Every recipe of RimWorld's workbenches, smithies, tailors, fabricators and gestators, with its DLCs. Pick a station, then what you want to make; an item's name opens its whole tree."
+        },
+        "cooking": {
+          "title": "Cooking",
+          "meta": "RimWorld cooking recipes: meals, kibble, beer and butchering by station — Seed Archive",
+          "lead": "Every recipe of RimWorld's campfire, stoves, butcher spot and table and brewery, with its DLCs. Pick a station, then what you want to make; an item's name opens its whole tree."
+        },
         "station": "Station",
+        "want": "What you want to make",
+        "clear": "Clear",
         "head": {
-          "result": "Result",
+          "item": "Item",
           "ingredients": "Ingredients"
         },
-        "nutrition": "{count} nutrition of ",
+        "anyStuff": "Any {stuff}",
+        "nutrition": "Nutrition from {names}",
+        "skillName": {
+          "Artistic": "Artistic",
+          "Cooking": "Cooking",
+          "Crafting": "Crafting",
+          "Intellectual": "Intellectual"
+        },
         "skill": "{skill} {level}",
+        "research": "Research: {research}",
         "work": "{work} work",
+        "quality": "Makes a <link>quality item</link>",
+        "yields": {
+          "ButcherCorpseFlesh": "Meat and leather come by the animal",
+          "ButcherCorpseMechanoid": "What it yields comes by the mechanoid",
+          "SmashCorpseMechanoid": "What it yields comes by the mechanoid"
+        },
         "alsoAt": "also at the {stations}",
         "open": "Its recipe at the {station}"
       },

@@ -137,20 +137,23 @@ export function usePageData(): RecipeData {
 
 // A thing's name after its icon, framed as an inventory slot, when the page
 // has icons; the name alone when it has none. `children` replaces the name.
+// `amount` (a count, or a nutrition) stands on the tile's badge (the
+// portal's docs/crafting.md); a page without icons has no tile, so there it
+// stands before the name.
 export function Thing(props: {
   id: string;
-  count?: number;
+  amount?: string;
   children?: ReactNode;
 }) {
   const data = usePageData();
-  const name = (
-    <>
-      {props.count && props.count !== 1 ? `${props.count} × ` : null}
-      {data.items[props.id]?.label ?? props.id}
-    </>
-  );
+  const label = props.children ?? data.items[props.id]?.label ?? props.id;
   if (!data.icons || !data.sprite) {
-    return <span>{props.children ?? name}</span>;
+    return (
+      <span>
+        {props.amount ? `${props.amount} × ` : null}
+        {label}
+      </span>
+    );
   }
   return (
     <Stack direction="row" spacing={1.5} sx={{ alignItems: "center", my: 0.5 }}>
@@ -158,8 +161,9 @@ export function Thing(props: {
         tile={data.icons[props.id]}
         sprite={data.sprite}
         basePath={BASE_PATH}
+        amount={props.amount}
       />
-      <span>{props.children ?? name}</span>
+      <span>{label}</span>
     </Stack>
   );
 }

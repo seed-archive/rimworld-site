@@ -62,7 +62,7 @@ Tools → Recipes ([recipes.md](recipes.md)).
   (`pages.database.<page>.title`, `.lead`), the footer.
 - Each thing after its icon in the page's sprite (`bookOf` in `lib/rimworld/craft.ts` sends only the names and
   tiles the page shows), and one column, how to get it (`ObtainCell` in `Craft.tsx`): a link to its recipe at the
-  recipe's first station (`recipeHref`, `/tools/recipes?station=…&want=…`) when a recipe makes it; else where it
+  recipe's first station (`recipeHref`, `/tools/recipes/<crafting|cooking>?station=…&want=…`) when a recipe makes it; else where it
   comes from (`sources.json`: traders, factions, places, in a fixed order of kinds), things of one category from the
   same places sharing a row.
 - Sections by DLC in the order the packs came out; what quality does, from the game's quality tables.

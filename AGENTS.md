@@ -14,7 +14,8 @@ The RimWorld section of Seed Archive, to be served at https://seedarchive.gg/rim
     header and index pages of `@seed-archive/ui/menu` through `components/archive/useMenu.ts`. Restart `next dev`
     after adding a page, since the static params are cached.
   - `tools`: `tools/globe` (the planet), `tools/map` (the colony map), `tools/raid-size` (the raid size
-    calculator), `tools/colonist` (the colonist calculator).
+    calculator), `tools/colonist` (the colonist calculator), `tools/recipes` (the Recipes group, its pages
+    `crafting` and `cooking`).
   - At the root: `robots.ts`, `sitemap.ts`, `global-not-found.tsx`.
 - `components`: `archive` (the shared header with the language switcher, the section's footer), `providers` (theme,
   intl in the page's language), `LocaleLink` (next/link in the page's language), `guides`, `database`, `rimworld`

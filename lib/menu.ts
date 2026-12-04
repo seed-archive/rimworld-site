@@ -161,11 +161,19 @@ export const MENU: MenuItem[] = [
         line: "pages.tools.threats",
       },
       { href: "/tools/colonist", id: "archive.doll", line: "pages.tools.doll" },
-      // What is made where (the portal's docs/crafting.md).
+      // What is made where (the portal's docs/crafting.md → The recipe
+      // tool): the Recipes group, its crafting and cooking pages.
       {
-        href: "/tools/recipes",
-        id: "archive.recipes",
-        line: "pages.tools.recipesLine",
+        href: "/tools/recipes/crafting",
+        id: "archive.recipePage.crafting",
+        line: "pages.tools.recipes.craftingLine",
+        group: "recipes",
+      },
+      {
+        href: "/tools/recipes/cooking",
+        id: "archive.recipePage.cooking",
+        line: "pages.tools.recipes.cookingLine",
+        group: "recipes",
       },
     ],
   },
@@ -210,7 +218,7 @@ export const MENU: MenuItem[] = [
 export const itemOf = (href: string) => MENU.find((m) => m.href === href)!;
 
 // An item's groups in menu order, each with its pages; none for an item whose
-// pages have no group (Tools).
+// pages have no group. Tools mixes pages of its own with one group, Recipes.
 export const groupsOf = (href: string) => {
   const pages = itemOf(href).pages.filter((p) => p.group);
   return [...new Set(pages.map((p) => p.group!))].map((group) => ({
