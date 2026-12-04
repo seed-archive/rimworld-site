@@ -43,6 +43,10 @@ export type Research = Named & {
   facilities: Named[];
   prerequisites: string[];
   techprints: number;
+  // Each techprint's market value, and the faction categories whose traders
+  // and rewards hold them.
+  techprintPrice: number;
+  techprintHolders: string[];
   unlocks: Unlock[];
 };
 export type ResearchData = { research: Research[] };
@@ -209,7 +213,20 @@ export function ResearchPage({ data }: { data: ResearchData }) {
                       </TableCell>
                       <TableCell align="right">
                         {r.techprints > 0
-                          ? intl.formatNumber(r.techprints)
+                          ? intl.formatMessage(
+                              { id: "pages.database.research.techprintCell" },
+                              {
+                                count: r.techprints,
+                                price: r.techprintPrice,
+                                holders: intl.formatList(
+                                  r.techprintHolders.map((h) =>
+                                    intl.formatMessage({
+                                      id: `pages.database.research.holders.${h}`,
+                                    }),
+                                  ),
+                                ),
+                              },
+                            )
                           : ""}
                       </TableCell>
                       <TableCell>
