@@ -84,6 +84,7 @@ export const MENU: MenuItem[] = [
     id: "archive.guides",
     href: "/guides",
     pages: [
+      markdownPage("guides", "first-colony", "easiest-start", "easiestStart"),
       markdownPage("guides", "first-colony", "landing-site", "landingSite"),
       markdownPage("guides", "first-colony", "storytellers", "storytellers"),
       markdownPage("guides", "first-colony", "difficulty", "difficulty"),
