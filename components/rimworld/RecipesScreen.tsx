@@ -32,6 +32,7 @@ import {
   type Sheet,
   useCrafting,
 } from "@seed-archive/ui/crafting";
+import { OneOf } from "@seed-archive/ui/one-of";
 import { PageTrail } from "@seed-archive/ui/page-trail";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
@@ -89,39 +90,57 @@ function Named({ id }: { id: string }) {
   );
 }
 
-// One ingredient a line: its icon, its amount, its name. Things that stand
-// for one another are joined by "or"; stuff reads "Any metallic"; a cooking
-// ingredient counts nutrition. Every amount, nutrition too, stands on the
-// tile's badge (`Thing`).
+// One ingredient a line: its icon, its amount, its name. An ingredient that
+// can be any of several things (any meat, any vegetables, the material the
+// player chooses: "Any metallic") is the shared "one of" block (the portal's
+// docs/crafting.md); a cooking ingredient counts nutrition. Every amount,
+// nutrition too, stands on the tile's badge.
 function Ingredients({ row }: { row: RecipeRow }) {
   const intl = useIntl();
   const data = usePageData();
   return row[2].map(([id, count]) => {
     const ids = String(id).split("|");
     const amount = amountOf(Number(count));
-    const names = ids[0].startsWith("stuff:")
-      ? intl.formatMessage(
+    const nameOf = (one: string) =>
+      one.startsWith("stuff:") ? (
+        intl.formatMessage(
           { id: "pages.tools.recipes.anyStuff" },
-          {
-            stuff: intl.formatList(
-              ids.map((one) => data.items[one]?.label ?? one),
-              { type: "disjunction" },
-            ),
-          },
+          { stuff: data.items[one]?.label ?? one },
         )
-      : intl.formatList(
-          ids.map((one) => <Named key={one} id={one} />),
-          { type: "disjunction" },
-        );
+      ) : (
+        <Named id={one} />
+      );
+    const choices = ids.length > 1 || ids[0].startsWith("stuff:");
+    const sprite = data.sprite;
+    if (choices && sprite) {
+      return (
+        <Stack key={String(id)} sx={{ my: 0.5 }}>
+          {row[7] ? (
+            <Typography variant="caption" color="text.secondary">
+              <FormattedMessage id="pages.tools.recipes.inNutrition" />
+            </Typography>
+          ) : null}
+          <OneOf
+            choices={ids.map((one) => ({
+              tile: data.icons?.[one],
+              sprite,
+              basePath: BASE_PATH,
+              amount,
+              name: nameOf(one),
+            }))}
+          />
+        </Stack>
+      );
+    }
     return (
       <Thing key={String(id)} id={ids[0]} amount={amount}>
         {row[7] ? (
           <FormattedMessage
             id="pages.tools.recipes.nutrition"
-            values={{ names }}
+            values={{ names: nameOf(ids[0]) }}
           />
         ) : (
-          names
+          nameOf(ids[0])
         )}
       </Thing>
     );

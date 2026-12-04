@@ -1291,6 +1291,7 @@
         },
         "anyStuff": "Any {stuff}",
         "nutrition": "Nutrition from {names}",
+        "inNutrition": "In nutrition",
         "skillName": {
           "Artistic": "Artistic",
           "Cooking": "Cooking",
