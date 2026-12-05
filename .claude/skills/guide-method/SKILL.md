@@ -1,6 +1,6 @@
 ---
 name: guide-method
-description: How the guides of a game played in one order are written (Valheim's way) - a ledger a chapter the owner reads before any page, one author a page, a fixed check. Use before writing or rewriting a guide of such a game; another game reads it as an example.
+description: How the guides of a game played in one order are written (Valheim's way) - a ledger a chapter written before any page, one author a page, a fixed check. Use before writing or rewriting a guide of such a game; another game reads it as an example.
 ---
 
 <!-- Shared file. Maintained outside this repository; local edits are overwritten. -->
@@ -43,8 +43,9 @@ still could not read past half of the first page. The causes were not in the sen
 4. **Measure from where this reader stands.** A distance is counted from the home of the reader a page is written
    for. A measure taken from the wrong place makes the text invent a reason for it.
 5. **A ledger a chapter**: what the reader has when he arrives, what he does in order, what he has when he leaves.
-   A chapter starts from the previous exit; each event happens once. The owner reads all the ledgers together
-   before any chapter is written.
+   A chapter starts from the previous exit; each event happens once. All the ledgers are written and checked
+   against each other before any chapter is written. The owner's reading is not a step (`working` rule → Never his
+   reading).
 6. **A fact earns its place by a decision of this reader.** A number, table or chart that changes nothing he does
    goes to the page of the player it serves, or stays in a tool. One or two values are a sentence; a table has three
    rows or more of one kind. **A conclusion stands under the data** (the owner, 2026-11-21, first said for No Man's

@@ -1,6 +1,6 @@
 ---
 name: guide-method-open
-description: How the guides of a game without an order are written (No Man's Sky's way) - a page is a decision, each fact has one home page, the owner reads a group's page map first. Use before writing or rewriting a guide of such a game; another game reads it as an example.
+description: How the guides of a game without an order are written (No Man's Sky's way) - a page is a decision, each fact has one home page, a group's page map is written first. Use before writing or rewriting a guide of such a game; another game reads it as an example.
 ---
 
 <!-- Shared file. Maintained outside this repository; local edits are overwritten. -->
@@ -30,10 +30,11 @@ leaves with. That needs a reader whose state is known at every page; here it is 
 | What keeps a thing from being told twice | each event happens once in the ledgers | each fact has one home page; the others link it |
 | "From where the reader stands" | distances from his home | numbers as his own screen prints them |
 | Other ways of playing | pages of their own beside the chapters | groups of their own: each goal is a group or a section |
-| What the owner reads first | the ledgers of all chapters | the page map of a group |
+| What is written first | the ledgers of all chapters | the page map of a group |
 
 Unchanged: one reader and his question, the game written down before it is told, nothing the game already says, a
-fact kept only for a decision, one author a page, a fixed check before the owner reads.
+fact kept only for a decision, one author a page, a fixed check that finishes the page. The owner's reading is never
+a step or a gate (`working` rule → Never his reading).
 
 ## The method
 
@@ -51,7 +52,7 @@ fact kept only for a decision, one author a page, a fixed check before the owner
 5. **The page map instead of the ledgers.** Before a group is written or rewritten, it gets a map in the generator's
    notes: one row a page with its question, its answer in a line, the decision it serves, the facts it is the home
    of, and the pages it relies on. Two pages with the same decision are one page; a page with no decision is a tool,
-   a catalog list, or nothing. The owner reads a group's map before its pages are written.
+   a catalog list, or nothing. A group's map is written and checked before its pages are written.
 6. **The game is written down before it is told.** Every claim is proven in the generator's docs first, with its
    label (`.claude/rules/docs.md`); a page states only what is known. Nothing is claimed because a table would look
    fuller with it.

@@ -9,9 +9,9 @@
 5. **Simplify** — KISS / DRY / YAGNI pass over the whole diff (`kiss-dry-yagni` rule). Re-run the affected checks.
 6. **Approval** — a commit, a push, a merge or a release needs the user's word for it, or the coordinator's (Sessions below). Merge only after it.
 7. **Document** — knowledge notes, ADRs, `AGENTS.md` and package READMEs (`documentation` rule).
-8. **Report** — what changed, the checks run with their outcome, what is left, and every question to the user that is still unanswered (from the repository's `docs/questions.md`, asked again). Follow-ups go to the plan file, not into code. Before the turn ends, the repository's `docs/now.md` is rewritten and its other three session files are brought up to date (`documentation` rule, "The plan file").
+8. **Report** — what changed, the checks run with their outcome, what is left, and every question to the user that is still unanswered (its open `needs-decision` issue, asked again). Follow-ups become issues, not code (`documentation` rule, "Findings and follow-ups are issues").
 
-Problems noticed outside the task's scope are not fixed silently and not dropped: report them and add them to the plan file. A question to the user is not dropped either when it stays unanswered (missed, scrolled away, cannot be answered yet): it goes into the repository's `docs/questions.md` with its date and is asked again (`documentation` rule, "The plan file").
+Problems noticed outside the task's scope are not fixed silently and not dropped: report them and open an issue for each. A question to the user is not dropped either when it stays unanswered (missed, scrolled away, cannot be answered yet): its `needs-decision` issue stays open and it is asked again.
 
 ## Bugs are GitHub issues
 
@@ -21,7 +21,7 @@ Every known bug is a GitHub issue in the repository that owns the fix. The coord
 - A security bug never goes into the issues of a public repository (a site, the portal, the packages): send it to the coordinator, who keeps it in a private repository or a security advisory.
 - **One bug or task, one issue.** No group issues with checklists: a finding with several independent fixes becomes several issues; related issues link each other.
 - The PR that fixes it says `Fixes seed-archive/<repo>#<n>` (or `Fixes #<n>` in the same repository), so the merge closes it. A PR that fixes several issues names each one.
-- The plan file points to the issue instead of repeating its text. Opening an issue is not a go to fix it: the usual rules on who decides still apply.
+- Opening an issue is not a go to fix it: the usual rules on who decides still apply.
 
 ### Two labels on any issue (the owner, 2026-12-03, in every repository)
 
@@ -52,7 +52,7 @@ When something does not fit (a value in the wrong shape, a double conversion, a 
 - Find the cause first: is it our code (and whose: this repository, another package, another session's change) or the technology we use (a library, a framework default)?
 - Fix it at the one place where it belongs: the source of the wrong value, or a single normalizer at the boundary where data enters. Never a second conversion in each consumer.
 - If someone else's change is wrong (another session, a package), decide and put it right, in this repository at once and by a message to the owner for theirs; do not adapt our code to the mistake. Record the decision (an ADR when a reader could take the fix for a mistake).
-- A workaround the user explicitly accepts for now is recorded in the plan file with the real fix it waits for.
+- A workaround the user explicitly accepts for now is recorded in an issue with the real fix it waits for.
 
 ## Fail fast: a quick check before every slow stage
 
@@ -72,6 +72,32 @@ A slow stage must never be the first thing to find an error a quick check finds 
 - Before the first slow stage in a repository, find out which quick variant each tool offers there and use it; if a stage has no quick variant, say so before starting the slow one.
 - In the script that runs the stages (`long-running` rule), the quick checks are the first steps, each with its exit code, and the script stops on the first failing step.
 - Name in the report which quick checks ran before each slow stage.
+
+## Gates: a cheap real test before every expensive step
+
+The owner, 2026-12-05 (seed-archive#80): before an expensive step, a cheap real test that could kill it. Fail fast
+above guards a build against an error; a gate guards an expense against a wrong premise: that the step is needed,
+that it will answer the question, that its input is the right one.
+
+- **What needs a gate**: a long run of a generator (a walk, a big scan, a full cook); downloading a game or other
+  data whole; taking apart a large part of someone else's code or files (a decompile, a dump, a disassembly); an
+  evening of the owner's in the game (saves, trips, screenshots); a multi-agent workflow or a deep analysis. A step
+  of minutes needs none.
+- **Written before the test**, as a GitHub issue labelled `gate` in the repository the step serves, titled
+  `Gate: <the step>`. Its body says:
+  - **Protects**: the step and what it costs (hours, GB, the owner's evening, tokens);
+  - **Test**: the cheapest real test that could kill it (one world, one save, a range of a file, a sample, the
+    game's code or a public source read first);
+  - **Kills it**: the result that stops the step, written before the test is run;
+  - **Forecast**: what the step is expected to give, when a number is expected.
+- **After the test**, the result goes in as a comment with the verdict: **go**, **killed** or **on hold**, and the
+  issue is closed (on hold stays open, labelled `on-hold` too). After the step itself, what it really gave goes in
+  beside the forecast. A forecast that missed stays as it was: the comment says what happened instead.
+- A killed gate is a refuted idea: it also goes into the topical doc's "Ruled out" (`docs` rule).
+- A gate never replaces a decision: a long run still starts only on the owner's word (`generators` rule), and the
+  gate issue is where his word is asked, with the test's result already in it.
+- Closed gates are the log: dated, never rewritten, misses included. Before proposing an expensive step, search the
+  repository's gates (`gh issue list --label gate --state all --search <topic>`).
 
 ## Releases: fix everything first, release once
 
