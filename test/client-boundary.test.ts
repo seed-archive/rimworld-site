@@ -50,13 +50,31 @@ const FLAT = flattenMessages(en);
 
 // The scope of a client component's messages by its folder; a folder not
 // named reads only the shared messages.
-const SCOPES: [string, ClientScope][] = [
-  ["components/database/", ClientScope.DATABASE],
-  ["components/rimworld/", ClientScope.TOOLS],
-  ["components/guides/", ClientScope.GUIDES],
+// A tool's component is listed by file with every scope it is drawn in (the
+// match and the settings' fields on the globe and the map); a tool component
+// not listed fails the test, so a new one names its scope.
+const SCOPES: [string, ClientScope[]][] = [
+  ["components/database/", [ClientScope.DATABASE]],
+  ["components/guides/", [ClientScope.GUIDES]],
+  ["components/rimworld/GlobeScreen.tsx", [ClientScope.GLOBE]],
+  ["components/rimworld/TilePane.tsx", [ClientScope.GLOBE]],
+  ["components/rimworld/TileDetails.tsx", [ClientScope.GLOBE]],
+  ["components/rimworld/MapScreen.tsx", [ClientScope.MAP]],
+  ["components/rimworld/GameMatch/", [ClientScope.GLOBE, ClientScope.MAP]],
+  [
+    "components/rimworld/SettingsFields.tsx",
+    [ClientScope.GLOBE, ClientScope.MAP],
+  ],
+  ["components/rimworld/ThreatsScreen.tsx", [ClientScope.THREATS]],
+  ["components/rimworld/ColonistScreen.tsx", [ClientScope.COLONIST]],
+  ["components/rimworld/RecipesScreen.tsx", [ClientScope.RECIPES]],
+  ["components/rimworld/OldRecipeAddress.tsx", [ClientScope.RECIPES]],
 ];
-const scopeOf = (file: string) =>
-  SCOPES.find(([folder]) => file.startsWith(folder))?.[1];
+const TOOLS = "components/rimworld/";
+// The scopes a client file is drawn in; none for a shared one (the header).
+const scopesOf = (file: string): ClientScope[] | null =>
+  SCOPES.find(([path]) => file.startsWith(path))?.[1] ??
+  (file.startsWith(TOOLS) ? null : []);
 
 const CLIENT_FILES = [...sources("components"), ...sources("lib")].filter(
   isClient,
@@ -114,14 +132,20 @@ describe("the server and client boundary", () => {
   it.each(CLIENT_FILES.map((file) => [file]))(
     "%s gets every message it names",
     (file) => {
-      const scope = scopeOf(file);
+      const scopes = scopesOf(file);
+      expect(scopes).not.toEqual(null);
       // The root's shared messages, and below a section's layout its scope's
-      // merged in (`MessagesProvider`).
-      const messages = {
-        ...sharedMessages("en"),
-        ...(scope ? scopeMessages("en", scope) : {}),
-      };
-      const missing = idsOf(file).filter((id) => !(id in messages));
+      // merged in (`MessagesProvider`), in every scope the file is drawn in.
+      const shared = sharedMessages("en");
+      const missing = (scopes?.length ? scopes : [null]).flatMap((scope) => {
+        const messages = {
+          ...shared,
+          ...(scope ? scopeMessages("en", scope) : {}),
+        };
+        return idsOf(file)
+          .filter((id) => !(id in messages))
+          .map((id) => `${scope}: ${id}`);
+      });
       expect(missing).toEqual([]);
     },
   );
@@ -138,9 +162,23 @@ describe("the messages the browser gets", () => {
 
   it("gives a section its own messages", () => {
     const database = scopeMessages("en", ClientScope.DATABASE);
-    const tools = scopeMessages("en", ClientScope.TOOLS);
+    const recipes = scopeMessages("en", ClientScope.RECIPES);
     expect(database[DATABASE_ONLY]).toEqual(FLAT[DATABASE_ONLY]);
-    expect(DATABASE_ONLY in tools).toEqual(false);
+    expect(DATABASE_ONLY in recipes).toEqual(false);
+  });
+
+  // The colonist calculator's own heading: on its page, not on the globe's
+  // (seed-archive/rimworld-site#183).
+  const COLONIST_ONLY = "pages.doll.title";
+  const GLOBE_ONLY = "pages.globe.title";
+
+  it("gives each tool only its own messages", () => {
+    const globe = scopeMessages("en", ClientScope.GLOBE);
+    const colonist = scopeMessages("en", ClientScope.COLONIST);
+    expect(globe[GLOBE_ONLY]).toEqual(FLAT[GLOBE_ONLY]);
+    expect(COLONIST_ONLY in globe).toEqual(false);
+    expect(colonist[COLONIST_ONLY]).toEqual(FLAT[COLONIST_ONLY]);
+    expect(GLOBE_ONLY in colonist).toEqual(false);
   });
 
   it("sends no shared message twice", () => {
