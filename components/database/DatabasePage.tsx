@@ -9,13 +9,12 @@ import { PageTrail } from "@seed-archive/ui/page-trail";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { ArchiveFooter } from "@/components/archive/ArchiveFooter";
-import { GroupTable } from "@/components/database/Craft";
 import { itemOf } from "@/lib/menu";
-import type { RecipeData } from "@/lib/rimworld/recipe-book";
 
 // A database page's frame: the bar, the trail Home › Database › its group ›
 // the page, its title and lead (`pages.database.<page>.title`, `.lead`), and
-// the footer.
+// the footer. A page without filters renders its table on the server and
+// passes it here as children.
 export function DatabasePage(props: {
   page: string;
   crumb: string;
@@ -62,20 +61,5 @@ export function DatabaseTrail(props: { lang: string; crumb: string }) {
         { name: <FormattedMessage id={props.crumb} /> },
       ]}
     />
-  );
-}
-
-// A crafting group's page: its recipes by DLC.
-export function GroupPage({
-  group,
-  book,
-}: {
-  group: string;
-  book: RecipeData;
-}) {
-  return (
-    <DatabasePage page={group} crumb={`archive.db.${group}`}>
-      <GroupTable book={book} />
-    </DatabasePage>
   );
 }

@@ -1,6 +1,4 @@
-"use client";
-
-import type { FC } from "react";
+import type { FC, ReactNode } from "react";
 import Table from "@mui/material/Table";
 import TableBody from "@mui/material/TableBody";
 import TableCell from "@mui/material/TableCell";
@@ -8,8 +6,9 @@ import TableContainer from "@mui/material/TableContainer";
 import TableHead from "@mui/material/TableHead";
 import TableRow from "@mui/material/TableRow";
 import Typography from "@mui/material/Typography";
-import { FormattedMessage, useIntl } from "react-intl";
+import type { IntlShape } from "react-intl";
 
+import { rich } from "@/components/database/Craft";
 import { DatabasePage } from "@/components/database/DatabasePage";
 import { Picture } from "@/components/database/Picture";
 import type { UniqueRow, UniqueTrait } from "@/lib/rimworld/unique";
@@ -20,6 +19,8 @@ const PREFIX = "pages.database.uniqueWeapons";
 const TARGETS = ["tox", "emp", "incendiary", "paralytic"];
 
 export interface IUniqueWeaponsPageProps {
+  // `serverIntl`: the page renders on the server, its rows sent once as HTML.
+  intl: IntlShape;
   rows: UniqueRow[];
   traits: (UniqueTrait & { def: string; fits: string[] })[];
   labels: Record<string, string>;
@@ -29,11 +30,12 @@ export interface IUniqueWeaponsPageProps {
 // whom, the toxic minigun, every weapon's worst and best roll, and every
 // trait (seed-archive/rimworld-site#14).
 export const UniqueWeaponsPage: FC<IUniqueWeaponsPageProps> = ({
+  intl,
   rows,
   traits,
   labels,
 }) => {
-  const intl = useIntl();
+  const say = (id: string) => intl.formatMessage({ id: `${PREFIX}.${id}` });
   const n = (v: number, digits = 1) =>
     intl.formatNumber(v, { maximumFractionDigits: digits });
   const pct = (v: number) => intl.formatNumber(v, { style: "percent" });
@@ -67,9 +69,7 @@ export const UniqueWeaponsPage: FC<IUniqueWeaponsPageProps> = ({
     <TableHead>
       <TableRow>
         {ids.map((id) => (
-          <TableCell key={id}>
-            <FormattedMessage id={`${PREFIX}.head.${id}`} />
-          </TableCell>
+          <TableCell key={id}>{say(`head.${id}`)}</TableCell>
         ))}
       </TableRow>
     </TableHead>
@@ -77,30 +77,28 @@ export const UniqueWeaponsPage: FC<IUniqueWeaponsPageProps> = ({
   return (
     <DatabasePage page="uniqueWeapons" crumb="archive.db.uniqueWeapons">
       <Typography variant="h5" component="h2" sx={{ mt: 4 }} gutterBottom>
-        <FormattedMessage id={`${PREFIX}.rollTitle`} />
+        {say("rollTitle")}
       </Typography>
-      <Typography gutterBottom>
-        <FormattedMessage id={`${PREFIX}.roll`} />
-      </Typography>
+      <Typography gutterBottom>{say("roll")}</Typography>
       <Typography variant="h5" component="h2" sx={{ mt: 4 }} gutterBottom>
-        <FormattedMessage id={`${PREFIX}.targetTitle`} />
+        {say("targetTitle")}
       </Typography>
       {TARGETS.map((id) => (
         <Typography key={id} gutterBottom>
-          <FormattedMessage
-            id={`${PREFIX}.target.${id}`}
-            values={{ b: (text) => <b>{text}</b> }}
-          />
+          {rich(
+            intl.formatMessage(
+              { id: `${PREFIX}.target.${id}` },
+              { b: (text: ReactNode[]) => <b>{text}</b> },
+            ),
+          )}
         </Typography>
       ))}
       <Typography variant="h5" component="h2" sx={{ mt: 4 }} gutterBottom>
-        <FormattedMessage id={`${PREFIX}.minigunTitle`} />
+        {say("minigunTitle")}
       </Typography>
-      <Typography gutterBottom>
-        <FormattedMessage id={`${PREFIX}.minigun`} />
-      </Typography>
+      <Typography gutterBottom>{say("minigun")}</Typography>
       <Typography variant="h5" component="h2" sx={{ mt: 4 }} gutterBottom>
-        <FormattedMessage id={`${PREFIX}.weaponsTitle`} />
+        {say("weaponsTitle")}
       </Typography>
       <TableContainer sx={{ mb: 3 }}>
         <Table size="small">
@@ -147,7 +145,7 @@ export const UniqueWeaponsPage: FC<IUniqueWeaponsPageProps> = ({
         </Table>
       </TableContainer>
       <Typography variant="h5" component="h2" sx={{ mt: 4 }} gutterBottom>
-        <FormattedMessage id={`${PREFIX}.traitsTitle`} />
+        {say("traitsTitle")}
       </Typography>
       <TableContainer sx={{ mb: 3 }}>
         <Table size="small">
@@ -157,9 +155,8 @@ export const UniqueWeaponsPage: FC<IUniqueWeaponsPageProps> = ({
               <TableRow key={t.def} id={t.def}>
                 <TableCell>{t.label}</TableCell>
                 <TableCell>
-                  {intl.formatList(effects(t), { type: "unit" }) || (
-                    <FormattedMessage id={`${PREFIX}.nothing`} />
-                  )}
+                  {intl.formatList(effects(t), { type: "unit" }) ||
+                    say("nothing")}
                 </TableCell>
                 <TableCell>
                   {intl.formatList(t.fits, { type: "conjunction" })}

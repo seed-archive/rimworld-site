@@ -37,7 +37,7 @@ import { PageTrail } from "@seed-archive/ui/page-trail";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { ArchiveFooter } from "@/components/archive/ArchiveFooter";
-import { CraftingScope, Thing, usePageData } from "@/components/database/Craft";
+import { type CraftScope, Thing } from "@/components/database/Craft";
 import { StyledGroupTable } from "@/components/database/styled";
 import Link from "@/components/LocaleLink";
 import {
@@ -80,8 +80,7 @@ const isButchery = (product: string) => product.startsWith("recipe:");
 const amountOf = (n: number) => String(n);
 
 // A thing's name, opening its card.
-function Named({ id }: { id: string }) {
-  const data = usePageData();
+function Named({ id, data }: { id: string; data: RecipeData }) {
   const { open } = useCrafting();
   return (
     <MuiLink component="button" type="button" onClick={() => open(id)}>
@@ -95,9 +94,8 @@ function Named({ id }: { id: string }) {
 // player chooses: "Any metallic") is the shared "one of" block (the portal's
 // docs/crafting.md); a cooking ingredient counts nutrition. Every amount,
 // nutrition too, stands on the tile's badge.
-function Ingredients({ row }: { row: RecipeRow }) {
-  const intl = useIntl();
-  const data = usePageData();
+function Ingredients({ row, scope }: { row: RecipeRow; scope: CraftScope }) {
+  const { data, intl } = scope;
   return row[2].map(([id, count]) => {
     const ids = String(id).split("|");
     const amount = amountOf(Number(count));
@@ -108,7 +106,7 @@ function Ingredients({ row }: { row: RecipeRow }) {
           { stuff: data.items[one]?.label ?? one },
         )
       ) : (
-        <Named id={one} />
+        <Named id={one} data={data} />
       );
     const choices = ids.length > 1 || ids[0].startsWith("stuff:");
     const sprite = data.sprite;
@@ -133,7 +131,7 @@ function Ingredients({ row }: { row: RecipeRow }) {
       );
     }
     return (
-      <Thing key={String(id)} id={ids[0]} amount={amount}>
+      <Thing key={String(id)} scope={scope} id={ids[0]} amount={amount}>
         {row[7] ? (
           <FormattedMessage
             id="pages.tools.recipes.nutrition"
@@ -149,8 +147,12 @@ function Ingredients({ row }: { row: RecipeRow }) {
 
 // A thing's card (the portal's docs/crafting.md): the shared recipe tree, and
 // a link to its recipe when one makes it.
-function ItemCard(props: { id: string; onClose: () => void }) {
-  const data = usePageData();
+function ItemCard(props: {
+  id: string;
+  data: RecipeData;
+  onClose: () => void;
+}) {
+  const { data } = props;
   const made = data.rows.find((r) => r[0] === props.id);
   return (
     <Dialog open onClose={props.onClose} maxWidth="lg" fullWidth>
@@ -185,9 +187,9 @@ function ItemCard(props: { id: string; onClose: () => void }) {
 // note a line: what a butchering yields, its other stations, its research,
 // its skill and minimum level, its work as the game shows it, its quality,
 // its DLC.
-function Notes({ row, station }: { row: RecipeRow; station: string }) {
-  const intl = useIntl();
-  const data = usePageData();
+function Notes(props: { row: RecipeRow; station: string; scope: CraftScope }) {
+  const { row, station } = props;
+  const { data, intl } = props.scope;
   const label = (def: string) => data.items[`thing:${def}`]?.label ?? def;
   const elsewhere = row[4].filter((b) => b !== station);
   const skill = row[6]
@@ -265,6 +267,7 @@ export function RecipesScreen(props: {
   const { page, stations, data } = props;
   const { lang } = useParams<{ lang: string }>();
   const intl = useIntl();
+  const scope = useMemo(() => ({ data, intl }), [data, intl]);
   const router = useRouter();
   const pathname = usePathname();
   const params = useSearchParams();
@@ -396,49 +399,50 @@ export function RecipesScreen(props: {
             <FormattedMessage id="pages.tools.recipes.clear" />
           </Button>
         </Stack>
-        <CraftingScope data={data}>
-          <CraftingProvider
-            book={book}
-            sheets={sheets}
-            basePath={BASE_PATH}
-            onOpen={setOpen}
-          >
-            <TableContainer>
-              <StyledGroupTable size="small">
-                <TableHead>
-                  <TableRow>
-                    {["item", "ingredients"].map((head) => (
-                      <TableCell key={head}>
-                        <FormattedMessage
-                          id={`pages.tools.recipes.head.${head}`}
-                        />
-                      </TableCell>
-                    ))}
-                  </TableRow>
-                </TableHead>
-                <TableBody>
-                  {rows.map((row) => (
-                    <TableRow key={data.rows.indexOf(row)}>
-                      <TableCell>
-                        <Thing
-                          id={row[0]}
-                          amount={row[1] === 1 ? undefined : amountOf(row[1])}
-                        >
-                          <Named id={row[0]} />
-                        </Thing>
-                        <Notes row={row} station={station} />
-                      </TableCell>
-                      <TableCell>
-                        <Ingredients row={row} />
-                      </TableCell>
-                    </TableRow>
+        <CraftingProvider
+          book={book}
+          sheets={sheets}
+          basePath={BASE_PATH}
+          onOpen={setOpen}
+        >
+          <TableContainer>
+            <StyledGroupTable size="small">
+              <TableHead>
+                <TableRow>
+                  {["item", "ingredients"].map((head) => (
+                    <TableCell key={head}>
+                      <FormattedMessage
+                        id={`pages.tools.recipes.head.${head}`}
+                      />
+                    </TableCell>
                   ))}
-                </TableBody>
-              </StyledGroupTable>
-            </TableContainer>
-            {open ? <ItemCard id={open} onClose={() => setOpen(null)} /> : null}
-          </CraftingProvider>
-        </CraftingScope>
+                </TableRow>
+              </TableHead>
+              <TableBody>
+                {rows.map((row) => (
+                  <TableRow key={data.rows.indexOf(row)}>
+                    <TableCell>
+                      <Thing
+                        scope={scope}
+                        id={row[0]}
+                        amount={row[1] === 1 ? undefined : amountOf(row[1])}
+                      >
+                        <Named id={row[0]} data={data} />
+                      </Thing>
+                      <Notes row={row} station={station} scope={scope} />
+                    </TableCell>
+                    <TableCell>
+                      <Ingredients row={row} scope={scope} />
+                    </TableCell>
+                  </TableRow>
+                ))}
+              </TableBody>
+            </StyledGroupTable>
+          </TableContainer>
+          {open ? (
+            <ItemCard id={open} data={data} onClose={() => setOpen(null)} />
+          ) : null}
+        </CraftingProvider>
       </Container>
       <ArchiveFooter />
     </>

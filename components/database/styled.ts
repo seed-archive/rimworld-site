@@ -1,3 +1,7 @@
+"use client";
+
+// A client module: MUI's `styled` runs in the browser; a server page renders
+// these with its rows as children.
 import Table from "@mui/material/Table";
 import { styled } from "@mui/material/styles";
 

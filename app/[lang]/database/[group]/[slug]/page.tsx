@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-import { GroupPage } from "@/components/database/DatabasePage";
+import { GroupTable } from "@/components/database/Craft";
+import { DatabasePage } from "@/components/database/DatabasePage";
 import { alternates } from "@/lib/alternates";
-import { serverFormat } from "@/lib/i18n/server";
+import { serverFormat, serverIntl } from "@/lib/i18n/server";
 import { itemOf } from "@/lib/menu";
 import {
   bookOf,
@@ -40,14 +41,19 @@ export async function generateMetadata(
 export default async function GroupDatabasePage(
   props: PageProps<"/[lang]/database/[group]/[slug]">,
 ) {
-  const { group, slug } = await props.params;
+  const { lang, group, slug } = await props.params;
   if (!PAGES.some((p) => p.group === group && p.slug === slug)) {
     notFound();
   }
+  // The table renders here, on the server: its rows reach the browser once,
+  // as HTML.
+  const scope = {
+    data: bookOf(groupRows(slug), slug, groupLoose(slug)),
+    intl: serverIntl(lang),
+  };
   return (
-    <GroupPage
-      group={slug}
-      book={bookOf(groupRows(slug), slug, groupLoose(slug))}
-    />
+    <DatabasePage page={slug} crumb={`archive.db.${slug}`}>
+      <GroupTable scope={scope} />
+    </DatabasePage>
   );
 }
