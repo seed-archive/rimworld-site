@@ -54,4 +54,18 @@ describe("the server and client boundary", () => {
     );
     expect(data).toEqual([]);
   });
+
+  // The tables a visitor cannot filter render on the server, so their rows
+  // reach the browser once, as HTML, and never as client props
+  // (seed-archive/rimworld-site#177).
+  it.each([
+    ["components/database/Craft.tsx"],
+    ["components/database/WeaponsPage.tsx"],
+    ["components/database/ArmourPage.tsx"],
+    ["components/database/UniqueWeaponsPage/index.tsx"],
+    ["app/[lang]/database/[group]/[slug]/page.tsx"],
+  ])("%s renders its table on the server", (file) => {
+    const client = isClient(file);
+    expect(client).toEqual(false);
+  });
 });

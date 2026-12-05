@@ -1,19 +1,17 @@
-"use client";
-
 import Table from "@mui/material/Table";
 import TableBody from "@mui/material/TableBody";
 import TableCell from "@mui/material/TableCell";
 import TableContainer from "@mui/material/TableContainer";
 import TableRow from "@mui/material/TableRow";
 import Typography from "@mui/material/Typography";
-import { FormattedMessage, useIntl } from "react-intl";
+import type { IntlShape } from "react-intl";
 
 import {
+  type CraftScope,
   Head,
+  ObtainCell,
   PackSections,
   QualityTable,
-  CraftingScope,
-  ObtainCell,
   Thing,
 } from "@/components/database/Craft";
 import { DatabasePage } from "@/components/database/DatabasePage";
@@ -58,8 +56,8 @@ const byTechThenSharp = (a: Armour, b: Armour) =>
   TECH_ORDER.indexOf(a.tech ?? "") - TECH_ORDER.indexOf(b.tech ?? "") ||
   a.armourMax[0] - b.armourMax[0];
 
-function ArmourTable({ rows, book }: { rows: Armour[]; book: RecipeData }) {
-  const intl = useIntl();
+function ArmourTable({ rows, scope }: { rows: Armour[]; scope: CraftScope }) {
+  const { data: book, intl } = scope;
   const percent = (low: number, high: number) =>
     low === high
       ? intl.formatNumber(low, { style: "percent" })
@@ -68,6 +66,7 @@ function ArmourTable({ rows, book }: { rows: Armour[]; book: RecipeData }) {
     <TableContainer sx={{ mb: 3 }}>
       <Table size="small">
         <Head
+          intl={intl}
           ids={["name", "covers", "sharp", "blunt", "heat"]}
           prefix="pages.database.armour.head"
         />
@@ -75,7 +74,7 @@ function ArmourTable({ rows, book }: { rows: Armour[]; book: RecipeData }) {
           {rows.map((a) => (
             <TableRow key={a.def} id={a.def}>
               <TableCell>
-                <Thing id={`thing:${a.def}`} />
+                <Thing scope={scope} id={`thing:${a.def}`} />
               </TableCell>
               <TableCell>
                 {intl.formatList(a.covers, { type: "conjunction" })}
@@ -86,6 +85,7 @@ function ArmourTable({ rows, book }: { rows: Armour[]; book: RecipeData }) {
                 </TableCell>
               ))}
               <ObtainCell
+                scope={scope}
                 ids={[`thing:${a.def}`]}
                 row={recipeOf(book, a.def)}
               />
@@ -98,44 +98,49 @@ function ArmourTable({ rows, book }: { rows: Armour[]; book: RecipeData }) {
 }
 
 // The database's armour: what quality does first, then a section a DLC, body armour and headgear, each piece with
-// its recipe.
+// its recipe. It renders on the server (`intl` is `serverIntl`): no filter, so
+// the rows reach the browser once, as HTML.
 export function ArmourPage(props: {
+  intl: IntlShape;
   armour: Armour[];
   book: RecipeData;
   quality: Quality;
 }) {
+  const { intl } = props;
+  const scope = { data: props.book, intl };
   return (
     <DatabasePage page="armour" crumb="archive.armour">
-      <QualityTable quality={props.quality} stats={ARMOUR_QUALITY} />
-      <CraftingScope data={props.book}>
-        <PackSections
-          items={[...props.armour].sort(byTechThenSharp)}
-          packOf={(a) => a.pack}
-          render={(pieces) => (
-            <>
-              {[false, true].map((head) => {
-                const rows = pieces.filter(
-                  (a) => a.layers.includes(HEAD_LAYER) === head,
-                );
-                return rows.length ? (
-                  <div key={String(head)}>
-                    <Typography variant="h6" component="h3" gutterBottom>
-                      <FormattedMessage
-                        id={
-                          head
-                            ? "pages.database.armour.headgear"
-                            : "pages.database.armour.body"
-                        }
-                      />
-                    </Typography>
-                    <ArmourTable rows={rows} book={props.book} />
-                  </div>
-                ) : null;
-              })}
-            </>
-          )}
-        />
-      </CraftingScope>
+      <QualityTable
+        intl={intl}
+        quality={props.quality}
+        stats={ARMOUR_QUALITY}
+      />
+      <PackSections
+        intl={intl}
+        items={[...props.armour].sort(byTechThenSharp)}
+        packOf={(a) => a.pack}
+        render={(pieces) => (
+          <>
+            {[false, true].map((head) => {
+              const rows = pieces.filter(
+                (a) => a.layers.includes(HEAD_LAYER) === head,
+              );
+              return rows.length ? (
+                <div key={String(head)}>
+                  <Typography variant="h6" component="h3" gutterBottom>
+                    {intl.formatMessage({
+                      id: head
+                        ? "pages.database.armour.headgear"
+                        : "pages.database.armour.body",
+                    })}
+                  </Typography>
+                  <ArmourTable rows={rows} scope={scope} />
+                </div>
+              ) : null;
+            })}
+          </>
+        )}
+      />
     </DatabasePage>
   );
 }
