@@ -18,7 +18,7 @@ import {
 } from "@/components/database/Craft";
 import { DatabasePage } from "@/components/database/DatabasePage";
 import Link from "@/components/LocaleLink";
-import { type RecipeData, recipeOf } from "@/lib/rimworld/craft";
+import { type RecipeData, recipeOf } from "@/lib/rimworld/recipe-book";
 
 // One weapon as the RimWorld generator writes it (`lib/rimworld/weapons.json`).
 export type Weapon = {

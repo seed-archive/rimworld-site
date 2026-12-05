@@ -22,7 +22,7 @@ The RimWorld section of Seed Archive, to be served at https://seedarchive.gg/rim
   (the planet over the shared globe `@seed-archive/globe`, the colony map over the shared viewer
   `@seed-archive/map`, the game's settings fields, the calculators), `tools` (the Tools index).
 - `lib`: `site.ts` (the section's prefix), `i18n` (messages by language; `locales.ts` the languages, the published
-  ones and the path rule), `alternates.ts` (canonical and hreflang), `content.ts` (Markdown in `content/<lang>/`),
+  ones and the path rule; `server.ts` the server components' formatting, `serverIntl` react-intl's own), `alternates.ts` (canonical and hreflang), `content.ts` (Markdown in `content/<lang>/`),
   `menu.ts` (the header's menu), `rimworld` (palettes; the game's world and map settings, their address and the
   generator's key; the data the generator writes).
 - `docs`: how each feature works, one note a feature, listed in `docs/README.md`.

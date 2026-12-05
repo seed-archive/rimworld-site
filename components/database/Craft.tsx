@@ -18,7 +18,7 @@ import {
   type RecipeData,
   type RecipeRow,
   wantOf,
-} from "@/lib/rimworld/craft";
+} from "@/lib/rimworld/recipe-book";
 import { BASE_PATH } from "@/lib/site";
 
 import { StyledGroupTable } from "./styled";
@@ -183,7 +183,7 @@ export function ObtainCell(props: { ids: string[]; row: RecipeRow | null }) {
   }
   return (
     <TableCell>
-      <Link href={recipeHref(row)}>
+      <Link href={recipeHref(row, data.items)}>
         <FormattedMessage
           id="pages.database.craft.recipeAt"
           values={{
