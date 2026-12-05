@@ -2,10 +2,9 @@
 
 # Long-running commands: in the sandbox, one report at the end
 
-The owner, 2026-12-04: a command that may run longer than a minute (an install, a build, a test suite, a generator's
-run, anything over many repositories) runs inside the sandbox, never in a Terminal panel tab. A tab runs outside the
-sandbox, and every such command then waits on the owner's permission; the progress counter a tab showed told him
-nothing he needed. This replaces the earlier rule of a tab with a live indicator.
+A command that may run longer than a minute (an install, a build, a test suite, a generator's run, anything over
+many repositories) runs inside the sandbox, never in a Terminal panel tab. A tab runs outside the sandbox, and every
+such command then waits on the owner's permission.
 
 ## How a long command runs
 
@@ -25,6 +24,6 @@ nothing he needed. This replaces the earlier rule of a tab with a live indicator
 - **`npm start` / `next start` only when a check needs it** (a redirect, a header, a page the owner asked to see), in
   the sandbox, and stopped when the check is done. If the sandbox does not let the server listen, it is not started
   outside it; the check is reported as not run.
-- **Never `npx` or `sed`** (the owner, 2026-12-04): a project's own script (`npm run …`) or an installed binary
+- **Never `npx` or `sed`**: a project's own script (`npm run …`) or an installed binary
   instead of `npx`; the editor or `jq` instead of `sed`.
 - A long run of a generator (a big scan, a walk, a full cook) starts only on the owner's word (`generators` rule).

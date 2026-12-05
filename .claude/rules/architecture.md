@@ -2,7 +2,7 @@
 
 # Seed Archive: how the games and the site fit together
 
-Decided by the owner on 2026-11-14. The reasons, the rejected alternatives and the costs of every point below are in
+The reasons, the rejected alternatives and the costs of every point below are in
 `seed-archive/docs/architecture.md` (the portal repository, in this folder); read it before proposing to change any of this.
 
 ## The shape
@@ -30,13 +30,13 @@ Seed Archive (seedarchive.gg) is a portal over several games, built as Next.js *
 | `no-mans-sky-site` (was `atlas-archive`) | the No Man's Sky app, `basePath /no-mans-sky` | No Man's Sky session |
 | `seed-archive` | the portal: the architecture docs today, the portal app once a second game has a site | coordinator |
 | `packages` | the shared packages every site installs from GitHub Packages, one monorepo (D19, npm workspaces and Lerna): `@seed-archive/ui` (UI session), `@seed-archive/map` the flat map viewer and `@seed-archive/globe` the globe viewer (map session) | each package its session; the monorepo's setup, coordinator |
-| `map`, `ui` | archived 2026-11-20: moved into `packages` with their history (D19) | — |
+| `map`, `ui` | archived: moved into `packages` with their history (D19) | — |
 | a game's generator and its site | one pair per game, named by the game | that game's session |
 
 A generator and its site stay two repositories: the generator commits straight to `main`, while a site works on `dev`
 and its `main` is the production deploy. In one repository those two branch models collide.
 
-**Branches** (the owner, 2026-11-15): **only generators and `renovate-config` commit to `main`.** Every other
+**Branches**: **only generators and `renovate-config` commit to `main`.** Every other
 repository — each site and the portal — works on `dev`: every change and every pull request, Renovate's included
 (`baseBranchPatterns: ["dev"]`), goes into `dev`. A **release** is the coordinator merging `dev` into `main` on the
 owner's word; Vercel then deploys each app through its Git link to `main`. The steps are in the portal's
@@ -58,17 +58,17 @@ owner's word; Vercel then deploys each app through its Git link to `main`. The s
 
 - **Privacy policy and terms of service are global**: they live in the portal at `/privacy` and `/terms`, without a
   game's prefix. A game's site does not keep its own copy; it links to them with a plain `<a>`.
-- **Release notes are global** (D16, 2026-11-15): one list at `/release-notes` in the portal, newest first, for every
+- **Release notes are global** (D16): one list at `/release-notes` in the portal, newest first, for every
   game and the portal. Each game writes its releases by hand into its own file of the portal,
   `content/release-notes/<slug>.md`, and only that file; the coordinator merges it on the owner's word. A game's site
   keeps no release notes of its own: it redirects its old page and links to the portal's with a plain `<a>`.
-  **One version** (the owner, 2026-11-16): the archive's, `Seed Archive 1.1`; a game keeps no version or release
+  **One version**: the archive's, `Seed Archive 1.1`; a game keeps no version or release
   counter of its own. A game drafts its lines without a number; the coordinator gives the number when the release is
   called (`docs/releases.md`, Version).
-  **Only what a player uses** (the owner, 2026-11-17): a line is written for a changed guide, tool or data, or a guide
+  **Only what a player uses**: a line is written for a changed guide, tool or data, or a guide
   regenerated for a new game version; never for headings, menus, packages, builds or anything else of how the site
   works inside (`docs/releases.md`, What the release notes say).
-  **Only what a player sees as new** (the owner, 2026-12-01): a line names something a visitor sees on the site that
+  **Only what a player sees as new**: a line names something a visitor sees on the site that
   was not there before or now answers differently. No line for finishing work already announced (a translation
   completed after "now reads in Russian…"), for shared components, cards or pages rebuilt inside, or for anything a
   player cannot tell from the page itself. The coordinator writes the lines: a game's session may propose them, and
@@ -79,14 +79,14 @@ owner's word; Vercel then deploys each app through its Git link to `main`. The s
 
 ## Sentry: production only
 
-The owner, 2026-11-15: Sentry runs on the production deploy only, never locally and never on a preview. Its variables
+Sentry runs on the production deploy only, never locally and never on a preview. Its variables
 live only in the Production environment of each Vercel project; no local file of any app (`.env.sample`, `.env*`,
 `.env.sentry-build-plugin`) names Sentry; each Sentry file initialises only when `NEXT_PUBLIC_VERCEL_ENV` is
 `production`. The recipe is the portal's `docs/monitoring.md`.
 
 ## Local ports
 
-The owner, 2026-11-15: Seed Archive develops on ports **in the 5000s**; 3000 belongs to PayPilot and 4000 to Ethberry.
+Seed Archive develops on ports **in the 5000s**; 3000 belongs to PayPilot and 4000 to Ethberry.
 
 Each app takes a ten: `next dev` on its round number, the built app (`next start`) on the next one, and the rest of
 the ten stays free for that app's other servers. **5000 itself is never used**: macOS's AirPlay Receiver

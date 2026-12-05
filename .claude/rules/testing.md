@@ -91,7 +91,7 @@ A failed, interrupted or partially executed test must not affect any following t
 
 ## How test code is written
 
-The user's rule (2026-11-21): tests follow one pattern, as the application code does. A repository's own layout and helpers are in its `.agents/rules/`.
+Tests follow one pattern, as the application code does. A repository's own layout and helpers are in its `.agents/rules/`.
 
 - **Test code is code.** `kiss-dry-yagni` and the language rules apply to it as to the application. A long script-like test, steps copied between files and half-used helpers are rewritten, not extended.
 - **A test body reads as the scenario**: a sequence of named steps and assertions on their results. The mechanics (locators, waits, request shapes, generator calls) live in the steps.

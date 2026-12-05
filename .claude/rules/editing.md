@@ -2,10 +2,9 @@
 
 # Editing files: with the editor, never with a script
 
-The owner, 2026-11-16, after a game's session wrote site pages, i18n JSON and docs through shell heredocs and Python
-scripts: he follows the work through the editor's added and removed lines, and a file written by a command hides
-what changed and what it cost. This holds in every repository of the archive, generators and sites, the portal and
-the map package, and in the archive's shared rules and docs outside them.
+The owner follows the work through the editor's added and removed lines; a file written by a command hides what
+changed and what it cost. This holds in every repository of the archive, generators and sites, the portal and the
+packages, and in the archive's shared rules and docs outside them.
 
 - Every change to a file — code, pages, i18n JSON, docs, configs — is made with the editor (Write or Edit), so the
   owner sees the diff line by line. A large change is several Edit calls, not one rewrite by a script.
