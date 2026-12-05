@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { type Armour, ArmourPage } from "@/components/database/ArmourPage";
 import type { Quality } from "@/components/database/WeaponsPage";
 import { alternates } from "@/lib/alternates";
-import { serverFormat } from "@/lib/i18n/server";
+import { serverFormat, serverIntl } from "@/lib/i18n/server";
 import armour from "@/lib/rimworld/armour.json";
 import { bookOfThings } from "@/lib/rimworld/craft";
 import quality from "@/lib/rimworld/quality.json";
@@ -19,10 +19,14 @@ export async function generateMetadata(
   };
 }
 
-export default function ArmourDatabasePage() {
+export default async function ArmourDatabasePage(
+  props: PageProps<"/[lang]/database/gear/armour">,
+) {
+  const { lang } = await props.params;
   const list = armour as Armour[];
   return (
     <ArmourPage
+      intl={serverIntl(lang)}
       armour={list}
       book={bookOfThings(
         list.map((a) => a.def),

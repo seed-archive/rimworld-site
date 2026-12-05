@@ -6,7 +6,7 @@ import {
   WeaponsPage,
 } from "@/components/database/WeaponsPage";
 import { alternates } from "@/lib/alternates";
-import { serverFormat } from "@/lib/i18n/server";
+import { serverFormat, serverIntl } from "@/lib/i18n/server";
 import { bookOfThings } from "@/lib/rimworld/craft";
 import quality from "@/lib/rimworld/quality.json";
 import weapons from "@/lib/rimworld/weapons.json";
@@ -22,13 +22,17 @@ export async function generateMetadata(
   };
 }
 
-export default function WeaponsDatabasePage() {
+export default async function WeaponsDatabasePage(
+  props: PageProps<"/[lang]/database/gear/weapons">,
+) {
+  const { lang } = await props.params;
   // Odyssey's unique weapons have their own page (unique-weapons), not a row here.
   const list = (weapons as Weapon[]).filter(
     (w) => w.category !== "WeaponsUnique",
   );
   return (
     <WeaponsPage
+      intl={serverIntl(lang)}
       weapons={list}
       book={bookOfThings(
         list.map((w) => w.def),

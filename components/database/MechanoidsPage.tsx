@@ -1,14 +1,9 @@
 "use client";
 
 import TableCell from "@mui/material/TableCell";
-import { FormattedMessage } from "react-intl";
+import { FormattedMessage, useIntl } from "react-intl";
 
-import {
-  CraftingScope,
-  ObtainCell,
-  PackSections,
-  Thing,
-} from "@/components/database/Craft";
+import { ObtainCell, PackSections, Thing } from "@/components/database/Craft";
 import { CreatureTable } from "@/components/database/Creatures";
 import { DatabasePage } from "@/components/database/DatabasePage";
 import { NameFilters, useNameFilter } from "@/components/database/Filters";
@@ -26,44 +21,48 @@ export interface IMechanoidsPageProps {
 // mech a mechanitor makes, else where it comes from).
 export function MechanoidsPage({ mechs, book }: IMechanoidsPageProps) {
   const { control, shown, packs } = useNameFilter(mechs);
+  const intl = useIntl();
+  const scope = { data: book, intl };
   return (
     <DatabasePage page="mechanoids" crumb="archive.db.mechanoids">
       <NameFilters control={control} packs={packs} />
-      <CraftingScope data={book}>
-        <PackSections
-          items={[...shown].sort((a, b) => a.label.localeCompare(b.label))}
-          packOf={(m) => m.pack}
-          render={(rows) => (
-            <CreatureTable
-              creatures={rows}
-              name={(m) => <Thing id={`thing:${m.def}`}>{m.label}</Thing>}
-              extras={[
-                {
-                  key: "bandwidth",
-                  head: (
-                    <FormattedMessage id="pages.database.mechanoids.bandwidth" />
-                  ),
-                  cell: (m) => (
-                    <TableCell align="right">{m.bandwidth}</TableCell>
-                  ),
-                },
-                {
-                  key: "obtain",
-                  head: (
-                    <FormattedMessage id="pages.database.craft.head.obtain" />
-                  ),
-                  cell: (m) => (
-                    <ObtainCell
-                      ids={[`thing:${m.def}`]}
-                      row={recipeOf(book, m.def)}
-                    />
-                  ),
-                },
-              ]}
-            />
-          )}
-        />
-      </CraftingScope>
+      <PackSections
+        intl={intl}
+        items={[...shown].sort((a, b) => a.label.localeCompare(b.label))}
+        packOf={(m) => m.pack}
+        render={(rows) => (
+          <CreatureTable
+            creatures={rows}
+            name={(m) => (
+              <Thing scope={scope} id={`thing:${m.def}`}>
+                {m.label}
+              </Thing>
+            )}
+            extras={[
+              {
+                key: "bandwidth",
+                head: (
+                  <FormattedMessage id="pages.database.mechanoids.bandwidth" />
+                ),
+                cell: (m) => <TableCell align="right">{m.bandwidth}</TableCell>,
+              },
+              {
+                key: "obtain",
+                head: (
+                  <FormattedMessage id="pages.database.craft.head.obtain" />
+                ),
+                cell: (m) => (
+                  <ObtainCell
+                    scope={scope}
+                    ids={[`thing:${m.def}`]}
+                    row={recipeOf(book, m.def)}
+                  />
+                ),
+              },
+            ]}
+          />
+        )}
+      />
     </DatabasePage>
   );
 }
