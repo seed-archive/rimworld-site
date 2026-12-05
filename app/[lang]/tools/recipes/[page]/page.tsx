@@ -5,13 +5,8 @@ import { notFound } from "next/navigation";
 import { RecipesScreen } from "@/components/rimworld/RecipesScreen";
 import { alternates } from "@/lib/alternates";
 import { serverFormat } from "@/lib/i18n/server";
-import {
-  bookOf,
-  pageOfStation,
-  RECIPES,
-  RecipePage,
-  stationsOn,
-} from "@/lib/rimworld/craft";
+import { bookOf, RECIPES, stationsOn } from "@/lib/rimworld/craft";
+import { pageOfStation, RecipePage } from "@/lib/rimworld/recipe-book";
 
 type Props = { params: Promise<{ lang: string; page: string }> };
 

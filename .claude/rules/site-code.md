@@ -10,7 +10,8 @@ paths) in a rule of its own repository.
 - Name every constant: a number with a meaning gets a name and a comment on where it comes from (a game file, the
   game's generator, or "our own choice"). Layout numbers are exempt.
 - A page is a server component and static where it can be; `"use client"` goes on the smallest component that needs
-  it. Data is read on the server; a large client library loads lazily where only one page needs it.
+  it. Data is read on the server; a large client library loads lazily where only one page needs it. The detail,
+  with examples, is the `react` rule → Server and client components.
 - Every form holds its values in React Hook Form. Plain `useState` is for what is not a form's value.
 - Localization on two levels (2026-11-05): every label, button, table head and short string through react-intl and
   `lib/i18n/<locale>.json`; every long text through Markdown in `content/<locale>/`. A generator writes message keys,

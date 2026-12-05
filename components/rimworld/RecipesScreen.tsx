@@ -53,7 +53,7 @@ import {
   type RecipeRow,
   wantOf,
   withStation,
-} from "@/lib/rimworld/craft";
+} from "@/lib/rimworld/recipe-book";
 import { BASE_PATH } from "@/lib/site";
 
 // Tools → Recipes, one page (the portal's docs/crafting.md → The recipe
@@ -162,7 +162,7 @@ function ItemCard(props: { id: string; onClose: () => void }) {
         {made ? (
           <Button
             component={Link}
-            href={recipeHref(made)}
+            href={recipeHref(made, data.items)}
             onClick={props.onClose}
           >
             <FormattedMessage
@@ -270,8 +270,8 @@ export function RecipesScreen(props: {
   const params = useSearchParams();
   const label = (id: string) => data.items[id]?.label ?? id;
   const asked = useMemo(
-    () => formOf(page, data.rows, params.get("station"), params.get("want")),
-    [page, data.rows, params],
+    () => formOf(data, stations, params.get("station"), params.get("want")),
+    [data, stations, params],
   );
   const book = useMemo(() => craftingBook(data), [data]);
   const sheets = useMemo(() => {
@@ -310,11 +310,11 @@ export function RecipesScreen(props: {
 
   // Every change of the form rewrites the address.
   useEffect(() => {
-    const next = addressOf({ station, want });
+    const next = addressOf({ station, want }, data.items);
     if (next.toString() !== params.toString()) {
       router.replace(`${pathname}?${next}`, { scroll: false });
     }
-  }, [station, want, params, pathname, router]);
+  }, [station, want, data.items, params, pathname, router]);
 
   return (
     <>

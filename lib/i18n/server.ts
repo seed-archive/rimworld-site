@@ -1,4 +1,5 @@
 import { flattenMessages } from "@seed-archive/ui/localization";
+import { createIntl } from "react-intl/server";
 
 import { MESSAGES, messagesLocale } from "@/lib/i18n";
 
@@ -7,6 +8,15 @@ import { MESSAGES, messagesLocale } from "@/lib/i18n";
 // nothing more.
 const serverMessages = (lang: string) =>
   flattenMessages(MESSAGES[messagesLocale(lang)]);
+
+// react-intl's formatter for a server component in a language: the same
+// messages as the client's, with ICU and rich-text tags (`<link>`), so a page
+// renders its text on the server instead of becoming a client component.
+export const serverIntl = (lang: string) =>
+  createIntl({
+    locale: messagesLocale(lang),
+    messages: serverMessages(lang),
+  });
 
 export function serverFormat(
   lang: string,

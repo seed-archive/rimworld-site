@@ -18,7 +18,7 @@ import {
 } from "@/components/database/Craft";
 import { DatabasePage } from "@/components/database/DatabasePage";
 import type { Quality } from "@/components/database/WeaponsPage";
-import { type RecipeData, recipeOf } from "@/lib/rimworld/craft";
+import { type RecipeData, recipeOf } from "@/lib/rimworld/recipe-book";
 
 // One armour piece as the RimWorld generator writes it (`lib/rimworld/armour.json`): armour at normal quality,
 // sharp, blunt, heat, from the worst to the best material it can be made of.
