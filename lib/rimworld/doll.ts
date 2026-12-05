@@ -1,9 +1,14 @@
 // The colonist calculator ("the doll"): the game's formulas for a colonist's
 // value, capacities, attacks, armour and comfort, over the data the RimWorld
-// generator writes (`rw doll-data`, `doll.json`). Every formula and number is
-// the game's, as traced in the generator's docs (value, armour by body part,
-// bionics, attacks); the doll's choices of what to show are marked.
+// generator writes (`doll.json`). Every formula and number is the game's, as
+// traced in the generator's docs (value, armour by body part, bionics,
+// attacks); the doll's choices of what to show are marked.
 
+// The calculator imports both tables whole, in the browser, because it
+// computes with all of them: every body part, implant, apparel, stuff,
+// weapon and trait is a choice the visitor can make, and the formulas read
+// their stats by name as the colonist changes (`statMods`, `WORK_STATS`).
+// They are about 13 KB of the page's download after compression.
 import data from "./doll.json";
 import quality from "./quality.json";
 
