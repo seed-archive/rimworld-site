@@ -87,17 +87,28 @@ const isShared = (id: string) =>
   (id.startsWith(ARCHIVE) &&
     !ARCHIVE_SCOPED.some((prefix) => id.startsWith(prefix)));
 
-// The flat messages a provider in the browser gets: the shared ones, and the
-// scope's when a section's layout names one.
-export function clientMessages(
-  lang: string,
-  scope?: ClientScope,
-): Record<string, string> {
-  const prefixes = scope ? SCOPE_PREFIXES[scope] : [];
-  return Object.fromEntries(
+const pick = (lang: string, keep: (id: string) => boolean) =>
+  Object.fromEntries(
     Object.entries(flattenMessages(MESSAGES[messagesLocale(lang)])).filter(
-      ([id]) =>
-        isShared(id) || prefixes.some((prefix) => id.startsWith(prefix)),
+      ([id]) => keep(id),
     ),
   );
-}
+
+// The flat messages the root layout gives the shared `Providers`: what every
+// page's client components read.
+export const sharedMessages = (lang: string): Record<string, string> =>
+  pick(lang, isShared);
+
+// The flat messages a section's layout adds below the root's
+// (`MessagesProvider` of `@seed-archive/ui/localization` merges them in): its
+// scope's namespaces, without the shared ones the root already has.
+export const scopeMessages = (
+  lang: string,
+  scope: ClientScope,
+): Record<string, string> =>
+  pick(
+    lang,
+    (id) =>
+      !isShared(id) &&
+      SCOPE_PREFIXES[scope].some((prefix) => id.startsWith(prefix)),
+  );

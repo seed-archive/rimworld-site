@@ -17,25 +17,26 @@ components read, as props.
 
 ## In the browser
 
-`clientMessages(lang, scope?)` chooses the flat messages a provider gets:
+Two functions choose the flat messages the browser gets:
 
-- **Shared**, on every page: the keys the shared packages read (`MESSAGE_KEYS` of `@seed-archive/ui/localization`),
+- **Shared** (`sharedMessages(lang)`), on every page: the keys the shared packages read (`MESSAGE_KEYS` of `@seed-archive/ui/localization`),
   every `archive.*` message but the guides' diagrams and charts (`ARCHIVE_SCOPED`), and the menu's labels and lines
   (`MENU_IDS`, from `lib/menu.ts`), which the header and the index pages draw.
-- **A scope** (`ClientScope`, its prefixes in `SCOPE_PREFIXES`) adds a section's namespaces:
+- **A scope** (`scopeMessages(lang, scope)`, `ClientScope`, its prefixes in `SCOPE_PREFIXES`) is a section's
+  namespaces, without the shared ids:
   - `DATABASE`: `pages.database.*`.
   - `TOOLS`: the globe, map, match, threats and colonist pages' namespaces, the recipe tool's, the database's craft,
     sources and quality (the recipe screen shares the database's tables), and `settings.*`.
   - `GUIDES`: `archive.guideDiagram.*`.
 
-Who passes them (`components/providers/providers.tsx`, both client components):
+Who passes them:
 
 - The root layout (`app/[lang]/layout.tsx`) and `app/global-not-found.tsx` give the shared messages to `Providers`
-  (the archive's shared providers with `locale` and `messages` props).
+  (`components/providers/providers.tsx`, the archive's shared providers with `locale` and `messages` props).
 - A section's layout (`app/[lang]/database/layout.tsx`, `tools/`, `guides/`, `quests/`, each made by
-  `sectionLayout(scope)` of `components/providers/sectionLayout.tsx`) wraps its pages in `SectionMessages`, react-intl's `IntlProvider` with the shared messages and the section's scope. A nested provider
-  replaces the outer one's messages, so a section's set includes the shared ones (a database page draws the header
-  inside its own frame).
+  `sectionLayout(scope)` of `components/providers/sectionLayout.tsx`) wraps its pages in `MessagesProvider` of
+  `@seed-archive/ui/localization` with its scope's messages. It merges them into the root's intl: the locale, the
+  options and the error handling stay the root's, and no shared message is sent twice.
 
 A section's set is a page's whole need, the messages shown only after a click included: a scope takes whole
 namespaces, not the ids a first render uses.
@@ -45,10 +46,10 @@ namespaces, not the ids a first render uses.
 `test/client-boundary.test.ts`:
 
 - no client file imports the catalogue (`@/lib/i18n`, `@/lib/i18n/server`, `en.json`);
-- every message id a client component names literally is in the set of its folder's scope (`components/database`
-  the Database's, `components/rimworld` the tools', `components/guides` the guides', any other the shared);
-- a section's own message stays out of the shared set and out of another section's, and every section's set holds
-  the shared one.
+- every message id a client component names literally is in the shared set or its folder's scope
+  (`components/database` the Database's, `components/rimworld` the tools', `components/guides` the guides');
+- a section's own message stays out of the shared set and out of another section's, and no scope repeats a shared
+  message.
 
 An id built from a template (`` `pages.doll.${key}` ``) is not checked by name. Its namespace has to be in the scope
 whole.

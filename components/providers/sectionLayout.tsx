@@ -1,11 +1,11 @@
 import type { ReactNode } from "react";
+import { MessagesProvider } from "@seed-archive/ui/localization";
 
-import { SectionMessages } from "@/components/providers/providers";
-import { messagesLocale } from "@/lib/i18n";
-import { ClientScope, clientMessages } from "@/lib/i18n/server";
+import { ClientScope, scopeMessages } from "@/lib/i18n/server";
 
 // A section's layout (a server component): its pages' client components get
-// the shared messages and the section's scope (docs/messages.md).
+// the section's scope merged into the root's shared messages
+// (docs/messages.md).
 export const sectionLayout = (scope: ClientScope) =>
   async function SectionLayout(props: {
     children: ReactNode;
@@ -13,11 +13,8 @@ export const sectionLayout = (scope: ClientScope) =>
   }) {
     const { lang } = await props.params;
     return (
-      <SectionMessages
-        locale={messagesLocale(lang)}
-        messages={clientMessages(lang, scope)}
-      >
+      <MessagesProvider messages={scopeMessages(lang, scope)}>
         {props.children}
-      </SectionMessages>
+      </MessagesProvider>
     );
   };

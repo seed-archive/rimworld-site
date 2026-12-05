@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 import { flattenMessages } from "@seed-archive/ui/localization";
 
 import en from "@/lib/i18n/en.json";
-import { ClientScope, clientMessages } from "@/lib/i18n/server";
+import { ClientScope, scopeMessages, sharedMessages } from "@/lib/i18n/server";
 
 // The `react` rule → Server and client components: a page is a server
 // component, no client component imports the recipe data or the message
@@ -90,7 +90,13 @@ describe("the server and client boundary", () => {
   it.each(CLIENT_FILES.map((file) => [file]))(
     "%s gets every message it names",
     (file) => {
-      const messages = clientMessages("en", scopeOf(file));
+      const scope = scopeOf(file);
+      // The root's shared messages, and below a section's layout its scope's
+      // merged in (`MessagesProvider`).
+      const messages = {
+        ...sharedMessages("en"),
+        ...(scope ? scopeMessages("en", scope) : {}),
+      };
       const missing = idsOf(file).filter((id) => !(id in messages));
       expect(missing).toEqual([]);
     },
@@ -102,22 +108,24 @@ describe("the messages the browser gets", () => {
   const DATABASE_ONLY = "pages.database.genes.title";
 
   it("leaves a section's messages out of the shared ones", () => {
-    const shared = clientMessages("en");
+    const shared = sharedMessages("en");
     expect(DATABASE_ONLY in shared).toEqual(false);
   });
 
   it("gives a section its own messages", () => {
-    const database = clientMessages("en", ClientScope.DATABASE);
-    const tools = clientMessages("en", ClientScope.TOOLS);
+    const database = scopeMessages("en", ClientScope.DATABASE);
+    const tools = scopeMessages("en", ClientScope.TOOLS);
     expect(database[DATABASE_ONLY]).toEqual(FLAT[DATABASE_ONLY]);
     expect(DATABASE_ONLY in tools).toEqual(false);
   });
 
-  it("keeps the shared messages in every section", () => {
-    const shared = Object.keys(clientMessages("en"));
+  it("sends no shared message twice", () => {
+    const shared = sharedMessages("en");
     for (const scope of Object.values(ClientScope)) {
-      const messages = clientMessages("en", scope);
-      expect(shared.filter((id) => !(id in messages))).toEqual([]);
+      const twice = Object.keys(scopeMessages("en", scope)).filter(
+        (id) => id in shared,
+      );
+      expect(twice).toEqual([]);
     }
   });
 });
