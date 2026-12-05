@@ -9,13 +9,20 @@ generator's WebAssembly (`public/wasm/`), in a worker.
 
 - The settings come from the address ([settings.md](settings.md)); the planet is keyed by `planetKey`, so picking
   another tile recomputes nothing but the tile.
+- Every answer of the worker, and the static file below, is a TanStack Query query (the `react` rule → Server
+  data), keyed by what it is computed from (`["globe", <call>, planetKey, coverage, …]`). The generator is a pure
+  function of the key, so a cached answer holds for a new worker. The ground's layers, the rivers, the hills and the
+  hovered tile keep their last answer on screen until the new one is in (`keepPreviousData`); the settlements, the
+  good start layer and the picked tile show only their own key's answer.
 - The ground: the generator's cells (`grid` from the coverage), the ground colours, the depth layer
   (`DEPTH_LAYER`: water darkens over `DEPTH_BANDS` bands to `DEPTH_MAX_ALPHA`) and the pollution layer
   (`POLLUTION_LAYER`, Biotech, `POLLUTION_BANDS` bands).
 - Rivers: `globeLines`, drawn as lines through the tile centres in the shallow water's colour with no outline
   (`RIVER_WIDTHS`, `NARROW`, `BANK`; a mouth from the coastline, `MOUTH_FLARE`).
-- Settlements, roads and landmarks need the factions' tables of the chosen set of DLC: the page fetches
-  `public/globe/factions-<dlc>.bin` once a set and hands it to the worker (`globeFactionData`); then
+- Settlements, roads and landmarks need the factions' tables of the chosen set of DLC: the page reads
+  `public/globe/factions-<dlc>.bin` as a query once a session (`setFileQuery` of `lib/rimworld/globe-sets.ts`; a
+  failed response is an error, not data). It hands the file to the worker once a worker (`handOnce`,
+  `globeFactionData`), inside every query whose answer needs it; then
   `globeTowns`, `globeTownNames`, `globeFactions`, `globeRoads` (the game's road layers, order and colours, each
   road at the game's widths, `ROAD_VISIBLE` of it shown), `globeLandmarkSprites` and `globeLandmarkMasks`
   (Odyssey's landmarks as pictures), `globeOrbitTowns` and `globeOrbitNames` (Odyssey's orbit stations), and
