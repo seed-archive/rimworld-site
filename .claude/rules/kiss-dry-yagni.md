@@ -6,7 +6,7 @@ Applies to every file in every repository. Apply it while writing, then run it a
 
 ## Occam's razor: no new entities
 
-The user's rule (2026-11-19): do not create new entities when what exists is enough.
+Do not create new entities when what exists is enough.
 
 - Before adding anything (a script, a generator, a file, a helper, a dependency, a tool, a config, a build step, a package export), check whether something already in the project, its tools or its standard library does the job, and use that.
 - A new dependency or tool only when nothing existing can do it, and only with the user's yes.
@@ -51,7 +51,7 @@ Do not add placeholders, unused fields, future-provider branches, TODO-only bran
 
 ## No fallbacks nobody asked for
 
-The user's rule (2026-12-05). Fallbacks and fail-safes are written only when the task asks for them.
+Fallbacks and fail-safes are written only when the task asks for them.
 
 - When something is wrong, the code fails explicitly: it throws or returns a typed error.
 - No silent fallback path, no retry, no default value "just in case", no catch that swallows an error and carries on.
@@ -59,7 +59,7 @@ The user's rule (2026-12-05). Fallbacks and fail-safes are written only when the
 
 ## Architecture stays within the task
 
-The user's rule (2026-12-05). The existing structure is not changed unless the task requires it.
+The existing structure is not changed unless the task requires it.
 
 - Do not move, split, merge or rename modules, layers or files, and do not introduce a new pattern, when the task can be done in the structure that is there.
 - An idea for a redesign is recorded as a follow-up issue, not done along the way.

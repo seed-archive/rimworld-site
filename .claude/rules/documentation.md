@@ -100,7 +100,7 @@ Before changing code that an ADR covers, read the ADR. If the change contradicts
 
 ## Findings and follow-ups are issues
 
-The owner, 2026-12-04: there are no session files (`now.md`, `plan.md`, `questions.md`, `missing.md`); the state of the work is the open issues of each repository, and a session resumes from them and `git status` (`working` rule → Resume point).
+There are no session files (`now.md`, `plan.md`, `questions.md`, `missing.md`); the state of the work is the open issues of each repository, and a session resumes from them and `git status` (`working` rule → Resume point).
 
 Open the issue in the same turn you notice it, before you answer. Mentioning it in the reply, telling another session or adding a rule is not a record. A mistake of your own (a missed review finding, a wrong claim, a broken build you let through) is recorded the same way.
 

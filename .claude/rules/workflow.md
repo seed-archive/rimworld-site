@@ -23,7 +23,7 @@ Every known bug is a GitHub issue in the repository that owns the fix. The coord
 - The PR that fixes it says `Fixes seed-archive/<repo>#<n>` (or `Fixes #<n>` in the same repository), so the merge closes it. A PR that fixes several issues names each one.
 - Opening an issue is not a go to fix it: the usual rules on who decides still apply.
 
-### Two labels on any issue (the owner, 2026-12-03, in every repository)
+### Two labels on any issue, in every repository
 
 - **`needs-decision`**: the issue is a question to the owner. Its body says the question in one sentence and the
   options. It waits on his answer; once he answers, the answer goes into the issue and the label comes off.
@@ -75,7 +75,7 @@ A slow stage must never be the first thing to find an error a quick check finds 
 
 ## Gates: a cheap real test before every expensive step
 
-The owner, 2026-12-05 (seed-archive#80): before an expensive step, a cheap real test that could kill it. Fail fast
+Before an expensive step, a cheap real test that could kill it. Fail fast
 above guards a build against an error; a gate guards an expense against a wrong premise: that the step is needed,
 that it will answer the question, that its input is the right one.
 
