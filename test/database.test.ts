@@ -11,7 +11,8 @@ import {
   StageEffectKind,
 } from "@/components/database/DiseasesPage";
 import en from "@/lib/i18n/en.json";
-import { bookOfThings, RECIPES, recipeOf } from "@/lib/rimworld/craft";
+import { bookOfThings, RECIPES } from "@/lib/rimworld/craft";
+import { recipeOf } from "@/lib/rimworld/recipe-book";
 import buildingsFile from "@/lib/rimworld/buildings.json";
 import {
   CreatureKind,

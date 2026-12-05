@@ -12,7 +12,7 @@ import {
 import { CreatureTable } from "@/components/database/Creatures";
 import { DatabasePage } from "@/components/database/DatabasePage";
 import { NameFilters, useNameFilter } from "@/components/database/Filters";
-import { type RecipeData, recipeOf } from "@/lib/rimworld/craft";
+import { type RecipeData, recipeOf } from "@/lib/rimworld/recipe-book";
 import type { Creature } from "@/lib/rimworld/creatures";
 
 export interface IMechanoidsPageProps {

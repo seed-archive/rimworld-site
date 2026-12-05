@@ -4,6 +4,17 @@ What is made where, the archive's standard (the portal's `docs/crafting.md` → 
 recipe the RimWorld generator writes (`lib/rimworld/recipes.json`, through `bookOf` in `lib/rimworld/craft.ts`, with
 the recipes' icon sprite); it computes nothing of the game.
 
+## Server and browser
+
+The recipes are read on the server only. `lib/rimworld/craft.ts` imports the data files (`recipes.json`,
+`sources.json`, the icon tables), so only pages and other server code import it. A page passes its client components
+only what it shows: a `RecipeData` of its rows from `bookOf` or `bookOfThings`, the station list from `stationsOn`,
+or the old-address index from `oldRecipeIndex`. The client components import only `lib/rimworld/recipe-book.ts`: the
+types, the address and form helpers and the tree's book. That module reads no data file, so its helpers take the
+names they need as arguments (`items`, the page's stations). Every station a page's rows name is in that page's
+`items`, so `stationSlug` can always write its address. `test/client-boundary.test.ts` fails when a page or layout is a
+client component, when a client component imports the recipe data, or when `recipe-book.ts` imports a data file.
+
 ## The pages
 
 - `/tools/recipes` (`app/[lang]/tools/recipes/page.tsx`): the Recipes group of Tools, the index of its two pages
@@ -40,7 +51,8 @@ Old addresses still open:
 - `?station=<def>` on either page reads the station by its def (`stationOf`);
 - `/tools/recipes?station=<def>&want=thing:<def>` (either part alone too) moves, in the browser, to the station's page
   with the station and item it named, or, with only `want`, to that item's first recipe (`oldRecipeHref`,
-  `components/rimworld/OldRecipeAddress.tsx`); with neither the group's index stays.
+  `components/rimworld/OldRecipeAddress.tsx`); with neither the group's index stays. The group's page passes it
+  `oldRecipeIndex()`: every station, each product with its stations, and the stations' names.
 
 The Database links each thing it lists to `recipeHref` of the first recipe that makes it: its first station's page,
 that station and the item.

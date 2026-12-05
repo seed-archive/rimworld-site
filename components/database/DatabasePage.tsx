@@ -11,7 +11,7 @@ import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { ArchiveFooter } from "@/components/archive/ArchiveFooter";
 import { GroupTable } from "@/components/database/Craft";
 import { itemOf } from "@/lib/menu";
-import type { RecipeData } from "@/lib/rimworld/craft";
+import type { RecipeData } from "@/lib/rimworld/recipe-book";
 
 // A database page's frame: the bar, the trail Home › Database › its group ›
 // the page, its title and lead (`pages.database.<page>.title`, `.lead`), and

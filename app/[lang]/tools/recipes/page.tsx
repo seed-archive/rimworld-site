@@ -5,6 +5,7 @@ import { IndexPage } from "@/components/archive/IndexPage";
 import { OldRecipeAddress } from "@/components/rimworld/OldRecipeAddress";
 import { alternates } from "@/lib/alternates";
 import { serverFormat } from "@/lib/i18n/server";
+import { oldRecipeIndex } from "@/lib/rimworld/craft";
 
 export async function generateMetadata(
   props: PageProps<"/[lang]/tools/recipes">,
@@ -26,7 +27,7 @@ export default function RecipesGroupPage() {
   return (
     <>
       <Suspense>
-        <OldRecipeAddress />
+        <OldRecipeAddress index={oldRecipeIndex()} />
       </Suspense>
       <IndexPage href="/tools/recipes" />
     </>
