@@ -20,12 +20,7 @@ paths:
 
 ## Server and client components
 
-<<<<<<< HEAD
 In the App Router `"use client"` makes that file **and everything it imports** browser JavaScript: the page's
-=======
-The owner, 2026-12-05, after an audit found it in three sites' home pages and in tools that shipped up to 2 MB of
-JSON. In the App Router `"use client"` makes that file **and everything it imports** browser JavaScript: the page's
->>>>>>> origin/dev
 markup, its libraries, and every JSON file it imports, whole. It is the quickest way to silence "useState only works
 in Client Components", so it is easy to put in the wrong place. The page still works; only the visitor's download
 grows.
