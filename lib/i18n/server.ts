@@ -44,24 +44,29 @@ export const serverFormat = (
 // namespaces besides.
 export enum ClientScope {
   DATABASE = "DATABASE",
-  TOOLS = "TOOLS",
+  GLOBE = "GLOBE",
+  MAP = "MAP",
+  THREATS = "THREATS",
+  COLONIST = "COLONIST",
+  RECIPES = "RECIPES",
   GUIDES = "GUIDES",
 }
 
+// Each tool's page carries only what its screen reads: the globe and the map
+// share the tile card (`pages.globe.*`), the game's match and the settings'
+// fields; the recipe screen uses the database's craft labels.
 const SCOPE_PREFIXES: Record<ClientScope, string[]> = {
   [ClientScope.DATABASE]: ["pages.database."],
-  [ClientScope.TOOLS]: [
+  [ClientScope.GLOBE]: ["pages.globe.", "pages.match.", "settings."],
+  [ClientScope.MAP]: [
+    "pages.map.",
     "pages.globe.",
     "pages.match.",
-    "pages.map.",
-    "pages.threats.",
-    "pages.doll.",
-    "pages.tools.recipes.",
-    "pages.database.craft.",
-    "pages.database.sources.",
-    "pages.database.quality.",
     "settings.",
   ],
+  [ClientScope.THREATS]: ["pages.threats."],
+  [ClientScope.COLONIST]: ["pages.doll.", "settings."],
+  [ClientScope.RECIPES]: ["pages.tools.recipes.", "pages.database.craft."],
   [ClientScope.GUIDES]: ["archive.guideDiagram."],
 };
 

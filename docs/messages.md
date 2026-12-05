@@ -25,15 +25,22 @@ Two functions choose the flat messages the browser gets:
 - **A scope** (`scopeMessages(lang, scope)`, `ClientScope`, its prefixes in `SCOPE_PREFIXES`) is a section's
   namespaces, without the shared ids:
   - `DATABASE`: `pages.database.*`.
-  - `TOOLS`: the globe, map, match, threats and colonist pages' namespaces, the recipe tool's, the database's craft,
-    sources and quality (the recipe screen shares the database's tables), and `settings.*`.
+  - one scope a tool, each with only what its screen reads:
+    - `GLOBE`: `pages.globe.*`, `pages.match.*`, `settings.*`;
+    - `MAP`: `pages.map.*` and the globe's tile card, match and settings;
+    - `THREATS`: `pages.threats.*`;
+    - `COLONIST`: `pages.doll.*`, `settings.*`;
+    - `RECIPES`: `pages.tools.recipes.*`, `pages.database.craft.*`.
+
+    The Tools index carries only the shared set.
   - `GUIDES`: `archive.guideDiagram.*`.
 
 Who passes them:
 
 - The root layout (`app/[lang]/layout.tsx`) and `app/global-not-found.tsx` give the shared messages to `Providers`
   (`components/providers/providers.tsx`, the archive's shared providers with `locale` and `messages` props).
-- A section's layout (`app/[lang]/database/layout.tsx`, `tools/`, `guides/`, `quests/`, each made by
+- A section's layout (`app/[lang]/database/layout.tsx`, each tool's `tools/<tool>/layout.tsx`, `guides/`,
+  `quests/`, each made by
   `sectionLayout(scope)` of `components/providers/sectionLayout.tsx`) wraps its pages in `MessagesProvider` of
   `@seed-archive/ui/localization` with its scope's messages. It merges them into the root's intl: the locale, the
   options and the error handling stay the root's, and no shared message is sent twice.
@@ -47,7 +54,8 @@ namespaces, not the ids a first render uses.
 
 - no client file imports the catalogue (`@/lib/i18n`, `@/lib/i18n/server`, `en.json`);
 - every message id a client component names literally is in the shared set or its folder's scope
-  (`components/database` the Database's, `components/rimworld` the tools', `components/guides` the guides');
+  (`components/database` the Database's, `components/guides` the guides'); a tool's component is listed by file
+  with every tool scope it is drawn in, and one not listed fails;
 - a section's own message stays out of the shared set and out of another section's, and no scope repeats a shared
   message.
 
