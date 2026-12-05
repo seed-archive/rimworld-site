@@ -18,11 +18,12 @@ The RimWorld section of Seed Archive, to be served at https://seedarchive.gg/rim
     `crafting` and `cooking`).
   - At the root: `robots.ts`, `sitemap.ts`, `global-not-found.tsx`.
 - `components`: `archive` (the shared header with the language switcher, the section's footer), `providers` (theme,
-  intl in the page's language), `LocaleLink` (next/link in the page's language), `guides`, `database`, `rimworld`
+  intl in the page's language, a section's messages; `docs/messages.md`), `LocaleLink` (next/link in the page's language), `guides`, `database`, `rimworld`
   (the planet over the shared globe `@seed-archive/globe`, the colony map over the shared viewer
   `@seed-archive/map`, the game's settings fields, the calculators), `tools` (the Tools index).
 - `lib`: `site.ts` (the section's prefix), `i18n` (messages by language; `locales.ts` the languages, the published
-  ones and the path rule; `server.ts` the server components' formatting, `serverIntl` react-intl's own), `alternates.ts` (canonical and hreflang), `content.ts` (Markdown in `content/<lang>/`),
+  ones and the path rule; `server.ts` the server components' formatting, `serverIntl` react-intl's own, and
+  `clientMessages` the subset the browser gets), `alternates.ts` (canonical and hreflang), `content.ts` (Markdown in `content/<lang>/`),
   `menu.ts` (the header's menu), `rimworld` (palettes; the game's world and map settings, their address and the
   generator's key; the data the generator writes).
 - `docs`: how each feature works, one note a feature, listed in `docs/README.md`.

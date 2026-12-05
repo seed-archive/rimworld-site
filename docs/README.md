@@ -15,3 +15,4 @@ the site never builds; the WebAssembly it ships is that generator's, built elsew
 | [database.md](database.md)           | The database pages (`/database/…`)                                        |
 | [recipes.md](recipes.md)             | Tools → Recipes (`/tools/recipes`): crafting and cooking, by station      |
 | [guides.md](guides.md)               | The guides and quests (`/guides/…`, `/quests/…`) and the menu             |
+| [messages.md](messages.md)           | Messages on the server and the subsets each section sends the browser     |

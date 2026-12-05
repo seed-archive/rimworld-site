@@ -2,9 +2,15 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
+import { flattenMessages } from "@seed-archive/ui/localization";
+
+import en from "@/lib/i18n/en.json";
+import { ClientScope, clientMessages } from "@/lib/i18n/server";
+
 // The `react` rule → Server and client components: a page is a server
-// component, and no client component imports the recipe data to read a part
-// of it (seed-archive/rimworld-site#165, #166).
+// component, no client component imports the recipe data or the message
+// catalogue to read a part of it, and the browser gets only the messages its
+// components read (seed-archive/rimworld-site#165, #166, #168).
 
 // Every source file under a folder of the site.
 function sources(dir: string): string[] {
@@ -20,14 +26,41 @@ const isClient = (file: string) =>
 const importsOf = (file: string) =>
   [...readFileSync(file, "utf8").matchAll(/from "([^"]+)"/g)].map((m) => m[1]);
 
-// The recipe data: the module that reads it and the files it reads.
-const RECIPE_DATA = [
+// What only the server reads: the recipe data (the module that reads it and
+// its files) and the message catalogue (the modules that import it and the
+// file itself).
+const SERVER_DATA = [
   /^@\/lib\/rimworld\/craft$/,
   /^@\/lib\/rimworld\/recipes\.json$/,
   /^@\/lib\/rimworld\/sources\.json$/,
+  /^@\/lib\/i18n$/,
+  /^@\/lib\/i18n\/server$/,
+  /\/i18n\/en\.json$/,
 ];
-const isRecipeData = (path: string) =>
-  RECIPE_DATA.some((pattern) => pattern.test(path));
+const isServerData = (path: string) =>
+  SERVER_DATA.some((pattern) => pattern.test(path));
+
+// The message ids a file names literally (`id="…"`, `id: "…"`); ids built
+// from a template are left out.
+const idsOf = (file: string) =>
+  [...readFileSync(file, "utf8").matchAll(/\bid[=:]\s*"([a-zA-Z][\w.]*)"/g)]
+    .map((m) => m[1])
+    .filter((id) => id in FLAT);
+const FLAT = flattenMessages(en);
+
+// The scope of a client component's messages by its folder; a folder not
+// named reads only the shared messages.
+const SCOPES: [string, ClientScope][] = [
+  ["components/database/", ClientScope.DATABASE],
+  ["components/rimworld/", ClientScope.TOOLS],
+  ["components/guides/", ClientScope.GUIDES],
+];
+const scopeOf = (file: string) =>
+  SCOPES.find(([folder]) => file.startsWith(folder))?.[1];
+
+const CLIENT_FILES = [...sources("components"), ...sources("lib")].filter(
+  isClient,
+);
 
 describe("the server and client boundary", () => {
   it.each(
@@ -39,19 +72,52 @@ describe("the server and client boundary", () => {
     expect(client).toEqual(false);
   });
 
-  it.each(
-    [...sources("components"), ...sources("lib")]
-      .filter(isClient)
-      .map((file) => [file]),
-  )("%s imports no recipe data", (file) => {
-    const data = importsOf(file).filter(isRecipeData);
-    expect(data).toEqual([]);
-  });
+  it.each(CLIENT_FILES.map((file) => [file]))(
+    "%s imports no server-only data",
+    (file) => {
+      const data = importsOf(file).filter(isServerData);
+      expect(data).toEqual([]);
+    },
+  );
 
   it("keeps the recipes' browser module free of data files", () => {
     const data = importsOf("lib/rimworld/recipe-book.ts").filter(
-      (path) => isRecipeData(path) || path.endsWith(".json"),
+      (path) => isServerData(path) || path.endsWith(".json"),
     );
     expect(data).toEqual([]);
+  });
+
+  it.each(CLIENT_FILES.map((file) => [file]))(
+    "%s gets every message it names",
+    (file) => {
+      const messages = clientMessages("en", scopeOf(file));
+      const missing = idsOf(file).filter((id) => !(id in messages));
+      expect(missing).toEqual([]);
+    },
+  );
+});
+
+describe("the messages the browser gets", () => {
+  // A Database page's own heading: not shared, in the Database's scope only.
+  const DATABASE_ONLY = "pages.database.genes.title";
+
+  it("leaves a section's messages out of the shared ones", () => {
+    const shared = clientMessages("en");
+    expect(DATABASE_ONLY in shared).toEqual(false);
+  });
+
+  it("gives a section its own messages", () => {
+    const database = clientMessages("en", ClientScope.DATABASE);
+    const tools = clientMessages("en", ClientScope.TOOLS);
+    expect(database[DATABASE_ONLY]).toEqual(FLAT[DATABASE_ONLY]);
+    expect(DATABASE_ONLY in tools).toEqual(false);
+  });
+
+  it("keeps the shared messages in every section", () => {
+    const shared = Object.keys(clientMessages("en"));
+    for (const scope of Object.values(ClientScope)) {
+      const messages = clientMessages("en", scope);
+      expect(shared.filter((id) => !(id in messages))).toEqual([]);
+    }
   });
 });
