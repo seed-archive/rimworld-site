@@ -9,10 +9,14 @@ map interface (`worlds`, `tile`, `overlay`, `places`, `point`).
 
 - The settings come from the address ([settings.md](settings.md)); the map is keyed by `generatorKey`, so the
   tile and the map size choose it. A change of a field rewrites the address.
-- For the chosen set of DLC the page fetches two static files once, `public/globe/factions-<dlc>.bin` (the world's
-  factions step, from which the tile's mutators come) and `public/globe/colony-<dlc>.bin` (the colony map's
-  tables: biomes, mutators, ores, terrains, the ruins' buildings and floors), and hands them to the worker
-  (`globeFactionData`, `colonyData`).
+- For the chosen set of DLC the page reads two static files as TanStack Query queries, once a session
+  (`setFileQuery` of `lib/rimworld/globe-sets.ts`): `public/globe/factions-<dlc>.bin` (the world's factions step,
+  from which the tile's mutators come) and `public/globe/colony-<dlc>.bin` (the colony map's tables: biomes,
+  mutators, ores, terrains, the ruins' buildings and floors). It hands them to the worker once a worker
+  (`handOnce`; `globeFactionData`, `colonyData`).
+- The worker's answers are queries too, keyed by `generatorKey`, coverage, tile and set: the tile's biome
+  (`globeCell`), and the map's world, places and the tile's feature lines. The last answer stays on screen until
+  the new one is in (`keepPreviousData`), so the viewer keeps its world while a new tile is computed.
 - The generator then makes the map as the game does, step by step: elevation and fertility, the mutators that
   shape them, rock and roofs, ore lumps, terrain, the ruins (the simple ruins, the ancient utility building, the
   Ancient Danger's rect), the steam geysers, and after them the mechanoid remains' drop beacon, the

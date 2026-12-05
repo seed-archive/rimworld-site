@@ -87,6 +87,17 @@ describe("the server and client boundary", () => {
     expect(data).toEqual([]);
   });
 
+  // The browser reads server data only through TanStack Query: a component
+  // never fetches itself; a query module (`lib/`) does, inside a `queryFn`
+  // (seed-archive/rimworld-site#181).
+  it.each(CLIENT_FILES.map((file) => [file]))(
+    "%s fetches nothing itself",
+    (file) => {
+      const fetches = readFileSync(file, "utf8").includes("fetch(");
+      expect(fetches).toEqual(false);
+    },
+  );
+
   // The tables a visitor cannot filter render on the server, so their rows
   // never reach the browser as client props (seed-archive/rimworld-site#177).
   it.each([

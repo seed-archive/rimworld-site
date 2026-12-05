@@ -1,7 +1,8 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { useForm, useWatch } from "react-hook-form";
+import { keepPreviousData, useQuery } from "@tanstack/react-query";
 import dynamic from "next/dynamic";
 import Link from "@/components/LocaleLink";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
@@ -16,7 +17,7 @@ import Switch from "@mui/material/Switch";
 import Typography from "@mui/material/Typography";
 import { FormattedMessage, useIntl } from "react-intl";
 import type { Card } from "@seed-archive/map/card";
-import { MapClient, type World } from "@seed-archive/map/client";
+import { MapClient } from "@seed-archive/map/client";
 import type { Marker, Overlay } from "@seed-archive/map/viewer";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
@@ -31,7 +32,7 @@ import {
   TEMPLE_LAYER,
   TERRAIN_PALETTE,
 } from "@/lib/rimworld/palette";
-import { BASE_PATH } from "@/lib/site";
+import { handOnce, SetFile, setFileQuery } from "@/lib/rimworld/globe-sets";
 import {
   generatorKey,
   readSettings,
@@ -83,21 +84,21 @@ const DOTS = [
   { radius: 7, fill: "#e6963c" },
 ];
 
-// The two static files the generator writes for a set of DLC: the world's
-// factions step (the tile's mutators come from it) and the colony map's tables.
-async function loadSet(client: MapClient, dlc: number): Promise<void> {
-  const bytes = async (name: string) =>
-    new Uint8Array(
-      await (
-        await fetch(`${BASE_PATH}/globe/${name}-${dlc}.bin`)
-      ).arrayBuffer(),
-    );
-  const [factions, colony] = await Promise.all([
-    bytes("factions"),
-    bytes("colony"),
-  ]);
-  await client.call<boolean>("globeFactionData", [dlc, factions]);
-  await client.call<boolean>("colonyData", [dlc, colony]);
+// A set of DLC's two files (`setFileQuery`) handed to the generator once a
+// client (`handOnce`): the world's factions step (the tile's mutators come
+// from it) and the colony map's tables.
+async function handSet(
+  client: MapClient,
+  dlc: number,
+  factions: Uint8Array,
+  colony: Uint8Array,
+): Promise<void> {
+  await handOnce(client, SetFile.FACTIONS, dlc, () =>
+    client.call<boolean>("globeFactionData", [dlc, factions]),
+  );
+  await handOnce(client, SetFile.COLONY, dlc, () =>
+    client.call<boolean>("colonyData", [dlc, colony]),
+  );
 }
 
 function moduleUrl(): string {
@@ -126,11 +127,6 @@ export function MapScreen() {
   const query = settingsQuery(settings);
 
   const [client, setClient] = useState<MapClient | null>(null);
-  const [worlds, setWorlds] = useState<World[]>([]);
-  const [markers, setMarkers] = useState<Marker[]>([]);
-  const [biome, setBiome] = useState<number | null>(null);
-  // The tile's feature lines, one array a line (the globe's tile features).
-  const [features, setFeatures] = useState<string[][]>([]);
   const palette = useMemo(() => rgba(TERRAIN_PALETTE), []);
 
   useEffect(() => {
@@ -150,56 +146,74 @@ export function MapScreen() {
   const tile = settings.tile;
   const coverage = settings.coverage;
   const dlc = settings.dlc;
-  const loadedSets = useRef<Record<number, Promise<void>>>({});
-  useEffect(() => {
-    if (!client || tile === null) {
-      return;
-    }
-    let live = true;
-    client
-      .call<Float64Array>("globeCell", [key, coverage, tile])
-      .then((cell) => live && setBiome(cell[0] ?? null));
-    // The map is drawn once its set's data is in: the viewer mounts on the
-    // world, so it never asks for tiles before.
-    (loadedSets.current[dlc] ??= loadSet(client, dlc))
-      .then(() =>
-        Promise.all([
-          client.worlds(key),
-          client.places(key, 0),
-          client.call<string>("globeTileFeatures", [key, coverage, tile]),
-        ]),
-      )
-      .then(([w, raw, f]) => {
-        if (!live) {
-          return;
-        }
-        setFeatures(f ? f.split("\n").map((l) => l.split("\t")) : []);
-        const out: Marker[] = [];
-        for (let i = 0; i + 3 <= raw.length; i += 3) {
-          const [kind, x, y] = raw.slice(i, i + 3);
-          out.push({
-            layer: "places",
-            x,
-            y,
-            card: {
-              title: t(`pages.map.places.${PLACE_KINDS[kind]}`),
-              meta: `x ${Math.floor(x)}, z ${Math.floor(y)}`,
-              lines: kind === 1 ? [t("pages.map.templeNote")] : [],
-            },
-            dot: DOTS[kind],
-          });
-        }
-        setMarkers(out);
-        setWorlds(w);
+  const factions = useQuery(setFileQuery(SetFile.FACTIONS, dlc)).data;
+  const colony = useQuery(setFileQuery(SetFile.COLONY, dlc)).data;
+  // Every answer of the generator is a query (the `react` rule → Server
+  // data), keyed by what it is computed from; the last one stays on screen
+  // until the new one is in.
+  const asked = client !== null && tile !== null;
+  const biome =
+    useQuery({
+      queryKey: ["map", "cell", key, coverage, tile],
+      queryFn: async () => {
+        const cell = await client!.call<Float64Array>("globeCell", [
+          key,
+          coverage,
+          tile!,
+        ]);
+        return cell[0] ?? null;
+      },
+      enabled: asked,
+      placeholderData: keepPreviousData,
+    }).data ?? null;
+  // The map is drawn once its set's data is in: the viewer mounts on the
+  // world, so it never asks for tiles before.
+  const colonyRead = useQuery({
+    queryKey: ["map", "colony", key, coverage, tile, dlc],
+    queryFn: async () => {
+      await handSet(client!, dlc, factions!, colony!);
+      const [worlds, places, lines] = await Promise.all([
+        client!.worlds(key),
+        client!.places(key, 0),
+        client!.call<string>("globeTileFeatures", [key, coverage, tile!]),
+      ]);
+      return { worlds, places, lines };
+    },
+    enabled: asked && factions !== undefined && colony !== undefined,
+    placeholderData: keepPreviousData,
+  }).data;
+  // The tile's feature lines, one array a line (the globe's tile features).
+  const features = useMemo(
+    () =>
+      colonyRead?.lines
+        ? colonyRead.lines.split("\n").map((l) => l.split("\t"))
+        : [],
+    [colonyRead],
+  );
+  const markers = useMemo(() => {
+    const raw = colonyRead?.places ?? new Float32Array();
+    const out: Marker[] = [];
+    for (let i = 0; i + 3 <= raw.length; i += 3) {
+      const [kind, x, y] = raw.slice(i, i + 3);
+      out.push({
+        layer: "places",
+        x,
+        y,
+        card: {
+          title: t(`pages.map.places.${PLACE_KINDS[kind]}`),
+          meta: `x ${Math.floor(x)}, z ${Math.floor(y)}`,
+          lines: kind === 1 ? [t("pages.map.templeNote")] : [],
+        },
+        dot: DOTS[kind],
       });
-    return () => {
-      live = false;
-    };
-  }, [client, key, coverage, tile, dlc, t]);
+    }
+    return out;
+  }, [colonyRead, t]);
 
+  const firstWorld = colonyRead?.worlds[0];
   const world = useMemo(
-    () => (worlds[0] ? { index: 0, bounds: worlds[0] } : null),
-    [worlds],
+    () => (firstWorld ? { index: 0, bounds: firstWorld } : null),
+    [firstWorld],
   );
 
   const describe = useCallback(

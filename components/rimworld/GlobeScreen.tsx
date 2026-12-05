@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useForm, useWatch } from "react-hook-form";
+import { keepPreviousData, useQuery } from "@tanstack/react-query";
 import Link from "@/components/LocaleLink";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import Box from "@mui/material/Box";
@@ -28,6 +29,7 @@ import { Glow } from "@seed-archive/globe-atmosphere/glow";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { GameMatch } from "@/components/rimworld/GameMatch";
+import { handOnce, SetFile, setFileQuery } from "@/lib/rimworld/globe-sets";
 import { GLOBE_LAYERS } from "@/lib/rimworld/map-status";
 import {
   CARD,
@@ -289,6 +291,63 @@ const FEATURE_LABEL_MIN = 10;
 const FEATURE_LABEL_PER_TILE = 0.25;
 const FEATURE_LABEL_MAX = 20;
 type WorldLabel = { name: string; lat: number; lon: number; span: number };
+
+// The settlements, roads, landmarks, orbit stations and named features of a
+// world, from the generator's answers (the factions step's `globe*` calls).
+function settle(
+  at: Float64Array,
+  names: string,
+  factions: string,
+  roads: Uint32Array,
+  landmarks: Float32Array,
+  hillQuads: Float32Array,
+  masks: Float32Array,
+  orbitAt: Float64Array,
+  orbitNames: string,
+  featureLines: string,
+) {
+  const townNames = names.split("\n");
+  // def, name, icon, colour, one faction a line.
+  const factionRows = factions.split("\n").map((l) => l.split("\t"));
+  const towns: Town[] = [];
+  for (let i = 0; i * TOWN_NUMBERS < at.length; i++) {
+    const k = i * TOWN_NUMBERS;
+    const row = factionRows[at[k + 1]] ?? [];
+    towns.push({
+      name: townNames[i],
+      faction: row[1] ?? "",
+      icon: row[2] ?? "",
+      color: row[3] ?? TOWN_DOT.fill,
+      lat: at[k + 3],
+      lon: at[k + 4],
+    });
+  }
+  const stationNames = orbitNames.split("\n");
+  const orbit: Town[] = [];
+  for (let i = 0; i * ORBIT_NUMBERS < orbitAt.length; i++) {
+    const k = i * ORBIT_NUMBERS;
+    const row = factionRows[orbitAt[k]] ?? [];
+    orbit.push({
+      name: stationNames[i],
+      faction: row[1] ?? "",
+      icon: row[2] ?? "",
+      color: row[3] ?? TOWN_DOT.fill,
+      lat: orbitAt[k + 1],
+      lon: orbitAt[k + 2],
+    });
+  }
+  // kind, name, latitude, longitude, span, one feature a line.
+  const features: WorldLabel[] = featureLines
+    .split("\n")
+    .filter(Boolean)
+    .map((l) => {
+      const [, name, lat, lon, span] = l.split("\t");
+      return { name, lat: Number(lat), lon: Number(lon), span: Number(span) };
+    });
+  // The hills again: a landmark's tile has none (Odyssey), known once the
+  // factions step ran.
+  return { towns, roads, landmarks, hillQuads, masks, orbit, features };
+}
 const escapeHtml = (text: string) =>
   text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const featureLabel = (label: WorldLabel) => {
@@ -519,9 +578,6 @@ export function GlobeScreen() {
   const [initial] = useState(() => readSettings(params));
   const [client, setClient] = useState<CellsClient | null>(null);
   const [seed, setSeed] = useState(initial.seed);
-  const [ground, setGround] = useState<Uint8Array | null>(null);
-  const [depth, setDepth] = useState<Uint8Array | null>(null);
-  const [pollution, setPollution] = useState<Uint8Array | null>(null);
   // The one switch (the owner, 2026-11-27: "the art, ours or Ludeon's, and no
   // other switches"): the game's pictures, or ours.
   const [ownArt, setOwnArt] = useState(false);
@@ -531,43 +587,13 @@ export function GlobeScreen() {
   const [orbitView, setOrbitView] = useState(false);
   const [dayNight, setDayNight] = useState(false);
   const [goodStart, setGoodStart] = useState(false);
-  // The good start layer with the world it was computed for.
-  const [goodStartColors, setGoodStartColors] = useState<{
-    key: string;
-    colors: Uint8Array;
-  } | null>(null);
-  const [quads, setQuads] = useState<Float32Array | null>(null);
-  const [narrowRivers, setNarrowRivers] = useState<Uint32Array | null>(null);
-  // The settlements and roads with the world they were computed for.
-  const [settled, setSettled] = useState<{
-    key: string;
-    towns: Town[];
-    roads: Uint32Array;
-    // The landmarks' pictures (Odyssey): empty without it.
-    landmarks: Float32Array;
-    // The coastal landmarks' water, as sprites of the mask sheet.
-    masks: Float32Array;
-    // Odyssey's orbit stations: empty without it.
-    orbit: Town[];
-    // The world's named features.
-    features: WorldLabel[];
-  } | null>(null);
   // The feature names on the globe, as the game shows them by default.
   const [featureNames, setFeatureNames] = useState(true);
-  const [hover, setHover] = useState<Tile | null>(null);
-  // What is on the hovered tile beyond its ground (`globeTileFeatures`: a
-  // kind, then its fields, a row each).
-  const [hoverFeatures, setHoverFeatures] = useState<string[][]>([]);
-  const [picked, setPicked] = useState<Tile | null>(null);
-  // The picked tile's lines from `globeTileFeatures`, for its pane.
-  const [pickedFeatures, setPickedFeatures] = useState<string[][]>([]);
+  // The tile under the pointer; what it holds is a query (`tileQuery`).
+  const [hoverCell, setHoverCell] = useState<number | null>(null);
   const [focus, setFocus] = useState<GlobeProps["focus"]>(null);
   const focused = useRef(false);
   const [dev, setDev] = useState(false);
-  // Only the latest hover's answer is shown.
-  const hoverTurn = useRef(0);
-  // The factions data handed to the generator, by set of DLC.
-  const loadedSets = useRef<Record<number, Promise<boolean>>>({});
 
   const { control, handleSubmit, setValue } = useForm<Settings>({
     defaultValues: initial,
@@ -602,67 +628,55 @@ export function GlobeScreen() {
   // recolours the mesh, a new coverage rebuilds it.
   const planetKey = planetKeyOf(settings);
   const dlc = settings.dlc;
-  const settledKey = `${planetKey}\n${coverage}`;
-  const current = settled?.key === settledKey ? settled : null;
-  const towns = current?.towns ?? null;
-  const roads = current?.roads ?? null;
-  useEffect(() => {
-    if (!client) {
-      return;
-    }
-    let live = true;
-    client.colors(planetKey, coverage, 0).then((c) => live && setGround(c));
-    client
-      .colors(planetKey, coverage, POLLUTION_LAYER)
-      .then((c) => live && setPollution(c));
-    client
-      .colors(planetKey, coverage, DEPTH_LAYER)
-      .then((c) => live && setDepth(c));
-    // The rivers with their mouths marked (the third argument).
-    client
-      .call<Uint32Array>("globeLines", [planetKey, coverage, 1])
-      .then((l) => live && setNarrowRivers(l));
-    if (HILL_SPRITES) {
-      client.sprites(planetKey, coverage).then((q) => live && setQuads(q));
-    }
-    // The factions step and the roads, for a set of DLC the generator settles:
-    // its data is a static file, fetched once and handed to the generator.
-    if (!FACTION_SETS.includes(dlc)) {
-      return () => {
-        live = false;
-      };
-    }
-    const data = (loadedSets.current[dlc] ??= fetch(
-      `${BASE_PATH}/globe/factions-${dlc}.bin`,
-    )
-      .then((r) => r.arrayBuffer())
-      .then((b) =>
-        client.call<boolean>("globeFactionData", [dlc, new Uint8Array(b)]),
-      ));
-    data
-      .then(() =>
-        Promise.all([
-          client.call<Float64Array>("globeTowns", [planetKey, coverage]),
-          client.call<string>("globeTownNames", [planetKey, coverage]),
-          client.call<string>("globeFactions", [planetKey, coverage]),
-          client.call<Uint32Array>("globeRoads", [planetKey, coverage]),
-          client.call<Float32Array>("globeLandmarkSprites", [
-            planetKey,
-            coverage,
-          ]),
-          // The hills again: a landmark's tile has none (Odyssey), known now.
-          client.sprites(planetKey, coverage),
-          client.call<Float32Array>("globeLandmarkMasks", [
-            planetKey,
-            coverage,
-          ]),
-          client.call<Float64Array>("globeOrbitTowns", [planetKey, coverage]),
-          client.call<string>("globeOrbitNames", [planetKey, coverage]),
-          client.call<string>("globeWorldFeatures", [planetKey, coverage]),
-        ]),
-      )
-      .then(
-        ([
+  // Every answer of the generator is a query (the `react` rule → Server
+  // data), keyed by what it is computed from. The generator is a pure
+  // function of the key, so an answer cached for one client holds for the
+  // next. A layer keeps its previous answer on screen until the new one is
+  // in, as the globe has always repainted.
+  const asked = client !== null;
+  const layer = (id: number) => ({
+    queryKey: ["globe", "colors", planetKey, coverage, id],
+    queryFn: () => client!.colors(planetKey, coverage, id),
+    enabled: asked,
+    placeholderData: keepPreviousData,
+  });
+  const ground = useQuery(layer(0)).data ?? null;
+  const pollution = useQuery(layer(POLLUTION_LAYER)).data ?? null;
+  const depth = useQuery(layer(DEPTH_LAYER)).data ?? null;
+  // The rivers with their mouths marked (the third argument).
+  const narrowRivers =
+    useQuery({
+      queryKey: ["globe", "lines", planetKey, coverage, 1],
+      queryFn: () =>
+        client!.call<Uint32Array>("globeLines", [planetKey, coverage, 1]),
+      enabled: asked,
+      placeholderData: keepPreviousData,
+    }).data ?? null;
+  const hills =
+    useQuery({
+      queryKey: ["globe", "sprites", planetKey, coverage],
+      queryFn: () => client!.sprites(planetKey, coverage),
+      enabled: asked && HILL_SPRITES !== null,
+      placeholderData: keepPreviousData,
+    }).data ?? null;
+
+  // The factions step and the roads, for a set of DLC the generator settles:
+  // its data is a static file (`setFileQuery`), handed to the generator once.
+  const settles = FACTION_SETS.includes(dlc);
+  const factionsFile = useQuery({
+    ...setFileQuery(SetFile.FACTIONS, dlc),
+    enabled: settles,
+  }).data;
+  const handFactions = () =>
+    handOnce(client!, SetFile.FACTIONS, dlc, () =>
+      client!.call<boolean>("globeFactionData", [dlc, factionsFile!]),
+    );
+  const current =
+    useQuery({
+      queryKey: ["globe", "settled", planetKey, coverage, dlc],
+      queryFn: async () => {
+        await handFactions();
+        const [
           at,
           names,
           factions,
@@ -673,116 +687,99 @@ export function GlobeScreen() {
           orbitAt,
           orbitNames,
           featureLines,
-        ]) => {
-          if (!live) {
-            return;
-          }
-          if (HILL_SPRITES) {
-            setQuads(hillQuads);
-          }
-          const townNames = names.split("\n");
-          // def, name, icon, colour, one faction a line.
-          const factionRows = factions.split("\n").map((l) => l.split("\t"));
-          const out: Town[] = [];
-          for (let i = 0; i * TOWN_NUMBERS < at.length; i++) {
-            const k = i * TOWN_NUMBERS;
-            const row = factionRows[at[k + 1]] ?? [];
-            out.push({
-              name: townNames[i],
-              faction: row[1] ?? "",
-              icon: row[2] ?? "",
-              color: row[3] ?? TOWN_DOT.fill,
-              lat: at[k + 3],
-              lon: at[k + 4],
-            });
-          }
-          const stationNames = orbitNames.split("\n");
-          const orbit: Town[] = [];
-          for (let i = 0; i * ORBIT_NUMBERS < orbitAt.length; i++) {
-            const k = i * ORBIT_NUMBERS;
-            const row = factionRows[orbitAt[k]] ?? [];
-            orbit.push({
-              name: stationNames[i],
-              faction: row[1] ?? "",
-              icon: row[2] ?? "",
-              color: row[3] ?? TOWN_DOT.fill,
-              lat: orbitAt[k + 1],
-              lon: orbitAt[k + 2],
-            });
-          }
-          // kind, name, latitude, longitude, span, one feature a line.
-          const features = featureLines
-            .split("\n")
-            .filter(Boolean)
-            .map((l) => {
-              const [, name, lat, lon, span] = l.split("\t");
-              return {
-                name,
-                lat: Number(lat),
-                lon: Number(lon),
-                span: Number(span),
-              };
-            });
-          setSettled({
-            key: `${planetKey}\n${coverage}`,
-            towns: out,
-            roads: r,
-            landmarks,
-            masks,
-            orbit,
-            features,
-          });
-        },
-      );
-    return () => {
-      live = false;
-    };
-  }, [client, planetKey, coverage, dlc]);
+        ] = await Promise.all([
+          client!.call<Float64Array>("globeTowns", [planetKey, coverage]),
+          client!.call<string>("globeTownNames", [planetKey, coverage]),
+          client!.call<string>("globeFactions", [planetKey, coverage]),
+          client!.call<Uint32Array>("globeRoads", [planetKey, coverage]),
+          client!.call<Float32Array>("globeLandmarkSprites", [
+            planetKey,
+            coverage,
+          ]),
+          // The hills again: a landmark's tile has none (Odyssey), known now.
+          client!.sprites(planetKey, coverage),
+          client!.call<Float32Array>("globeLandmarkMasks", [
+            planetKey,
+            coverage,
+          ]),
+          client!.call<Float64Array>("globeOrbitTowns", [planetKey, coverage]),
+          client!.call<string>("globeOrbitNames", [planetKey, coverage]),
+          client!.call<string>("globeWorldFeatures", [planetKey, coverage]),
+        ]);
+        return settle(
+          at,
+          names,
+          factions,
+          r,
+          landmarks,
+          hillQuads,
+          masks,
+          orbitAt,
+          orbitNames,
+          featureLines,
+        );
+      },
+      enabled: asked && factionsFile !== undefined,
+    }).data ?? null;
+  const towns = current?.towns ?? null;
+  const roads = current?.roads ?? null;
+  const quads = current?.hillQuads ?? hills;
 
   // The good start layer needs the settlements and roads, so it is asked for
   // once they are in, and only while its switch is on.
-  useEffect(() => {
-    if (!client || !goodStart || !current) {
-      return;
-    }
-    let live = true;
-    client
-      .colors(planetKey, coverage, GOOD_START_LAYER)
-      .then((c) => live && setGoodStartColors({ key: settledKey, colors: c }));
-    return () => {
-      live = false;
-    };
-  }, [client, goodStart, current, planetKey, coverage, settledKey]);
-  const goodStartLayer =
-    goodStart && goodStartColors?.key === settledKey
-      ? goodStartColors.colors
-      : null;
+  const goodStartRead = useQuery({
+    queryKey: ["globe", "colors", planetKey, coverage, GOOD_START_LAYER, dlc],
+    queryFn: async () => {
+      await handFactions();
+      return client!.colors(planetKey, coverage, GOOD_START_LAYER);
+    },
+    enabled: asked && goodStart && current !== null,
+  }).data;
+  // A switched-off layer shows nothing, though its answer stays cached.
+  const goodStartLayer = goodStart ? (goodStartRead ?? null) : null;
 
-  // The picked tile, read again whenever the planet changes under it.
+  // A tile and what is on it beyond its ground (`globeTileFeatures`: a kind,
+  // then its fields, a row each), read again once the settlements are in.
+  const tileQuery = (cell: number | null) => ({
+    queryKey: ["globe", "tile", key, coverage, dlc, cell, current !== null],
+    queryFn: async () => {
+      if (current !== null) {
+        await handFactions();
+      }
+      const [read, lines] = await Promise.all([
+        readTile(client!, key, coverage, cell!),
+        client!.call<string>("globeTileFeatures", [planetKey, coverage, cell!]),
+      ]);
+      return {
+        tile: read,
+        features: lines ? lines.split("\n").map((l) => l.split("\t")) : [],
+      };
+    },
+    enabled: asked && cell !== null,
+  });
+  const pickedRead = useQuery(tileQuery(tile)).data;
+  const picked = pickedRead?.tile ?? null;
+  const pickedFeatures = pickedRead?.features ?? [];
+  // The tile under the pointer keeps the last one's answer until its own is
+  // in.
+  const hoverRead = useQuery({
+    ...tileQuery(hoverCell),
+    placeholderData: keepPreviousData,
+  }).data;
+  const hover = hoverCell === null ? null : (hoverRead?.tile ?? null);
+  const hoverFeatures = hoverCell === null ? [] : (hoverRead?.features ?? []);
+
+  // A link that names a tile opens the globe turned to it, once.
   useEffect(() => {
-    if (!client || tile === null) {
-      return;
+    if (picked && picked.id === initial.tile && !focused.current) {
+      focused.current = true;
+      setFocus({
+        lat: picked.lat,
+        lon: picked.lon,
+        distance: LINK_FOCUS_DISTANCE,
+      });
     }
-    let live = true;
-    Promise.all([
-      readTile(client, key, coverage, tile),
-      client.call<string>("globeTileFeatures", [planetKey, coverage, tile]),
-    ]).then(([t, f]) => {
-      if (!live) {
-        return;
-      }
-      setPicked(t);
-      setPickedFeatures(f ? f.split("\n").map((l) => l.split("\t")) : []);
-      // A link that names a tile opens the globe turned to it, once.
-      if (t && t.id === initial.tile && !focused.current) {
-        focused.current = true;
-        setFocus({ lat: t.lat, lon: t.lon, distance: LINK_FOCUS_DISTANCE });
-      }
-    });
-    return () => {
-      live = false;
-    };
-  }, [client, key, planetKey, coverage, tile, initial.tile, current]);
+  }, [picked, initial.tile]);
 
   const surface = useMemo((): CellsProps | null => {
     if (!client || !ground) {
@@ -931,28 +928,9 @@ export function GlobeScreen() {
     [quads, landmarkQuads, masks, ownArt],
   );
 
-  const onHover = (point: GlobePoint | null) => {
-    const turn = ++hoverTurn.current;
-    if (!client || !point || point.cell === undefined) {
-      setHover(null);
-      setHoverFeatures([]);
-      return;
-    }
-    void Promise.all([
-      readTile(client, key, coverage, point.cell),
-      client.call<string>("globeTileFeatures", [
-        planetKey,
-        coverage,
-        point.cell,
-      ]),
-    ]).then(([t, f]) => {
-      if (turn !== hoverTurn.current) {
-        return;
-      }
-      setHover(t);
-      setHoverFeatures(f ? f.split("\n").map((l) => l.split("\t")) : []);
-    });
-  };
+  // The pointer names a tile; what it holds is the tile's query.
+  const onHover = (point: GlobePoint | null) =>
+    setHoverCell(point?.cell ?? null);
   const onClick = (point: GlobePoint) => {
     if (point.cell !== undefined) {
       setValue("tile", point.cell);
