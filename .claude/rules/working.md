@@ -17,12 +17,16 @@ owner's word; the dates say when.
   2. **What it affects**: what the player, the site or the work loses or gains, and what waits on the answer;
   3. **The options**, when there are any: each in one line with its consequence, the recommended one first and
      marked so. When there is only one way, say so and ask for the go-ahead instead of inventing options.
-- Replies are short, with questions at the top. A question the owner leaves unanswered goes into the repository's
-  `docs/questions.md`, or `docs/missing.md` when only the game can answer it; it leaves the file once answered and the
-  answer goes where it belongs (2026-11-03).
+- Replies are short, with questions at the top. A question to the owner is a GitHub issue labelled
+  `needs-decision` in the repository it concerns, opened before it is asked; it is closed or relabelled once
+  answered, and the answer goes where it belongs (2026-11-03; issues only since 2026-12-04).
 - One topic a reply: a measurement is finished in the game before its page is made, and the next one starts after
   that page (2026-11-01).
 - No reminders that something is not committed or pushed, and no warnings about the cost of an upgrade.
+- **Never his reading** (the owner, 2026-12-04, for every game: «забудь про мое чтение, вообще никогда мне об этом не
+  напоминай»): never remind him to read a page, a page map, a ledger or anything written, and never list "waits on
+  the owner's read" as a blocker or an open item. Written pages are not drafts waiting on him; a session finishes
+  them by its own checks.
 
 ## Commits
 
@@ -72,24 +76,15 @@ browser only when the owner asks for it.
 
 ## Resume point
 
-The owner, 2026-11-18, after a session could not start again from its notes once it lost its context:
-- `docs/now.md` is the resume point. It holds:
-  - every repository's branch, last commit and what is uncommitted;
-  - what was done since the last commit, each item with the doc it is written in;
-  - what waits on the owner;
-  - the next steps, in order;
-  - what is running.
-
-  It is rewritten after every finished step, before the turn ends. A session that lost its context reads it first;
-  `AGENTS.md` → Read next names it first.
-- `docs/plan.md`, `docs/missing.md` and `docs/questions.md` are brought up to date with every step. Each of the four
-  opens with a `**Checked:**` line (date, time, what was checked); a file with nothing new still gets that line
-  updated, so the review is a visible edit.
-- An agent's findings go into the topical docs and `docs/now.md` before they are reported to the owner.
-- **Games only** (the owner, 2026-11-18). A game keeps the four files in its generator (private), and they cover the
-  site too; a public site never holds them. The portal and the packages (`map`, `ui`) keep none.
-- No hook enforces this (the owner, 2026-11-22: the guard `resume-point.sh` did not work and was removed); each
-  session keeps the four files current itself.
+The owner, 2026-12-04: the work's state lives in GitHub issues alone; there are no session files (`now.md`,
+`plan.md`, `questions.md`, `missing.md` were removed).
+- A session that lost its context resumes from `git status` and `git log` of its repositories (branch, last commit,
+  what is uncommitted), the list of sessions (what is running), and the open issues of its repositories: the work
+  left, questions to the owner (`needs-decision`), what waits on him or on the game (`needs-decision`, with the
+  exact ask), and what he set aside (`on-hold`).
+- Every task, finding, follow-up and question becomes an issue in the repository that owns it when it is noticed,
+  before the reply.
+- An agent's findings go into the topical docs and the issue they concern before they are reported to the owner.
 
 ## Sources
 
@@ -107,7 +102,8 @@ The owner, 2026-11-18, after a session could not start again from its notes once
   someone with (the portal's `/credits`) stays; it is not a source.
 - Code and public sources come before an experiment: before asking the owner for an in-game test, trace the game's own
   code and data and search public sources (Steam, wikis, guides). Ask him to test only what they cannot settle, the
-  smallest test that decides, and say what they already showed (2026-11-06).
+  smallest test that decides, and say what they already showed (2026-11-06). He never times or counts anything in
+  a game (2026-12-05); the full order before an ask is the `gates` rule, 1.
 - Reddit is read by any way that works (the owner, 2026-11-20: «мне все равно, откуда ты ее достанешь»): mirrors
   (redlib, libreddit), proxies, a search engine's results for `site:reddit.com`, caches and archives, the owner's
   browser. A session and its agents use whichever reaches the text. Reddit is never linked from a site (`seo.md`).

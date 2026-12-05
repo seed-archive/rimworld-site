@@ -4,11 +4,28 @@
 
 - `AGENTS.md`, in every repository, is written by hand: what the repository is, its structure, the run commands, the
   gotchas, where the docs are (`documentation` rule). Every rule goes into the repository's rules or `docs/`.
-- A generator keeps `docs/plan.md` (checkpoints), `docs/missing.md` (what only the game or the owner can supply: why,
-  where, the exact command, what to collect) and `docs/questions.md` (questions waiting for the owner) current with
-  every change. A plan item that needs game data gets a `missing.md` entry linked from it.
+- A generator's open work, what only the game or the owner can supply (why, where, the exact command, what to
+  collect) and the questions waiting for the owner are GitHub issues of its repository (`needs-decision` for an ask),
+  kept current with every change (the owner, 2026-12-04: no session files).
+- **Only the current version of the game** (the owner, 2026-12-04, for every game): a generator, its docs, its
+  fixtures and its site take apart and describe the latest released version of the game alone, and speak of it as
+  the game, the only one. Nothing is compared with an earlier version ("since 1.6", "changed in the last patch",
+  "was"), since an earlier version is never installed again, only the next. Evidence from an earlier version (a save,
+  a screenshot, a record, a players' page about an old patch) proves nothing and is not chased: a mismatch it shows is
+  closed, not investigated. When the game updates, the docs are brought to the new version and say how the game is
+  now; what changed is in `git log`.
 - Every finding goes into its topical doc in the same step: a ported rule, a number, a game check, a refuted
   assumption. Write it when it lands, not when asked, then search the docs for statements it contradicts and fix them.
+- **Refuted ideas stay, beside the number that refuted them** (the owner, 2026-12-05, seed-archive#80). Each topical
+  doc of a generator ends with a section "Ruled out": one entry an idea that was tried and failed (a method, a
+  shortcut, an optimisation, a player's belief, a killed gate), with the measurement or the trace that killed it and
+  where it is recorded. It says what is true now ("X does not hold: measured Y"), so it is not history; an entry
+  leaves only when the game's current version makes it true. Before proposing a method or a shortcut, a session
+  reads the "Ruled out" of the docs it concerns.
+- **When our code and a reference part**, the gap is read before anyone is called wrong: run several inputs and
+  look at its shape (where it starts, whether it grows, which inputs carry it). A reference is a second
+  implementation, and it can be the wrong one; the game decides (the labels below). The reference's own game build
+  is recorded beside its output.
 - **Everything taken apart is written down so it is never taken apart twice** (the owner, 2026-11-18). Whatever a
   session reads out of a game — a binary, bytecode, scripts, data files, a save — goes into the generator's docs in
   the same step as the reading, before it is reported, whatever the language or the tool. A later session must be

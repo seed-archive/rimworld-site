@@ -12,9 +12,9 @@ Context ends; project knowledge must not. Anything whose loss would force someon
 | Lasting knowledge about the system; how every feature works, one feature per file | `docs/<topic>.md`, `docs/<feature>.md`, index in `docs/README.md` | yes |
 | Decisions a reader could take for a mistake | `docs/adr/NNNN-<title>.md` | yes |
 | Package usage for consumers | the package's `README.md` | yes |
-| Where the work stands, findings outside the task's scope, follow-ups, questions for the user, input only an outside party can supply | a game's four session files in its generator — `docs/now.md`, `docs/plan.md`, `docs/questions.md`, `docs/missing.md`; they cover the game's site too | yes, in the private generator; a public repository holds none |
+| The work left, findings outside the task's scope, follow-ups, questions for the user, input only an outside party can supply | GitHub issues of the repository that owns it (`needs-decision` for a question or an outside ask, `on-hold` for what the owner set aside) | — |
 
-Do not create task-, plan- or status-files in `docs/`.
+Do not create task-, plan-, question- or status-files in `docs/`.
 
 ```
 <repo>/docs/
@@ -65,10 +65,10 @@ Every repository documents, in its `docs/`, how each of its features works: the 
 
 A question asked only in chat is lost when the context ends. Hard rules:
 
-1. **Write first, then ask.** Before asking the user anything (chat text, a wrap-up question, AskUserQuestion), write it in the same turn as its own item in `docs/questions.md` of the game's generator (for the portal, the packages and the kit: agent-kit `docs/questions.md`): date, the question in one sentence, the options, what waits on it. The work it concerns gets its own item in the plan file and the question links to it.
+1. **Write first, then ask.** Before asking the user anything (chat text, a wrap-up question, AskUserQuestion), open it in the same turn as a GitHub issue labelled `needs-decision` in the repository it concerns (for the kit, the portal): the problem, what it affects, the options (`working` rule → How a question to the owner is put).
 2. **No weight filter.** Every unanswered question goes there: speed, refactoring, design, tooling, dependencies, a choice between two next steps, a request from another session that needs the user's yes.
-3. **Its own item, never a clause.** Not a sentence inside another plan item, not the `Checked` line, not the reply text only.
-4. **Self-check before ending the turn.** Every question to the user in the reply has its item in `questions.md`; a question asked earlier and still unanswered is asked again and stays in the file until answered. Missing one is a mistake to admit in the reply.
+3. **Its own issue, never a clause** inside another issue or the reply text only.
+4. **Self-check before ending the turn.** Every question to the user in the reply has its issue; a question asked earlier and still unanswered is asked again and its issue stays open until answered. Missing one is a mistake to admit in the reply.
 
 ## Architecture decision records (`docs/adr/`)
 
@@ -98,20 +98,18 @@ What becomes easier, harder, or must not be changed without revisiting this ADR.
 
 Before changing code that an ADR covers, read the ADR. If the change contradicts it, write a new ADR that supersedes it (set the old one's status to `superseded by NNNN`); do not edit the decision of an accepted ADR.
 
-## The plan file
+## Findings and follow-ups are issues
 
-Each game keeps four session files in its generator's `docs/`: `now.md` (where the work stands, rewritten after every finished step), `plan.md` (the work that is left), `questions.md` (every question waiting for the user) and `missing.md` (what only the game or an outside party can supply). They cover the game's site too; a public repository (a site, the portal, the packages) holds none. "The plan file" below means `docs/plan.md` of the game the item concerns; the other three are named where they apply. Each opens with a `**Checked:**` line that is updated even when nothing is new. Nothing of this goes into the folder that holds the repositories.
+The owner, 2026-12-04: there are no session files (`now.md`, `plan.md`, `questions.md`, `missing.md`); the state of the work is the open issues of each repository, and a session resumes from them and `git status` (`working` rule → Resume point).
 
-Write the item into the plan file in the same turn you notice it, before you answer. Mentioning it in the reply, telling another session or adding a rule is not a record: only the session files are. A mistake of your own (a missed review finding, a wrong claim, a broken build you let through) is recorded the same way.
+Open the issue in the same turn you notice it, before you answer. Mentioning it in the reply, telling another session or adding a rule is not a record. A mistake of your own (a missed review finding, a wrong claim, a broken build you let through) is recorded the same way.
 
-While working on a task you notice things that are not part of it: a bug, a security hole, a test that never runs, a wrong doc, a rule the code breaks. They are out of scope, so you do not fix them now, and they are not ignored either. Write each one down in your section of the plan file, so it is picked up later.
+While working on a task you notice things that are not part of it: a bug, a security hole, a test that never runs, a wrong doc, a rule the code breaks. They are out of scope, so you do not fix them now, and they are not ignored either: each becomes an issue, so it is picked up later.
 
-- One item per finding: where (`repo` + `file:line`), what is wrong and what it causes, the proposed fix if you have one, and what it waits for (after the pause, another session, a decision).
-- An item you cannot judge or fix without a decision goes into the repository's `docs/questions.md`, with the question in one sentence, and you tell the user about it in your report; one that waits on input only an outside party can supply (a deploy, a key, console access, a third party) goes into its `docs/missing.md`. Do not leave it for later silently.
-- Every question you asked the user that is still unanswered also goes into `docs/questions.md` — whether it scrolled away, was not noticed or could not be answered yet — with the date it was asked and what waits on it. Ask it again in your next report; remove it once answered, and write the answer where it belongs (a note, an ADR, the item it unblocks).
-- Security holes and data loss are marked as such and named in the report every time until they are taken into work.
-- Remove an item when it is done or becomes a GitHub issue or PR (link it). The plan file is not a status log or a history of the session: what was merged is in git.
-- Write the files of the repositories you own. A finding in a repository another session owns goes into that repository's `docs/plan.md` under a heading that names you, and you tell the user.
+- One issue per finding: where (`file:line`), what is wrong and what it causes, the proposed fix if you have one, and what it waits for.
+- One you cannot judge or fix without a decision, or one that waits on input only the owner, the game or an outside party can supply (a map, a measurement, a key, a deploy), is labelled `needs-decision` with the exact ask; tell the user in your report.
+- Security holes and data loss are marked as such (a security bug of a public repository goes to the coordinator, not into its issues) and named in the report every time until taken into work.
+- A finding in a repository another session owns goes to that session or the coordinator, who opens it there.
 
 ## Names and keys
 
@@ -124,4 +122,4 @@ A published package's `README.md` describes its current public API for a consume
 
 ## Before finishing a task
 
-Check whether the task changed something a note, an ADR, `AGENTS.md` or a README states, and write the feature notes the task touched ("Feature documentation" above). Update them in the same change, and add follow-ups to the plan file instead of fixing unrelated things.
+Check whether the task changed something a note, an ADR, `AGENTS.md` or a README states, and write the feature notes the task touched ("Feature documentation" above). Update them in the same change, and open issues for follow-ups instead of fixing unrelated things.

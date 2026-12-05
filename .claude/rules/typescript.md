@@ -385,4 +385,4 @@ Not used any more; no new code, dependency or helper on them, and existing usage
 | yup | zod |
 | Jest, Mocha | Vitest |
 
-An exception is allowed only where a third-party SDK requires the retired library; it is listed in the repository's plan file with the reason, and is not rewritten without tests.
+An exception is allowed only where a third-party SDK requires the retired library; it is recorded in an issue of the repository with the reason, and is not rewritten without tests.
