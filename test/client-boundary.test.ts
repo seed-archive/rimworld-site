@@ -31,6 +31,7 @@ const importsOf = (file: string) =>
 // file itself).
 const SERVER_DATA = [
   /^@\/lib\/rimworld\/craft$/,
+  /^@\/lib\/rimworld\/recipe-server$/,
   /^@\/lib\/rimworld\/recipes\.json$/,
   /^@\/lib\/rimworld\/sources\.json$/,
   /^@\/lib\/i18n$/,

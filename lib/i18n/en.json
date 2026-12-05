@@ -426,6 +426,8 @@
       "ingredients": "Ingredients",
       "home": "Open its page",
       "close": "Close",
+      "loading": "Loading",
+      "failed": "This card could not be loaded. Try again later.",
       "have": "I have ({number})",
       "want": "I want",
       "station": "Station",

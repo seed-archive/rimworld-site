@@ -1,9 +1,7 @@
-import type { Book } from "@seed-archive/ui/crafting";
-
-// What the browser may import of the recipes: the types of a page's data, the
-// recipe tool's address and form, and the shared tree's book. It reads no data
-// file; a page reads the recipes on the server (`craft.ts`) and passes its
-// client components only the rows and names it shows.
+// What the browser may import of the recipes: the types of a page's data and
+// the recipe tool's addresses. It reads no data file; the Database reads the
+// recipes on the server (`craft.ts`), and Tools → Recipes gets its slices of
+// the book from `recipe-server.ts` and its endpoints.
 
 // `[product, count, ingredients, work, benches, research, skill, nutrition, pack]`;
 // an ingredient is one id or several joined by `|` (any of them), its count in
@@ -84,63 +82,40 @@ const COOKING_STATIONS = [
 export const pageOfStation = (def: string): RecipePage =>
   COOKING_STATIONS.includes(def) ? RecipePage.COOKING : RecipePage.CRAFTING;
 
-// A station's name in the address: its English name, lower case, dashes.
-export const stationSlug = (def: string, items: Record<string, RecipeItem>) =>
-  (items[`thing:${def}`]?.label ?? def)
+export const isRecipePage = (page: string): page is RecipePage =>
+  Object.values<string>(RecipePage).includes(page);
+
+// A name in an address: lower case, dashes.
+export const slugOf = (name: string) =>
+  name
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
+// A station's name in the address: its English name as a slug.
+export const stationSlug = (def: string, items: Record<string, RecipeItem>) =>
+  slugOf(items[`thing:${def}`]?.label ?? def);
+
+// A page's station as its picker and its addresses name it: the def, the
+// game's name and the address's slug (`stationEntries` on the server).
+export type StationEntry = { def: string; name: string; slug: string };
+
 // The station an address names among a page's stations, by its slug or, for
 // an old address, its def; the page's first when it names none or an unknown
 // one.
-export function stationOf(
-  stations: string[],
-  items: Record<string, RecipeItem>,
+export const stationOf = (
+  stations: StationEntry[],
   asked: string | null,
-): string {
-  return (
-    stations.find(
-      (def) => stationSlug(def, items) === asked || def === asked,
-    ) ?? stations[0]
-  );
-}
+): StationEntry =>
+  stations.find((s) => s.slug === asked || s.def === asked) ?? stations[0];
 
 // A product's key in the address (`want`): its def, without its kind; an old
 // address's `thing:<def>` reads the same.
 export const wantOf = (product: string) => product.replace(/^[a-z]+:/, "");
 
-// A recipe page's form: the station picked (its def) and the item wanted
-// (its key), or none.
+// A recipe's address: the station (its def) and the item wanted (its key), or
+// none.
 export type RecipeForm = { station: string; want: string | null };
-
-const makes = (rows: RecipeRow[], station: string, want: string | null) =>
-  rows.some((r) => r[4].includes(station) && wantOf(r[0]) === want);
-
-// The form an address names on a page of these stations: its station
-// (`stationOf`), and the item it wants when that station makes it; an
-// unknown item is ignored.
-export function formOf(
-  data: RecipeData,
-  stations: string[],
-  station: string | null,
-  want: string | null,
-): RecipeForm {
-  const def = stationOf(stations, data.items, station);
-  const key = want ? wantOf(want) : null;
-  return { station: def, want: makes(data.rows, def, key) ? key : null };
-}
-
-// The form after another station is picked: the item stays only when that
-// station makes it too.
-export const withStation = (
-  rows: RecipeRow[],
-  form: RecipeForm,
-  station: string,
-): RecipeForm => ({
-  station,
-  want: makes(rows, station, form.want) ? form.want : null,
-});
 
 // The address of a form: the station by its name, the item by its key.
 export function addressOf(
@@ -155,12 +130,6 @@ export function addressOf(
   }
   return params;
 }
-
-// Clear: the item goes, the station stays.
-export const cleared = (form: RecipeForm): RecipeForm => ({
-  station: form.station,
-  want: null,
-});
 
 const hrefOf = (form: RecipeForm, items: Record<string, RecipeItem>) =>
   `/tools/recipes/${pageOfStation(form.station)}?${addressOf(form, items)}`;
@@ -196,44 +165,9 @@ export function oldRecipeHref(
   return hrefOf({ station: def, want: made ? key! : null }, index.items);
 }
 
-// The shared recipe tree's book (`@seed-archive/ui/crafting`) from a page's
-// data: each recipe's products, ingredients (any of them; nutrition for a
-// cooking recipe), stations, research and skill as its needs, and work; each
-// thing's name and its tile in the page's sprite, `RECIPE_SHEET`.
+// The recipe book's one sprite sheet: the things' icons the RimWorld
+// generator draws for Tools → Recipes.
 export const RECIPE_SHEET = "recipes";
-export function craftingBook(data: RecipeData): Book {
-  const items: Book["items"] = {};
-  for (const [id, item] of Object.entries(data.items)) {
-    const tile = data.icons?.[id];
-    items[id] = {
-      name: item.label,
-      ...(tile === undefined ? {} : { icon: { sheet: RECIPE_SHEET, tile } }),
-    };
-  }
-  for (const [key, name] of Object.entries(data.research)) {
-    items[`research:${key}`] = { name };
-  }
-  const recipes = data.rows.map((r) => ({
-    out: [{ item: r[0], n: r[1] }],
-    in: r[2].map(([id, count]) => ({
-      any: String(id)
-        .split("|")
-        .map((item) => ({
-          item,
-          n: Number(count),
-          ...(r[7] ? { unit: "nutrition" as const } : {}),
-        })),
-    })),
-    at: r[4].map((b) => `thing:${b}`),
-    ...(r[5] ? { unlock: [`research:${r[5]}`] } : {}),
-    // Only a minimum level is a condition; the work skill alone is a note.
-    ...(r[6] && Number(r[6][1]) > 0
-      ? { skill: { item: String(r[6][0]), level: Number(r[6][1]) } }
-      : {}),
-    work: r[3],
-  }));
-  return { recipes, items };
-}
 
 // The recipe of a page's book that makes this thing (by its def), if any.
 export const recipeOf = (book: RecipeData, def: string) =>
