@@ -18,7 +18,7 @@ The RimWorld section of Seed Archive, to be served at https://seedarchive.gg/rim
     `crafting` and `cooking`).
   - At the root: `robots.ts`, `sitemap.ts`, `global-not-found.tsx`.
 - `components`: `archive` (the shared header with the language switcher, the section's footer), `providers` (theme,
-  intl in the page's language, a section's messages; `docs/messages.md`), `LocaleLink` (next/link in the page's language), `guides`, `database`, `rimworld`
+  the app's one react-query `QueryClient`, intl in the page's language, a section's messages; `docs/messages.md`), `LocaleLink` (next/link in the page's language), `guides`, `database`, `rimworld`
   (the planet over the shared globe `@seed-archive/globe`, the colony map over the shared viewer
   `@seed-archive/map`, the game's settings fields, the calculators), `tools` (the Tools index).
 - `lib`: `site.ts` (the section's prefix), `i18n` (messages by language; `locales.ts` the languages, the published
