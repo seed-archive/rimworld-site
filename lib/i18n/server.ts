@@ -1,7 +1,8 @@
-import { flattenMessages } from "@seed-archive/ui/localization";
+import { flattenMessages, MESSAGE_KEYS } from "@seed-archive/ui/localization";
 import { createIntl, type IntlShape } from "react-intl/server";
 
 import { MESSAGES, messagesLocale } from "@/lib/i18n";
+import { groupsOf, MENU } from "@/lib/menu";
 
 // One formatter a language, made on first use (a named cache: react-intl keeps
 // its parsed messages inside it).
@@ -35,3 +36,79 @@ export const serverFormat = (
   id: string,
   values: Record<string, string | number> = {},
 ): string => serverIntl(lang).formatMessage({ id }, values);
+
+// The messages the browser gets (the `react` rule: a client component gets
+// only what it uses). Every page's client components read the shared
+// packages' keys, the header, footer and menu (`archive.*` and the menu's
+// labels and lines); a section's client components read their scope's
+// namespaces besides.
+export enum ClientScope {
+  DATABASE = "DATABASE",
+  TOOLS = "TOOLS",
+  GUIDES = "GUIDES",
+}
+
+const SCOPE_PREFIXES: Record<ClientScope, string[]> = {
+  [ClientScope.DATABASE]: ["pages.database."],
+  [ClientScope.TOOLS]: [
+    "pages.globe.",
+    "pages.match.",
+    "pages.map.",
+    "pages.threats.",
+    "pages.doll.",
+    "pages.tools.recipes.",
+    "pages.database.craft.",
+    "pages.database.sources.",
+    "pages.database.quality.",
+    "settings.",
+  ],
+  [ClientScope.GUIDES]: ["archive.guideDiagram."],
+};
+
+// `archive.*` but the guides' diagrams (their scope) and charts (formatted on
+// the server only).
+const ARCHIVE = "archive.";
+const ARCHIVE_SCOPED = ["archive.guideDiagram.", "archive.guideChart."];
+
+// The menu's labels and lines, as `useMenu` and the index pages read them.
+const MENU_IDS = new Set(
+  MENU.flatMap((item) => [
+    item.id,
+    ...item.pages.flatMap((page) => [page.id, page.line]),
+    ...groupsOf(item.href).map(
+      (g) => `pages${item.href.replace("/", ".")}.group.${g.group}`,
+    ),
+  ]),
+);
+const SHARED_IDS = new Set<string>([...MESSAGE_KEYS, ...MENU_IDS]);
+
+const isShared = (id: string) =>
+  SHARED_IDS.has(id) ||
+  (id.startsWith(ARCHIVE) &&
+    !ARCHIVE_SCOPED.some((prefix) => id.startsWith(prefix)));
+
+const pick = (lang: string, keep: (id: string) => boolean) =>
+  Object.fromEntries(
+    Object.entries(flattenMessages(MESSAGES[messagesLocale(lang)])).filter(
+      ([id]) => keep(id),
+    ),
+  );
+
+// The flat messages the root layout gives the shared `Providers`: what every
+// page's client components read.
+export const sharedMessages = (lang: string): Record<string, string> =>
+  pick(lang, isShared);
+
+// The flat messages a section's layout adds below the root's
+// (`MessagesProvider` of `@seed-archive/ui/localization` merges them in): its
+// scope's namespaces, without the shared ones the root already has.
+export const scopeMessages = (
+  lang: string,
+  scope: ClientScope,
+): Record<string, string> =>
+  pick(
+    lang,
+    (id) =>
+      !isShared(id) &&
+      SCOPE_PREFIXES[scope].some((prefix) => id.startsWith(prefix)),
+  );
