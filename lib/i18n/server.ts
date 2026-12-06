@@ -43,7 +43,6 @@ export const serverFormat = (
 // labels and lines); a section's client components read their scope's
 // namespaces besides.
 export enum ClientScope {
-  DATABASE = "DATABASE",
   GLOBE = "GLOBE",
   MAP = "MAP",
   THREATS = "THREATS",
@@ -56,7 +55,6 @@ export enum ClientScope {
 // share the tile card (`pages.globe.*`), the game's match and the settings'
 // fields; the recipe screen uses the database's craft labels.
 const SCOPE_PREFIXES: Record<ClientScope, string[]> = {
-  [ClientScope.DATABASE]: ["pages.database."],
   [ClientScope.GLOBE]: ["pages.globe.", "pages.match.", "settings."],
   [ClientScope.MAP]: [
     "pages.map.",
@@ -107,13 +105,38 @@ export const sharedMessages = (lang: string): Record<string, string> =>
 // The flat messages a section's layout adds below the root's
 // (`MessagesProvider` of `@seed-archive/ui/localization` merges them in): its
 // scope's namespaces, without the shared ones the root already has.
+const scoped = (lang: string, prefixes: string[]) =>
+  pick(
+    lang,
+    (id) => !isShared(id) && prefixes.some((prefix) => id.startsWith(prefix)),
+  );
+
 export const scopeMessages = (
   lang: string,
   scope: ClientScope,
+): Record<string, string> => scoped(lang, SCOPE_PREFIXES[scope]);
+
+// A Database page carries only its own texts (`pages.database.<page>.*`) and
+// the small parts every Database page's components share: the DLC names and
+// the craft labels (`craft`), the filters, the quality table, the creature
+// tables. Where an uncrafted thing comes from (`sources`) is read in the
+// browser only by the mechanoids' page; elsewhere the server formats it.
+const DATABASE_SHARED = [
+  "pages.database.craft.",
+  "pages.database.filter.",
+  "pages.database.quality.",
+  "pages.database.creatures.",
+];
+const DATABASE_EXTRA: Record<string, string[]> = {
+  mechanoids: ["pages.database.sources."],
+};
+
+export const databaseMessages = (
+  lang: string,
+  page: string,
 ): Record<string, string> =>
-  pick(
-    lang,
-    (id) =>
-      !isShared(id) &&
-      SCOPE_PREFIXES[scope].some((prefix) => id.startsWith(prefix)),
-  );
+  scoped(lang, [
+    `pages.database.${page}.`,
+    ...DATABASE_SHARED,
+    ...(DATABASE_EXTRA[page] ?? []),
+  ]);
