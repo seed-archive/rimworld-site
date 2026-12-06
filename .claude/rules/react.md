@@ -97,6 +97,15 @@ import generator from "@/lib/game/generator.json";
 
 ## Server data: TanStack Query
 
+- **Server state lives only in TanStack Query** (the owner, 2026-12-06, a hard rule in every site and package):
+  every site has `@tanstack/react-query`, exact, the same version everywhere, and in the browser every read of data
+  from a server (the site's own endpoints, Supabase, any API) is a `useQuery`, every write a `useMutation`. Never a
+  `fetch` or a Supabase call in an effect, an event handler that stores its answer, `useState`, a context or a store
+  of its own for server data. A package that needs server data takes its query from the app or uses the app's
+  `QueryClient`; it never fetches on its own. The same holds for an answer the browser waits for from a worker or a
+  WebAssembly generator (a world, a map's places, a ladder): a `useQuery` keyed by every input (seed, world,
+  layer), never `useEffect` + `useState` with a `live` flag. A tile the viewer draws inside its own canvas stays
+  the viewer's.
 - The app creates one `QueryClient` at module level and provides it at the top of the tree. Packages never create their own; `@tanstack/react-query` is a peer dependency.
 - Data a page can read at build or request time is read on the server; a client query is for what only the visitor's browser can ask (their likes, their account).
 - Reads are queries (`useQuery`), writes are mutations (`useMutation`). No `fetch` / `axios` in components and no "fetch in `useEffect` + `useState`" for server data.

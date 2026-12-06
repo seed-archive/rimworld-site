@@ -59,12 +59,24 @@ owner's word; Vercel then deploys each app through its Git link to `main`. The s
 - **Privacy policy and terms of service are global**: they live in the portal at `/privacy` and `/terms`, without a
   game's prefix. A game's site does not keep its own copy; it links to them with a plain `<a>`.
 - **Release notes are global** (D16): one list at `/release-notes` in the portal, newest first, for every
-  game and the portal. Each game writes its releases by hand into its own file of the portal,
-  `content/release-notes/<slug>.md`, and only that file; the coordinator merges it on the owner's word. A game's site
-  keeps no release notes of its own: it redirects its old page and links to the portal's with a plain `<a>`.
-  **One version**: the archive's, `Seed Archive 1.1`; a game keeps no version or release
-  counter of its own. A game drafts its lines without a number; the coordinator gives the number when the release is
-  called (`docs/releases.md`, Version).
+  game and the portal. A game's site keeps no release notes of its own: it redirects its old page and links to the
+  portal's with a plain `<a>`.
+  **The hard rules of the release notes** (the owner, 2026-12-06), no exceptions:
+  1. **One release, one entry**, however many games it carries (two or ten): one heading, one version, in the
+     portal's `content/release-notes/seed-archive.md`. Never an entry a game, never the same version in two files.
+     The games' own files keep only their past releases.
+  2. **Only what was really added or fixed**: each line names one thing this release added or fixed for a visitor;
+     nothing rebuilt inside, nothing announced before, nothing that merely moved.
+  3. **Minor for something added, patch for something fixed**: a release that adds a page, a tool or data a
+     visitor did not have raises the minor (1.8 → 1.9); a release that only fixes or improves what is there raises
+     the patch (1.8 → 1.8.1). When in doubt, patch.
+  4. **No translation lines**: nothing about languages, translations, plurals or wording in another language.
+  5. **No search lines**: nothing about titles, descriptions, search results, sitemaps, redirects or any other SEO.
+     Pages retitled to meet what players search for are our own kitchen; a visitor never hears of it.
+  6. **Only what a visitor sees on the page** and uses (below).
+  The coordinator writes the entry and gives the number; a game's session only proposes lines
+  (`docs/releases.md`, Version).
+  **One version**: the archive's, `Seed Archive 1.1`; a game keeps no version or release counter of its own.
   **Only what a player uses**: a line is written for a changed guide, tool or data, or a guide
   regenerated for a new game version; never for headings, menus, packages, builds or anything else of how the site
   works inside (`docs/releases.md`, What the release notes say).
