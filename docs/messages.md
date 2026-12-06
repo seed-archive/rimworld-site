@@ -24,7 +24,6 @@ Two functions choose the flat messages the browser gets:
   (`MENU_IDS`, from `lib/menu.ts`), which the header and the index pages draw.
 - **A scope** (`scopeMessages(lang, scope)`, `ClientScope`, its prefixes in `SCOPE_PREFIXES`) is a section's
   namespaces, without the shared ids:
-  - `DATABASE`: `pages.database.*`.
   - one scope a tool, each with only what its screen reads:
     - `GLOBE`: `pages.globe.*`, `pages.match.*`, `settings.*`;
     - `MAP`: `pages.map.*` and the globe's tile card, match and settings;
@@ -34,15 +33,20 @@ Two functions choose the flat messages the browser gets:
 
     The Tools index carries only the shared set.
   - `GUIDES`: `archive.guideDiagram.*`.
+- **A Database page** (`databaseMessages(lang, page)`): its own texts, `pages.database.<page>.*` (`genes`,
+  `uniqueWeapons`, a group page's slug), and the small parts every Database page's components share
+  (`DATABASE_SHARED`: the craft labels and DLC names, the filters, the quality table, the creature tables). Where an
+  uncrafted thing comes from (`pages.database.sources.*`) goes only to the mechanoids' page (`DATABASE_EXTRA`), the
+  one that draws it in the browser. The Database index and its group indexes carry only the shared set.
 
 Who passes them:
 
 - The root layout (`app/[lang]/layout.tsx`) and `app/global-not-found.tsx` give the shared messages to `Providers`
   (`components/providers/providers.tsx`, the archive's shared providers with `locale` and `messages` props).
-- A section's layout (`app/[lang]/database/layout.tsx`, each tool's `tools/<tool>/layout.tsx`, `guides/`,
-  `quests/`, each made by
-  `sectionLayout(scope)` of `components/providers/sectionLayout.tsx`) wraps its pages in `MessagesProvider` of
-  `@seed-archive/ui/localization` with its scope's messages. It merges them into the root's intl: the locale, the
+- A section's layout (each tool's `tools/<tool>/layout.tsx`, `guides/`, `quests/`, each made by `sectionLayout(scope)`
+  of `components/providers/sectionLayout.tsx`), and each Database page's own layout (`databaseLayout(page)`; the
+  group pages' route `[group]/[slug]` by its slug), wraps its pages in `MessagesProvider` of
+  `@seed-archive/ui/localization` with its messages. It merges them into the root's intl: the locale, the
   options and the error handling stay the root's, and no shared message is sent twice.
 
 A section's set is a page's whole need, the messages shown only after a click included: a scope takes whole
@@ -53,9 +57,10 @@ namespaces, not the ids a first render uses.
 `test/client-boundary.test.ts`:
 
 - no client file imports the catalogue (`@/lib/i18n`, `@/lib/i18n/server`, `en.json`);
-- every message id a client component names literally is in the shared set or its folder's scope
-  (`components/database` the Database's, `components/guides` the guides'); a tool's component is listed by file
-  with every tool scope it is drawn in, and one not listed fails;
+- every message id a client component names literally is in the shared set and the set of each place it is drawn:
+  a Database page's component by its page (the filters and the creature tables on every page that draws them, an
+  unlisted Database component on every Database page), `components/guides` the guides', a tool's component by file
+  with every tool scope it is drawn in (one not listed fails);
 - a section's own message stays out of the shared set and out of another section's, and no scope repeats a shared
   message.
 

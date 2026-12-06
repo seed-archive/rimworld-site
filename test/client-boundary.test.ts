@@ -5,7 +5,13 @@ import { describe, expect, it } from "vitest";
 import { flattenMessages } from "@seed-archive/ui/localization";
 
 import en from "@/lib/i18n/en.json";
-import { ClientScope, scopeMessages, sharedMessages } from "@/lib/i18n/server";
+import {
+  ClientScope,
+  databaseMessages,
+  scopeMessages,
+  sharedMessages,
+} from "@/lib/i18n/server";
+import { GENERIC_GROUPS } from "@/lib/rimworld/craft";
 
 // The `react` rule → Server and client components: a page is a server
 // component, no client component imports the recipe data or the message
@@ -49,13 +55,54 @@ const idsOf = (file: string) =>
     .filter((id) => id in FLAT);
 const FLAT = flattenMessages(en);
 
-// The scope of a client component's messages by its folder; a folder not
-// named reads only the shared messages.
-// A tool's component is listed by file with every scope it is drawn in (the
-// match and the settings' fields on the globe and the map); a tool component
-// not listed fails the test, so a new one names its scope.
-const SCOPES: [string, ClientScope[]][] = [
-  ["components/database/", [ClientScope.DATABASE]],
+// Where a client component is drawn: a section's scope, or a Database page by
+// its key (`databaseMessages`).
+type Where = ClientScope | `db:${string}`;
+const db = (...pages: string[]): Where[] =>
+  pages.map((p) => `db:${p}` as const);
+const messagesOf = (where: Where) =>
+  where.startsWith("db:")
+    ? databaseMessages("en", where.slice("db:".length))
+    : scopeMessages("en", where as ClientScope);
+
+// Every Database page by its key: the pages of their own and the group pages.
+const DATABASE_PAGES = [
+  "genes",
+  "animals",
+  "research",
+  "plants",
+  "diseases",
+  "buildings",
+  "traits",
+  "entities",
+  "mechanoids",
+  "weapons",
+  "armour",
+  "uniqueWeapons",
+  ...GENERIC_GROUPS,
+];
+
+// A client component is listed by file with every place it is drawn (the
+// match and the settings' fields on the globe and the map; the filters and
+// the creature tables on several Database pages); a Database component not
+// listed is checked on every Database page, and a tool component not listed
+// fails the test, so a new one names its scope.
+const SCOPES: [string, Where[]][] = [
+  ["components/database/AnimalsPage.tsx", db("animals")],
+  ["components/database/BuildingsPage.tsx", db("buildings")],
+  ["components/database/DiseasesPage.tsx", db("diseases")],
+  ["components/database/EntitiesPage.tsx", db("entities")],
+  ["components/database/GenesPage.tsx", db("genes")],
+  ["components/database/MechanoidsPage.tsx", db("mechanoids")],
+  ["components/database/PlantsPage.tsx", db("plants")],
+  ["components/database/ResearchPage.tsx", db("research")],
+  ["components/database/TraitsPage.tsx", db("traits")],
+  ["components/database/Creatures.tsx", db("entities", "mechanoids")],
+  [
+    "components/database/Filters.tsx",
+    db("buildings", "diseases", "entities", "mechanoids"),
+  ],
+  ["components/database/", db(...DATABASE_PAGES)],
   ["components/guides/", [ClientScope.GUIDES]],
   ["components/rimworld/GlobeScreen.tsx", [ClientScope.GLOBE]],
   ["components/rimworld/TilePane.tsx", [ClientScope.GLOBE]],
@@ -72,8 +119,8 @@ const SCOPES: [string, ClientScope[]][] = [
   ["components/rimworld/OldRecipeAddress.tsx", [ClientScope.RECIPES]],
 ];
 const TOOLS = "components/rimworld/";
-// The scopes a client file is drawn in; none for a shared one (the header).
-const scopesOf = (file: string): ClientScope[] | null =>
+// The places a client file is drawn in; none for a shared one (the header).
+const scopesOf = (file: string): Where[] | null =>
   SCOPES.find(([path]) => file.startsWith(path))?.[1] ??
   (file.startsWith(TOOLS) ? null : []);
 
@@ -139,10 +186,7 @@ describe("the server and client boundary", () => {
       // merged in (`MessagesProvider`), in every scope the file is drawn in.
       const shared = sharedMessages("en");
       const missing = (scopes?.length ? scopes : [null]).flatMap((scope) => {
-        const messages = {
-          ...shared,
-          ...(scope ? scopeMessages("en", scope) : {}),
-        };
+        const messages = { ...shared, ...(scope ? messagesOf(scope) : {}) };
         return idsOf(file)
           .filter((id) => !(id in messages))
           .map((id) => `${scope}: ${id}`);
@@ -162,10 +206,24 @@ describe("the messages the browser gets", () => {
   });
 
   it("gives a section its own messages", () => {
-    const database = scopeMessages("en", ClientScope.DATABASE);
+    const genes = databaseMessages("en", "genes");
     const recipes = scopeMessages("en", ClientScope.RECIPES);
-    expect(database[DATABASE_ONLY]).toEqual(FLAT[DATABASE_ONLY]);
+    expect(genes[DATABASE_ONLY]).toEqual(FLAT[DATABASE_ONLY]);
     expect(DATABASE_ONLY in recipes).toEqual(false);
+  });
+
+  // Another Database page's heading: on its own page, not on the genes' page,
+  // while both get the parts Database pages share (seed-archive/rimworld-site#189).
+  const TRAITS_ONLY = "pages.database.traits.title";
+  const DATABASE_SHARED = "pages.database.filter.text";
+
+  it("gives each Database page only its own texts and the shared parts", () => {
+    const genes = databaseMessages("en", "genes");
+    const traits = databaseMessages("en", "traits");
+    expect(TRAITS_ONLY in genes).toEqual(false);
+    expect(traits[TRAITS_ONLY]).toEqual(FLAT[TRAITS_ONLY]);
+    expect(genes[DATABASE_SHARED]).toEqual(FLAT[DATABASE_SHARED]);
+    expect(traits[DATABASE_SHARED]).toEqual(FLAT[DATABASE_SHARED]);
   });
 
   // The colonist calculator's own heading: on its page, not on the globe's
