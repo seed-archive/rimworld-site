@@ -12,6 +12,18 @@ paths) in a rule of its own repository.
 - A page is a server component and static where it can be; `"use client"` goes on the smallest component that needs
   it. Data is read on the server; a large client library loads lazily where only one page needs it. The detail,
   with examples, is the `react` rule → Server and client components.
+- **A heavy table a visitor filters is served by an endpoint** (the owner, 2026-12-06): its full data stays on the
+  server; the page renders its default view on the server, so a crawler and a visitor without JavaScript see a
+  real page, and the client asks a route handler for the rows of the filters picked instead of carrying every row
+  in its HTML. The recipe tools first; then any table that weighs hundreds of KB and has filters. The recipe, the
+  endpoints and their shape are the portal's `docs/crafting.md` → The data.
+- **Local environment, one way in every app** (the owner, 2026-12-06): a committed `.env.sample` names every
+  variable the app's code reads, with its local value (the port, the section's address with its prefix, the local
+  Supabase URL) and secrets left empty, and a test fails on a `process.env` name the sample lacks; each machine
+  copies it to one `.env.local`, never committed. No `.env.development`, `.env.production` or their `.local`
+  copies: production values live only in the Vercel project, and Sentry is never named locally. Every app points at
+  the archive's one local Supabase (`supabase start` in the No Man's Sky site), so sign-in works locally in every
+  section. `AGENTS.md` → Run says `cp .env.sample .env.local` once.
 - Every form holds its values in React Hook Form. Plain `useState` is for what is not a form's value.
 - Localization on two levels: every label, button, table head and short string through react-intl and
   `lib/i18n/<locale>.json`; every long text through Markdown in `content/<locale>/`. A generator writes message keys,

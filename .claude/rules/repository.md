@@ -11,6 +11,10 @@
 - The site is public: nothing from the generator's private repository — no paths, file or function names, or methods
   — reaches it. It says "the RimWorld generator".
 - Every word a visitor reads goes through `react-intl` (`lib/i18n/*.json`); long texts will be Markdown.
-- No Supabase and no Sentry yet: added when a page needs them, the way the other sites have them.
+- Sign-in is the archive's (D13): one Supabase session and one Google client for every section, given to the shared
+  `Providers` of `@seed-archive/ui`. The section keeps no tables and no migrations of its own; its local Supabase is the
+  archive's one. `.env.sample` names every variable the site and the sign-in read, with their local values
+  (`cp .env.sample .env.local`), and `test/env.test.ts` fails on one it lacks.
+- No Sentry yet: added the way the other sites have it, on the production deploy only.
 - Release notes live in the portal (`content/release-notes/rimworld.md`, D16), not here.
 - The theme is light only, in the No Man's Sky site's colours, until D14.

@@ -38,6 +38,7 @@ translation adds `lib/i18n/<lang>.json`, `content/<lang>/`, and the language to 
 ## Run
 
 ```bash
+cp .env.sample .env.local   # every variable the site and the archive's sign-in read, with local values
 npm install      # @seed-archive/ui comes from GitHub Packages: the token in ~/.npmrc
 npm run dev      # the site on localhost:5040/rimworld
 npm run lint
